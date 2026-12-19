@@ -448,4 +448,42 @@ map({ name:'partition-inde', res:'50m', w:900, h:820, bbox:[60,6,99,37.5], title
   labels:[{text:'INDE',at:[79,22],fs:16},{text:'PAKISTAN',at:[67.5,28.6],fs:14},{text:'OCÉAN INDIEN',at:[86,10],fs:12}],
   lk:1.8, lpos:'bl', legend:[{text:'Union indienne',color:'#f5b942'},{text:'Pakistan (Ouest et Est)',color:'#7ddc8a'},{text:'Ligne Radcliffe (Pendjab)',color:'#fff'},{text:'Exode des réfugiés',color:R}]});
 }
+if (set === 'neocolonialisme') {
+const AES='#ff5a5f', UE='#f5b942', CE='#7ddc8a';
+map({ name:'zone-cfa', res:'50m', w:820, h:760, bbox:[-19,-6,45,25], title:'Franc CFA et présence militaire française en Afrique', k:1.6,
+  fills:[{ids:['466','854','562'],color:AES},{ids:['204','384','624','686','768'],color:UE},{ids:['120','140','178','266','226','148'],color:CE}],
+  markers:[
+    {at:[-17.44,14.69],label:'Dakar (fermée 2025)',color:'#fff',r:3.5,dx:4,dy:-12},
+    {at:[-4.01,5.32],label:'Abidjan (rétrocédée 2025)',color:'#fff',r:3.5,dx:7,dy:12},
+    {at:[9.45,0.39],label:'Libreville (camp partagé 2025)',color:'#fff',r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[15.04,12.13],label:'N\'Djamena (fermée 2025)',color:'#fff',r:3.5,dx:7,dy:4},
+    {at:[2.11,13.51],label:'Niamey (quittée 2023)',color:'#fff',r:3.5,dx:7,dy:-6},
+    {at:[-0.04,16.27],label:'Gao (quittée 2022)',color:'#fff',r:3.5,dx:7,dy:-4},
+    {at:[43.15,11.59],label:'Djibouti (maintenue)',color:B,r:4.5,dx:-7,dy:-8,anchor:'end'}
+  ],
+  lk:1.4, lpos:'bl', legend:[{text:'UEMOA : Alliance des États du Sahel (AES)',color:AES},{text:'UEMOA : autres membres',color:UE},{text:'CEMAC (franc CFA d\'Afrique centrale)',color:CE},{text:'Base militaire française',color:'#fff'}]});
+
+map({ name:'routes-soie-afrique', res:'50m', w:1000, h:720, bbox:[5,-32,100,32], title:'Ports, corridors et minerais : la compétition autour de l\'océan Indien', k:1.6,
+  lines:[
+    {coords:[[13.55,-12.36],[18,-12],[23,-11.5],[25.5,-10.7],[28.2,-12.8]], color:B, width:2.4, label:'Corridor de Lobito (États-Unis, UE)', labelAt:[8,-21], fs:10},
+    {coords:[[39.28,-6.82],[33,-8.5],[28.3,-14.4]], color:R, width:2.4, label:'Tazara (Chine, 1975)', labelAt:[30,-18.5], fs:10},
+    {coords:[[39.66,-4.04],[36.82,-1.29]], color:R, width:2.4},
+    {coords:[[43.15,11.59],[38.75,9.0]], color:R, width:2.4},
+    {coords:[[62.32,25.12],[67.0,30.2],[73,35.5]], color:R, width:2.4, dash:'5 4', label:'CPEC', labelAt:[64.6,28.4], fs:10}
+  ],
+  markers:[
+    {at:[25.47,-10.71],label:'Kolwezi (cobalt)',color:Y,r:4.5,dx:7,dy:-6},
+    {at:[43.15,11.59],label:'Djibouti : base chinoise (2017)',color:R,r:4.5,dx:7,dy:-6},
+    {at:[38.75,9.0],label:'Addis-Abeba',color:R,r:3,anchor:'end',dx:-7,dy:4},
+    {at:[39.66,-4.04],label:'Mombasa',color:R,r:3.5,dx:7,dy:6},
+    {at:[36.82,-1.29],label:'Nairobi',color:R,r:3,anchor:'end',dx:-7,dy:-4},
+    {at:[62.32,25.12],label:'Gwadar',color:R,r:4,anchor:'end',dx:-7,dy:12},
+    {at:[81.12,6.12],label:'Hambantota (bail de 99 ans, 2017)',color:R,r:4.5,anchor:'end',dx:-7,dy:14},
+    {at:[93.4,19.4],label:'Kyaukpyu',color:R,r:3.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[13.55,-12.36],label:'Lobito',color:B,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[72.42,-7.31],label:'Diego Garcia (base américaine)',color:B,r:4,dx:7,dy:4}
+  ],
+  labels:[{text:'OCÉAN INDIEN',at:[70,-18],fs:14},{text:'AFRIQUE',at:[20,2],fs:13}],
+  lk:1.35, lpos:'tl', legend:[{text:'Projets chinois',color:R},{text:'Projets et bases occidentaux',color:B},{text:'Minerais critiques',color:Y}]});
+}
 console.log('ok', set);
