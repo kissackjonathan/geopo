@@ -31,7 +31,7 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
   s += `<path d="${path(land)}" fill="#2b3a4f" stroke="#4d6280" stroke-width="0.5"/>`;
   if (fills.length) {
     const fs_ = countries(res);
-    for (const f of fills) for (const id of f.ids) { const ft = fs_.find(x => x.id === id); if (!ft) { console.warn('pays absent', id); continue; } s += `<path d="${path(ft)}" fill="${f.color}" fill-opacity="${f.op||0.85}" stroke="${f.stroke||'#0e2a47'}" stroke-width="${f.sw||0.6}"/>`; }
+    for (const f of fills) for (const id of f.ids) { const ft = fs_.find(x => x.id === id || (x.properties && x.properties.name === id)); if (!ft) { console.warn('pays absent', id); continue; } s += `<path d="${path(ft)}" fill="${f.color}" fill-opacity="${f.op||0.85}" stroke="${f.stroke||'#0e2a47'}" stroke-width="${f.sw||0.6}"/>`; }
   }
   for (const l of lines) {
     const d = path({ type:'LineString', coordinates:l.coords });
@@ -522,5 +522,51 @@ map({ name:'mayotte-comores', res:'10m', w:900, h:640, bbox:[42.4,-13.3,46.0,-10
   ],
   labels:[{text:'CANAL DU MOZAMBIQUE',at:[43.4,-13.1],fs:12},{text:'OCÉAN INDIEN',at:[45.3,-11.2],fs:12}],
   lk:1.5, lpos:'tl', legend:[{text:'Union des Comores (indépendante en 1975)',color:'#7ddc8a'},{text:'Mayotte (France, département depuis 2011)',color:FR},{text:'Traversées clandestines',color:R}]});
+}
+if (set === 'monde1991') {
+const C1='#5ec2ff', C2='#f5b942', C3='#7ddc8a', C4='#ff9ad5', C5='#c9a7ff', C6='#ff8a5c', C7='#ff5a5f';
+map({ name:'ex-yougoslavie', res:'50m', w:820, h:760, bbox:[13.2,40.6,23.4,46.9], title:'L\'éclatement de la Yougoslavie (1991-2008)', k:1.5,
+  fills:[{ids:['705'],color:C1},{ids:['191'],color:C2},{ids:['070'],color:C3},{ids:['688'],color:C5},{ids:['499'],color:C4},{ids:['807'],color:C6},{ids:['Kosovo'],color:C7}],
+  markers:[
+    {at:[15.98,45.81],label:'Zagreb',color:'#fff',r:3,dx:7,dy:-4},
+    {at:[19.0,45.35],label:'Vukovar (1991)',color:'#fff',r:3.5,dx:7,dy:-6},
+    {at:[20.46,44.82],label:'Belgrade',color:'#fff',r:3.5,dx:7,dy:4},
+    {at:[18.41,43.86],label:'Sarajevo (siège 1992-1996)',color:'#fff',r:3.5,dx:-7,dy:16,anchor:'end'},
+    {at:[19.30,44.10],label:'Srebrenica (1995)',color:'#fff',r:3.5,dx:7,dy:4},
+    {at:[21.17,42.66],label:'Pristina',color:'#fff',r:3.5,dx:7,dy:4},
+    {at:[16.2,44.05],label:'Krajina (1991-1995)',color:'#fff',r:2.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[18.1,42.65],label:'Dubrovnik',color:'#fff',r:3,dx:-7,dy:12,anchor:'end'}
+  ],
+  labels:[{text:'MER ADRIATIQUE',at:[15.3,42.6],fs:12}],
+  lk:1.3, lpos:'bl', legend:[{text:'Slovénie (1991)',color:C1},{text:'Croatie (1991)',color:C2},{text:'Bosnie-Herzégovine (1992)',color:C3},{text:'Serbie',color:C5},{text:'Monténégro (2006)',color:C4},{text:'Macédoine du Nord (1991)',color:C6},{text:'Kosovo (2008, contesté)',color:C7}]});
+
+map({ name:'conflits-1991', res:'50m', w:1000, h:780, bbox:[-18,-8,72,56], title:'Guerres et interventions depuis 1991, de l\'Europe à l\'Asie centrale', k:1.45,
+  markers:[
+    {at:[17.8,44.0],label:'Bosnie 1992-95',color:R,r:4,dx:-7,dy:-8,anchor:'end'},
+    {at:[20.9,42.6],label:'Kosovo 1999',color:B,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[45.7,43.3],label:'Tchétchénie 1994-2009',color:R,r:4,dx:7,dy:-8},
+    {at:[43.5,42.2],label:'Géorgie 2008',color:R,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[46.8,39.8],label:'Haut-Karabakh 2020, 2023',color:R,r:4,dx:7,dy:10},
+    {at:[36.5,48.5],label:'Ukraine 2014, 2022-',color:R,r:5.5,dx:7,dy:-6},
+    {at:[34.2,45.0],label:'Crimée 2014',color:R,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[47.9,29.3],label:'Koweït 1991',color:B,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[44.4,33.3],label:'Irak 2003-11, Daech 2014-17',color:B,r:5,dx:7,dy:-4},
+    {at:[38.3,35.0],label:'Syrie 2011-24',color:Y,r:5,dx:-7,dy:-8,anchor:'end'},
+    {at:[34.4,31.4],label:'Gaza 2023-',color:R,r:4.5,dx:-7,dy:6,anchor:'end'},
+    {at:[35.6,33.6],label:'Liban 2006, 2024',color:Y,r:3.5,dx:-7,dy:-2,anchor:'end'},
+    {at:[53.7,32.4],label:'Iran 2025, 2026',color:R,r:5,dx:7,dy:4},
+    {at:[56.3,26.6],label:'Ormuz 2026',color:R,r:3.5,dx:7,dy:10},
+    {at:[44.2,15.4],label:'Yémen 2014-',color:Y,r:4.5,dx:7,dy:4},
+    {at:[67.7,34.5],label:'Afghanistan 2001-21',color:B,r:5,dx:-7,dy:-10,anchor:'end'},
+    {at:[45.3,2.0],label:'Somalie 1992-93',color:B,r:4,dx:7,dy:4},
+    {at:[30.1,-1.95],label:'Rwanda 1994',color:R,r:4,dx:7,dy:4},
+    {at:[25.0,-3.5],label:'RDC 1996-2003',color:Y,r:5,dx:-7,dy:14,anchor:'end'},
+    {at:[30.5,15.5],label:'Soudan 2023-',color:Y,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[39.5,13.5],label:'Tigré 2020-22',color:Y,r:3.5,dx:0,dy:20,anchor:'middle'},
+    {at:[17.5,27.0],label:'Libye 2011',color:B,r:4.5,dx:7,dy:4},
+    {at:[-2.0,16.5],label:'Mali, Sahel 2012-',color:B,r:5,dx:7,dy:4},
+    {at:[-11.5,8.5],label:'Sierra Leone, Liberia',color:Y,r:3.5,dx:7,dy:12}
+  ],
+  lk:1.3, lpos:'bl', legend:[{text:'Guerre interétatique ou d\'agression',color:R},{text:'Guerre civile internationalisée',color:Y},{text:'Intervention occidentale',color:B}]});
 }
 console.log('ok', set);
