@@ -29,12 +29,14 @@
       </div>
     </section>
 
-    <section id="base" class="page" data-title="Base de données" hidden>
-      <div class="card hero">
-        <div class="globe" aria-hidden="true">📚</div>
-        <h2>Base de connaissances</h2>
-        <p>Toutes tes données de référence, consultables et filtrables par pays ou par thème.</p>
-        <span class="badge">Arrive au jour 3</span>
+    <section id="base" class="page" data-title="Base" hidden>
+      <div id="base-list">
+        <p class="base-intro">Fiches de cours niveau master, rédigées à partir de tes documents et de sources reconnues. Un thème à la fois, en profondeur.</p>
+        <div id="base-cards"></div>
+      </div>
+      <div id="base-cours" hidden>
+        <a class="back" href="#base">‹ Tous les cours</a>
+        <div id="base-cours-body"></div>
       </div>
     </section>
 
@@ -55,6 +57,7 @@
     <a href="#podcast" data-tab="podcast"><span>🎙️</span>Podcast</a>
   </nav>
 
+  <script src="cours/catalogue.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

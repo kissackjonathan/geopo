@@ -1,0 +1,125 @@
+// Génère les cartes SVG des cours (d3-geo + world-atlas). Usage : npm i world-atlas@2 d3-geo@3 topojson-client@3 dans /tmp/mapgen, puis node tools/gen-cartes.mjs cours/img
+import { createRequire } from 'module';
+import fs from 'fs';
+const require = createRequire('/tmp/mapgen/package.json');
+const d3 = require('d3-geo');
+const topo = require('topojson-client');
+const load = r => { const t = JSON.parse(fs.readFileSync(`/tmp/mapgen/node_modules/world-atlas/land-${r}.json`)); return topo.feature(t, t.objects.land); };
+const L = { '110m': load('110m'), '50m': load('50m'), '10m': load('10m') };
+const out = process.argv[2];
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1 }) {
+  let p;
+  if (bbox) {
+    const [x0,y0,x1,y1] = bbox;
+    const poly = { type:'MultiPoint', coordinates:[[x0,y0],[x1,y1]] };
+    p = d3.geoMercator().fitExtent([[0,0],[w,h]], poly);
+  } else { p = proj.fitExtent([[6,6],[w-6,h-6]], { type:'Sphere' }); }
+  const path = d3.geoPath(p).digits(1);
+  // clip land to viewport by clipExtent
+  if (bbox) p.clipExtent([[-5,-5],[w+5,h+5]]);
+  let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}" font-family="-apple-system,Helvetica,Arial,sans-serif">`;
+  s += `<rect width="${w}" height="${h}" fill="#0e2a47"/>`;
+  if (!bbox) { s += `<path d="${d3.geoPath(p)(d3.geoGraticule10())}" fill="none" stroke="#1d4268" stroke-width="0.5"/>`; }
+  let land = L[res];
+  if (bbox) { const [x0,y0,x1,y1]=bbox; const all = (land.features||[land]).flatMap(f => f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates); const polys = all.filter(pc => { let a=1e9,b=1e9,c=-1e9,d=-1e9; for (const [x,y] of pc[0]) { if(x<a)a=x; if(x>c)c=x; if(y<b)b=y; if(y>d)d=y; } return !(c < x0-1 || a > x1+1 || d < y0-1 || b > y1+1); }); land = {type:'MultiPolygon', coordinates: polys}; }
+  s += `<path d="${path(land)}" fill="#2b3a4f" stroke="#4d6280" stroke-width="0.5"/>`;
+  for (const l of lines) {
+    const d = path({ type:'LineString', coordinates:l.coords });
+    s += `<path d="${d}" fill="none" stroke="${l.color||'#f5b942'}" stroke-width="${(l.width||1.6)*k}" ${l.dash?`stroke-dasharray="${l.dash.split(' ').map(x=>x*k).join(' ')}"`:''} stroke-linecap="round" opacity="0.95"/>`;
+    if (l.label) { const [x,y] = p(l.labelAt); s += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" fill="${l.color||'#f5b942'}" font-size="${(l.fs||10)*k}" font-style="italic">${esc(l.label)}</text>`; }
+  }
+  for (const t of labels) { const [x,y] = p(t.at); s += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" fill="${t.color||'#8fb3d9'}" font-size="${(t.fs||11)*k}" text-anchor="middle" font-style="italic" letter-spacing="1">${esc(t.text)}</text>`; }
+  for (const m of markers) {
+    const [x,y] = p(m.at);
+    const c = m.color || '#ff5a5f';
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(m.r||4)*k}" fill="${c}" stroke="#fff" stroke-width="1"/>`;
+    const dx = (m.dx ?? 6)*k, dy = (m.dy ?? 4)*k;
+    s += `<text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" fill="#fff" font-size="${(m.fs||11)*k}" font-weight="600" text-anchor="${m.anchor||'start'}" paint-order="stroke" stroke="#0e2a47" stroke-width="${3*k}">${esc(m.label)}</text>`;
+  }
+  s += `</svg>`;
+  fs.writeFileSync(`${out}/${name}.svg`, s);
+}
+
+const R='#ff5a5f', Y='#f5b942', B='#5ec2ff', G='#7ddc8a';
+map({ name:'monde-detroits', res:'110m', w:1000, h:520, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grands détroits et canaux du monde', k:1.7,
+  markers:[
+    {at:[56.25,26.57],label:'Ormuz',dy:-6},
+    {at:[43.33,12.58],label:'Bab el-Mandeb',dy:14,dx:4},
+    {at:[32.33,30.6],label:'Suez',anchor:'end',dx:-6,dy:-4},
+    {at:[29.07,41.12],label:'Bosphore',dy:-6,anchor:'end',dx:-4},
+    {at:[101.3,2.5],label:'Malacca',anchor:'end',dx:-6,dy:12},
+    {at:[119.5,24.5],label:'Taïwan',dy:-4},
+    {at:[-79.7,9.1],label:'Panama',anchor:'end',dx:-6},
+    {at:[-5.6,35.95],label:'Gibraltar',anchor:'end',dx:-6,dy:10},
+    {at:[12.7,55.8],label:'Détroits danois',dy:-6},
+    {at:[1.5,51],label:'Pas de Calais',anchor:'end',dx:-6,dy:-4,color:Y,r:3},
+    {at:[18.47,-34.35],label:'Cap de Bonne-Espérance',color:Y,dy:14},
+    {at:[-169,65.8],label:'Béring',color:B,dy:-6},
+    {at:[115.8,-8.5],label:'Lombok',color:Y,r:3,dy:12},
+    {at:[105.8,-6],label:'Sonde',color:Y,r:3,anchor:'end',dx:-6,dy:12},
+    {at:[-65,-55.5],label:'Cap Horn / Magellan',color:Y,dy:14}
+  ]});
+
+map({ name:'moyen-orient-routes', res:'50m', w:900, h:700, bbox:[29,10,62,32.5], title:'Suez, mer Rouge, Golfe : le système des détroits du Moyen-Orient', k:1.9,
+  lines:[
+    {coords:[[49.68,25.94],[45,25],[41,24.6],[38.06,24.09]], color:G, width:2.2, dash:'5 3', label:'Oléoduc Est-Ouest (Petroline)', labelAt:[40.5,25.6], fs:12},
+    {coords:[[53.6,23.9],[55,24.4],[56.33,25.12]], color:G, width:2.2, dash:'5 3', label:'Habshan–Fujaïrah', labelAt:[51.2,22.9], fs:12},
+    {coords:[[32.5,29.6],[29.9,31.2]], color:G, width:2.2, dash:'5 3', label:'SUMED', labelAt:[29.2,29.5], fs:12},
+    {coords:[[32.34,31.26],[32.56,29.95]], color:Y, width:3}
+  ],
+  labels:[{text:'MER ROUGE',at:[38.6,20]},{text:'GOLFE D\'ADEN',at:[49,12.3]},{text:'MÉDITERRANÉE',at:[34.2,32.1]}],
+  markers:[
+    {at:[56.25,26.57],label:'Ormuz',dy:-8},
+    {at:[43.33,12.58],label:'Bab el-Mandeb',anchor:'end',dx:-6,dy:14},
+    {at:[32.45,30.6],label:'Canal de Suez',dx:8,dy:-2},
+    {at:[38.06,24.09],label:'Yanbu',color:Y,r:3.5,anchor:'end',dx:-6},
+    {at:[56.33,25.12],label:'Fujaïrah',color:Y,r:3.5,dy:12},
+    {at:[50.16,26.64],label:'Ras Tanura',color:Y,r:3.5,anchor:'end',dx:-6,dy:-2},
+    {at:[50.32,29.25],label:'Kharg',color:Y,r:3.5,dy:-4},
+    {at:[42.95,14.8],label:'Hodeïda',color:Y,r:3.5,anchor:'end',dx:-6},
+    {at:[43.15,11.6],label:'Djibouti',color:B,r:3.5,dy:14,dx:-2},
+    {at:[45.03,12.8],label:'Aden',color:Y,r:3.5,dy:12},
+    {at:[56.27,27.18],label:'Bandar Abbas',color:Y,r:3.5,dy:-8,dx:-12,anchor:'end'},
+    {at:[57.77,25.64],label:'Jask',color:Y,r:3.5,dy:-4}
+  ]});
+
+map({ name:'ormuz-zoom', res:'10m', w:900, h:640, bbox:[54.2,24.6,58.4,27.6], title:'Le détroit d\'Ormuz en détail', k:1.8,
+  lines:[
+    {coords:[[55.3,26.2],[56.1,26.55],[56.55,26.45],[56.75,26.15],[57.3,25.75]], color:B, width:2, dash:'6 4', label:'Rail de navigation (indicatif)', labelAt:[56.8,25.8], fs:12},
+    {coords:[[55.9,26.95],[56.25,26.95],[56.6,26.7],[57,26.4]], color:R, width:2, dash:'2 4', label:'Chenal iranien au nord de Larak (2026)', labelAt:[55.75,27.45], fs:12}
+  ],
+  labels:[{text:'GOLFE PERSIQUE',at:[54.85,25.4],fs:13},{text:'MER D\'OMAN',at:[57.7,25.05],fs:13},{text:'IRAN',at:[57.8,27.2],fs:16,color:'#c9d6e6'},{text:'ÉMIRATS',at:[55.2,24.85],fs:14,color:'#c9d6e6'},{text:'OMAN (Musandam)',at:[56.15,25.85],fs:12,color:'#c9d6e6'}],
+  markers:[
+    {at:[55.03,25.87],label:'Abou Moussa',color:Y,dx:-8,anchor:'end'},
+    {at:[55.3,26.27],label:'Grande Tomb',color:Y,dy:-6,anchor:'end',dx:-6},
+    {at:[55.15,26.23],label:'Petite Tomb',color:Y,r:3,dy:14,anchor:'end',dx:-6},
+    {at:[56.36,26.86],label:'Larak',color:Y,dy:-6},
+    {at:[56.0,26.75],label:'Qeshm',color:Y,r:3,anchor:'end',dx:-6,dy:-6},
+    {at:[56.46,27.06],label:'Hormuz (île)',color:Y,r:3,dy:-6},
+    {at:[56.27,27.18],label:'Bandar Abbas',color:R,anchor:'end',dx:-6,dy:-4},
+    {at:[56.33,25.12],label:'Fujaïrah',color:G},
+    {at:[56.25,26.2],label:'Khasab',color:B,r:3,dx:6,dy:14}
+  ]});
+
+map({ name:'mer-de-chine', res:'50m', w:820, h:900, bbox:[99,-2,127,25], title:'La mer de Chine méridionale', k:1.8,
+  lines:[
+    {coords:[[108.2,18],[109.6,15.5],[110,12],[109.3,8.5],[109.3,6],[110.5,4],[112.4,3.6],[114.2,4.6],[115.9,6.9],[117.6,9.3],[118.6,11.8],[119.1,14.2],[119.4,16.6],[119.5,18.9],[121.2,21.2]], color:R, width:2.4, dash:'14 10', label:'Ligne en neuf traits', labelAt:[113.3,20.4], fs:12}
+  ],
+  labels:[{text:'MER DE CHINE MÉRIDIONALE',at:[113.2,13.6],fs:14},{text:'CHINE',at:[112,23.5],fs:16,color:'#c9d6e6'},{text:'VIETNAM',at:[105.6,16.2],fs:13,color:'#c9d6e6'},{text:'PHILIPPINES',at:[123.6,12.3],fs:13,color:'#c9d6e6'},{text:'MALAISIE',at:[114.8,2.2],fs:13,color:'#c9d6e6'},{text:'INDONÉSIE',at:[109.8,-0.8],fs:13,color:'#c9d6e6'}],
+  markers:[
+    {at:[112,16.5],label:'Paracels',color:Y,dy:-6},
+    {at:[113.2,11.3],label:'Îles Spratleys',color:Y,dy:-8,anchor:'middle',dx:0},
+    {at:[117.76,15.15],label:'Scarborough',color:R,dy:-6},
+    {at:[115.87,9.75],label:'Second Thomas (Ayungin)',color:R,dy:14,dx:-4},
+    {at:[115.53,9.9],label:'Mischief',color:R,r:3,anchor:'end',dx:-6,dy:-6},
+    {at:[112.89,9.55],label:'Fiery Cross',color:R,r:3,anchor:'end',dx:-6,dy:12},
+    {at:[109.5,18.25],label:'Sanya (base de sous-marins)',color:B,dy:-6,dx:6},
+    {at:[121,20.5],label:'Détroit de Luçon',color:B,dy:-6},
+    {at:[119.5,24.3],label:'Détroit de Taïwan',color:B,anchor:'end',dx:-6},
+    {at:[108.2,4],label:'Natuna',color:Y,r:3,anchor:'end',dx:-6},
+    {at:[101.3,2.5],label:'Malacca',color:B,dy:14},
+    {at:[103.82,1.28],label:'Singapour',color:B,r:3,dy:14,dx:-4}
+  ]});
+console.log('ok');
