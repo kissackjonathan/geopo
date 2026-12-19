@@ -689,4 +689,44 @@ map({ name:'ue-cercles', res:'50m', w:1000, h:820, bbox:[-24,33,46,71], title:'L
   labels:[{text:'MÉDITERRANÉE',at:[6,38.6],fs:11},{text:'ATLANTIQUE',at:[-17,46],fs:11},{text:'RUSSIE',at:[40,60],fs:13}],
   lk:1.2, lpos:'tl', legend:[{text:'UE et zone euro (21 pays, Bulgarie en 2026)',color:EZ},{text:'UE hors zone euro (6 pays)',color:NE},{text:'AELE : marché intérieur ou accords (Norvège, Islande, Suisse)',color:AE},{text:'Royaume-Uni (hors UE depuis 2020)',color:UK},{text:'Russie et Biélorussie',color:RU2}]});
 }
+if (set === 'inde') {
+const IN='#f5b942', PK='#7ddc8a', CN='#ff5a5f', VO='#5ec2ff', W='#fff';
+map({ name:'inde-voisinage', res:'50m', w:1000, h:880, bbox:[60,5,100,38], title:'L\'Inde et son voisinage : frontières disputées et rivalités', k:1.4,
+  fills:[{ids:['356'],color:IN,op:0.8},{ids:['586'],color:PK,op:0.8},{ids:['156'],color:CN,op:0.6},{ids:['050','144','524','064','104','462'],color:VO,op:0.7},{ids:['004'],color:'#9aa5b1',op:0.6}],
+  markers:[
+    {at:[77.2,28.6],label:'New Delhi',color:W,r:4,dx:7,dy:4},
+    {at:[72.88,19.08],label:'Mumbai',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[75.32,34.01],label:'Pahalgam (attentat, 2025)',color:W,r:3.5,dx:-7,dy:16,anchor:'end'},
+    {at:[76.13,34.55],label:'Kargil (1999)',color:W,r:3,dx:-7,dy:-6,anchor:'end'},
+    {at:[79.4,34.75],label:'Galwan (2020)',color:W,r:3.5,dx:7,dy:-4},
+    {at:[79.5,35.3],label:'Aksai Chin (tenu par la Chine)',color:W,r:3,dx:7,dy:-10},
+    {at:[89.0,27.3],label:'Doklam (2017)',color:W,r:3,dx:4,dy:16,anchor:'middle'},
+    {at:[92.4,27.9],label:'Arunachal Pradesh',color:W,r:3.5,dx:7,dy:4},
+    {at:[62.33,25.13],label:'Gwadar (port chinois)',color:W,r:3.5,dx:7,dy:16},
+    {at:[81.1,6.12],label:'Hambantota (Sri Lanka)',color:W,r:3.5,dx:7,dy:4},
+    {at:[85.3,27.7],label:'Katmandou',color:W,r:3,dx:-7,dy:14,anchor:'end'},
+    {at:[90.4,23.8],label:'Dacca',color:W,r:3,dx:7,dy:4}
+  ],
+  labels:[{text:'INDE',at:[78.5,22],fs:18,color:'#fff'},{text:'PAKISTAN',at:[67.5,28],fs:12},{text:'CHINE',at:[90,33],fs:14},{text:'MER D\'OMAN',at:[64,18],fs:10},{text:'GOLFE DU BENGALE',at:[88,15],fs:10},{text:'TIBET',at:[86,31],fs:11}],
+  lk:1.25, lpos:'bl', legend:[{text:'Inde',color:IN},{text:'Pakistan (rival, puissance nucléaire)',color:PK},{text:'Chine (rival, frontière disputée)',color:CN},{text:'Voisins d\'Asie du Sud',color:VO},{text:'Lieu de crise ou point stratégique',color:W}]});
+
+map({ name:'inde-ocean', res:'110m', w:1000, h:760, bbox:[30,-28,122,32], title:'L\'océan Indien : routes, détroits et bases', k:1.35,
+  fills:[{ids:['356'],color:IN,op:0.8},{ids:['156'],color:CN,op:0.45}],
+  markers:[
+    {at:[56.4,26.6],label:'Détroit d\'Ormuz',color:CN,r:4.5,dx:-4,dy:-10,anchor:'end'},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:CN,r:4.5,dx:-7,dy:16,anchor:'end'},
+    {at:[100.5,3.2],label:'Détroit de Malacca',color:CN,r:4.5,dx:7,dy:4},
+    {at:[43.15,11.6],label:'Djibouti (base chinoise)',color:'#ff9a76',r:3.5,dx:7,dy:16},
+    {at:[62.33,25.13],label:'Gwadar',color:'#ff9a76',r:3.5,dx:0,dy:18,anchor:'middle'},
+    {at:[81.1,6.12],label:'Hambantota',color:'#ff9a76',r:3.5,dx:-7,dy:16,anchor:'end'},
+    {at:[93.6,19.4],label:'Kyaukpyu',color:'#ff9a76',r:3.5,dx:7,dy:4},
+    {at:[60.6,25.3],label:'Chabahar (port indien en Iran)',color:IN,r:3.5,dx:4,dy:-10,anchor:'start'},
+    {at:[57.7,19.6],label:'Duqm (Oman, accès indien)',color:IN,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[92.7,11.6],label:'Port Blair (Andaman)',color:IN,r:3.5,dx:7,dy:4},
+    {at:[56.6,-10.4],label:'Agaléga (Maurice, piste indienne)',color:IN,r:3.5,dx:7,dy:4},
+    {at:[72.4,-7.3],label:'Diego Garcia (base américaine)',color:'#5ec2ff',r:4,dx:7,dy:4}
+  ],
+  labels:[{text:'OCÉAN INDIEN',at:[78,-15],fs:16},{text:'MER D\'ARABIE',at:[64,14],fs:11},{text:'GOLFE DU BENGALE',at:[88,14],fs:10},{text:'INDE',at:[78.5,22],fs:14,color:'#fff'}],
+  lk:1.25, lpos:'bl', legend:[{text:'Détroits stratégiques',color:CN},{text:'Points d\'appui chinois (« collier de perles »)',color:'#ff9a76'},{text:'Points d\'appui indiens',color:IN},{text:'Base américano-britannique',color:'#5ec2ff'}]});
+}
 console.log('ok', set);
