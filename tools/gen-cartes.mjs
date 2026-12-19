@@ -653,4 +653,40 @@ map({ name:'russie-expansion', res:'50m', w:1000, h:640, bbox:[2,36,180,72], tit
   labels:[{text:'SIBÉRIE',at:[100,63],fs:14},{text:'OCÉAN ARCTIQUE',at:[90,72.5],fs:12},{text:'CHINE',at:[105,40],fs:12}],
   lk:1.3, lpos:'bl', legend:[{text:'Étapes de l\'expansion russe',color:Y},{text:'Grandes invasions repoussées',color:R}]});
 }
+if (set === 'ue') {
+const F='#3b6fb6', W73='#5ec2ff', W8x='#7ddc8a', W95='#b48cf2', W04='#f5b942', W07='#f08a4b', W13='#ff7eb6', CAND='#9aa5b1', UK='#6b2b33';
+map({ name:'ue-elargissements', res:'50m', w:1000, h:820, bbox:[-24,33,46,71], title:'Les élargissements de l\'Union européenne (1957-2026)', k:1.3,
+  fills:[{ids:['250','276','380','056','528','442'],color:F,op:0.85},{ids:['208','372'],color:W73,op:0.85},{ids:['826'],color:UK,op:0.8},
+    {ids:['300','724','620'],color:W8x,op:0.85},{ids:['040','246','752'],color:W95,op:0.85},
+    {ids:['196','203','233','348','428','440','470','616','703','705'],color:W04,op:0.85},{ids:['100','642'],color:W07,op:0.85},{ids:['191'],color:W13,op:0.85},
+    {ids:['499','008','688','807','070','498','804','268','792','Kosovo'],color:CAND,op:0.7}],
+  markers:[
+    {at:[4.35,50.85],label:'Bruxelles',color:'#fff',r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[12.5,41.9],label:'Rome (1957)',color:'#fff',r:3.5,dx:-7,dy:-4,anchor:'end'},
+    {at:[5.69,50.85],label:'Maastricht (1992)',color:'#fff',r:3,dx:7,dy:-6},
+    {at:[14.5,35.9],label:'Malte',color:'#fff',r:3,dx:7,dy:4},
+    {at:[19.26,42.44],label:'Monténégro (traité en rédaction)',color:'#fff',r:3.5,dx:-4,dy:26,anchor:'end'},
+    {at:[30.5,50.45],label:'Ukraine, Moldavie (candidats 2022)',color:'#fff',r:3.5,dx:7,dy:-6},
+    {at:[44.8,41.7],label:'Géorgie (gelée)',color:'#fff',r:3,dx:-7,dy:-8,anchor:'end'},
+    {at:[32.85,39.93],label:'Turquie (candidate depuis 1999, gelée)',color:'#fff',r:3.5,dx:0,dy:16,anchor:'middle'}
+  ],
+  labels:[{text:'MER DU NORD',at:[3,56],fs:10},{text:'MÉDITERRANÉE',at:[6,38.6],fs:11},{text:'ATLANTIQUE',at:[-17,46],fs:11},{text:'RUSSIE',at:[40,60],fs:13}],
+  lk:1.2, lpos:'tl', legend:[{text:'Fondateurs (1957)',color:F},{text:'1973 (Danemark, Irlande)',color:W73},{text:'Royaume-Uni (1973, sorti en 2020)',color:UK},{text:'1981-1986 (Grèce, Espagne, Portugal)',color:W8x},{text:'1995 (Autriche, Finlande, Suède)',color:W95},{text:'2004 (dix pays, dont l\'Europe centrale)',color:W04},{text:'2007 (Bulgarie, Roumanie)',color:W07},{text:'2013 (Croatie)',color:W13},{text:'Candidats et candidats potentiels',color:CAND}]});
+
+const EZ='#3b6fb6', NE='#5ec2ff', AE='#7ddc8a', RU2='#ff5a5f';
+map({ name:'ue-cercles', res:'50m', w:1000, h:820, bbox:[-24,33,46,71], title:'L\'Europe à plusieurs cercles (2026)', k:1.3,
+  fills:[{ids:['040','056','100','191','196','233','246','250','276','300','372','380','428','440','442','470','528','620','703','705','724'],color:EZ,op:0.85},
+    {ids:['203','208','348','616','642','752'],color:NE,op:0.85},{ids:['578','352','756'],color:AE,op:0.8},{ids:['826'],color:UK,op:0.8},
+    {ids:['643','112'],color:RU2,op:0.55}],
+  markers:[
+    {at:[4.35,50.85],label:'Bruxelles (Commission, Conseil)',color:'#fff',r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[7.75,48.58],label:'Strasbourg (Parlement)',color:'#fff',r:3.5,dx:7,dy:12},
+    {at:[6.13,49.61],label:'Luxembourg (Cour de justice)',color:'#fff',r:3,dx:-7,dy:14,anchor:'end'},
+    {at:[8.68,50.11],label:'Francfort (BCE)',color:'#fff',r:3.5,dx:7,dy:-6},
+    {at:[20.5,54.7],label:'Kaliningrad',color:'#fff',r:3,dx:-7,dy:-6,anchor:'end'},
+    {at:[30.5,50.45],label:'Ukraine (en guerre, candidate)',color:'#fff',r:3.5,dx:7,dy:12}
+  ],
+  labels:[{text:'MÉDITERRANÉE',at:[6,38.6],fs:11},{text:'ATLANTIQUE',at:[-17,46],fs:11},{text:'RUSSIE',at:[40,60],fs:13}],
+  lk:1.2, lpos:'tl', legend:[{text:'UE et zone euro (21 pays, Bulgarie en 2026)',color:EZ},{text:'UE hors zone euro (6 pays)',color:NE},{text:'AELE : marché intérieur ou accords (Norvège, Islande, Suisse)',color:AE},{text:'Royaume-Uni (hors UE depuis 2020)',color:UK},{text:'Russie et Biélorussie',color:RU2}]});
+}
 console.log('ok', set);
