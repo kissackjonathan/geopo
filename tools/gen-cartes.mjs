@@ -7,6 +7,7 @@ const topo = require('topojson-client');
 const load = r => { const t = JSON.parse(fs.readFileSync(`/tmp/mapgen/node_modules/world-atlas/land-${r}.json`)); return topo.feature(t, t.objects.land); };
 const L = { '110m': load('110m'), '50m': load('50m'), '10m': load('10m') };
 const out = process.argv[2];
+const set = process.argv[3] || 'mers';
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
 function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1 }) {
@@ -20,6 +21,7 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
   // clip land to viewport by clipExtent
   if (bbox) p.clipExtent([[-5,-5],[w+5,h+5]]);
   let s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}" font-family="-apple-system,Helvetica,Arial,sans-serif">`;
+  s += `<defs><marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>`;
   s += `<rect width="${w}" height="${h}" fill="#0e2a47"/>`;
   if (!bbox) { s += `<path d="${d3.geoPath(p)(d3.geoGraticule10())}" fill="none" stroke="#1d4268" stroke-width="0.5"/>`; }
   let land = L[res];
@@ -27,14 +29,14 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
   s += `<path d="${path(land)}" fill="#2b3a4f" stroke="#4d6280" stroke-width="0.5"/>`;
   for (const l of lines) {
     const d = path({ type:'LineString', coordinates:l.coords });
-    s += `<path d="${d}" fill="none" stroke="${l.color||'#f5b942'}" stroke-width="${(l.width||1.6)*k}" ${l.dash?`stroke-dasharray="${l.dash.split(' ').map(x=>x*k).join(' ')}"`:''} stroke-linecap="round" opacity="0.95"/>`;
+    s += `<path d="${d}" fill="none" stroke="${l.color||'#f5b942'}" stroke-width="${(l.width||1.6)*k}" ${l.dash?`stroke-dasharray="${l.dash.split(' ').map(x=>x*k).join(' ')}"`:''} stroke-linecap="round" opacity="${l.op||0.95}" ${l.arrow?'marker-end="url(#ar)"':''}/>`;
     if (l.label) { const [x,y] = p(l.labelAt); s += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" fill="${l.color||'#f5b942'}" font-size="${(l.fs||10)*k}" font-style="italic">${esc(l.label)}</text>`; }
   }
   for (const t of labels) { const [x,y] = p(t.at); s += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" fill="${t.color||'#8fb3d9'}" font-size="${(t.fs||11)*k}" text-anchor="middle" font-style="italic" letter-spacing="1">${esc(t.text)}</text>`; }
   for (const m of markers) {
     const [x,y] = p(m.at);
     const c = m.color || '#ff5a5f';
-    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(m.r||4)*k}" fill="${c}" stroke="#fff" stroke-width="1"/>`;
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(m.r||4)*k}" fill="${c}" fill-opacity="${m.op||1}" stroke="#fff" stroke-width="1"/>`;
     const dx = (m.dx ?? 6)*k, dy = (m.dy ?? 4)*k;
     s += `<text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" fill="#fff" font-size="${(m.fs||11)*k}" font-weight="600" text-anchor="${m.anchor||'start'}" paint-order="stroke" stroke="#0e2a47" stroke-width="${3*k}">${esc(m.label)}</text>`;
   }
@@ -43,6 +45,7 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
 }
 
 const R='#ff5a5f', Y='#f5b942', B='#5ec2ff', G='#7ddc8a';
+if (set === 'mers') {
 map({ name:'monde-detroits', res:'110m', w:1000, h:520, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grands détroits et canaux du monde', k:1.7,
   markers:[
     {at:[56.25,26.57],label:'Ormuz',dy:-6},
@@ -122,4 +125,45 @@ map({ name:'mer-de-chine', res:'50m', w:820, h:900, bbox:[99,-2,127,25], title:'
     {at:[101.3,2.5],label:'Malacca',color:B,dy:14},
     {at:[103.82,1.28],label:'Singapour',color:B,r:3,dy:14,dx:-4}
   ]});
-console.log('ok');
+}
+
+if (set === 'petrole') {
+  const res = [
+    ['Venezuela 304',[-66,7.5],304,{anchor:'end',dx:-10}],
+    ['Golfe persique ≈ 860',[50,27],861,{dy:-26,anchor:'middle',dx:0}],
+    ['Canada 170',[-113,56],170,{dy:-14}],
+    ['États-Unis 74',[-99,33],74,{}],
+    ['Russie 80*',[72,61],80,{}],
+    ['Libye 48',[17,27],48,{anchor:'end',dx:-10,dy:-4}],
+    ['Nigeria 37',[6,6],37,{anchor:'end',dx:-10}],
+    ['Kazakhstan 30',[64,47],30,{dy:-8}],
+    ['Chine 26',[103,37],26,{}],
+    ['Brésil 13',[-42,-22.5],13,{}],
+    ['Guyana ≈ 11',[-58.5,6.5],11,{dy:14}],
+  ];
+  map({ name:'petrole-reserves', res:'110m', w:1000, h:520, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Où se trouvent les réserves de pétrole', k:1.6,
+    markers: res.map(([label,at,v,o]) => ({ label, at, r: Math.sqrt(v)*0.75, color:'#f5b942', op:0.55, fs:10, ...o })) });
+
+  map({ name:'petrole-russie', res:'50m', w:1000, h:620, bbox:[8,32,146,71], title:'Les routes d\'exportation du pétrole russe', k:1.7,
+    lines:[
+      {coords:[[52.3,54.9],[40,53.5],[30,52.5],[23.5,52.2],[14.4,52.5]], color:Y, width:2.2, label:'Oléoduc Droujba', labelAt:[33,50.3], fs:10},
+      {coords:[[30,52.5],[24,49],[19,47.5]], color:Y, width:2.2, label:'(sud)', labelAt:[14,46], fs:10},
+      {coords:[[97.9,55.9],[112,57],[124,54],[131,47.5],[133,42.75]], color:Y, width:2.2, label:'ESPO', labelAt:[110,60], fs:10},
+      {coords:[[124,54],[125,46.6]], color:Y, width:2.2, label:'vers Daqing', labelAt:[113,47.5], fs:10},
+      {coords:[[53.4,46.1],[50,46.5],[47,45.5],[44,45.2],[41,45],[37.8,44.7]], color:G, width:2.4, label:'CPC (pétrole kazakh)', labelAt:[44,41.5], fs:10},
+      {coords:[[28.5,59.9],[22,58.5],[18,56],[13,55.2],[11,56.5],[9,57.5]], color:R, width:2, dash:'4 3', arrow:true, label:'Flotte fantôme (Baltique → Danemark)', labelAt:[8.5,62.5], fs:10},
+      {coords:[[37.8,44.7],[32,43],[29.1,41.1]], color:R, width:2, dash:'4 3', arrow:true, label:'→ Bosphore', labelAt:[22,39], fs:10}
+    ],
+    labels:[{text:'RUSSIE',at:[90,64],fs:16,color:'#c9d6e6'},{text:'CHINE',at:[105,36],fs:14,color:'#c9d6e6'},{text:'KAZAKHSTAN',at:[67,48],fs:11,color:'#c9d6e6'}],
+    markers:[
+      {at:[28.6,60.35],label:'Primorsk',dy:-6},
+      {at:[28.4,59.7],label:'Oust-Louga',dy:14,r:3},
+      {at:[37.8,44.7],label:'Novorossiïsk',dx:8,dy:-4},
+      {at:[132.9,42.75],label:'Kozmino',anchor:'end',dx:-8},
+      {at:[33.1,69],label:'Mourmansk',color:B,r:3},
+      {at:[97.9,55.9],label:'Taïchet',color:Y,r:3,dy:14},
+      {at:[52.3,54.9],label:'Almetievsk',color:Y,r:3,dy:-6},
+      {at:[53.4,46.1],label:'Tengiz',color:G,r:3,dy:14}
+    ]});
+}
+console.log('ok', set);

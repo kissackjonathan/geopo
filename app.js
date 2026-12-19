@@ -79,15 +79,21 @@ function buildQuiz(cours) {
     const opts = el('div', 'q-opts');
     const expl = el('p', 'q-expl', item.e);
     expl.hidden = true;
-    item.r.forEach((txt, j) => {
+    // Shuffle the answers so the right one is not always in the same place.
+    const order = item.r.map((_, j) => j);
+    for (let k = order.length - 1; k > 0; k--) { const m = Math.floor(Math.random() * (k + 1)); [order[k], order[m]] = [order[m], order[k]]; }
+    order.forEach(j => {
+      const txt = item.r[j];
       const b = el('button', 'q-opt', txt);
+      b.dataset.idx = j;
       b.type = 'button';
       b.addEventListener('click', () => {
         if (q.dataset.done) return;
         q.dataset.done = '1';
         answered++;
         if (j === item.ok) good++;
-        opts.querySelectorAll('button').forEach((x, k) => {
+        opts.querySelectorAll('button').forEach(x => {
+          const k = Number(x.dataset.idx);
           x.disabled = true;
           if (k === item.ok) x.classList.add('right');
           else if (k === j) x.classList.add('wrong');
