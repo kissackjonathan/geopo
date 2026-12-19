@@ -569,4 +569,43 @@ map({ name:'conflits-1991', res:'50m', w:1000, h:780, bbox:[-18,-8,72,56], title
   ],
   lk:1.3, lpos:'bl', legend:[{text:'Guerre interétatique ou d\'agression',color:R},{text:'Guerre civile internationalisée',color:Y},{text:'Intervention occidentale',color:B}]});
 }
+if (set === 'etatsunis') {
+const US='#5ec2ff', OT='#7ddc8a', AS='#f5b942', PA='#c9a7ff';
+const otan=['124','826','250','276','380','724','620','528','056','442','208','578','352','300','792','616','203','348','703','705','191','642','100','233','428','440','008','499','807','246','752','304'];
+map({ name:'usa-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Alliances et grandes bases militaires des États-Unis', k:1.5,
+  fills:[{ids:['840'],color:US,op:1},{ids:otan,color:OT,op:0.8},{ids:['392','410','036','554','608'],color:AS,op:0.9},{ids:['158','376','634','048','682','784','414'],color:PA,op:0.8}],
+  markers:[
+    {at:[7.6,49.44],label:'Ramstein',color:'#fff',r:3,dx:-7,dy:-8,anchor:'end'},
+    {at:[14.25,40.85],label:'Naples (6e flotte)',color:'#fff',r:3,dx:7,dy:10},
+    {at:[-6.35,36.62],label:'Rota',color:'#fff',r:3,dx:-7,dy:8,anchor:'end'},
+    {at:[-68.7,76.5],label:'Pituffik',color:'#fff',r:3,dx:7,dy:4},
+    {at:[51.0,25.6],label:'Al Udeid, Bahreïn (5e flotte)',color:'#fff',r:3.5,dx:7,dy:12},
+    {at:[43.15,11.55],label:'Djibouti',color:'#fff',r:3,dx:-7,dy:12,anchor:'end'},
+    {at:[72.4,-7.3],label:'Diego Garcia',color:'#fff',r:3,dx:7,dy:4},
+    {at:[127.03,36.96],label:'Corée (Camp Humphreys)',color:'#fff',r:3,dx:-7,dy:-8,anchor:'end'},
+    {at:[134.0,30.5],label:'Japon',color:'#fff',r:3.5,dx:8,dy:8},
+    {at:[144.8,13.4],label:'Guam',color:'#fff',r:3,dx:7,dy:4},
+    {at:[-157.95,21.35],label:'Pearl Harbor',color:'#fff',r:3,dx:7,dy:4},
+    {at:[-75.1,19.9],label:'Guantánamo',color:'#fff',r:3,dx:-7,dy:12,anchor:'end'}
+  ],
+  lk:1.3, legend:[{text:'États-Unis',color:US},{text:'Alliés de l\'OTAN',color:OT},{text:'Alliés par traité en Asie-Pacifique',color:AS},{text:'Partenaires sans traité (Israël, Taïwan, Golfe)',color:PA},{text:'Grande base américaine',color:'#fff'}]});
+
+map({ name:'usa-expansion', res:'50m', w:1000, h:760, bbox:[-170,7,-60,72], title:'L\'expansion territoriale des États-Unis (1783-1917)', k:1.5,
+  fills:[{ids:['840'],color:US,op:0.55}],
+  markers:[
+    {at:[-79,38.5],label:'Territoire de 1783',color:Y,r:4.5,dx:7,dy:4},
+    {at:[-97,41],label:'Louisiane (France, 1803)',color:Y,r:4.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[-82,28.5],label:'Floride (Espagne, 1819)',color:Y,r:4,dx:7,dy:4},
+    {at:[-99,31],label:'Texas (1845)',color:Y,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[-120,44.5],label:'Oregon (1846)',color:Y,r:4,dx:7,dy:-6},
+    {at:[-117,36.5],label:'Cession mexicaine (1848)',color:Y,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[-152,64],label:'Alaska (Russie, 1867)',color:Y,r:4.5,dx:7,dy:4},
+    {at:[-157,20.5],label:'Hawaï (1898)',color:R,r:4,dx:7,dy:-6},
+    {at:[-66.5,18.2],label:'Porto Rico (1898), îles Vierges (1917)',color:R,r:4,dx:-7,dy:18,anchor:'end'},
+    {at:[-75.2,20.0],label:'Cuba : protectorat (1901), Guantánamo (1903)',color:R,r:3.5,dx:-9,dy:-8,anchor:'end'},
+    {at:[-79.7,9.1],label:'Zone du canal de Panama (1903-1999)',color:R,r:4,dx:-8,dy:4,anchor:'end'}
+  ],
+  labels:[{text:'MEXIQUE',at:[-101.5,19.5],fs:12},{text:'CANADA',at:[-105,58],fs:13},{text:'OCÉAN PACIFIQUE',at:[-138,30],fs:13},{text:'OCÉAN ATLANTIQUE',at:[-66,32],fs:12}],
+  lk:1.3, lpos:'bl', legend:[{text:'Expansion continentale (1783-1867)',color:Y},{text:'Expansion outre-mer (1898-1917)',color:R}]});
+}
 console.log('ok', set);
