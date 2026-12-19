@@ -194,7 +194,7 @@ map({ name:'grece-431', res:'10m', w:900, h:700, bbox:[12.5,35.2,29.5,42.2], tit
     {at:[26.55,39.1],label:'Mytilène',color:B,r:3,anchor:'end',dx:-6,dy:-4},
     {at:[23.32,38.33],label:'Platées',color:B,r:3,anchor:'end',dx:-6,dy:-4}
   ],
-  lk:1.25, legend:[{text:'Athènes et ses alliés (ligue de Délos)',color:B},{text:'Sparte et ses alliés (ligue du Péloponnèse)',color:R},{text:'Lieux d\'événements clés',color:Y}]});
+  lk:1.55, legend:[{text:'Athènes et ses alliés (ligue de Délos)',color:B},{text:'Sparte et ses alliés (ligue du Péloponnèse)',color:R},{text:'Lieux d\'événements clés',color:Y}]});
 
 const nato = {
   f49:['840','124','826','250','056','528','442','578','208','352','380','620'],
@@ -211,7 +211,7 @@ map({ name:'otan-elargissements', res:'50m', w:900, h:820, bbox:[-12,34,46,71], 
   ],
   labels:[{text:'RUSSIE',at:[40,58],fs:14,color:'#f3d0d3'},{text:'UKRAINE',at:[31.5,49],fs:11,color:'#fff'},{text:'BIÉLORUSSIE',at:[28,53.6],fs:9,color:'#f3d0d3'}],
   markers:[{at:[20.5,54.7],label:'Kaliningrad',color:'#ff5a5f',r:3,dy:-6,dx:-4,anchor:'end'}],
-  lk:1.2, lpos:'tl', legend:[{text:'Membres fondateurs (1949)',color:'#3b6fb6'},{text:'Guerre froide (1952-1982)',color:'#5ec2ff'},{text:'1999',color:'#7ddc8a'},{text:'2004',color:'#f5b942'},{text:'2009-2020 (Balkans)',color:'#f08a4b'},{text:'2023-2024 (Finlande, Suède)',color:'#b48cf2'},{text:'Promesse de Bucarest (Ukraine, Géorgie)',color:'#ff5a5f'},{text:'Russie et Biélorussie',color:'#6b2b33'}]});
+  lk:1.45, lpos:'tl', legend:[{text:'Membres fondateurs (1949)',color:'#3b6fb6'},{text:'Guerre froide (1952-1982)',color:'#5ec2ff'},{text:'1999',color:'#7ddc8a'},{text:'2004',color:'#f5b942'},{text:'2009-2020 (Balkans)',color:'#f08a4b'},{text:'2023-2024 (Finlande, Suède)',color:'#b48cf2'},{text:'Promesse de Bucarest (Ukraine, Géorgie)',color:'#ff5a5f'},{text:'Russie et Biélorussie',color:'#6b2b33'}]});
 
 map({ name:'cuba-1962', res:'50m', w:900, h:760, bbox:[-104,8,-62,47], title:'La crise des missiles de Cuba (octobre 1962)', k:1.8,
   lines:[
@@ -274,5 +274,35 @@ if (set === 'chine') {
       {at:[118.09,24.48],label:'Xiamen',color:Y,r:3,anchor:'end',dx:-6,dy:-6},
       {at:[119.3,26.08],label:'Fuzhou',color:Y,r:3,anchor:'end',dx:-6}
     ]});
+}
+if (set === 'auteurs') {
+const pivot = ['643','398','860','795','417','762','496'];
+const inner = ['250','276','724','620','380','056','528','442','756','040','616','203','703','348','705','191','070','688','499','008','807','300','100','642','498','804','112','440','428','233','208','578','752','246','792','760','422','376','275','400','368','364','682','887','512','784','634','414','004','586','356','524','064','050','144','104','764','418','116','704','458','156','408','410','268','051','031','818','434','788','012','504'];
+const outer = ['840','124','484','826','372','392','036','554','710','076','032','360','608','158'];
+map({ name:'heartland-rimland', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-20,0]), title:'Heartland, croissants et Rimland : les grands modèles de Mackinder et Spykman', k:1.6,
+  fills:[{ids:pivot, color:'#c0392b'},{ids:inner, color:'#f5b942', op:0.75},{ids:outer, color:'#3b6fb6', op:0.8}],
+  labels:[{text:'HEARTLAND',at:[78,60],fs:14,color:'#fff'},{text:'(zone pivot)',at:[78,53],fs:10,color:'#fff'},{text:'OCÉAN ATLANTIQUE',at:[-35,28],fs:10},{text:'OCÉAN PACIFIQUE',at:[-150,10],fs:10},{text:'OCÉAN INDIEN',at:[78,-22],fs:10}],
+  markers:[{at:[30.5,50.45],label:'Europe de l\'Est',color:'#fff',r:3,dx:-6,dy:22,anchor:'end'}],
+  lk:1.7, legend:[{text:'Zone pivot / Heartland (Mackinder 1904-1919)',color:'#c0392b'},{text:'Croissant intérieur (Mackinder) ≈ Rimland (Spykman)',color:'#f5b942'},{text:'Croissant extérieur, puissances insulaires et maritimes',color:'#3b6fb6'}]});
+
+map({ name:'grand-jeu', res:'50m', w:900, h:760, bbox:[46,22,88,47], title:'Le Grand Jeu en Asie centrale (1813-1907)', k:1.8,
+  lines:[
+    {coords:[[71.0,36.7],[72.5,37.0],[74.5,37.2],[75.0,37.1]], color:Y, width:3, label:'Corridor du Wakhan (1893-1895)', labelAt:[71.3,36.0], fs:11},
+    {coords:[[58.5,39.0],[62,35.6],[64.5,36.5],[67.5,37.2],[69.8,37.3]], color:R, width:2, dash:'6 4', label:'Avancée russe', labelAt:[47.2,40.3], fs:11}
+  ],
+  labels:[{text:'EMPIRE RUSSE',at:[66,45.5],fs:14,color:'#f3d0d3'},{text:'INDE BRITANNIQUE',at:[77.5,26],fs:14,color:'#cfe2ff'},{text:'AFGHANISTAN',at:[66.6,33.1],fs:12,color:'#c9d6e6'},{text:'PERSE',at:[54,31.5],fs:13,color:'#c9d6e6'},{text:'CHINE (Xinjiang)',at:[83.5,40],fs:12,color:'#c9d6e6'}],
+  markers:[
+    {at:[69.17,34.53],label:'Kaboul',color:B,anchor:'end',dx:-6,dy:-8},
+    {at:[64.42,39.77],label:'Boukhara',color:R,anchor:'end',dx:-6,dy:-6},
+    {at:[60.36,41.38],label:'Khiva',color:R,anchor:'end',dx:-6},
+    {at:[66.96,39.65],label:'Samarcande',color:R,dy:16},
+    {at:[69.24,41.3],label:'Tachkent',color:R,dy:-6},
+    {at:[62.2,34.35],label:'Hérat',color:Y,anchor:'end',dx:-6},
+    {at:[62.1,37.6],label:'Merv (1884)',color:R,r:3,anchor:'end',dx:-6,dy:-6},
+    {at:[62.55,35.95],label:'Pendjeh (1885)',color:Y,r:3,anchor:'end',dx:-6,dy:12},
+    {at:[71.1,34.1],label:'Passe de Khyber',color:Y,r:3,dy:16},
+    {at:[65.7,31.6],label:'Kandahar',color:B,r:3,dy:12},
+    {at:[74.3,31.55],label:'Lahore',color:B,r:3}
+  ]});
 }
 console.log('ok', set);
