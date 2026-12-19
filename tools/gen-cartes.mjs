@@ -417,4 +417,35 @@ map({ name:'traite-atlantique', res:'110m', w:1000, h:760, bbox:[-100,-38,40,58]
   labels:[{text:'OCÉAN ATLANTIQUE',at:[-35,0],fs:12},{text:'AFRIQUE',at:[20,10],fs:13},{text:'EUROPE',at:[15,50],fs:13},{text:'AMÉRIQUES',at:[-62,-25],fs:13}],
   lk:1.4, lpos:'tl', legend:[{text:'Navires européens vers l\'Afrique',color:B},{text:'Captifs vers les Amériques (≈ 10,7 M arrivés)',color:R},{text:'Sucre, café, coton vers l\'Europe',color:Y}]});
 }
+if (set === 'decolonisation') {
+const A='#5ec2ff', Bq='#f5b942', Cq='#ff5a5f', Dq='#b48cf2', Wq='#ffffff';
+const v1=['608','356','586','050','104','144','360','704','418','116','410','408','760','422','400','376','434'];
+const v2=['729','788','504','288','458','324','120','768','450','180','706','204','562','854','384','148','140','178','266','686','466','566','478','694','834','196','012','646','108','800','388','780','882','404','454','894','470','270','462','702','414'];
+const v3=['072','426','328','052','887','480','748','226','242','048','634','784','044','624','508','024','132','740','598','174','262','090','716','548'];
+const v4=['084','096','516','626','232','728'];
+const dep=['732','238','540','258'];
+map({ name:'independances', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les vagues de la décolonisation', k:1.6,
+  fills:[{ids:v1,color:A},{ids:v2,color:Bq},{ids:v3,color:Cq},{ids:v4,color:Dq},{ids:dep,color:Wq,op:0.9}],
+  markers:[{at:[107.6,-6.9],label:'Bandung (1955)',color:'#fff',r:3,dx:7,dy:12},{at:[32.3,31.25],label:'Suez (1956)',color:'#fff',r:3,anchor:'end',dx:-7,dy:-4}],
+  lk:1.25, legend:[{text:'1945-1955 : Asie, Proche-Orient',color:A},{text:'1956-1965 : Maghreb, Afrique',color:Bq},{text:'1966-1980 : petits États, colonies portugaises',color:Cq},{text:'Après 1980',color:Dq},{text:'Territoires non autonomes (liste ONU)',color:Wq},{text:'Déjà indépendants en 1945',color:'#2b3a4f'}]});
+
+map({ name:'partition-inde', res:'50m', w:900, h:820, bbox:[60,6,99,37.5], title:'La partition de l\'Inde (1947)', k:1.6,
+  fills:[{ids:['356'],color:'#f5b942',op:0.75},{ids:['586','050'],color:'#7ddc8a',op:0.75},{ids:['144','104','524','064'],color:'#d9dde3',op:0.35}],
+  lines:[{coords:[[74.6,32.6],[74.6,31.2],[74.0,30.3],[73.3,29.4]], color:'#fff', width:2.2, dash:'4 3'},
+    {coords:[[74.3,31.6],[76.5,30.0],[77.2,28.6]], color:R, width:2, arrow:true},
+    {coords:[[75.2,31.0],[73.6,31.3],[71.5,30.2]], color:R, width:2, arrow:true}],
+  markers:[
+    {at:[74.34,31.55],label:'Lahore',color:'#fff',r:3,anchor:'end',dx:-7,dy:-4},
+    {at:[74.87,31.63],label:'Amritsar',color:'#fff',r:3,dx:7,dy:-6},
+    {at:[77.21,28.61],label:'New Delhi',color:'#fff',r:3.5,dx:7,dy:4},
+    {at:[67.0,24.86],label:'Karachi',color:'#fff',r:3.5,anchor:'end',dx:-7,dy:4},
+    {at:[88.36,22.57],label:'Calcutta',color:'#fff',r:3.5,anchor:'end',dx:-7,dy:12},
+    {at:[90.41,23.81],label:'Dacca (Pakistan oriental)',color:'#fff',r:3.5,anchor:'end',dx:4,dy:-12},
+    {at:[74.8,34.08],label:'Cachemire (disputé)',color:Y,r:4,dx:8,dy:-6},
+    {at:[78.47,17.38],label:'Hyderabad (1948)',color:Y,r:3.5,dx:7,dy:4},
+    {at:[70.46,21.52],label:'Junagadh (1947)',color:Y,r:3.5,anchor:'end',dx:-7,dy:12}
+  ],
+  labels:[{text:'INDE',at:[79,22],fs:16},{text:'PAKISTAN',at:[67.5,28.6],fs:14},{text:'OCÉAN INDIEN',at:[86,10],fs:12}],
+  lk:1.8, lpos:'bl', legend:[{text:'Union indienne',color:'#f5b942'},{text:'Pakistan (Ouest et Est)',color:'#7ddc8a'},{text:'Ligne Radcliffe (Pendjab)',color:'#fff'},{text:'Exode des réfugiés',color:R}]});
+}
 console.log('ok', set);
