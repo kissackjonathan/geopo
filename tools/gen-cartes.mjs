@@ -344,4 +344,33 @@ map({ name:'europe-traites', res:'50m', w:900, h:700, bbox:[-6,38,41,59], title:
   ],
   labels:[{text:'MER DU NORD',at:[3,56.2],fs:11},{text:'MÉDITERRANÉE',at:[6,39.2],fs:11},{text:'MER NOIRE',at:[35.5,42.6],fs:11},{text:'BALTIQUE',at:[19,57.6],fs:11},{text:'ATLANTIQUE',at:[-3.5,45.5],fs:11}]});
 }
+if (set === 'guerrefroide') {
+const ussr = ['643','804','112','233','428','440','498','268','051','031','398','860','795','417','762'];
+const pacte = ['616','203','703','348','642','100','008'];
+const otan = ['840','124','826','250','056','528','442','578','208','352','380','620','300','792'];
+const allies = ['392','410','158','608','764','586','364','036','554','724','484','076','032','152','170','604','862','218','068','600','858','320','340','222','558','188','591','214','332'];
+const comm = ['156','496','408','192'];
+const nonal = ['356','360','818','705','191','070','688','499','807','288','144','104','050'];
+const W='#3b6fb6', WA='#7fb0e8', E='#c0392b', EA='#e07a6e', NA='#7ddc8a';
+map({ name:'monde-blocs', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Le monde des blocs vers 1962', k:1.6,
+  fills:[{ids:otan,color:W},{ids:allies,color:WA,op:0.8},{ids:ussr,color:E},{ids:pacte,color:EA},{ids:comm,color:'#f08a4b'},{ids:nonal,color:NA,op:0.8}],
+  markers:[{at:[13.4,52.5],label:'Berlin',color:'#fff',r:3,dy:-6,anchor:'end',dx:-6},{at:[106,16],label:'Vietnam',color:Y,r:3,dy:14},{at:[-80,22],label:'Cuba',color:Y,r:3,dy:-6,anchor:'end',dx:-6},{at:[127.5,38.3],label:'Corée',color:Y,r:3}],
+  lk:1.6, legend:[{text:'OTAN',color:W},{text:'Autres alliés des États-Unis (traités)',color:WA},{text:'URSS',color:E},{text:'Pacte de Varsovie',color:EA},{text:'Autres États communistes',color:'#f08a4b'},{text:'Non-alignés (Belgrade, 1961)',color:NA}]});
+
+map({ name:'rideau-de-fer', res:'50m', w:900, h:820, bbox:[-9,36,32,62], title:'Le rideau de fer en Europe', k:1.6,
+  fills:[{ids:otan.filter(x=>!['840','124','352'].includes(x)),color:W},{ids:['724'],color:WA,op:0.8},{ids:pacte.filter(x=>x!=='008'),color:EA},{ids:['008'],color:'#f08a4b'},{ids:ussr,color:E},{ids:['705','191','070','688','499','807'],color:NA,op:0.8},{ids:['040','756','246','752','372'],color:'#d9dde3',op:0.55}],
+  lines:[{coords:[[10.9,54.0],[10.8,53.1],[11.3,52.6],[10.6,52.0],[10.2,51.4],[10.0,50.7],[11.9,50.4],[12.3,50.2],[12.5,49.7],[13.8,48.8],[15.0,48.8],[16.9,48.6],[17.1,48.0],[16.5,46.9],[16.2,46.6]], color:'#fff', width:3, label:'Rideau de fer', labelAt:[4.8,50.9], fs:12}],
+  markers:[
+    {at:[13.4,52.5],label:'Berlin',color:Y,dy:-6},
+    {at:[8.68,50.11],label:'RFA',color:W,r:0.01,dx:-14,dy:20},
+    {at:[12.4,51.3],label:'RDA',color:E,r:0.01,dx:-4,dy:22},
+    {at:[19.04,47.5],label:'Budapest (1956)',color:Y,dy:12},
+    {at:[14.42,50.09],label:'Prague (1968)',color:Y,dx:8,dy:-6},
+    {at:[18.65,54.35],label:'Gdańsk (1980)',color:Y,dy:-6},
+    {at:[24.94,60.17],label:'Helsinki (1975)',color:B,anchor:'end',dx:-6,dy:-6},
+    {at:[13.77,45.65],label:'Trieste',color:'#fff',r:3,anchor:'end',dx:-6,dy:10},
+    {at:[14.55,53.43],label:'Stettin',color:'#fff',r:3,dx:6,dy:-6}
+  ],
+  lk:1.35, lpos:'tl', legend:[{text:'OTAN',color:W},{text:'Pacte de Varsovie',color:EA},{text:'URSS',color:E},{text:'Yougoslavie (non alignée)',color:NA},{text:'Albanie (rompt avec Moscou en 1961)',color:'#f08a4b'},{text:'Neutres',color:'#d9dde3'}]});
+}
 console.log('ok', set);
