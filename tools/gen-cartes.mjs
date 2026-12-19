@@ -729,4 +729,93 @@ map({ name:'inde-ocean', res:'110m', w:1000, h:760, bbox:[30,-28,122,32], title:
   labels:[{text:'OCÉAN INDIEN',at:[78,-15],fs:16},{text:'MER D\'ARABIE',at:[64,14],fs:11},{text:'GOLFE DU BENGALE',at:[88,14],fs:10},{text:'INDE',at:[78.5,22],fs:14,color:'#fff'}],
   lk:1.25, lpos:'bl', legend:[{text:'Détroits stratégiques',color:CN},{text:'Points d\'appui chinois (« collier de perles »)',color:'#ff9a76'},{text:'Points d\'appui indiens',color:IN},{text:'Base américano-britannique',color:'#5ec2ff'}]});
 }
+if (set === 'moyenorient') {
+const W='#fff', IR='#ff5a5f', IL='#5ec2ff', GU='#f5b942', TR='#b48cf2', AR='#7ddc8a', PA='#9be7a8';
+map({ name:'mo-carte', res:'50m', w:1000, h:900, bbox:[24,11,64,42], title:'Le Moyen-Orient en 2026', k:1.4,
+  fills:[{ids:['364'],color:IR,op:0.7},{ids:['376'],color:IL,op:0.85},{ids:['275'],color:PA,op:0.9},{ids:['682','784','634','048','414','512'],color:GU,op:0.75},{ids:['792'],color:TR,op:0.7},{ids:['818','760','368','400','422','887'],color:AR,op:0.6}],
+  markers:[
+    {at:[35.22,31.78],label:'Jérusalem',color:W,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[39.83,21.42],label:'La Mecque',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[46.7,24.7],label:'Riyad',color:W,r:3.5,dx:7,dy:4},
+    {at:[51.39,35.69],label:'Téhéran',color:W,r:3.5,dx:7,dy:-4},
+    {at:[44.37,33.31],label:'Bagdad',color:W,r:3.5,dx:7,dy:4},
+    {at:[36.29,33.51],label:'Damas',color:W,r:3.5,dx:7,dy:4},
+    {at:[31.24,30.04],label:'Le Caire',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[32.86,39.93],label:'Ankara',color:W,r:3.5,dx:7,dy:4},
+    {at:[44.2,15.35],label:'Sanaa',color:W,r:3.5,dx:7,dy:4},
+    {at:[56.4,26.6],label:'Ormuz',color:IR,r:5,dx:7,dy:-6},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:IR,r:5,dx:7,dy:12},
+    {at:[32.55,30.0],label:'Canal de Suez',color:IR,r:4.5,dx:-7,dy:-10,anchor:'end'},
+    {at:[28.98,41.01],label:'Bosphore',color:IR,r:4,dx:7,dy:-4}
+  ],
+  labels:[{text:'IRAN',at:[54,32.5],fs:15,color:'#fff'},{text:'ARABIE SAOUDITE',at:[45,23],fs:13,color:'#fff'},{text:'TURQUIE',at:[35,39],fs:13,color:'#fff'},{text:'ÉGYPTE',at:[29.5,26.5],fs:12,color:'#fff'},{text:'IRAK',at:[43.5,32.2],fs:11,color:'#fff'},{text:'SYRIE',at:[38.6,35.2],fs:10,color:'#fff'},{text:'GOLFE',at:[51.6,27.4],fs:10},{text:'MER ROUGE',at:[37.6,20.6],fs:10},{text:'MÉDITERRANÉE',at:[29,34],fs:11},{text:'MER CASPIENNE',at:[51,40.5],fs:10}],
+  lk:1.25, lpos:'bl', legend:[{text:'Iran',color:IR},{text:'Israël',color:IL},{text:'Territoires palestiniens',color:PA},{text:'Monarchies du Golfe',color:GU},{text:'Turquie',color:TR},{text:'Républiques arabes du Levant, Égypte, Irak, Yémen',color:AR},{text:'Détroits et canaux stratégiques',color:IR}]});
+
+map({ name:'mo-sykespicot', res:'50m', w:1000, h:780, bbox:[27,28,50,42.5], title:'Les accords Sykes-Picot (1916)', k:1.35,
+  polys:[
+    {coords:[[32.5,38.6],[40,39.8],[40,38.2],[37.6,36.9],[36.7,35.8],[36.4,34.4],[36.0,33.3],[35.1,33.1],[35.5,34.5],[35.75,35.5],[35.6,36.55],[34.0,36.4],[32.5,36.3],[32.5,38.6]],color:'#3b6fb6',op:0.85},
+    {coords:[[37.6,36.9],[40,38.2],[44.5,37.2],[45.5,35.6],[42.5,34.2],[39.5,32.6],[37.2,32.3],[36.0,33.3],[36.4,34.4],[36.7,35.8],[37.6,36.9]],color:'#5ec2ff',op:0.6},
+    {coords:[[35.6,33.0],[37.2,32.3],[39.5,32.6],[42.5,34.2],[45.5,35.6],[46.2,34.8],[44.5,33.4],[43,32],[39,29.5],[35.0,29.5],[34.3,30.8],[35.6,31.5],[35.6,33.0]],color:'#ff9a76',op:0.55},
+    {coords:[[44.5,33.4],[46.2,34.8],[48.5,32],[48.5,29.8],[47.5,29.5],[46,31],[43,32],[44.5,33.4]],color:'#ff5a5f',op:0.8},
+    {coords:[[34.0,33.2],[35.6,33.0],[35.6,31.5],[34.3,31.2],[33.8,31.6],[34.0,33.2]],color:'#c9a26b',op:0.95},
+    {coords:[[38.5,41.4],[42.5,41.6],[44.6,39.6],[44,38],[41.5,38.3],[39,39.8],[38.5,41.4]],color:'#7ddc8a',op:0.6}
+  ],
+  markers:[
+    {at:[36.29,33.51],label:'Damas',color:W,r:3.5,dx:7,dy:4},
+    {at:[37.16,36.2],label:'Alep',color:W,r:3.5,dx:7,dy:4},
+    {at:[43.13,36.34],label:'Mossoul',color:W,r:3.5,dx:7,dy:-4},
+    {at:[44.37,33.31],label:'Bagdad',color:W,r:3.5,dx:7,dy:4},
+    {at:[47.8,30.5],label:'Bassora',color:W,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[35.5,33.89],label:'Beyrouth',color:W,r:3,dx:-7,dy:-4,anchor:'end'},
+    {at:[35.22,31.78],label:'Jérusalem',color:W,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[35.0,32.8],label:'Haïfa',color:W,r:3,dx:-7,dy:-2,anchor:'end'},
+    {at:[35.32,36.99],label:'Adana',color:W,r:3,dx:-6,dy:-6,anchor:'end'},
+    {at:[41.27,39.9],label:'Erzurum',color:W,r:3,dx:7,dy:4}
+  ],
+  labels:[{text:'Zone bleue',at:[34.6,37.9],fs:11,color:'#fff'},{text:'Zone A',at:[40.4,35.6],fs:12,color:'#fff'},{text:'Zone B',at:[39.5,30.8],fs:12,color:'#fff'},{text:'Zone rouge',at:[46.6,31.4],fs:11,color:'#fff'},{text:'Zone russe',at:[41.7,40.4],fs:11,color:'#fff'},{text:'EMPIRE OTTOMAN',at:[30.2,38.2],fs:11},{text:'PERSE',at:[49,36.5],fs:12},{text:'ARABIE',at:[42,29],fs:12},{text:'MÉDITERRANÉE',at:[31,34],fs:11}],
+  lk:1.2, lpos:'tl', legend:[{text:'Zone bleue : administration française directe',color:'#3b6fb6'},{text:'Zone A : influence française',color:'#5ec2ff'},{text:'Zone B : influence britannique',color:'#ff9a76'},{text:'Zone rouge : administration britannique directe',color:'#ff5a5f'},{text:'Zone brune : administration internationale (Palestine)',color:'#c9a26b'},{text:'Zone promise à la Russie',color:'#7ddc8a'}]});
+
+map({ name:'mo-israel', res:'10m', w:800, h:1000, bbox:[33.9,29.4,36.9,33.45], title:'Israël et les territoires palestiniens', k:1.3,
+  fills:[{ids:['376'],color:IL,op:0.75},{ids:['275'],color:PA,op:0.9},{ids:['818','400','760','422'],color:'#9aa5b1',op:0.35}],
+  polys:[{coords:[[35.69,33.28],[35.86,33.34],[35.96,32.9],[35.88,32.68],[35.65,32.72],[35.69,33.28]],color:'#f5b942',op:0.85}],
+  markers:[
+    {at:[35.22,31.78],label:'Jérusalem',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[34.78,32.08],label:'Tel-Aviv',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[34.99,32.8],label:'Haïfa',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[35.2,31.9],label:'Ramallah',color:W,r:3,dx:8,dy:-2},
+    {at:[35.1,31.53],label:'Hébron',color:W,r:3,dx:8,dy:6},
+    {at:[35.26,32.22],label:'Naplouse',color:W,r:3,dx:8,dy:2},
+    {at:[34.47,31.5],label:'Gaza',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[34.25,31.3],label:'Rafah',color:W,r:3,dx:-8,dy:10,anchor:'end'},
+    {at:[34.95,29.56],label:'Eilat',color:W,r:3,dx:8,dy:4},
+    {at:[35.76,32.98],label:'Golan',color:W,r:0.1,dx:10,dy:-2},
+    {at:[36.29,33.4],label:'Damas',color:W,r:3,dx:-6,dy:14,anchor:'end'},
+    {at:[35.93,31.95],label:'Amman',color:W,r:3.5,dx:8,dy:4}
+  ],
+  labels:[{text:'ISRAËL',at:[34.85,30.6],fs:13,color:'#fff'},{text:'CISJORDANIE',at:[35.33,32.05],fs:8.5,color:'#0e2a47'},{text:'SINAÏ (Égypte)',at:[34.3,29.9],fs:10},{text:'JORDANIE',at:[36.35,30.9],fs:11},{text:'MÉDITERRANÉE',at:[34.25,32.6],fs:10},{text:'Mer Morte',at:[35.85,31.45],fs:8}],
+  lk:1.15, lpos:'bl', legend:[{text:'Israël (lignes de 1949)',color:IL},{text:'Cisjordanie et Gaza',color:PA},{text:'Golan (pris à la Syrie en 1967, annexé en 1981)',color:'#f5b942'}]});
+
+map({ name:'mo-iran2026', res:'50m', w:1000, h:820, bbox:[27,11,64,40], title:'L\'Iran, son « axe » et la guerre de 2026', k:1.4,
+  fills:[{ids:['364'],color:IR,op:0.7},{ids:['376'],color:IL,op:0.85},{ids:['682','784','634','048','414','512'],color:GU,op:0.6},{ids:['368','422','887'],color:'#ff9a76',op:0.55}],
+  lines:[{coords:[[49.68,25.94],[46.5,24.6],[42,24.2],[38.06,24.09]],color:'#fff',width:1.6,dash:'5 4'}],
+  markers:[
+    {at:[56.4,26.6],label:'Détroit d\'Ormuz',color:IR,r:5,dx:7,dy:-8},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:IR,r:5,dx:7,dy:4},
+    {at:[51.39,35.69],label:'Téhéran',color:W,r:3.5,dx:7,dy:-4},
+    {at:[51.72,33.72],label:'Natanz',color:W,r:3,dx:7,dy:4},
+    {at:[50.98,34.88],label:'Fordo',color:W,r:3,dx:-7,dy:-4,anchor:'end'},
+    {at:[52.0,27.5],label:'South Pars',color:W,r:3,dx:-6,dy:-8,anchor:'end'},
+    {at:[51.53,25.92],label:'Ras Laffan',color:W,r:3,dx:7,dy:-4},
+    {at:[51.32,25.12],label:'Al-Udeid (base US)',color:IL,r:3.5,dx:7,dy:12},
+    {at:[50.6,26.2],label:'Bahreïn (5e flotte)',color:IL,r:3.5,dx:-7,dy:-10,anchor:'end'},
+    {at:[49.68,25.94],label:'Abqaiq',color:W,r:3,dx:-8,dy:14,anchor:'end'},
+    {at:[38.06,24.09],label:'Yanbu (oléoduc Est-Ouest)',color:W,r:3.5,dx:-7,dy:16,anchor:'middle'},
+    {at:[35.5,33.89],label:'Hezbollah (Liban)',color:'#ff9a76',r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[44.2,15.35],label:'Houthis (Sanaa)',color:'#ff9a76',r:3.5,dx:7,dy:4},
+    {at:[44.37,33.31],label:'Milices irakiennes',color:'#ff9a76',r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[34.47,31.5],label:'Gaza (Hamas)',color:'#ff9a76',r:3.5,dx:-7,dy:12,anchor:'end'}
+  ],
+  labels:[{text:'IRAN',at:[55,32],fs:15,color:'#fff'},{text:'ARABIE SAOUDITE',at:[44.5,21.5],fs:12,color:'#fff'},{text:'GOLFE',at:[51.8,27.6],fs:10},{text:'MER ROUGE',at:[38,19],fs:10}],
+  lk:1.25, lpos:'tl', legend:[{text:'Iran (République islamique)',color:IR},{text:'Pays où agissent des membres de l\'« axe de la résistance »',color:'#ff9a76'},{text:'Monarchies du Golfe, frappées en 2026',color:GU},{text:'Israël et bases américaines',color:IL},{text:'Oléoduc saoudien Est-Ouest (contournement d\'Ormuz)',color:'#fff'}]});
+}
 console.log('ok', set);
