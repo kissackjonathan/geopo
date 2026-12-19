@@ -12,7 +12,7 @@ const out = process.argv[2];
 const set = process.argv[3] || 'mers';
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
-function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1, fills = [], legend = [], lk, lpos = 'bl' }) {
+function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1, fills = [], polys = [], legend = [], lk, lpos = 'bl' }) {
   let p;
   if (bbox) {
     const [x0,y0,x1,y1] = bbox;
@@ -32,6 +32,10 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
   if (fills.length) {
     const fs_ = countries(res);
     for (const f of fills) for (const id of f.ids) { const ft = fs_.find(x => x.id === id || (x.properties && x.properties.name === id)); if (!ft) { console.warn('pays absent', id); continue; } s += `<path d="${path(ft)}" fill="${f.color}" fill-opacity="${f.op||0.85}" stroke="${f.stroke||'#0e2a47'}" stroke-width="${f.sw||0.6}"/>`; }
+  }
+  if (polys.length) {
+    s += `<clipPath id="landclip-${name}"><path d="${path(land)}"/></clipPath>`;
+    for (const pl of polys) { s += `<path d="${path({type:'Polygon', coordinates:[pl.coords]})}" fill="${pl.color}" fill-opacity="${pl.op||0.85}" clip-path="url(#landclip-${name})"/>`; }
   }
   for (const l of lines) {
     const d = path({ type:'LineString', coordinates:l.coords });
@@ -607,5 +611,46 @@ map({ name:'usa-expansion', res:'50m', w:1000, h:760, bbox:[-170,7,-60,72], titl
   ],
   labels:[{text:'MEXIQUE',at:[-101.5,19.5],fs:12},{text:'CANADA',at:[-105,58],fs:13},{text:'OCÉAN PACIFIQUE',at:[-138,30],fs:13},{text:'OCÉAN ATLANTIQUE',at:[-66,32],fs:12}],
   lk:1.3, lpos:'bl', legend:[{text:'Expansion continentale (1783-1867)',color:Y},{text:'Expansion outre-mer (1898-1917)',color:R}]});
+}
+if (set === 'russie') {
+const RU='#ff5a5f', BY='#ff9a76', CS='#f5b942', UA='#5ec2ff', GM='#7ddc8a', AM='#c9a7ff';
+map({ name:'russie-voisinage', res:'50m', w:1000, h:700, bbox:[18,33,88,62], title:'La Russie et l\'espace post-soviétique', k:1.5,
+  fills:[{ids:['643'],color:RU,op:0.75},{ids:['112'],color:BY,op:0.85},{ids:['398','417','762'],color:CS,op:0.8},{ids:['804'],color:UA,op:0.85},{ids:['268','498'],color:GM,op:0.8},{ids:['051'],color:AM,op:0.85}],
+  polys:[{coords:[[33.2,46.3],[33.9,46.35],[34.9,46.15],[35.4,45.6],[36.8,45.6],[36.8,45.2],[35.3,44.7],[34.2,44.25],[33.2,44.4],[32.3,45.5],[33.2,46.3]],color:UA,op:0.85}],
+  markers:[
+    {at:[20.5,54.7],label:'Kaliningrad',color:'#fff',r:3.5,dx:8,dy:4},
+    {at:[29.5,47.0],label:'Transnistrie',color:'#fff',r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[34.1,45.0],label:'Crimée (annexée 2014)',color:'#fff',r:3.5,dx:-7,dy:16,anchor:'end'},
+    {at:[38.3,47.9],label:'Territoires occupés (≈ 19 % de l\'Ukraine)',color:'#fff',r:4,dx:7,dy:-8},
+    {at:[41.0,43.1],label:'Abkhazie',color:'#fff',r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[44.0,42.35],label:'Ossétie du Sud',color:'#fff',r:3.5,dx:7,dy:-6},
+    {at:[43.85,40.79],label:'Gyumri (base)',color:'#fff',r:3,dx:-7,dy:12,anchor:'end'},
+    {at:[46.75,39.82],label:'Haut-Karabakh (Bakou, 2023)',color:'#fff',r:3,dx:7,dy:12},
+    {at:[35.89,34.89],label:'Tartous (Syrie)',color:'#fff',r:3.5,dx:7,dy:4},
+    {at:[74.85,42.89],label:'Kant (base)',color:'#fff',r:3,dx:7,dy:-4},
+    {at:[68.78,38.56],label:'Douchanbé (201e base)',color:'#fff',r:3,dx:7,dy:12}
+  ],
+  labels:[{text:'RUSSIE',at:[62,57],fs:16,color:'#fff'},{text:'CASPIENNE',at:[50.8,41.5],fs:10}],
+  lk:1.25, lpos:'tl', legend:[{text:'Russie',color:RU},{text:'Biélorussie (alliée)',color:BY},{text:'Alliés de l\'OTSC en Asie centrale',color:CS},{text:'Ukraine (en guerre)',color:UA},{text:'Géorgie, Moldavie (territoires séparatistes)',color:GM},{text:'Arménie (retrait de l\'OTSC)',color:AM},{text:'Conflit gelé, territoire occupé ou base',color:'#fff'}]});
+
+map({ name:'russie-expansion', res:'50m', w:1000, h:640, bbox:[2,36,180,72], title:'L\'expansion russe et les invasions subies', k:1.45,
+  fills:[{ids:['643'],color:'#5ec2ff',op:0.45}],
+  markers:[
+    {at:[37.6,55.75],label:'Moscou',color:Y,r:4,dx:6,dy:-9},
+    {at:[49.1,55.8],label:'Kazan (1552)',color:Y,r:4,dx:7,dy:4},
+    {at:[68.25,58.2],label:'Sibérie : Ermak (1582)',color:Y,r:4,dx:7,dy:4},
+    {at:[143.2,59.4],label:'Pacifique (1639)',color:Y,r:4,dx:-7,dy:-8,anchor:'end'},
+    {at:[30.3,59.9],label:'Saint-Pétersbourg (1703)',color:Y,r:4,dx:7,dy:-8},
+    {at:[31.5,50.1],label:'Pereïaslav (1654)',color:Y,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[34.1,45.0],label:'Crimée (1783)',color:Y,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[44.8,41.7],label:'Caucase (1801-1864)',color:Y,r:3.5,dx:-7,dy:16,anchor:'end'},
+    {at:[69.3,41.3],label:'Tachkent (1865)',color:Y,r:4,dx:7,dy:4},
+    {at:[131.9,43.1],label:'Vladivostok (1860)',color:Y,r:4,dx:7,dy:4},
+    {at:[34.55,49.59],label:'Poltava 1709',color:R,r:3.5,dx:-7,dy:16,anchor:'end'},
+    {at:[35.8,55.5],label:'Borodino 1812',color:R,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[44.5,48.7],label:'Stalingrad 1942-43',color:R,r:4,dx:7,dy:-4}
+  ],
+  labels:[{text:'SIBÉRIE',at:[100,63],fs:14},{text:'OCÉAN ARCTIQUE',at:[90,72.5],fs:12},{text:'CHINE',at:[105,40],fs:12}],
+  lk:1.3, lpos:'bl', legend:[{text:'Étapes de l\'expansion russe',color:Y},{text:'Grandes invasions repoussées',color:R}]});
 }
 console.log('ok', set);
