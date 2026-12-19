@@ -6,11 +6,13 @@ const d3 = require('d3-geo');
 const topo = require('topojson-client');
 const load = r => { const t = JSON.parse(fs.readFileSync(`/tmp/mapgen/node_modules/world-atlas/land-${r}.json`)); return topo.feature(t, t.objects.land); };
 const L = { '110m': load('110m'), '50m': load('50m'), '10m': load('10m') };
+const C = {};
+const countries = r => { if (!C[r]) { const t = JSON.parse(fs.readFileSync(`/tmp/mapgen/node_modules/world-atlas/countries-${r}.json`)); C[r] = topo.feature(t, t.objects.countries).features; } return C[r]; };
 const out = process.argv[2];
 const set = process.argv[3] || 'mers';
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
-function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1 }) {
+function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1, fills = [], legend = [], lk, lpos = 'bl' }) {
   let p;
   if (bbox) {
     const [x0,y0,x1,y1] = bbox;
@@ -27,6 +29,10 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
   let land = L[res];
   if (bbox) { const [x0,y0,x1,y1]=bbox; const all = (land.features||[land]).flatMap(f => f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates); const polys = all.filter(pc => { let a=1e9,b=1e9,c=-1e9,d=-1e9; for (const [x,y] of pc[0]) { if(x<a)a=x; if(x>c)c=x; if(y<b)b=y; if(y>d)d=y; } return !(c < x0-1 || a > x1+1 || d < y0-1 || b > y1+1); }); land = {type:'MultiPolygon', coordinates: polys}; }
   s += `<path d="${path(land)}" fill="#2b3a4f" stroke="#4d6280" stroke-width="0.5"/>`;
+  if (fills.length) {
+    const fs_ = countries(res);
+    for (const f of fills) for (const id of f.ids) { const ft = fs_.find(x => x.id === id); if (!ft) { console.warn('pays absent', id); continue; } s += `<path d="${path(ft)}" fill="${f.color}" fill-opacity="${f.op||0.85}" stroke="${f.stroke||'#0e2a47'}" stroke-width="${f.sw||0.6}"/>`; }
+  }
   for (const l of lines) {
     const d = path({ type:'LineString', coordinates:l.coords });
     s += `<path d="${d}" fill="none" stroke="${l.color||'#f5b942'}" stroke-width="${(l.width||1.6)*k}" ${l.dash?`stroke-dasharray="${l.dash.split(' ').map(x=>x*k).join(' ')}"`:''} stroke-linecap="round" opacity="${l.op||0.95}" ${l.arrow?'marker-end="url(#ar)"':''}/>`;
@@ -39,6 +45,11 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
     s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(m.r||4)*k}" fill="${c}" fill-opacity="${m.op||1}" stroke="#fff" stroke-width="1"/>`;
     const dx = (m.dx ?? 6)*k, dy = (m.dy ?? 4)*k;
     s += `<text x="${(x+dx).toFixed(1)}" y="${(y+dy).toFixed(1)}" fill="#fff" font-size="${(m.fs||11)*k}" font-weight="600" text-anchor="${m.anchor||'start'}" paint-order="stroke" stroke="#0e2a47" stroke-width="${3*k}">${esc(m.label)}</text>`;
+  }
+  if (legend.length) {
+    const q = lk || k, lh = 18*q, lw = Math.max(...legend.map(l => l.text.length))*6.2*q + 34*q, x0 = 10, y0 = lpos === 'tl' ? 22 : h - legend.length*lh - 16;
+    s += `<rect x="${x0}" y="${y0-6}" width="${lw}" height="${legend.length*lh+12}" rx="6" fill="#0e2a47" fill-opacity="0.85" stroke="#4d6280"/>`;
+    legend.forEach((l, i) => { const y = y0 + i*lh; s += `<rect x="${x0+8}" y="${y+2}" width="${12*q}" height="${10*q}" fill="${l.color}"/><text x="${x0+14+12*q}" y="${y+10*q}" fill="#fff" font-size="${11*q}">${esc(l.text)}</text>`; });
   }
   s += `</svg>`;
   fs.writeFileSync(`${out}/${name}.svg`, s);
@@ -165,6 +176,58 @@ if (set === 'petrole') {
       {at:[52.3,54.9],label:'Almetievsk',color:Y,r:3,dy:-6},
       {at:[53.4,46.1],label:'Tengiz',color:G,r:3,dy:14}
     ]});
+}
+if (set === 'theories') {
+map({ name:'grece-431', res:'10m', w:900, h:700, bbox:[12.5,35.2,29.5,42.2], title:'Le monde grec au début de la guerre du Péloponnèse (431 av. J.-C.)', k:1.8,
+  labels:[{text:'MER ÉGÉE',at:[25,38.6],fs:13},{text:'MER IONIENNE',at:[18,37.6],fs:13},{text:'PERSE',at:[28.6,39.6],fs:13,color:'#c9d6e6'},{text:'MACÉDOINE',at:[22.4,41.2],fs:12,color:'#c9d6e6'}],
+  markers:[
+    {at:[23.73,37.98],label:'Athènes',color:B,dy:14},
+    {at:[22.43,37.08],label:'Sparte',color:R,dx:8,dy:8},
+    {at:[22.88,37.94],label:'Corinthe',color:R,anchor:'end',dx:-6,dy:-6},
+    {at:[24.43,36.7],label:'Mélos (416)',color:Y,dy:12},
+    {at:[19.92,39.62],label:'Corcyre',color:B,anchor:'end',dx:-6},
+    {at:[23.33,40.17],label:'Potidée',color:Y,r:3},
+    {at:[21.7,38.37],label:'Naupacte',color:B,r:3,anchor:'end',dx:-6,dy:-4},
+    {at:[21.67,36.92],label:'Pylos',color:Y,r:3,anchor:'end',dx:-6,dy:8},
+    {at:[15.29,37.08],label:'Syracuse (415-413)',color:R,dy:16,dx:-30},
+    {at:[26.6,40.35],label:'Aigos Potamos (405)',color:Y,r:3,anchor:'end',dx:-6,dy:-6},
+    {at:[26.55,39.1],label:'Mytilène',color:B,r:3,anchor:'end',dx:-6,dy:-4},
+    {at:[23.32,38.33],label:'Platées',color:B,r:3,anchor:'end',dx:-6,dy:-4}
+  ],
+  lk:1.25, legend:[{text:'Athènes et ses alliés (ligue de Délos)',color:B},{text:'Sparte et ses alliés (ligue du Péloponnèse)',color:R},{text:'Lieux d\'événements clés',color:Y}]});
+
+const nato = {
+  f49:['840','124','826','250','056','528','442','578','208','352','380','620'],
+  g52:['300','792','276','724'],
+  w99:['616','203','348'],
+  w04:['100','233','428','440','642','703','705'],
+  w09:['008','191','499','807'],
+  w23:['246','752']
+};
+map({ name:'otan-elargissements', res:'50m', w:900, h:820, bbox:[-12,34,46,71], title:'Les élargissements de l\'OTAN (1949-2024)', k:1.7,
+  fills:[
+    {ids:nato.f49, color:'#3b6fb6'},{ids:nato.g52, color:'#5ec2ff'},{ids:nato.w99, color:'#7ddc8a'},{ids:nato.w04, color:'#f5b942'},{ids:nato.w09, color:'#f08a4b'},{ids:nato.w23, color:'#b48cf2'},
+    {ids:['804','268'], color:'#ff5a5f', op:0.55},{ids:['643','112'], color:'#6b2b33', op:0.7}
+  ],
+  labels:[{text:'RUSSIE',at:[40,58],fs:14,color:'#f3d0d3'},{text:'UKRAINE',at:[31.5,49],fs:11,color:'#fff'},{text:'BIÉLORUSSIE',at:[28,53.6],fs:9,color:'#f3d0d3'}],
+  markers:[{at:[20.5,54.7],label:'Kaliningrad',color:'#ff5a5f',r:3,dy:-6,dx:-4,anchor:'end'}],
+  lk:1.2, lpos:'tl', legend:[{text:'Membres fondateurs (1949)',color:'#3b6fb6'},{text:'Guerre froide (1952-1982)',color:'#5ec2ff'},{text:'1999',color:'#7ddc8a'},{text:'2004',color:'#f5b942'},{text:'2009-2020 (Balkans)',color:'#f08a4b'},{text:'2023-2024 (Finlande, Suède)',color:'#b48cf2'},{text:'Promesse de Bucarest (Ukraine, Géorgie)',color:'#ff5a5f'},{text:'Russie et Biélorussie',color:'#6b2b33'}]});
+
+map({ name:'cuba-1962', res:'50m', w:900, h:760, bbox:[-104,8,-62,47], title:'La crise des missiles de Cuba (octobre 1962)', k:1.8,
+  lines:[
+    {coords:[[-83.07,22.68],[-77.04,38.9]], color:R, width:1.6, dash:'4 4', label:'≈ 1 800 km : Washington à portée des R-12', labelAt:[-96,33.5], fs:11},
+    {coords:[[-75.5,30.0],[-70,28],[-66.5,24.5],[-66.5,20.5],[-69,17.5]], color:B, width:2.4, dash:'8 5', label:'Quarantaine (US Navy)', labelAt:[-76,15.8], fs:11}
+  ],
+  labels:[{text:'ÉTATS-UNIS',at:[-92,38],fs:15,color:'#c9d6e6'},{text:'MEXIQUE',at:[-101,22],fs:12,color:'#c9d6e6'},{text:'GOLFE DU MEXIQUE',at:[-90,25],fs:11},{text:'ATLANTIQUE',at:[-67,35],fs:13},{text:'MER DES CARAÏBES',at:[-79,12.3],fs:11}],
+  markers:[
+    {at:[-77.04,38.9],label:'Washington',color:B,dy:-6},
+    {at:[-82.38,23.13],label:'La Havane',color:R,anchor:'end',dx:-6,dy:-6},
+    {at:[-83.07,22.68],label:'San Cristóbal (sites R-12)',color:R,anchor:'end',dx:-6,dy:14},
+    {at:[-75.16,19.9],label:'Guantánamo (base US)',color:B,r:3,dy:14},
+    {at:[-81.1,21.95],label:'Baie des Cochons (1961)',color:Y,r:3,dy:16,dx:-2},
+    {at:[-80.6,28.4],label:'Cap Canaveral',color:B,r:3},
+    {at:[-74,40.7],label:'New York',color:B,r:3,dy:-6}
+  ]});
 }
 console.log('ok', set);
 
