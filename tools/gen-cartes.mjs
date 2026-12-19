@@ -305,4 +305,43 @@ map({ name:'grand-jeu', res:'50m', w:900, h:760, bbox:[46,22,88,47], title:'Le G
     {at:[74.3,31.55],label:'Lahore',color:B,r:3}
   ]});
 }
+if (set === 'histoire1') {
+const FR='#3b6fb6', UK='#ff5a5f', DE='#9aa0a6', BE='#f5b942', PT='#7ddc8a', IT='#b48cf2', ES='#f08a4b', IND='#ffffff';
+map({ name:'afrique-1914', res:'50m', w:820, h:900, bbox:[-19,-36,53,38], title:'L\'Afrique coloniale en 1914', k:1.7,
+  fills:[
+    {ids:['012','788','504','478','686','466','324','384','854','562','204','148','140','178','266','450','262'], color:FR},
+    {ids:['818','729','728','800','404','566','288','694','270','710','894','716','454','072','426','748'], color:UK},
+    {ids:['834','646','108','516','120','768'], color:DE},
+    {ids:['180'], color:BE},
+    {ids:['024','508','624'], color:PT},
+    {ids:['434','232','706'], color:IT},
+    {ids:['732','226'], color:ES},
+    {ids:['231','430'], color:IND, op:0.9}
+  ],
+  markers:[
+    {at:[30.2,9.9],label:'Fachoda (1898)',color:Y,r:3.5,dx:8},
+    {at:[38.9,14.2],label:'Adoua (1896)',color:Y,r:3.5,dx:8,dy:-4}
+  ],
+  lk:1.6, legend:[{text:'France',color:FR},{text:'Royaume-Uni',color:UK},{text:'Allemagne',color:DE},{text:'Belgique',color:BE},{text:'Portugal',color:PT},{text:'Italie',color:IT},{text:'Espagne',color:ES},{text:'États indépendants (Éthiopie, Liberia)',color:IND}]});
+
+map({ name:'europe-traites', res:'50m', w:900, h:700, bbox:[-6,38,41,59], title:'Traités et batailles qui ont fait l\'Europe (1618-1945)', k:1.5,
+  markers:[
+    {at:[7.63,51.96],label:'Münster et Osnabrück (1648)',color:B,anchor:'end',dx:-6,dy:-6},
+    {at:[14.42,50.09],label:'Prague (1618)',color:R,dy:-6},
+    {at:[16.37,48.21],label:'Vienne (1815)',color:B,dx:7,dy:8},
+    {at:[16.76,49.13],label:'Austerlitz (1805)',color:R,r:3,dy:-6,dx:6},
+    {at:[4.4,50.68],label:'Waterloo (1815)',color:R,anchor:'end',dx:-6,dy:-4},
+    {at:[2.12,48.8],label:'Versailles (1871, 1919)',color:B,dx:2,dy:20},
+    {at:[5.39,49.16],label:'Verdun (1916)',color:R,dx:7,dy:2},
+    {at:[13.4,52.5],label:'Berlin (1878, 1884-85)',color:B,dy:-6},
+    {at:[11.58,48.14],label:'Munich (1938)',color:Y,anchor:'middle',dx:14,dy:24},
+    {at:[18.43,43.86],label:'Sarajevo (1914)',color:R,dy:12},
+    {at:[23.68,52.1],label:'Brest-Litovsk (1918)',color:B,dy:-6},
+    {at:[37.6,55.75],label:'Moscou (1812)',color:R,anchor:'end',dx:-6,dy:-6},
+    {at:[33.5,44.6],label:'Sébastopol (1854-55)',color:R,anchor:'end',dx:-6,dy:-6},
+    {at:[34.1,44.5],label:'Yalta (1945)',color:Y,r:3,anchor:'end',dx:-6,dy:14},
+    {at:[-0.6,49.35],label:'Normandie (1944)',color:R,anchor:'middle',dx:0,dy:-10}
+  ],
+  labels:[{text:'MER DU NORD',at:[3,56.2],fs:11},{text:'MÉDITERRANÉE',at:[6,39.2],fs:11},{text:'MER NOIRE',at:[35.5,42.6],fs:11},{text:'BALTIQUE',at:[19,57.6],fs:11},{text:'ATLANTIQUE',at:[-3.5,45.5],fs:11}]});
+}
 console.log('ok', set);
