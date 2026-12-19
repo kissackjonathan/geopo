@@ -167,3 +167,49 @@ if (set === 'petrole') {
     ]});
 }
 console.log('ok', set);
+
+if (set === 'chine') {
+  map({ name:'chine-voisinage', res:'50m', w:1000, h:820, bbox:[62,-12,158,54], title:'La Chine et son environnement stratégique', k:1.6,
+    lines:[
+      {coords:[[131.5,43],[135,36],[130,31.5],[127.7,26.2],[121.5,25.2],[121.8,22],[120.5,18],[119.5,11],[117.5,7.5],[115,4.8],[109,2.5]], color:R, width:2.2, dash:'8 5', label:'1ʳᵉ chaîne d\'îles', labelAt:[124.5,29.5], fs:11},
+      {coords:[[141,36],[142,27],[144.8,13.5],[138,8],[134.5,7.3],[131,-1],[134,-7]], color:B, width:2, dash:'8 5', label:'2ᵉ chaîne d\'îles', labelAt:[143,20], fs:11},
+      {coords:[[75.8,39.5],[74.5,36],[73,33.7],[67,25],[62.3,25.1]], color:G, width:2.4, label:'CPEC → Gwadar', labelAt:[63,29.5], fs:11},
+      {coords:[[102.7,25],[98,24],[96,21.5],[93.5,19.4]], color:G, width:2.4, label:'Corridor birman (Kyaukpyu)', labelAt:[78,18], fs:11},
+      {coords:[[78,35.5],[80,34.5],[79.2,33.2]], color:Y, width:3},
+      {coords:[[91.6,27.9],[94,28.2],[96,28.3],[97.3,28]], color:Y, width:3}
+    ],
+    labels:[{text:'CHINE',at:[103,34],fs:18,color:'#c9d6e6'},{text:'INDE',at:[79,22],fs:14,color:'#c9d6e6'},{text:'JAPON',at:[139,38.5],fs:12,color:'#c9d6e6'},{text:'RUSSIE',at:[118,51],fs:13,color:'#c9d6e6'},{text:'MONGOLIE',at:[103,46],fs:11,color:'#c9d6e6'},{text:'PACIFIQUE',at:[150,28],fs:13},{text:'OCÉAN INDIEN',at:[80,2],fs:13}],
+    markers:[
+      {at:[121,23.7],label:'Taïwan',color:R,anchor:'end',dx:-9,dy:-5},
+      {at:[123.5,25.8],label:'Senkaku / Diaoyu',color:R,r:3,dy:-6},
+      {at:[113.5,11],label:'Spratleys',color:R,r:3,anchor:'end',dx:-6},
+      {at:[112,16.5],label:'Paracels',color:R,r:3,dx:7,dy:4},
+      {at:[79.5,35],label:'Aksai Chin',color:Y,r:3,dx:8,dy:-6},
+      {at:[94,28],label:'Arunachal Pradesh',color:Y,r:3,dy:14},
+      {at:[87.6,43.8],label:'Xinjiang',color:Y,r:3},
+      {at:[91.1,29.6],label:'Tibet',color:Y,r:3,anchor:'end',dx:-6,dy:-6},
+      {at:[114.2,22.3],label:'Hong Kong',color:Y,r:3,anchor:'end',dx:-6,dy:12},
+      {at:[109.5,18.2],label:'Sanya',color:B,r:3,anchor:'end',dx:-6,dy:-4},
+      {at:[62.3,25.1],label:'Gwadar',color:G,r:3.5,dy:14},
+      {at:[103.6,10.5],label:'Ream',color:G,r:3,anchor:'end',dx:-6},
+      {at:[81.1,6.1],label:'Hambantota',color:G,r:3,dy:14},
+      {at:[101,3],label:'Malacca',color:B,r:3,anchor:'end',dx:-6,dy:12},
+      {at:[144.8,13.5],label:'Guam (É.-U.)',color:B,r:3},
+      {at:[127.7,26.3],label:'Okinawa (É.-U.)',color:B,r:3,dy:14},
+      {at:[125.7,39],label:'Pyongyang',color:Y,r:3,anchor:'end',dx:-6}
+    ]});
+  map({ name:'chine-taiwan', res:'10m', w:900, h:900, bbox:[116.5,21,123.5,27.2], title:'Le détroit de Taïwan', k:1.8,
+    lines:[{coords:[[117.8,27.2],[121.9,21.5]], color:'#8fb3d9', width:1.2, dash:'6 6', label:'Ligne médiane (contestée par Pékin)', labelAt:[117.2,21.6], fs:11}],
+    labels:[{text:'CHINE',at:[117.6,25.8],fs:18,color:'#c9d6e6'},{text:'TAÏWAN',at:[121,23.6],fs:16,color:'#c9d6e6'},{text:'DÉTROIT DE TAÏWAN',at:[119.6,23.4],fs:12},{text:'PACIFIQUE',at:[122.8,22.6],fs:12}],
+    markers:[
+      {at:[121.56,25.03],label:'Taipei',color:R},
+      {at:[120.3,22.62],label:'Kaohsiung',color:Y,r:3,anchor:'end',dx:-6},
+      {at:[120.97,24.8],label:'Hsinchu (TSMC)',color:Y,r:3,anchor:'end',dx:-6},
+      {at:[118.35,24.45],label:'Kinmen',color:B,dy:14},
+      {at:[119.95,26.16],label:'Matsu',color:B,dy:-6},
+      {at:[119.58,23.57],label:'Penghu',color:B,anchor:'end',dx:-6},
+      {at:[118.09,24.48],label:'Xiamen',color:Y,r:3,anchor:'end',dx:-6,dy:-6},
+      {at:[119.3,26.08],label:'Fuzhou',color:Y,r:3,anchor:'end',dx:-6}
+    ]});
+}
+console.log('ok', set);
