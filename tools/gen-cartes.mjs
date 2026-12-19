@@ -486,4 +486,41 @@ map({ name:'routes-soie-afrique', res:'50m', w:1000, h:720, bbox:[5,-32,100,32],
   labels:[{text:'OCÉAN INDIEN',at:[70,-18],fs:14},{text:'AFRIQUE',at:[20,2],fs:13}],
   lk:1.35, lpos:'tl', legend:[{text:'Projets chinois',color:R},{text:'Projets et bases occidentaux',color:B},{text:'Minerais critiques',color:Y}]});
 }
+if (set === 'outremer') {
+const FR='#5ec2ff', UK='#ff5a5f', US='#f5b942', NL='#ff9ad5', DK='#ffffff';
+map({ name:'outremer-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les outre-mer dans le monde', k:1.5,
+  fills:[{ids:['540','258','876','666','652','663','260'],color:FR,op:1},{ids:['238','060','292','086','239','654','612','796','092','136','660','500'],color:UK,op:1},{ids:['630','316','850','580','016'],color:US,op:1},{ids:['533','531','534'],color:NL,op:1},{ids:['304'],color:DK,op:0.75}],
+  markers:[
+    {at:[-61.5,16.2],label:'Guadeloupe, Martinique',color:FR,r:3,dx:6,dy:-8},
+    {at:[-53.1,4.0],label:'Guyane (Kourou)',color:FR,r:3.5,dx:7,dy:6},
+    {at:[-56.2,46.9],label:'Saint-Pierre-et-Miquelon',color:FR,r:3,dx:-6,dy:-6,anchor:'end'},
+    {at:[55.5,-21.1],label:'La Réunion',color:FR,r:3.5,dx:7,dy:8},
+    {at:[45.15,-12.8],label:'Mayotte',color:FR,r:3.5,anchor:'end',dx:-7,dy:4},
+    {at:[69.5,-49.3],label:'Kerguelen (TAAF)',color:FR,r:3,dx:7,dy:6},
+    {at:[165.5,-21.3],label:'Nouvelle-Calédonie',color:FR,r:3.5,anchor:'end',dx:-7,dy:12},
+    {at:[-176.2,-13.3],label:'Wallis-et-Futuna',color:FR,r:3,anchor:'end',dx:-7,dy:-6},
+    {at:[-69,12.2],label:'Curaçao, Aruba',color:NL,r:3,anchor:'end',dx:-7,dy:16},
+    {at:[-149.4,-17.6],label:'Polynésie française',color:FR,r:3.5,dx:7,dy:4},
+    {at:[-109.2,10.3],label:'Clipperton',color:FR,r:2.5,anchor:'end',dx:-7,dy:-6},
+    {at:[-59.5,-51.7],label:'Malouines',color:UK,r:3,dx:7,dy:4},
+    {at:[-5.35,36.14],label:'Gibraltar',color:UK,r:3,anchor:'end',dx:-7,dy:10},
+    {at:[72.4,-7.3],label:'Chagos (Diego Garcia)',color:UK,r:3,dx:7,dy:-2},
+    {at:[144.8,13.4],label:'Guam',color:US,r:3,dx:7,dy:4},
+    {at:[-66.5,18.2],label:'Porto Rico',color:US,r:3,anchor:'end',dx:-7,dy:-6},
+    {at:[-42,72],label:'Groenland',color:DK,r:0.01,anchor:'middle',dx:0,dy:4}
+  ],
+  lk:1.3, legend:[{text:'France',color:FR},{text:'Royaume-Uni',color:UK},{text:'États-Unis',color:US},{text:'Pays-Bas',color:NL},{text:'Danemark',color:DK}]});
+
+map({ name:'mayotte-comores', res:'10m', w:900, h:640, bbox:[42.4,-13.3,46.0,-10.3], title:'Mayotte et l\'archipel des Comores', k:1.6,
+  fills:[{ids:['174'],color:'#7ddc8a',op:0.85},{ids:['250'],color:FR,op:0.9}],
+  lines:[{coords:[[44.4,-12.25],[44.75,-12.5],[45.05,-12.72]], color:R, width:2.2, dash:'5 4', arrow:true, label:'Kwassa-kwassa (≈ 70 km)', labelAt:[43.55,-12.75], fs:11}],
+  markers:[
+    {at:[43.25,-11.7],label:'Grande Comore (Moroni)',color:'#fff',r:3.5,dx:8,dy:-6},
+    {at:[43.75,-12.3],label:'Mohéli',color:'#fff',r:3.5,dx:8,dy:14},
+    {at:[44.42,-12.2],label:'Anjouan',color:'#fff',r:3.5,dx:8,dy:-8},
+    {at:[45.23,-12.78],label:'Mayotte',color:Y,r:4,dx:9,dy:-8}
+  ],
+  labels:[{text:'CANAL DU MOZAMBIQUE',at:[43.4,-13.1],fs:12},{text:'OCÉAN INDIEN',at:[45.3,-11.2],fs:12}],
+  lk:1.5, lpos:'tl', legend:[{text:'Union des Comores (indépendante en 1975)',color:'#7ddc8a'},{text:'Mayotte (France, département depuis 2011)',color:FR},{text:'Traversées clandestines',color:R}]});
+}
 console.log('ok', set);
