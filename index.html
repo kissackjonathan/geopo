@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Geopo</title>
+  <meta name="theme-color" content="#0b1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Geopo">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/favicon-32.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="page-title">Carte</h1>
+  </header>
+
+  <main>
+    <section id="carte" class="page" data-title="Carte">
+      <div class="card hero">
+        <div class="globe" aria-hidden="true">🌍</div>
+        <h2>Carte géopolitique live</h2>
+        <p>Touche un pays pour voir ses indicateurs en direct : PIB, budget de défense, chef d'État, population…</p>
+        <span class="badge">Arrive au jour 2</span>
+      </div>
+    </section>
+
+    <section id="base" class="page" data-title="Base de données" hidden>
+      <div class="card hero">
+        <div class="globe" aria-hidden="true">📚</div>
+        <h2>Base de connaissances</h2>
+        <p>Toutes tes données de référence, consultables et filtrables par pays ou par thème.</p>
+        <span class="badge">Arrive au jour 3</span>
+      </div>
+    </section>
+
+    <section id="podcast" class="page" data-title="Podcast" hidden>
+      <div class="card hero">
+        <div class="globe" aria-hidden="true">🎙️</div>
+        <h2>Podcast des dernières 24 h</h2>
+        <p>Un bouton pour générer un épisode audio à partir de l'actualité géopolitique : X, Reuters et la presse.</p>
+        <button class="primary" disabled>Générer l'épisode du jour</button>
+        <span class="badge">Arrive aux jours 4 et 5</span>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <a href="#carte" data-tab="carte"><span>🗺️</span>Carte</a>
+    <a href="#base" data-tab="base"><span>📚</span>Base</a>
+    <a href="#podcast" data-tab="podcast"><span>🎙️</span>Podcast</a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
