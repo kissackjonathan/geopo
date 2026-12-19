@@ -373,4 +373,48 @@ map({ name:'rideau-de-fer', res:'50m', w:900, h:820, bbox:[-9,36,32,62], title:'
   ],
   lk:1.35, lpos:'tl', legend:[{text:'OTAN',color:W},{text:'Pacte de Varsovie',color:EA},{text:'URSS',color:E},{text:'Yougoslavie (non alignée)',color:NA},{text:'Albanie (rompt avec Moscou en 1961)',color:'#f08a4b'},{text:'Neutres',color:'#d9dde3'}]});
 }
+if (set === 'colonies') {
+const FR='#3b6fb6', UK='#ff5a5f', DE='#9aa0a6', BE='#f5b942', PT='#7ddc8a', IT='#b48cf2', ES='#f08a4b', NL='#ff9ad5', US='#5ec2ff', JP='#ffffff', RU='#a0522d', SEMI='#6b7a8f';
+map({ name:'empires-1914', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les empires coloniaux en 1914', k:1.6,
+  fills:[
+    {ids:['826'],color:UK,op:1},{ids:['356','586','050','104','144','458','124','036','554','710','818','729','728','800','404','566','288','694','270','716','894','454','072','426','748','328','084','388','372','598','096','196','414','634','784','048','242','780','044'],color:UK,op:0.7},
+    {ids:['250'],color:FR,op:1},{ids:['012','788','504','478','686','466','324','384','854','562','204','148','140','178','266','450','262','704','418','116','540','174'],color:FR,op:0.7},
+    {ids:['276'],color:DE,op:1},{ids:['516','120','768','834','646','108'],color:DE,op:0.7},
+    {ids:['056'],color:BE,op:1},{ids:['180'],color:BE,op:0.7},
+    {ids:['620'],color:PT,op:1},{ids:['024','508','624','626'],color:PT,op:0.7},
+    {ids:['724'],color:ES,op:1},{ids:['732','226'],color:ES,op:0.7},
+    {ids:['380'],color:IT,op:1},{ids:['434','232','706'],color:IT,op:0.7},
+    {ids:['528'],color:NL,op:1},{ids:['360','740'],color:NL,op:0.7},
+    {ids:['840'],color:US,op:1},{ids:['608','630'],color:US,op:0.7},
+    {ids:['392'],color:JP,op:1},{ids:['410','408','158'],color:JP,op:0.7},
+    {ids:['398','860','795','417','762'],color:RU,op:0.8},
+    {ids:['156','364','792'],color:SEMI,op:0.9}
+  ],
+  markers:[{at:[38.7,9],label:'Éthiopie',color:Y,r:3,dx:7,dy:4},{at:[-9.4,6.4],label:'Liberia',color:Y,r:3,anchor:'end',dx:-6,dy:4},{at:[100.5,15],label:'Siam',color:Y,r:3,anchor:'end',dx:-6,dy:4}],
+  lk:1.12, legend:[{text:'Royaume-Uni et dominions',color:UK},{text:'France',color:FR},{text:'Allemagne',color:DE},{text:'Belgique',color:BE},{text:'Portugal',color:PT},{text:'Espagne',color:ES},{text:'Italie',color:IT},{text:'Pays-Bas',color:NL},{text:'États-Unis',color:US},{text:'Japon',color:JP},{text:'Russie (Asie centrale)',color:RU},{text:'États semi-colonisés',color:SEMI}]});
+
+map({ name:'traite-atlantique', res:'110m', w:1000, h:760, bbox:[-100,-38,40,58], title:'La traite atlantique (XVIe-XIXe siècle)', k:1.5,
+  lines:[
+    {coords:[[-1.6,47.2],[-12,38],[-17,22],[-14,13]], color:B, width:1.6, arrow:true},
+    {coords:[[3,5],[-15,-2],[-34,-8]], color:R, width:3, arrow:true},
+    {coords:[[12,-9],[-10,-14],[-38,-14]], color:R, width:3.6, arrow:true},
+    {coords:[[3,5],[-30,12],[-60.5,14.5]], color:R, width:2.6, arrow:true},
+    {coords:[[-15,12],[-45,22],[-73,19]], color:R, width:2, arrow:true},
+    {coords:[[-15,13],[-50,28],[-78,32]], color:R, width:1.2, arrow:true},
+    {coords:[[-62,18],[-40,32],[-12,44],[-3,47]], color:Y, width:1.6, dash:'5 4', arrow:true}
+  ],
+  markers:[
+    {at:[-1.55,47.22],label:'Nantes',color:B,r:3,dx:7,dy:4},
+    {at:[-2.98,53.41],label:'Liverpool',color:B,r:3,dx:7,dy:4},
+    {at:[-9.14,38.72],label:'Lisbonne',color:B,r:3,dx:7,dy:6},
+    {at:[-17.4,14.7],label:'Sénégambie',color:Y,r:3,dx:7,dy:4},
+    {at:[2.4,6.4],label:'Golfe du Bénin',color:Y,r:3,dx:7,dy:4},
+    {at:[13.2,-8.8],label:'Luanda (Angola)',color:Y,r:3,dx:7,dy:4},
+    {at:[-38.5,-12.97],label:'Brésil : ≈ 4,8 M',color:R,r:4,dx:7,dy:16},
+    {at:[-72.3,19],label:'Caraïbes : ≈ 4,5 M',color:R,r:4,anchor:'end',dx:-7,dy:16},
+    {at:[-79.9,32.8],label:'Amérique du Nord : ≈ 0,4 M',color:R,r:3,dx:8,dy:-8}
+  ],
+  labels:[{text:'OCÉAN ATLANTIQUE',at:[-35,0],fs:12},{text:'AFRIQUE',at:[20,10],fs:13},{text:'EUROPE',at:[15,50],fs:13},{text:'AMÉRIQUES',at:[-62,-25],fs:13}],
+  lk:1.4, lpos:'tl', legend:[{text:'Navires européens vers l\'Afrique',color:B},{text:'Captifs vers les Amériques (≈ 10,7 M arrivés)',color:R},{text:'Sucre, café, coton vers l\'Europe',color:Y}]});
+}
 console.log('ok', set);
