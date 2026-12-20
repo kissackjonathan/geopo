@@ -1092,4 +1092,40 @@ map({ name:'en-transition', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1(
   labels:[{text:'Chine : ≈ 80 % des panneaux solaires et des batteries',at:[95,5],fs:10,color:'#fff'}],
   lk:1.25, lpos:'bl', legend:[{text:'Chine : usine de la transition',color:RU},{text:'Grands producteurs d\'uranium',color:'#c9a26b'},{text:'Grandes puissances du nucléaire civil',color:'#b48cf2'},{text:'Barrages géants',color:EX},{text:'Accidents nucléaires',color:Y}]});
 }
+if (set === 'metaux') {
+const CN='#ff5a5f', MI='#c9a26b', AL='#5ec2ff', Y='#ffd84a', PU='#b48cf2';
+map({ name:'met-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Où sont les métaux de la transition ?', k:1.5,
+  fills:[{ids:['156'],color:CN,op:0.7},{ids:['180','152','036','032','068','360','604','894','716','076','710','324','104'],color:MI,op:0.6}],
+  markers:[
+    {at:[26.5,-10.7],label:'RDC : ≈ 75 % du cobalt',color:MI,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-68.2,-23.5],label:'Triangle du lithium',color:MI,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-70.4,-22.3],label:'Chili : 1er producteur de cuivre',color:MI,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[118.8,-30.8],label:'Australie : lithium, terres rares',color:MI,r:4,dx:-30,dy:40},
+    {at:[122,-2.5],label:'Indonésie : ≈ 60 % du nickel',color:MI,r:4.5,dx:-8,dy:16,anchor:'end'},
+    {at:[109.9,40.6],label:'Bayan Obo (terres rares)',color:CN,r:4.5,dx:8,dy:-4},
+    {at:[114.9,25.8],label:'Ganzhou',color:CN,r:4,dx:8,dy:12},
+    {at:[97.6,25.4],label:'Kachin (Birmanie)',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[-115.5,35.5],label:'Mountain Pass (MP Materials)',color:AL,r:4,dx:8,dy:-6},
+    {at:[-46,61],label:'Groenland : Kvanefjeld, Tanbreez',color:AL,r:4,dx:8,dy:-4},
+    {at:[-13.7,10.9],label:'Guinée : bauxite, Simandou',color:MI,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[29.9,-25.7],label:'Afrique du Sud : platine, manganèse',color:MI,r:4,dx:-8,dy:18,anchor:'end'},
+    {at:[-46.9,-19.6],label:'Brésil : niobium (≈ 90 %)',color:MI,r:4,dx:8,dy:10},
+    {at:[36.5,48],label:'Ukraine (accord d\'avril 2025)',color:AL,r:3.5,dx:8,dy:-6}
+  ],
+  labels:[{text:'Chine : raffine 19 métaux stratégiques sur 20',at:[92,8],fs:10,color:'#fff'}],
+  lk:1.25, lpos:'bl', legend:[{text:'Chine : extraction et raffinage dominants',color:CN},{text:'Grands pays miniers de la transition',color:MI},{text:'Projets occidentaux de diversification',color:AL},{text:'Mines illégales ou contestées',color:Y}]});
+
+map({ name:'met-blocs', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La guerre des métaux : contrôles et alliances', k:1.5,
+  fills:[{ids:['156'],color:CN,op:0.7},{ids:['180','360','716','508'],color:Y,op:0.6},
+         {ids:['840','036','392','410','826','124','804','032','504','604','608','784','860','324','218','600','682','398','458','764'],color:AL,op:0.5},
+         {ids:['250','276','380','724','616','752','246','056','528','040','203','300','620','642','100','372','208','348','703','705','191','440','428','233','196','470','442'],color:PU,op:0.5}],
+  markers:[
+    {at:[113,23],label:'Contrôles chinois à l\'export',color:CN,r:4,dx:-8,dy:20,anchor:'end'},
+    {at:[22,-4],label:'RDC : quotas de cobalt',color:Y,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[110,-6.5],label:'Indonésie : minerai interdit à l\'export',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[30,-18],label:'Zimbabwe : lithium',color:Y,r:3.5,dx:8,dy:6},
+    {at:[5.3,51.4],label:'Nexperia (2025)',color:PU,r:3.5,dx:-8,dy:-8,anchor:'end'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Chine : maître des contrôles à l\'exportation',color:CN},{text:'Pays producteurs qui restreignent leurs exportations',color:Y},{text:'États-Unis et partenaires (accords-cadres 2025-2026)',color:AL},{text:'Union européenne (CRMA, 2024)',color:PU}]});
+}
 console.log('ok', set);
