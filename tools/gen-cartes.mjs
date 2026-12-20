@@ -914,4 +914,52 @@ map({ name:'ip-nordest', res:'50m', w:900, h:900, bbox:[117,21,150,46], title:'L
   labels:[{text:'CORÉE DU NORD',at:[126.3,40.4],fs:9.5,color:'#0e2a47'},{text:'CORÉE DU SUD',at:[128,36.2],fs:9.5,color:'#fff'},{text:'JAPON',at:[138.3,36.4],fs:12,color:'#0e2a47'},{text:'CHINE',at:[120,34.5],fs:13,color:'#fff'},{text:'TAÏWAN',at:[120.9,23.3],fs:9,color:'#0e2a47'},{text:'MER DU JAPON',at:[134.5,40.5],fs:10},{text:'MER DE CHINE ORIENTALE',at:[125.5,29.5],fs:10},{text:'OCÉAN PACIFIQUE',at:[144,29],fs:11},{text:'RUSSIE',at:[136,46.3],fs:11}],
   lk:1.15, lpos:'tl', legend:[{text:'Corée du Nord',color:'#ff9a76'},{text:'Corée du Sud',color:KO},{text:'Japon',color:Q},{text:'Taïwan',color:AS},{text:'Îles disputées',color:'#ffd84a'},{text:'Ligne de démarcation (DMZ)',color:'#fff'}]});
 }
+if (set === 'amlat') {
+const W='#fff', L='#ff5a5f', R='#5ec2ff', AU='#b48cf2', VE='#f5b942';
+map({ name:'amlat-carte', res:'110m', w:820, h:1000, bbox:[-118,-56,-34,33], title:'L\'Amérique latine en 2026 : gouvernements et points chauds', k:1.5,
+  fills:[{ids:['076','484','858','320'],color:L,op:0.6},{ids:['032','152','170','604','218','068','600','222','340','591'],color:R,op:0.55},{ids:['192','558'],color:AU,op:0.75},{ids:['862'],color:VE,op:0.8}],
+  markers:[
+    {at:[-66.9,10.5],label:'Caracas',color:VE,r:4,dx:7,dy:-5},
+    {at:[-82.37,23.13],label:'La Havane',color:AU,r:4,dx:7,dy:-5},
+    {at:[-79.68,9.1],label:'Canal de Panama',color:W,r:4.5,dx:-8,dy:14,anchor:'end'},
+    {at:[-72.33,18.54],label:'Port-au-Prince',color:W,r:3.5,dx:7,dy:14},
+    {at:[-47.88,-15.79],label:'Brasília',color:W,r:3.5,dx:7,dy:4},
+    {at:[-99.13,19.43],label:'Mexico',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-58.38,-34.6],label:'Buenos Aires',color:W,r:3.5,dx:7,dy:4},
+    {at:[-74.07,4.71],label:'Bogotá',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-77.04,-12.05],label:'Lima',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-77.27,-11.58],label:'Chancay (port chinois)',color:L,r:4,dx:-7,dy:-8,anchor:'end'},
+    {at:[-70.67,-33.45],label:'Santiago',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-59.5,-51.7],label:'Malouines (R.-U.)',color:W,r:4,dx:8,dy:4},
+    {at:[-52.65,5.16],label:'Kourou (France)',color:W,r:4,dx:8,dy:4},
+    {at:[-59.5,6.5],label:'Essequibo',color:VE,r:4,dx:8,dy:-4},
+    {at:[-75.15,19.9],label:'Guantánamo',color:R,r:3.5,dx:-8,dy:-6,anchor:'end'}
+  ],
+  labels:[{text:'OCÉAN PACIFIQUE',at:[-100,-20],fs:12},{text:'OCÉAN ATLANTIQUE',at:[-44,-30],fs:11},{text:'MER DES CARAÏBES',at:[-76,14.5],fs:9},{text:'AMAZONIE',at:[-62,-5],fs:11,color:'#fff'}],
+  lk:1.2, lpos:'bl', legend:[{text:'Gauche et centre-gauche',color:L},{text:'Droite et centre-droit',color:R},{text:'Régimes autoritaires (Cuba, Nicaragua)',color:AU},{text:'Venezuela : transition sous tutelle américaine',color:VE}]});
+
+map({ name:'amlat-ressources', res:'110m', w:820, h:1000, bbox:[-118,-56,-34,33], title:'Ressources et trafics : l\'Amérique latine convoitée', k:1.5,
+  fills:[{ids:['032','068','152'],color:'#c9a26b',op:0.35}],
+  lines:[{coords:[[-75,4],[-79,8.5],[-84,12],[-88,15],[-92,17],[-97,22],[-99,26.5],[-104,30]],color:'#ff5a5f',width:2.4,dash:'6 4'},
+         {coords:[[-75,4],[-74,11],[-72,15],[-73,19.5],[-77,24.5],[-80.2,25.8]],color:'#ff5a5f',width:2,dash:'6 4'},
+         {coords:[[-78,-2],[-82,-1],[-90,4],[-97,12],[-102,17]],color:'#ff5a5f',width:2,dash:'2 4'}],
+  markers:[
+    {at:[-64,8.2],label:'Orénoque : 1res réserves de pétrole',color:'#333',r:5,dx:6,dy:-10},
+    {at:[-57.5,8],label:'Guyana : champ Stabroek',color:'#333',r:4.5,dx:8,dy:6},
+    {at:[-41,-24.5],label:'Brésil : pré-sal',color:'#333',r:4.5,dx:-8,dy:14,anchor:'end'},
+    {at:[-69,-38.5],label:'Vaca Muerta : gaz et pétrole de schiste',color:'#333',r:4.5,dx:8,dy:4},
+    {at:[-67.5,-21.5],label:'« Triangle du lithium »',color:'#c9a26b',r:5,dx:8,dy:4},
+    {at:[-68.9,-22.3],label:'Chili : cuivre (Chuquicamata)',color:'#c9a26b',r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[-72,-14.5],label:'Pérou : cuivre, or',color:'#c9a26b',r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-55,-13],label:'Mato Grosso : soja',color:'#7ddc8a',r:4.5,dx:8,dy:4},
+    {at:[-63,-4],label:'Amazonie : forêt, déforestation',color:'#7ddc8a',r:4.5,dx:8,dy:4},
+    {at:[-75,4.3],label:'Colombie : coca',color:'#ff5a5f',r:4.5,dx:8,dy:10},
+    {at:[-79.68,9.1],label:'Canal de Panama',color:'#5ec2ff',r:4.5,dx:-8,dy:16,anchor:'end'},
+    {at:[-77.27,-11.58],label:'Chancay',color:'#5ec2ff',r:4,dx:-7,dy:4,anchor:'end'},
+    {at:[-79.9,-2.2],label:'Guayaquil',color:'#ff5a5f',r:4,dx:-7,dy:4,anchor:'end'},
+    {at:[-107.4,24.8],label:'Sinaloa',color:'#ff5a5f',r:4,dx:-7,dy:4,anchor:'end'}
+  ],
+  labels:[{text:'OCÉAN PACIFIQUE',at:[-102,-25],fs:12},{text:'OCÉAN ATLANTIQUE',at:[-44,-32],fs:11},{text:'ÉTATS-UNIS',at:[-98,31.5],fs:10}],
+  lk:1.2, lpos:'bl', legend:[{text:'Minerais (lithium en beige : Argentine, Bolivie, Chili)',color:'#c9a26b'},{text:'Hydrocarbures',color:'#333'},{text:'Agriculture et forêt',color:'#7ddc8a'},{text:'Routes de la cocaïne vers les États-Unis',color:'#ff5a5f'},{text:'Grands ports et canal',color:'#5ec2ff'}]});
+}
 console.log('ok', set);
