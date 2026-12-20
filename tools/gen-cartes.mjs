@@ -1327,4 +1327,34 @@ map({ name:'ter-sahel', res:'50m', w:1000, h:600, bbox:[-18,3,26,25], title:'Le 
   ],
   lk:1.15, lpos:'tl', legend:[{text:'Alliance des États du Sahel (juntes)',color:R},{text:'Pays voisins touchés',color:O},{text:'Zones de l\'État islamique',color:PU}]});
 }
+if (set === 'mondialisation') {
+const EU=['040','056','100','191','196','203','208','233','246','250','276','300','348','372','380','428','440','442','470','528','616','620','642','703','705','724','752'];
+const USMCA=['840','124','484'], MERC=['032','076','600','858','068'];
+const RCEP=['156','392','410','036','554','096','116','360','418','458','104','608','702','764','704'];
+const B='#5ec2ff', G='#7bd389', Y='#ffd84a', R='#ff5a5f', PU='#b48cf2', O='#ffa24a';
+map({ name:'mond-blocs', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grands blocs commerciaux régionaux', k:1.5,
+  fills:[{ids:EU,color:B,op:0.55},{ids:USMCA,color:R,op:0.45},{ids:MERC,color:G,op:0.5},{ids:RCEP,color:Y,op:0.45},{ids:['012','024','072','108','120','132','140','148','174','178','180','204','226','231','262','266','270','288','324','384','404','426','430','434','450','454','466','478','480','504','508','516','562','566','624','646','678','686','694','706','710','716','728','729','768','788','800','818','834','854','894'],color:O,op:0.3}],
+  markers:[
+    {at:[-100,45],label:'ACEUM (1994, 2020)',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-58,-18],label:'Mercosur (1991)',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[105,32],label:'RCEP (2022)',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[15,49],label:'UE',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[20,5],label:'ZLECAf (2021)',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Union européenne (marché unique, 27)',color:B},{text:'ACEUM / USMCA (États-Unis, Mexique, Canada)',color:R},{text:'Mercosur',color:G},{text:'RCEP (15 pays d\'Asie-Pacifique)',color:Y},{text:'ZLECAf (zone de libre-échange africaine)',color:O}]});
+
+map({ name:'mond-chaines', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La recomposition des chaînes de valeur (« Chine + 1 »)', k:1.5,
+  fills:[{ids:['840'],color:R,op:0.45},{ids:['156'],color:Y,op:0.55},{ids:['484','704','356','458','764','360','504','616','792'],color:G,op:0.55}],
+  markers:[
+    {at:[-102,23.5],label:'Mexique : nearshoring',color:G,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[105.8,21],label:'Vietnam',color:G,r:4,dx:8,dy:10},
+    {at:[77,22],label:'Inde : iPhone',color:G,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[101.7,3.1],label:'Malaisie : puces',color:G,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[-7.6,33.6],label:'Maroc',color:G,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[21,52.2],label:'Pologne',color:G,r:3.5,dx:8,dy:-6},
+    {at:[121.5,31.2],label:'Chine : excédent record',color:Y,r:4.5,dx:8,dy:-6},
+    {at:[-118.2,33.8],label:'Los Angeles',color:'#fff',r:3.5,dx:8,dy:-8}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'États-Unis : droits de douane',color:R},{text:'Chine : « atelier du monde »',color:Y},{text:'Pays gagnants de la relocalisation',color:G}]});
+}
 console.log('ok', set);
