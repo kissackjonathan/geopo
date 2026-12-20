@@ -962,4 +962,53 @@ map({ name:'amlat-ressources', res:'110m', w:820, h:1000, bbox:[-118,-56,-34,33]
   labels:[{text:'OCÉAN PACIFIQUE',at:[-102,-25],fs:12},{text:'OCÉAN ATLANTIQUE',at:[-44,-32],fs:11},{text:'ÉTATS-UNIS',at:[-98,31.5],fs:10}],
   lk:1.2, lpos:'bl', legend:[{text:'Minerais (lithium en beige : Argentine, Bolivie, Chili)',color:'#c9a26b'},{text:'Hydrocarbures',color:'#333'},{text:'Agriculture et forêt',color:'#7ddc8a'},{text:'Routes de la cocaïne vers les États-Unis',color:'#ff5a5f'},{text:'Grands ports et canal',color:'#5ec2ff'}]});
 }
+if (set === 'asiecentrale') {
+const W='#fff', C5='#7ddc8a', CA='#f5b942', RU='#ff5a5f', CN='#b48cf2', PL='#5ec2ff';
+map({ name:'ac-carte', res:'50m', w:1000, h:720, bbox:[38,34,88,56], title:'Asie centrale et Caucase : le cœur de l\'Eurasie', k:1.4,
+  fills:[{ids:['398','860','795','417','762'],color:C5,op:0.55},{ids:['268','051','031'],color:CA,op:0.7},{ids:['643'],color:RU,op:0.35},{ids:['156'],color:CN,op:0.4}],
+  lines:[{coords:[[49.87,40.4],[46.5,41.3],[44.8,41.7],[42.5,41.3],[39,40.5],[35.8,37]],color:PL,width:2.4},
+         {coords:[[61.5,37.6],[63.5,39.2],[66,40.5],[69.2,41.3],[73,43],[76.9,43.3],[80.3,44.2],[84,44.5]],color:CN,width:2.2,dash:'6 4'},
+         {coords:[[51.3,43.6],[53,41.5],[52.9,40],[49.87,40.4]],color:PL,width:1.6,dash:'2 4'}],
+  markers:[
+    {at:[49.87,40.4],label:'Bakou',color:W,r:3.5,dx:7,dy:12},
+    {at:[44.8,41.72],label:'Tbilissi',color:W,r:3.5,dx:0,dy:-9,anchor:'middle'},
+    {at:[44.51,40.18],label:'Erevan',color:W,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[71.45,51.17],label:'Astana',color:W,r:3.5,dx:7,dy:-4},
+    {at:[76.9,43.24],label:'Almaty',color:W,r:3.5,dx:7,dy:12},
+    {at:[69.24,41.3],label:'Tachkent',color:W,r:3.5,dx:7,dy:-6},
+    {at:[74.6,42.87],label:'Bichkek',color:W,r:3.5,dx:0,dy:-9,anchor:'middle'},
+    {at:[68.78,38.56],label:'Douchanbé',color:W,r:3.5,dx:7,dy:10},
+    {at:[58.38,37.95],label:'Achgabat',color:W,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[66.97,39.65],label:'Samarcande',color:W,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[63.3,45.6],label:'Baïkonour',color:RU,r:4,dx:7,dy:-4},
+    {at:[59.6,45.3],label:'Mer d\'Aral',color:PL,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[71.8,40.8],label:'Vallée de Ferghana',color:W,r:3.5,dx:0,dy:18,anchor:'middle'},
+    {at:[80.3,44.2],label:'Khorgos (frontière chinoise)',color:CN,r:4,dx:-4,dy:-10,anchor:'middle'},
+    {at:[51.3,43.6],label:'Aktaou',color:PL,r:3.5,dx:7,dy:-4},
+    {at:[45.4,39.2],label:'Nakhitchevan',color:CA,r:3.5,dx:-7,dy:16,anchor:'end'}
+  ],
+  labels:[{text:'MER CASPIENNE',at:[50.6,42.3],fs:10},{text:'KAZAKHSTAN',at:[67,48.5],fs:13,color:'#0e2a47'},{text:'RUSSIE',at:[62,54.3],fs:12},{text:'CHINE',at:[85,40],fs:12},{text:'IRAN',at:[55,35.3],fs:11},{text:'AFGHANISTAN',at:[66,35],fs:10},{text:'TURQUIE',at:[41.2,37.4],fs:10}],
+  lk:1.2, lpos:'tl', legend:[{text:'Les cinq républiques d\'Asie centrale',color:C5},{text:'Caucase du Sud (Géorgie, Arménie, Azerbaïdjan)',color:CA},{text:'Oléoduc Bakou-Tbilissi-Ceyhan',color:PL},{text:'Corridor médian (transcaspien)',color:PL},{text:'Gazoduc Asie centrale-Chine',color:CN}]});
+
+map({ name:'ac-caucase', res:'50m', w:900, h:700, bbox:[39.5,38.2,50.6,44.2], title:'Le Caucase du Sud : conflits gelés et nouvelles routes', k:1.6,
+  fills:[{ids:['268'],color:'#5ec2ff',op:0.5},{ids:['051'],color:'#f5b942',op:0.7},{ids:['031'],color:'#7ddc8a',op:0.55},{ids:['643'],color:'#ff5a5f',op:0.3}],
+  lines:[{coords:[[46.9,39.25],[46.55,38.95],[46.25,38.9],[45.9,39.05],[45.5,39.2]],color:'#ff5a5f',width:3},
+         {coords:[[49.87,40.4],[47.5,40.9],[46.3,41.3],[44.8,41.7],[43.2,41.4],[42.2,41.4]],color:'#fff',width:1.6,dash:'6 4'}],
+  markers:[
+    {at:[41.0,43.0],label:'Abkhazie (occupée par la Russie)',color:'#ff5a5f',r:5,dx:6,dy:-10},
+    {at:[44.0,42.3],label:'Ossétie du Sud (occupée)',color:'#ff5a5f',r:5,dx:8,dy:-6},
+    {at:[46.75,39.82],label:'Haut-Karabakh (repris en 2023)',color:'#7ddc8a',r:5,dx:8,dy:4},
+    {at:[46.25,38.9],label:'Meghri : « route Trump » (TRIPP)',color:'#ff5a5f',r:4.5,dx:0,dy:20,anchor:'middle'},
+    {at:[44.8,41.72],label:'Tbilissi',color:'#fff',r:3.5,dx:7,dy:-6},
+    {at:[44.51,40.18],label:'Erevan',color:'#fff',r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[49.87,40.4],label:'Bakou',color:'#fff',r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[45.4,39.2],label:'Nakhitchevan',color:'#fff',r:3.5,dx:0,dy:-10,anchor:'middle'},
+    {at:[43.85,40.79],label:'Gyumri (base russe)',color:'#ff5a5f',r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[41.64,41.64],label:'Batoumi',color:'#fff',r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[41.55,42.15],label:'Anaklia',color:'#5ec2ff',r:3.5,dx:7,dy:4},
+    {at:[45.69,43.32],label:'Grozny (Tchétchénie)',color:'#ff5a5f',r:3.5,dx:7,dy:-4}
+  ],
+  labels:[{text:'MER NOIRE',at:[40.2,42.5],fs:11},{text:'MER CASPIENNE',at:[50.3,41.8],fs:10},{text:'GÉORGIE',at:[43,42],fs:11,color:'#0e2a47'},{text:'ARMÉNIE',at:[44.9,40.5],fs:10,color:'#0e2a47'},{text:'AZERBAÏDJAN',at:[48,40.1],fs:11,color:'#0e2a47'},{text:'RUSSIE',at:[44,43.8],fs:12},{text:'TURQUIE',at:[41.5,39.2],fs:11},{text:'IRAN',at:[47.5,38.5],fs:11}],
+  lk:1.2, lpos:'bl', legend:[{text:'Géorgie',color:'#5ec2ff'},{text:'Arménie',color:'#f5b942'},{text:'Azerbaïdjan (avec l\'exclave du Nakhitchevan)',color:'#7ddc8a'},{text:'Route Trump (TRIPP) en projet',color:'#ff5a5f'},{text:'Corridor Bakou-Tbilissi vers la mer Noire',color:'#fff'}]});
+}
 console.log('ok', set);
