@@ -1290,4 +1290,41 @@ map({ name:'hyb-cyber', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().ro
   ],
   lk:1.25, lpos:'bl', legend:[{text:'Grandes cyberpuissances étatiques',color:CY},{text:'Opérations et attaques majeures',color:Y},{text:'Attaques russes contre l\'Ukraine et les Baltes',color:RU}]});
 }
+if (set === 'terrorisme') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', PU='#b48cf2';
+map({ name:'ter-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Le terrorisme dans le monde : foyers et grands attentats', k:1.5,
+  fills:[{ids:['586','854','566','562','180'],color:R,op:0.6},{ids:['466','706','760','004','170','120','148','368','508'],color:O,op:0.45}],
+  markers:[
+    {at:[-74,40.7],label:'New York, 11-Septembre (2001)',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[-3.7,40.4],label:'Madrid (2004)',color:Y,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[2.35,48.85],label:'Paris (2015), Nice (2016)',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[37.6,55.75],label:'Moscou, Crocus (2024)',color:Y,r:4,dx:8,dy:-4},
+    {at:[72.8,19.0],label:'Bombay (2008)',color:Y,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[151.27,-33.89],label:'Bondi, Sydney (2025)',color:Y,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[45.3,2.05],label:'Mogadiscio (2017)',color:Y,r:3.5,dx:8,dy:10},
+    {at:[44.4,33.3],label:'Bagdad, Karrada (2016)',color:Y,r:3.5,dx:8,dy:-4},
+    {at:[66.99,30.18],label:'Quetta, Baloutchistan',color:Y,r:3.5,dx:8,dy:10}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Les 5 pays les plus touchés (GTI 2026)',color:R},{text:'Autres foyers majeurs',color:O},{text:'Grands attentats',color:Y}]});
+
+map({ name:'ter-sahel', res:'50m', w:1000, h:600, bbox:[-18,3,26,25], title:'Le Sahel, épicentre mondial du jihadisme', k:1.25,
+  fills:[{ids:['466','854','562'],color:R,op:0.5},{ids:['566','148','120','204','768'],color:O,op:0.35}],
+  markers:[
+    {at:[-8.0,12.65],label:'Bamako (blocus du JNIM)',color:Y,r:4.5,dx:-8,dy:16,anchor:'end'},
+    {at:[-1.0,16.27],label:'Gao',color:'#fff',r:3.5,dx:8,dy:4},
+    {at:[1.0,18.44],label:'Kidal (FLA, 2026)',color:'#fff',r:3.5,dx:8,dy:4},
+    {at:[-3.0,16.77],label:'Tombouctou',color:'#fff',r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-1.53,12.37],label:'Ouagadougou',color:'#fff',r:3.5,dx:-8,dy:16,anchor:'end'},
+    {at:[-1.63,14.1],label:'Djibo',color:R,r:3.5,dx:8,dy:4},
+    {at:[2.11,13.51],label:'Niamey',color:'#fff',r:3.5,dx:8,dy:4},
+    {at:[1.5,14.8],label:'Liptako-Gourma (EIS)',color:PU,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[2.3,11.9],label:'Parc W (Bénin)',color:R,r:3.5,dx:8,dy:10},
+    {at:[13.15,11.85],label:'Maiduguri (Boko Haram)',color:Y,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[14.2,13.2],label:'Lac Tchad (ISWAP)',color:PU,r:4,dx:8,dy:-6},
+    {at:[15.04,12.1],label:"N'Djamena",color:'#fff',r:3.5,dx:8,dy:6},
+    {at:[7.44,10.52],label:'Kaduna',color:'#fff',r:3.0,dx:8,dy:4},
+    {at:[-17.45,14.7],label:'Dakar',color:'#fff',r:3.0,dx:8,dy:4}
+  ],
+  lk:1.15, lpos:'tl', legend:[{text:'Alliance des États du Sahel (juntes)',color:R},{text:'Pays voisins touchés',color:O},{text:'Zones de l\'État islamique',color:PU}]});
+}
 console.log('ok', set);
