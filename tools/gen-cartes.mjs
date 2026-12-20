@@ -868,4 +868,50 @@ map({ name:'afr-ressources', res:'50m', w:820, h:900, bbox:[-24,-36,60,38], titl
   labels:[{text:'OCÉAN ATLANTIQUE',at:[-10,-18],fs:11},{text:'OCÉAN INDIEN',at:[52,-28],fs:11},{text:'SAHARA',at:[10,22],fs:13}],
   lk:1.2, lpos:'bl', legend:[{text:'Minerais (« ceinture du cuivre » en beige)',color:'#c9a26b'},{text:'Hydrocarbures',color:'#333'},{text:'Produits agricoles et phosphates',color:'#7ddc8a'},{text:'Corridor de Lobito (soutien américain et européen)',color:'#5ec2ff'},{text:'TAZARA (chemin de fer chinois, en rénovation)',color:'#ff5a5f'}]});
 }
+if (set === 'indopacifique') {
+const W='#fff', CN='#ff5a5f', Q='#5ec2ff', AS='#7ddc8a', KO='#b48cf2';
+map({ name:'ip-carte', res:'110m', w:1000, h:760, bbox:[38,-45,180,48], title:'L\'Indo-Pacifique : puissances, détroits et bases', k:1.4,
+  fills:[{ids:['156'],color:CN,op:0.65},{ids:['356','392','036'],color:Q,op:0.6},{ids:['608','704','360','458','764','104','116','418','702','096'],color:AS,op:0.55},{ids:['410','408','158'],color:KO,op:0.7}],
+  lines:[{coords:[[130.5,33],[127.7,26.3],[121.5,25],[120.9,18.5],[119,10],[117.5,6.5],[115,4.5]],color:'#ffd84a',width:2,dash:'6 4'},
+         {coords:[[139.7,35],[142,27],[144.8,13.4],[134.5,7.5],[131,-2]],color:'#ffd84a',width:1.4,dash:'2 4'}],
+  markers:[
+    {at:[56.4,26.6],label:'Ormuz',color:CN,r:4.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:CN,r:4.5,dx:6,dy:14},
+    {at:[101.5,2.5],label:'Malacca',color:CN,r:4.5,dx:8,dy:14},
+    {at:[105.8,-6.0],label:'Sonde',color:CN,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[115.7,-8.6],label:'Lombok',color:CN,r:3.5,dx:7,dy:12},
+    {at:[119.5,24.2],label:'Détroit de Taïwan',color:CN,r:4.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[144.8,13.45],label:'Guam (base US)',color:Q,r:4,dx:7,dy:4},
+    {at:[72.4,-7.3],label:'Diego Garcia (base US)',color:Q,r:4,dx:-7,dy:4,anchor:'end'},
+    {at:[130.84,-12.46],label:'Darwin',color:Q,r:3.5,dx:7,dy:4},
+    {at:[127.7,26.3],label:'Okinawa',color:Q,r:3.5,dx:7,dy:8},
+    {at:[103.7,10.5],label:'Ream (Chine)',color:CN,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[62.3,25.1],label:'Gwadar (Chine)',color:CN,r:3.5,dx:7,dy:8},
+    {at:[81.1,6.1],label:'Hambantota (Chine)',color:CN,r:3.5,dx:7,dy:10},
+    {at:[160,-9.4],label:'Îles Salomon',color:W,r:3.5,dx:7,dy:4},
+    {at:[166.4,-22.3],label:'Nouvelle-Calédonie (Fr.)',color:W,r:3.5,dx:0,dy:18,anchor:'middle'},
+    {at:[55.5,-21.1],label:'La Réunion (Fr.)',color:W,r:3.5,dx:7,dy:4}
+  ],
+  labels:[{text:'OCÉAN INDIEN',at:[78,-25],fs:13},{text:'OCÉAN PACIFIQUE',at:[160,15],fs:13},{text:'CHINE',at:[102,35],fs:13,color:'#fff'},{text:'INDE',at:[78,22],fs:12,color:'#fff'},{text:'AUSTRALIE',at:[133,-26],fs:13,color:'#fff'},{text:'JAPON',at:[146,40],fs:11},{text:'ASEAN',at:[123.5,-4.5],fs:11}],
+  lk:1.15, lpos:'bl', legend:[{text:'Chine',color:CN},{text:'Membres asiatiques du Quad (Inde, Japon, Australie)',color:Q},{text:'ASEAN',color:AS},{text:'Corées et Taïwan',color:KO},{text:'Première chaîne d\'îles (tirets) et deuxième (pointillés)',color:'#ffd84a'},{text:'Détroits et ports chinois',color:CN}]});
+
+map({ name:'ip-nordest', res:'50m', w:900, h:900, bbox:[117,21,150,46], title:'L\'Asie du Nord-Est : Corées, Japon, Taïwan', k:1.6,
+  fills:[{ids:['156'],color:CN,op:0.5},{ids:['408'],color:'#ff9a76',op:0.8},{ids:['410'],color:KO,op:0.75},{ids:['392'],color:Q,op:0.7},{ids:['158'],color:AS,op:0.85},{ids:['643'],color:'#9aa5b1',op:0.4}],
+  lines:[{coords:[[124.7,37.7],[126.1,37.75],[126.7,37.95],[127.2,38.3],[128.35,38.6]],color:'#fff',width:2.2}],
+  markers:[
+    {at:[125.75,39.03],label:'Pyongyang',color:W,r:3.5,dx:-7,dy:-4,anchor:'end'},
+    {at:[126.98,37.57],label:'Séoul',color:W,r:3.5,dx:7,dy:12},
+    {at:[129.4,41.3],label:'Punggye-ri (essais nucléaires)',color:'#ff5a5f',r:3.5,dx:7,dy:-4},
+    {at:[139.69,35.69],label:'Tokyo',color:W,r:3.5,dx:7,dy:4},
+    {at:[127.77,26.35],label:'Okinawa (bases US)',color:W,r:3.5,dx:7,dy:4},
+    {at:[123.5,25.75],label:'Senkaku / Diaoyu',color:'#ffd84a',r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[121.56,25.03],label:'Taipei',color:W,r:3.5,dx:7,dy:4},
+    {at:[131.87,37.24],label:'Dokdo / Takeshima',color:'#ffd84a',r:3.5,dx:7,dy:-6},
+    {at:[146.5,43.8],label:'Kouriles du Sud',color:'#ffd84a',r:4,dx:-7,dy:-8,anchor:'end'},
+    {at:[121.47,31.23],label:'Shanghai',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[131.9,43.1],label:'Vladivostok',color:W,r:3.5,dx:7,dy:4}
+  ],
+  labels:[{text:'CORÉE DU NORD',at:[126.3,40.4],fs:9.5,color:'#0e2a47'},{text:'CORÉE DU SUD',at:[128,36.2],fs:9.5,color:'#fff'},{text:'JAPON',at:[138.3,36.4],fs:12,color:'#0e2a47'},{text:'CHINE',at:[120,34.5],fs:13,color:'#fff'},{text:'TAÏWAN',at:[120.9,23.3],fs:9,color:'#0e2a47'},{text:'MER DU JAPON',at:[134.5,40.5],fs:10},{text:'MER DE CHINE ORIENTALE',at:[125.5,29.5],fs:10},{text:'OCÉAN PACIFIQUE',at:[144,29],fs:11},{text:'RUSSIE',at:[136,46.3],fs:11}],
+  lk:1.15, lpos:'tl', legend:[{text:'Corée du Nord',color:'#ff9a76'},{text:'Corée du Sud',color:KO},{text:'Japon',color:Q},{text:'Taïwan',color:AS},{text:'Îles disputées',color:'#ffd84a'},{text:'Ligne de démarcation (DMZ)',color:'#fff'}]});
+}
 console.log('ok', set);
