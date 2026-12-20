@@ -1128,4 +1128,53 @@ map({ name:'met-blocs', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().ro
   ],
   lk:1.25, lpos:'bl', legend:[{text:'Chine : maître des contrôles à l\'exportation',color:CN},{text:'Pays producteurs qui restreignent leurs exportations',color:Y},{text:'États-Unis et partenaires (accords-cadres 2025-2026)',color:AL},{text:'Union européenne (CRMA, 2024)',color:PU}]});
 }
+if (set === 'eau') {
+const ST='#ff5a5f', RV='#5ec2ff', DM='#ffd84a', UP='#7bd389', DN='#f5b942';
+map({ name:'eau-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Stress hydrique et grands bassins disputés', k:1.5,
+  fills:[{ids:['048','196','414','422','512','634','784','682','376','818','434','887','072','364','400','152','056','300','788','516','710','368','356','760'],color:ST,op:0.55}],
+  lines:[
+    {coords:[[33,0.4],[31.6,4.8],[32.5,15.6],[31.8,18.7],[32.9,24],[31.2,30],[31,31.5]],color:RV,width:2},
+    {coords:[[38.5,39.7],[40,36.5],[43,34],[44.4,33.3],[47,31],[48.3,30.2]],color:RV,width:2},
+    {coords:[[81,31],[75,35.5],[72.5,33],[71,29],[68.5,25],[67.5,24]],color:RV,width:2},
+    {coords:[[94,33],[99.5,27],[100.5,21],[104,17.5],[105.8,15],[106,11.5],[106.5,9.8]],color:RV,width:2},
+    {coords:[[82,30.5],[90,29.3],[95,29.5],[95.3,28],[90.5,26],[90,23.5],[90.5,22]],color:RV,width:2},
+    {coords:[[71.5,37],[66,37.3],[62,40],[59.5,43.5]],color:RV,width:2},
+    {coords:[[-106,40],[-112,36],[-114.6,32.7],[-114.9,31.8]],color:RV,width:2}
+  ],
+  markers:[
+    {at:[35.1,11.2],label:'Nil : GERD',color:DM,r:4.5,dx:8,dy:12},
+    {at:[38.6,37.5],label:'Tigre-Euphrate',color:DM,r:4,dx:-8,dy:2,anchor:'end'},
+    {at:[73.5,33.2],label:'Indus',color:DM,r:4,dx:-8,dy:24,anchor:'end'},
+    {at:[95,29.6],label:'Barrage de Medog',color:DM,r:4,dx:6,dy:-10},
+    {at:[100.4,24.6],label:'Mékong : barrages chinois',color:DM,r:4,dx:8,dy:14},
+    {at:[60,45],label:'Mer d\'Aral',color:DM,r:4,dx:8,dy:-6},
+    {at:[35.5,32.4],label:'Jourdain',color:DM,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[51.4,35.7],label:'Téhéran',color:ST,r:3.5,dx:6,dy:12},
+    {at:[33.4,46.8],label:'Kakhovka (2023)',color:ST,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[-114.7,36],label:'Colorado (lac Mead)',color:DM,r:4,dx:8,dy:-6}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Stress hydrique extrêmement élevé (WRI Aqueduct, 2023)',color:ST},{text:'Grands fleuves transfrontaliers',color:RV},{text:'Barrages et points de tension',color:DM}]});
+
+map({ name:'eau-nil', res:'50m', w:700, h:900, bbox:[22,-4,46,32.5], title:'Le bassin du Nil : amont contre aval', k:1.3,
+  fills:[{ids:['818','729'],color:DN,op:0.55},{ids:['231','646','834','800','108','728'],color:UP,op:0.5},{ids:['404','180'],color:'#8fb8de',op:0.35}],
+  lines:[
+    {coords:[[33,0.4],[32.3,1.5],[31.6,4.8],[31.6,9.5],[32.5,15.6]],color:RV,width:2.6},
+    {coords:[[37.3,12],[38,10.3],[36.5,10.6],[35.09,11.21],[34.4,11.8],[33.6,13.5],[32.5,15.6]],color:RV,width:2.6},
+    {coords:[[32.5,15.6],[33.9,17.6],[32.5,18.5],[31.8,18.7],[30.5,19.2],[31.35,21.8],[32.88,24],[32.64,25.7],[31.24,30.04],[31,31.4]],color:RV,width:2.6},
+    {coords:[[38,14.5],[36,16.5],[34,17.6]],color:RV,width:1.6}
+  ],
+  markers:[
+    {at:[35.09,11.21],label:'GERD (2011-2025)',color:DM,r:5.5,dx:10,dy:16},
+    {at:[37.3,12],label:'Lac Tana (Nil Bleu)',color:RV,r:4,dx:8,dy:-4},
+    {at:[33,0.4],label:'Lac Victoria (Nil Blanc)',color:RV,r:4,dx:8,dy:4},
+    {at:[32.5,15.6],label:'Khartoum',color:'#fff',r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[32.88,24],label:'Haut barrage d\'Assouan',color:DM,r:5,dx:8,dy:4},
+    {at:[31.24,30.04],label:'Le Caire',color:'#fff',r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[34.4,11.8],label:'Roseires (Soudan)',color:DM,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[31.8,18.7],label:'Merowe',color:DM,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[32.5,29.9],label:'Canal de Suez',color:'#fff',r:3,dx:8,dy:-6}
+  ],
+  labels:[{text:'ÉGYPTE',at:[28.5,26.5],fs:14},{text:'SOUDAN',at:[29.5,16],fs:14},{text:'ÉTHIOPIE',at:[39.5,8],fs:14},{text:'SOUDAN DU SUD',at:[29.3,7.2],fs:11},{text:'OUGANDA',at:[32.2,2.4],fs:10},{text:'ÉRYTHRÉE',at:[38.3,16.3],fs:10}],
+  lk:1.2, lpos:'bl', legend:[{text:'Aval : Égypte et Soudan (traités de 1929 et 1959)',color:DN},{text:'Amont : signataires de l\'accord-cadre d\'Entebbe (en vigueur 2024)',color:UP},{text:'Nil, Nil Blanc, Nil Bleu, Atbara',color:RV},{text:'Grands barrages',color:DM}]});
+}
 console.log('ok', set);
