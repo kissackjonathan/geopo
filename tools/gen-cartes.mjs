@@ -1056,4 +1056,40 @@ map({ name:'arc-ressources', res:'50m', w:900, h:900, proj:P(), title:'Ressource
   labels:[{text:'Dorsale de Lomonossov (revendiquée par la Russie, le Danemark et le Canada)',at:[-20,86.5],fs:10,color:Y},{text:'OCÉAN ARCTIQUE',at:[-150,82],fs:12}],
   lk:1.2, lpos:'bl', legend:[{text:'Hydrocarbures',color:'#333'},{text:'Minerais et terres rares',color:'#c9a26b'},{text:'Dorsale de Lomonossov, cœur des revendications du plateau continental',color:Y}]});
 }
+if (set === 'energie') {
+const W='#fff', EX='#5ec2ff', RU='#ff5a5f', IM='#f5b942', Y='#ffd84a';
+map({ name:'en-gaz', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La géopolitique du gaz : tubes, GNL et dépendances', k:1.5,
+  fills:[{ids:['840','634','036','578','012','124'],color:EX,op:0.6},{ids:['643','364','795'],color:RU,op:0.6},{ids:['156','392','410','356','276','380','250','724'],color:IM,op:0.45}],
+  lines:[{coords:[[28.7,60.7],[20,57],[13.6,54.1]],color:RU,width:2,dash:'3 3'},
+         {coords:[[37.3,44.9],[32,43],[28.1,41.6]],color:RU,width:2.2},
+         {coords:[[124,62],[127.5,50.3],[118,40]],color:RU,width:2.2},
+         {coords:[[-93.9,29.7],[-70,32],[-40,40],[-10,45],[2,50]],color:EX,width:2,dash:'6 4'},
+         {coords:[[51.5,25.9],[58,23],[65,15],[80,6],[100,3],[115,15],[128,30],[135,34]],color:EX,width:2,dash:'6 4'},
+         {coords:[[115.5,-20.8],[118,-5],[125,15],[135,34]],color:EX,width:1.6,dash:'6 4'}],
+  markers:[
+    {at:[51.5,25.9],label:'Ras Laffan (Qatar)',color:EX,r:4.5,dx:8,dy:12},
+    {at:[56.4,26.6],label:'Ormuz',color:RU,r:4.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[-93.9,29.7],label:'Sabine Pass (GNL américain)',color:EX,r:4.5,dx:6,dy:16},
+    {at:[72,71.3],label:'Yamal GNL',color:RU,r:4,dx:8,dy:4},
+    {at:[20,57],label:'Nord Stream (saboté en 2022)',color:RU,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[32,43],label:'TurkStream',color:RU,r:3.5,dx:8,dy:12},
+    {at:[127.5,50.3],label:'Force de Sibérie',color:RU,r:3.5,dx:8,dy:4},
+    {at:[115.5,-20.8],label:'Australie (GNL)',color:EX,r:4,dx:8,dy:4}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Grands exportateurs alliés de l\'Occident',color:EX},{text:'Russie, Iran, Turkménistan (gazoducs)',color:RU},{text:'Grands importateurs (Asie, Europe)',color:IM},{text:'Routes du GNL (pointillés)',color:EX}]});
+
+map({ name:'en-transition', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La transition énergétique : nouvelles dépendances', k:1.5,
+  fills:[{ids:['156'],color:RU,op:0.7},{ids:['398','124','516','036','860','562'],color:'#c9a26b',op:0.65},{ids:['250','840','643','410','356'],color:'#b48cf2',op:0.45}],
+  markers:[
+    {at:[111,30.8],label:'Trois-Gorges',color:EX,r:4,dx:8,dy:10},
+    {at:[-54.6,-25.4],label:'Itaipu',color:EX,r:4,dx:8,dy:4},
+    {at:[141,37.4],label:'Fukushima (2011)',color:Y,r:4,dx:8,dy:-4},
+    {at:[30.1,51.4],label:'Tchernobyl (1986)',color:Y,r:4,dx:8,dy:-6},
+    {at:[34.6,47.5],label:'Zaporijjia (occupée)',color:Y,r:4,dx:8,dy:10},
+    {at:[-1.88,49.5],label:'Flamanville',color:'#b48cf2',r:4,dx:-8,dy:-4,anchor:'end'},
+    {at:[35.1,11.2],label:'GERD (barrage)',color:EX,r:4,dx:8,dy:4}
+  ],
+  labels:[{text:'Chine : ≈ 80 % des panneaux solaires et des batteries',at:[95,5],fs:10,color:'#fff'}],
+  lk:1.25, lpos:'bl', legend:[{text:'Chine : usine de la transition',color:RU},{text:'Grands producteurs d\'uranium',color:'#c9a26b'},{text:'Grandes puissances du nucléaire civil',color:'#b48cf2'},{text:'Barrages géants',color:EX},{text:'Accidents nucléaires',color:Y}]});
+}
 console.log('ok', set);
