@@ -1251,4 +1251,43 @@ map({ name:'nuc-essais', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().r
   ],
   lk:1.2, lpos:'bl', legend:[{text:'Grands sites d\'essais nucléaires',color:Y},{text:'Bombardements et crises nucléaires',color:BIG}]});
 }
+if (set === 'hybride') {
+const RU='#ff5a5f', NA='#5ec2ff', Y='#ffd84a', PU='#b48cf2', CY='#7bd389';
+map({ name:'hyb-europe', res:'50m', w:900, h:760, bbox:[-6,40,42,66], title:'La guerre hybride russe en Europe (2007-2026)', k:1.2,
+  fills:[{ids:['643','112'],color:RU,op:0.45},{ids:['616','440','428','233','246','752','578','208','276','826','250','528','056','203','703','348','642','100','300','380','724','620','040','191','705','442','372','352','498','804'],color:NA,op:0.18}],
+  markers:[
+    {at:[15.4,55.5],label:'Nord Stream (2022)',color:Y,r:4.5,dx:-8,dy:18,anchor:'end'},
+    {at:[24.5,59.7],label:'Balticconnector, Estlink 2',color:Y,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[24.75,59.44],label:'Tallinn : cyberattaque (2007)',color:CY,r:4,dx:10,dy:6},
+    {at:[22.5,51.2],label:'Drones en Pologne (sept. 2025)',color:RU,r:4.5,dx:8,dy:4},
+    {at:[12.65,55.62],label:'Copenhague (drones)',color:RU,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[11.79,48.35],label:'Munich (drones)',color:RU,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[12.24,51.42],label:'Leipzig (drone)',color:RU,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[25.28,54.69],label:'Vilnius (ballons)',color:RU,r:4,dx:8,dy:4},
+    {at:[21.6,51.6],label:'Sabotage ferroviaire (nov. 2025)',color:RU,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[23.5,53.3],label:'Migrants instrumentalisés (2021)',color:PU,r:4,dx:-8,dy:8,anchor:'end'},
+    {at:[26.1,44.4],label:'Roumanie : élection annulée (2024)',color:PU,r:4,dx:8,dy:4},
+    {at:[28.85,47.0],label:'Moldavie (2025)',color:PU,r:4,dx:8,dy:4},
+    {at:[-1.8,51.07],label:'Salisbury (2018)',color:RU,r:4,dx:8,dy:14},
+    {at:[24.75,42.15],label:'Brouillage GPS (Plovdiv)',color:CY,r:3.5,dx:8,dy:10},
+    {at:[20.5,54.7],label:'Kaliningrad',color:'#fff',r:3.5,dx:6,dy:16},
+    {at:[30.3,50.45],label:'Ukraine : réseau électrique, NotPetya',color:CY,r:4,dx:-8,dy:22,anchor:'end'}
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Russie et Biélorussie',color:RU},{text:'Sabotage d\'infrastructures sous-marines',color:Y},{text:'Drones, sabotages, assassinats',color:RU},{text:'Ingérences électorales, migrants',color:PU},{text:'Cyber et brouillage',color:CY}]});
+
+map({ name:'hyb-cyber', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grandes cyberopérations étatiques', k:1.5,
+  fills:[{ids:['840','156','643','364','408','376','826'],color:CY,op:0.5}],
+  markers:[
+    {at:[51.7,33.7],label:'Stuxnet (Natanz, 2010)',color:Y,r:4,dx:8,dy:12},
+    {at:[30.5,50.4],label:'NotPetya (2017)',color:RU,r:4,dx:8,dy:-6},
+    {at:[24.7,59.4],label:'Estonie (2007)',color:RU,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-77,39],label:'SolarWinds, Salt Typhoon',color:Y,r:4,dx:8,dy:4},
+    {at:[-95,30],label:'Colonial Pipeline (2021)',color:Y,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[90.4,23.7],label:'Banque du Bangladesh (2016)',color:Y,r:4,dx:-8,dy:16,anchor:'end'},
+    {at:[121,25],label:'Taïwan (câbles coupés)',color:Y,r:4,dx:8,dy:4},
+    {at:[35.5,33.9],label:'Liban : bipeurs (2024)',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[-1.5,52.5],label:'WannaCry (NHS, 2017)',color:Y,r:4,dx:-8,dy:-6,anchor:'end'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Grandes cyberpuissances étatiques',color:CY},{text:'Opérations et attaques majeures',color:Y},{text:'Attaques russes contre l\'Ukraine et les Baltes',color:RU}]});
+}
 console.log('ok', set);
