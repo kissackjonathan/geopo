@@ -1357,4 +1357,38 @@ map({ name:'mond-chaines', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1()
   ],
   lk:1.25, lpos:'bl', legend:[{text:'États-Unis : droits de douane',color:R},{text:'Chine : « atelier du monde »',color:Y},{text:'Pays gagnants de la relocalisation',color:G}]});
 }
+if (set === 'onu') {
+const B='#5ec2ff', R='#ff5a5f', Y='#ffd84a', G='#7bd389', PU='#b48cf2';
+map({ name:'onu-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Conseil de sécurité et opérations de paix de l\'ONU', k:1.5,
+  fills:[{ids:['840','643','156','250','826'],color:R,op:0.5},{ids:['276','392','356','076'],color:B,op:0.5},{ids:['710','566','818'],color:PU,op:0.4}],
+  markers:[
+    {at:[35.5,33.2],label:'FINUL (Liban)',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[33.4,35.1],label:'Chypre',color:Y,r:3.5,dx:-8,dy:10,anchor:'end'},
+    {at:[30.5,7.5],label:'Soudan du Sud',color:Y,r:4,dx:8,dy:4},
+    {at:[20.9,6.6],label:'Centrafrique',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[28.5,-1.5],label:'RD Congo',color:Y,r:4,dx:8,dy:12},
+    {at:[-13,24.5],label:'Sahara occidental',color:Y,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[21,42.6],label:'Kosovo',color:Y,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[75,34],label:'Cachemire',color:Y,r:3.5,dx:8,dy:-4},
+    {at:[35.8,33.0],label:'Golan',color:Y,r:3,dx:8,dy:-6},
+    {at:[-73.97,40.75],label:'Siège (New York)',color:'#fff',r:4,dx:-8,dy:-6,anchor:'end'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Membres permanents du Conseil (P5)',color:R},{text:'G4 : candidats à un siège permanent',color:B},{text:'Candidats africains possibles',color:PU},{text:'Opérations de paix de l\'ONU',color:Y}]});
+
+map({ name:'onu-europe', res:'50m', w:900, h:640, bbox:[-6,40,22,55], title:'La « Genève internationale » et les sièges européens du système onusien', k:1.2,
+  fills:[],
+  markers:[
+    {at:[6.14,46.2],label:'Genève : ONU, OMS, HCR, OMC, OIT, CICR',color:Y,r:5,dx:-10,dy:18,anchor:'end'},
+    {at:[7.45,46.95],label:'Berne : UPU',color:B,r:4,dx:8,dy:-6},
+    {at:[16.37,48.21],label:'Vienne : AIEA, ONUDC',color:Y,r:5,dx:-40,dy:22},
+    {at:[2.35,48.86],label:'Paris : UNESCO, OCDE',color:B,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[4.3,52.08],label:'La Haye : CIJ, CPI',color:R,r:5,dx:-8,dy:-6,anchor:'end'},
+    {at:[12.5,41.9],label:'Rome : FAO, PAM, FIDA',color:G,r:4.5,dx:8,dy:4},
+    {at:[7.1,50.73],label:'Bonn : CCNUCC',color:G,r:4,dx:8,dy:4},
+    {at:[-0.12,51.5],label:'Londres : OMI',color:B,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[4.35,50.85],label:'Bruxelles : OTAN, UE',color:'#fff',r:3.5,dx:-8,dy:16,anchor:'end'},
+    {at:[7.75,48.58],label:'Strasbourg : Conseil de l\'Europe',color:'#fff',r:3.5,dx:8,dy:4}
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Grands sièges de l\'ONU',color:Y},{text:'Agences spécialisées',color:B},{text:'Juridictions internationales',color:R},{text:'Alimentation, climat',color:G}]});
+}
 console.log('ok', set);
