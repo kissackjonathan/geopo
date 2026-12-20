@@ -1391,4 +1391,34 @@ map({ name:'onu-europe', res:'50m', w:900, h:640, bbox:[-6,40,22,55], title:'La 
   ],
   lk:1.1, lpos:'bl', legend:[{text:'Grands sièges de l\'ONU',color:Y},{text:'Agences spécialisées',color:B},{text:'Juridictions internationales',color:R},{text:'Alimentation, climat',color:G}]});
 }
+if (set === 'climat') {
+const EU=['040','056','100','191','196','203','208','233','246','250','276','300','348','372','380','428','440','442','470','528','616','620','642','703','705','724','752'];
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389';
+map({ name:'clim-emetteurs', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grands émetteurs de CO2 fossile', k:1.5,
+  fills:[{ids:['156'],color:R,op:0.7},{ids:['840'],color:O,op:0.6},{ids:['356'],color:O,op:0.45},{ids:EU,color:Y,op:0.45},{ids:['643','392','364','682','410','360','076','124','484','710','792','036'],color:Y,op:0.25}],
+  markers:[
+    {at:[104,35],label:'Chine ~ 30 %',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-100,40],label:'États-Unis ~ 13 %',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[79,21],label:'Inde ~ 8 %',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[12,48],label:'UE ~ 6 %',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[90,62],label:'Russie ~ 5 %',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Premier émetteur mondial',color:R},{text:'Deuxième et troisième émetteurs',color:O},{text:'Union européenne et autres grands émetteurs',color:Y}]});
+
+map({ name:'clim-risques', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les géographies du risque climatique', k:1.5,
+  fills:[{ids:['050','586','466','562','148','706','332','104','608'],color:R,op:0.45}],
+  markers:[
+    {at:[179.2,-8.5],label:'Tuvalu',color:B,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[73.5,3.2],label:'Maldives',color:B,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[173,1.4],label:'Kiribati',color:B,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[90.4,23.7],label:'Bangladesh : deltas',color:R,r:4,dx:8,dy:14},
+    {at:[68,27],label:'Pakistan : crues 2022',color:R,r:4,dx:8,dy:-12},
+    {at:[22.6,32.7],label:'Derna (2023)',color:R,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[2,15],label:'Sahel : sécheresses',color:O,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[-60,-5],label:'Amazonie : point de bascule',color:G,r:4,dx:8,dy:14},
+    {at:[-42,72],label:'Groenland : fonte',color:B,r:4,dx:8,dy:4},
+    {at:[-72.3,19],label:'Haïti, Caraïbes : ouragans',color:R,r:3.5,dx:-8,dy:12,anchor:'end'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Pays parmi les plus vulnérables',color:R},{text:'Petits États insulaires et glaces',color:B},{text:'Sécheresses',color:O},{text:'Écosystèmes menacés',color:G}]});
+}
 console.log('ok', set);
