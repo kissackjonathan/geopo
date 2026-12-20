@@ -1211,4 +1211,44 @@ map({ name:'alim-flux', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().ro
   ],
   lk:1.25, lpos:'bl', legend:[{text:'Grands producteurs d\'engrais (potasse, phosphates, azote)',color:FE},{text:'Routes céréalières et du soja',color:B},{text:'Détroits critiques',color:Y},{text:'Ormuz : verrou des engrais en 2026',color:FA}]});
 }
+if (set === 'nucleaire') {
+const BIG='#ff5a5f', MID='#f5b942', SH='#5ec2ff', TH='#b48cf2', Y='#ffd84a', Z='#7bd389';
+map({ name:'nuc-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les puissances nucléaires en 2026', k:1.5,
+  fills:[{ids:['032','076','152','170','218','604','862','068','600','858','484','320','340','222','558','188','591','192','214','332','388','780','012','024','072','108','120','140','148','178','180','204','231','232','262','266','270','288','324','404','426','430','434','450','454','466','478','480','504','508','516','562','566','624','646','686','694','706','710','716','728','729','732','748','768','788','800','818','834','854','894','226','384','132','174','690','104','116','360','418','458','608','702','704','764','096','626','036','554','242','598','090','548','398','417','762','795','860'],color:Z,op:0.22},
+         {ids:['840','643'],color:BIG,op:0.7},{ids:['156','250','826','356','586','408','376'],color:MID,op:0.65},
+         {ids:['056','276','380','528','792','112'],color:SH,op:0.55},{ids:['364','392','410','682'],color:TH,op:0.55}],
+  markers:[
+    {at:[-100,40],label:'États-Unis ≈ 5 040',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[95,62],label:'Russie ≈ 5 420',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[106,31],label:'Chine ≈ 620',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[2.5,46.5],label:'France ≈ 290',color:'#fff',r:3,dx:-8,dy:6,anchor:'end'},
+    {at:[-2,53.5],label:'Royaume-Uni 225',color:'#fff',r:3,dx:-8,dy:-4,anchor:'end'},
+    {at:[79,21],label:'Inde ≈ 190',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[64,26],label:'Pakistan ≈ 170',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[127,40],label:'Corée du Nord ≈ 60',color:'#fff',r:3,dx:8,dy:-6},
+    {at:[35,31],label:'Israël ≈ 90',color:'#fff',r:3,dx:-8,dy:12,anchor:'end'}
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'États-Unis et Russie (83 % des stocks)',color:BIG},{text:'Autres puissances nucléaires',color:MID},{text:'Armes nucléaires étrangères (OTAN, Biélorussie)',color:SH},{text:'États du seuil ou tentés',color:TH},{text:'Zones exemptes d\'armes nucléaires',color:Z}]});
+
+map({ name:'nuc-essais', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Essais, bombardements et sites de crise', k:1.5,
+  markers:[
+    {at:[-106.5,33.7],label:'Trinity (1945)',color:Y,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[-116,37.1],label:'Nevada (≈ 930 essais)',color:Y,r:4,dx:8,dy:-8},
+    {at:[165.4,11.6],label:'Bikini',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[78,50.4],label:'Semipalatinsk (456 essais)',color:Y,r:4,dx:8,dy:-6},
+    {at:[54,73.5],label:'Nouvelle-Zemble (Tsar Bomba)',color:Y,r:4,dx:8,dy:-4},
+    {at:[88.3,41.5],label:'Lop Nor',color:Y,r:4,dx:8,dy:12},
+    {at:[0.06,26.3],label:'Reggane (1960)',color:Y,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-138.9,-21.8],label:'Mururoa (1966-1996)',color:Y,r:4,dx:8,dy:4},
+    {at:[131.7,-30.2],label:'Maralinga',color:Y,r:4,dx:8,dy:4},
+    {at:[71.8,27.1],label:'Pokhran, Chagai (1998)',color:Y,r:4,dx:-8,dy:18,anchor:'end'},
+        {at:[129.1,41.3],label:'Punggye-ri',color:Y,r:4,dx:8,dy:-4},
+    {at:[132.5,34.4],label:'Hiroshima',color:BIG,r:4.5,dx:8,dy:14},{at:[129.9,32.75],label:'Nagasaki',color:BIG,r:4,dx:-8,dy:16,anchor:'end'},
+    {at:[51.7,33.7],label:'Sites iraniens frappés',color:BIG,r:4.5,dx:-10,dy:-10,anchor:'end'},
+    {at:[34.6,47.5],label:'Zaporijjia',color:BIG,r:4,dx:8,dy:-6},
+    {at:[-80,22.5],label:'Cuba (1962)',color:BIG,r:4,dx:8,dy:10},
+    {at:[30.1,51.4],label:'Tchernobyl',color:TH,r:3.5,dx:-8,dy:-6,anchor:'end'}
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Grands sites d\'essais nucléaires',color:Y},{text:'Bombardements et crises nucléaires',color:BIG}]});
+}
 console.log('ok', set);
