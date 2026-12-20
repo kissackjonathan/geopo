@@ -1011,4 +1011,49 @@ map({ name:'ac-caucase', res:'50m', w:900, h:700, bbox:[39.5,38.2,50.6,44.2], ti
   labels:[{text:'MER NOIRE',at:[40.2,42.5],fs:11},{text:'MER CASPIENNE',at:[50.3,41.8],fs:10},{text:'GÉORGIE',at:[43,42],fs:11,color:'#0e2a47'},{text:'ARMÉNIE',at:[44.9,40.5],fs:10,color:'#0e2a47'},{text:'AZERBAÏDJAN',at:[48,40.1],fs:11,color:'#0e2a47'},{text:'RUSSIE',at:[44,43.8],fs:12},{text:'TURQUIE',at:[41.5,39.2],fs:11},{text:'IRAN',at:[47.5,38.5],fs:11}],
   lk:1.2, lpos:'bl', legend:[{text:'Géorgie',color:'#5ec2ff'},{text:'Arménie',color:'#f5b942'},{text:'Azerbaïdjan (avec l\'exclave du Nakhitchevan)',color:'#7ddc8a'},{text:'Route Trump (TRIPP) en projet',color:'#ff5a5f'},{text:'Corridor Bakou-Tbilissi vers la mer Noire',color:'#fff'}]});
 }
+if (set === 'arctique') {
+const W='#fff', RU='#ff5a5f', NA='#5ec2ff', GL='#7ddc8a', Y='#ffd84a';
+const P = () => d3.geoAzimuthalEqualArea().rotate([-20,-90]).clipAngle(33);
+map({ name:'arc-carte', res:'50m', w:900, h:900, proj:P(), title:'L\'Arctique : routes maritimes et puissances', k:1.5,
+  fills:[{ids:['643'],color:RU,op:0.55},{ids:['840','124','578','752','246','352','208'],color:NA,op:0.45},{ids:['304'],color:GL,op:0.55}],
+  lines:[{coords:[[33,69.5],[45,71],[58,70.6],[70,73.5],[80,74.5],[96,77],[105,77.9],[115,76.5],[129,74],[140,74.5],[155,72],[170,70],[-175,67],[-169,65.8]],color:RU,width:2.6},
+         {coords:[[-56,68],[-62,72],[-75,74],[-82,74.3],[-95,74.4],[-105,73],[-120,71.5],[-130,71],[-140,70.6],[-156,71.6],[-166,68],[-169,65.8]],color:NA,width:2.4,dash:'6 4'},
+         {coords:[[-169,65.8],[-172,72],[180,80],[0,90],[0,82],[2,78],[0,72]],color:Y,width:1.8,dash:'2 5'}],
+  markers:[
+    {at:[0,90],label:'Pôle Nord',color:W,r:4,dx:7,dy:-6},
+    {at:[33.4,69.1],label:'Mourmansk et Severomorsk (flotte du Nord)',color:RU,r:5,dx:8,dy:12},
+    {at:[72,71.3],label:'Sabetta (Yamal GNL)',color:RU,r:4.5,dx:8,dy:4},
+    {at:[87.6,69.35],label:'Norilsk (nickel)',color:RU,r:4,dx:8,dy:4},
+    {at:[-68.7,76.5],label:'Pituffik (base américaine)',color:NA,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[-51.7,64.2],label:'Nuuk',color:GL,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[15.6,78.2],label:'Svalbard',color:W,r:4.5,dx:8,dy:-4},
+    {at:[-169,65.8],label:'Détroit de Béring',color:W,r:4.5,dx:8,dy:10},
+    {at:[-21,64.1],label:'Islande (passage GIUK)',color:NA,r:4.5,dx:-8,dy:12,anchor:'end'},
+    {at:[30,69.7],label:'Kirkenes',color:NA,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[-156.8,71.3],label:'Utqiagvik',color:NA,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[-62.3,82.5],label:'Alert (Canada)',color:NA,r:3.5,dx:8,dy:-4},
+    {at:[105,77.9],label:'Cap Tcheliouskine',color:RU,r:3.5,dx:8,dy:-4}
+  ],
+  labels:[{text:'OCÉAN ARCTIQUE',at:[-150,84],fs:13},{text:'RUSSIE',at:[100,66],fs:13},{text:'CANADA',at:[-100,65],fs:12},{text:'GROENLAND',at:[-41,73],fs:11,color:'#0e2a47'},{text:'ALASKA',at:[-152,65],fs:10}],
+  lk:1.2, lpos:'bl', legend:[{text:'Russie',color:RU},{text:'États arctiques de l\'OTAN',color:NA},{text:'Groenland (royaume de Danemark)',color:GL},{text:'Route maritime du Nord (Russie)',color:RU},{text:'Passage du Nord-Ouest (Canada)',color:NA},{text:'Route transpolaire (à venir)',color:Y}]});
+
+map({ name:'arc-ressources', res:'50m', w:900, h:900, proj:P(), title:'Ressources et revendications dans l\'Arctique', k:1.5,
+  fills:[{ids:['643'],color:RU,op:0.35},{ids:['304'],color:GL,op:0.4},{ids:['124','840','578'],color:NA,op:0.3}],
+  lines:[{coords:[[142,76.5],[150,82],[160,86],[0,90],[-70,86],[-75,83]],color:Y,width:2.6,dash:'8 4'}],
+  markers:[
+    {at:[148.5,72.5],label:'Hydrocarbures de Sibérie orientale',color:'#333',r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[72,71.3],label:'Yamal : gaz',color:'#333',r:5,dx:8,dy:4},
+    {at:[74,68],label:'Arctic LNG 2 (Gydan)',color:'#333',r:4.5,dx:8,dy:12},
+    {at:[43.5,73],label:'Chtokman : gaz',color:'#333',r:4.5,dx:8,dy:-6},
+    {at:[23.7,70.7],label:'Hammerfest : Snøhvit (gaz)',color:'#333',r:4.5,dx:-8,dy:12,anchor:'end'},
+    {at:[-148.5,70.3],label:'Prudhoe Bay : pétrole',color:'#333',r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-162.9,68.1],label:'Red Dog : zinc',color:'#c9a26b',r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[87.6,69.35],label:'Norilsk : nickel, palladium',color:'#c9a26b',r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[-45.9,60.9],label:'Kvanefjeld et Tanbreez : terres rares',color:'#c9a26b',r:4.5,dx:8,dy:14},
+    {at:[-50.7,67],label:'Kangerlussuaq',color:'#c9a26b',r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[0,90],label:'Pôle Nord',color:W,r:4,dx:8,dy:-6}
+  ],
+  labels:[{text:'Dorsale de Lomonossov (revendiquée par la Russie, le Danemark et le Canada)',at:[-20,86.5],fs:10,color:Y},{text:'OCÉAN ARCTIQUE',at:[-150,82],fs:12}],
+  lk:1.2, lpos:'bl', legend:[{text:'Hydrocarbures',color:'#333'},{text:'Minerais et terres rares',color:'#c9a26b'},{text:'Dorsale de Lomonossov, cœur des revendications du plateau continental',color:Y}]});
+}
 console.log('ok', set);
