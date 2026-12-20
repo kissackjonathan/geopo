@@ -1177,4 +1177,38 @@ map({ name:'eau-nil', res:'50m', w:700, h:900, bbox:[22,-4,46,32.5], title:'Le b
   labels:[{text:'ÉGYPTE',at:[28.5,26.5],fs:14},{text:'SOUDAN',at:[29.5,16],fs:14},{text:'ÉTHIOPIE',at:[39.5,8],fs:14},{text:'SOUDAN DU SUD',at:[29.3,7.2],fs:11},{text:'OUGANDA',at:[32.2,2.4],fs:10},{text:'ÉRYTHRÉE',at:[38.3,16.3],fs:10}],
   lk:1.2, lpos:'bl', legend:[{text:'Aval : Égypte et Soudan (traités de 1929 et 1959)',color:DN},{text:'Amont : signataires de l\'accord-cadre d\'Entebbe (en vigueur 2024)',color:UP},{text:'Nil, Nil Blanc, Nil Bleu, Atbara',color:RV},{text:'Grands barrages',color:DM}]});
 }
+if (set === 'alimentation') {
+const EX='#7bd389', IM='#f5b942', FA='#ff5a5f', Y='#ffd84a', FE='#b48cf2', B='#5ec2ff';
+map({ name:'alim-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Greniers, importateurs et faims du monde', k:1.5,
+  fills:[{ids:['840','076','032','643','804','124','036','764','704','356','250'],color:EX,op:0.55},
+         {ids:['818','012','682','364','368','887','760','400','422','504','788','434','784','414','634','512','048','586','050','392','410','156','360','608'],color:IM,op:0.5},
+         {ids:['729','728','332','887','466','706'],color:FA,op:0.7}],
+  markers:[
+    {at:[34.4,31.4],label:'Gaza (famine, 2025)',color:FA,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[25.3,13.6],label:'El Fasher (famine)',color:FA,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[31,47],label:'Mer Noire : blé et maïs',color:Y,r:4,dx:8,dy:-8},
+    {at:[-90,37],label:'Corn Belt',color:Y,r:4,dx:8,dy:-4},
+    {at:[-55,-13],label:'Mato Grosso : soja',color:Y,r:4,dx:8,dy:4},
+    {at:[75,30.5],label:'Pendjab : riz, blé',color:Y,r:4,dx:8,dy:14}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Grands exportateurs agricoles',color:EX},{text:'Grands importateurs (céréales, soja)',color:IM},{text:'Famine ou risque de famine (IPC 5)',color:FA},{text:'Greniers stratégiques',color:Y}]});
+
+map({ name:'alim-flux', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les routes de la faim : détroits et engrais', k:1.5,
+  fills:[{ids:['643','112','124','504','634','682','156','840'],color:FE,op:0.5}],
+  lines:[{coords:[[31,46.5],[29,41],[26,38],[32.3,31.3]],color:B,width:2},
+         {coords:[[32.5,30],[34,26],[39,18],[43.4,12.6],[50,12],[60,15],[72,18]],color:B,width:2},
+         {coords:[[-90,29],[-80,24],[-60,28],[-20,33],[-5.5,36],[10,37.5],[30,32]],color:B,width:2,dash:'6 4'},
+         {coords:[[-48,-26],[-30,-15],[-10,-5],[10,-20],[20,-35],[60,-20],[95,-5],[105,2],[115,15],[122,30]],color:B,width:2,dash:'6 4'}],
+  markers:[
+    {at:[29,41.1],label:'Bosphore',color:Y,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[32.5,30],label:'Suez',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[56.4,26.6],label:'Ormuz : ≈ 1/4 de l\'urée mondiale',color:FA,r:4.5,dx:8,dy:-6},
+    {at:[-79.7,9.1],label:'Panama',color:Y,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[101,2.5],label:'Malacca',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[-5.5,36],label:'Gibraltar',color:Y,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[30.7,46.5],label:'Odessa',color:Y,r:3.5,dx:8,dy:-6}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Grands producteurs d\'engrais (potasse, phosphates, azote)',color:FE},{text:'Routes céréalières et du soja',color:B},{text:'Détroits critiques',color:Y},{text:'Ormuz : verrou des engrais en 2026',color:FA}]});
+}
 console.log('ok', set);
