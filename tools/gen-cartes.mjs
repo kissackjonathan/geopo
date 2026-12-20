@@ -818,4 +818,54 @@ map({ name:'mo-iran2026', res:'50m', w:1000, h:820, bbox:[27,11,64,40], title:'L
   labels:[{text:'IRAN',at:[55,32],fs:15,color:'#fff'},{text:'ARABIE SAOUDITE',at:[44.5,21.5],fs:12,color:'#fff'},{text:'GOLFE',at:[51.8,27.6],fs:10},{text:'MER ROUGE',at:[38,19],fs:10}],
   lk:1.25, lpos:'tl', legend:[{text:'Iran (République islamique)',color:IR},{text:'Pays où agissent des membres de l\'« axe de la résistance »',color:'#ff9a76'},{text:'Monarchies du Golfe, frappées en 2026',color:GU},{text:'Israël et bases américaines',color:IL},{text:'Oléoduc saoudien Est-Ouest (contournement d\'Ormuz)',color:'#fff'}]});
 }
+if (set === 'afrique') {
+const W='#fff', WAR='#ff5a5f', AES='#f5b942', COUP='#b48cf2', PW='#5ec2ff';
+map({ name:'afr-carte', res:'50m', w:820, h:900, bbox:[-24,-36,60,38], title:'L\'Afrique en 2026 : guerres, juntes et puissances', k:1.7,
+  fills:[{ids:['729','180','706','231','232','728'],color:WAR,op:0.7},{ids:['466','854','562'],color:AES,op:0.8},{ids:['324','624','266','148','450'],color:COUP,op:0.7},{ids:['818','566','710','404','504','012'],color:PW,op:0.55}],
+  markers:[
+    {at:[38.74,9.03],label:'Addis-Abeba (UA)',color:W,r:3.5,dx:-8,dy:16,anchor:'end'},
+    {at:[31.24,30.04],label:'Le Caire',color:W,r:3.5,dx:7,dy:-4},
+    {at:[7.49,9.06],label:'Abuja',color:W,r:3.5,dx:7,dy:-4},
+    {at:[28.19,-25.75],label:'Pretoria',color:W,r:3.5,dx:7,dy:4},
+    {at:[15.31,-4.33],label:'Kinshasa',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[36.82,-1.29],label:'Nairobi',color:W,r:3.5,dx:7,dy:4},
+    {at:[-8.0,12.64],label:'Bamako',color:W,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[32.53,15.6],label:'Khartoum',color:W,r:3.5,dx:-7,dy:-4,anchor:'end'},
+    {at:[25.35,13.63],label:'El-Fasher',color:WAR,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[29.22,-1.68],label:'Goma',color:WAR,r:3.5,dx:7,dy:4},
+    {at:[43.15,11.6],label:'Djibouti (bases)',color:PW,r:4.5,dx:8,dy:12},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:WAR,r:4,dx:8,dy:-6},
+    {at:[32.55,30.0],label:'Suez',color:WAR,r:4,dx:7,dy:10},
+    {at:[-5.6,35.95],label:'Gibraltar',color:WAR,r:4,dx:7,dy:-4},
+    {at:[18.47,-34.36],label:'Cap de Bonne-Espérance',color:WAR,r:4,dx:8,dy:10}
+  ],
+  labels:[{text:'SAHARA',at:[8,24],fs:13},{text:'OCÉAN ATLANTIQUE',at:[-12,-8],fs:11},{text:'OCÉAN INDIEN',at:[47,-13],fs:11},{text:'AES',at:[1,16.6],fs:12,color:'#0e2a47'},{text:'SOUDAN',at:[30.5,19.5],fs:10,color:'#fff'},{text:'RD CONGO',at:[23,-2],fs:10,color:'#fff'}],
+  lk:1.2, lpos:'bl', legend:[{text:'Guerres majeures en 2026',color:WAR},{text:'Juntes de l\'AES (Mali, Burkina, Niger)',color:AES},{text:'Pouvoirs issus d\'un putsch depuis 2021',color:COUP},{text:'Puissances régionales',color:PW},{text:'Détroits et caps stratégiques',color:WAR}]});
+
+map({ name:'afr-ressources', res:'50m', w:820, h:900, bbox:[-24,-36,60,38], title:'Les richesses de l\'Afrique et la nouvelle ruée', k:1.7,
+  fills:[{ids:['180','894'],color:'#c9a26b',op:0.5}],
+  lines:[{coords:[[13.54,-12.35],[16.9,-12.4],[22.2,-10.7],[25.47,-10.71],[27.48,-11.66]],color:'#5ec2ff',width:2.4},
+         {coords:[[28.68,-13.97],[31.2,-10.2],[33.46,-8.9],[37.3,-7.3],[39.28,-6.8]],color:'#ff5a5f',width:2.4,dash:'6 4'}],
+  markers:[
+    {at:[25.47,-10.71],label:'Katanga : cuivre, cobalt',color:'#c9a26b',r:5,dx:0,dy:-14,anchor:'middle'},
+    {at:[28.95,-1.55],label:'Kivu : coltan, or',color:'#c9a26b',r:4.5,dx:8,dy:-6},
+    {at:[-8.9,8.6],label:'Simandou : fer',color:'#c9a26b',r:4.5,dx:0,dy:-10,anchor:'middle'},
+    {at:[7.38,18.74],label:'Arlit : uranium',color:'#c9a26b',r:4.5,dx:8,dy:4},
+    {at:[6.0,4.8],label:'Delta du Niger : pétrole',color:'#333',r:4.5,dx:8,dy:2},
+    {at:[12.2,-6.5],label:'Angola : pétrole',color:'#333',r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[6.07,31.68],label:'Hassi Messaoud : pétrole, gaz',color:'#333',r:4.5,dx:8,dy:4},
+    {at:[18.5,29.0],label:'Libye : pétrole',color:'#333',r:4.5,dx:8,dy:16},
+    {at:[40.55,-10.8],label:'Cabo Delgado : GNL',color:'#333',r:4.5,dx:-6,dy:20,anchor:'middle'},
+    {at:[28.2,-25.0],label:'Bushveld : platine, chrome',color:'#c9a26b',r:4.5,dx:8,dy:4},
+    {at:[31.0,-19.5],label:'Zimbabwe : lithium',color:'#c9a26b',r:4,dx:8,dy:4},
+    {at:[-1.67,6.2],label:'Ghana : or',color:'#ffd84a',r:4,dx:6,dy:-8},
+    {at:[-5.5,6.9],label:'Côte d\'Ivoire : cacao',color:'#7ddc8a',r:4,dx:0,dy:22,anchor:'middle'},
+    {at:[-6.9,32.88],label:'Maroc : phosphates',color:'#7ddc8a',r:4,dx:0,dy:-10,anchor:'middle'},
+    {at:[35.09,11.21],label:'GERD (barrage)',color:'#5ec2ff',r:4.5,dx:8,dy:-4},
+    {at:[13.54,-12.35],label:'Lobito',color:'#5ec2ff',r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[39.28,-6.8],label:'Dar es-Salaam',color:'#ff5a5f',r:4,dx:8,dy:4}
+  ],
+  labels:[{text:'OCÉAN ATLANTIQUE',at:[-10,-18],fs:11},{text:'OCÉAN INDIEN',at:[52,-28],fs:11},{text:'SAHARA',at:[10,22],fs:13}],
+  lk:1.2, lpos:'bl', legend:[{text:'Minerais (« ceinture du cuivre » en beige)',color:'#c9a26b'},{text:'Hydrocarbures',color:'#333'},{text:'Produits agricoles et phosphates',color:'#7ddc8a'},{text:'Corridor de Lobito (soutien américain et européen)',color:'#5ec2ff'},{text:'TAZARA (chemin de fer chinois, en rénovation)',color:'#ff5a5f'}]});
+}
 console.log('ok', set);
