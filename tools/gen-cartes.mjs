@@ -1512,4 +1512,37 @@ map({ name:'esp-bases', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().ro
   ],
   lk:1.25, lpos:'bl', legend:[{text:'États capables de lancer leurs propres satellites',color:R},{text:'États membres de l\'ESA (lanceurs européens)',color:B},{text:'Principales bases de lancement',color:Y}]});
 }
+if (set === 'technologies') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2';
+map({ name:'tech-puces', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La chaîne mondiale des semi-conducteurs : qui fait quoi ?', k:1.5,
+  fills:[{ids:['840'],color:B,op:0.5},{ids:['158','410'],color:R,op:0.9},{ids:['392','528'],color:G,op:0.75},{ids:['156'],color:O,op:0.5},{ids:['458','704','608'],color:Y,op:0.45},{ids:['356','276','250','826','376'],color:PU,op:0.4}],
+  markers:[
+    {at:[-122,37.4],label:'Conception (Nvidia, Apple)',color:'#fff',r:3.5,dx:8,dy:-10},
+    {at:[-112,33.4],label:'Usines TSMC, Intel',color:'#fff',r:3,dx:6,dy:16},
+    {at:[5.5,51.4],label:'ASML : lithographie EUV',color:'#fff',r:3.5,dx:-8,dy:-10,anchor:'end'},
+    {at:[121,24.8],label:'Taïwan : TSMC',color:'#fff',r:4,dx:10,dy:8},
+    {at:[127,37.2],label:'Corée : mémoire',color:'#fff',r:3.5,dx:-6,dy:-14,anchor:'end'},
+    {at:[139.7,35.7],label:'Japon : matériaux',color:'#fff',r:3,dx:6,dy:-10},
+    {at:[121.5,31.2],label:'Chine : SMIC, Huawei',color:'#fff',r:3.5,dx:-10,dy:16,anchor:'end'},
+    {at:[100.3,5.4],label:'Malaisie : test et assemblage',color:'#fff',r:3,dx:-8,dy:12,anchor:'end'}
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Conception et logiciels',color:B},{text:'Fabrication avancée et mémoire',color:R},{text:'Équipements et matériaux',color:G},{text:'Chine : fabrication mature, terres rares',color:O},{text:'Assemblage et test',color:Y},{text:'Autres pôles (Inde, Europe, Israël)',color:PU}]});
+
+map({ name:'tech-asie', res:'50m', w:1000, h:640, bbox:[98,8,146,44], title:'Le cœur asiatique de l\'électronique mondiale', k:1.2,
+  fills:[{ids:['158'],color:R,op:0.6},{ids:['410'],color:R,op:0.4},{ids:['392'],color:G,op:0.4},{ids:['156'],color:O,op:0.35}],
+  markers:[
+    {at:[120.97,24.8],label:'Hsinchu : siège de TSMC',color:'#fff',r:4,dx:10,dy:-6},
+    {at:[120.3,23],label:'Tainan : usines les plus avancées',color:'#fff',r:3.5,dx:10,dy:12},
+    {at:[127,37],label:'Pyeongtaek, Icheon : Samsung, SK Hynix',color:'#fff',r:3.5,dx:-10,dy:-8,anchor:'end'},
+    {at:[130.7,32.8],label:'Kumamoto : usine TSMC au Japon',color:'#fff',r:3.5,dx:10,dy:12},
+    {at:[141.35,43.06],label:'Hokkaido : Rapidus (2 nm)',color:'#fff',r:3.5,dx:-10,dy:4,anchor:'end'},
+    {at:[121.5,31.2],label:'Shanghai : SMIC, Hua Hong',color:'#fff',r:3.5,dx:-10,dy:-6,anchor:'end'},
+    {at:[114.06,22.54],label:'Shenzhen : Huawei, électronique',color:'#fff',r:3.5,dx:-10,dy:4,anchor:'end'},
+    {at:[114.3,30.6],label:'Wuhan : YMTC (mémoire)',color:'#fff',r:3,dx:-10,dy:4,anchor:'end'},
+    {at:[116.4,39.9],label:'Pékin : laboratoires d\'IA',color:'#fff',r:3,dx:-10,dy:-4,anchor:'end'},
+    {at:[120.15,30.27],label:'Hangzhou : Alibaba, DeepSeek',color:'#fff',r:3,dx:-10,dy:14,anchor:'end'}
+  ],
+  lines:[{coords:[[119.6,26.5],[119.9,23.2]],color:Y,width:2,dash:'6 4'}],
+  lk:1.1, lpos:'bl', legend:[{text:'Taïwan et Corée : fabrication avancée',color:R},{text:'Japon : équipements, matériaux, relance',color:G},{text:'Chine : rattrapage sous sanctions',color:O},{text:'Détroit de Taïwan (180 km)',color:Y}]});
+}
 console.log('ok', set);
