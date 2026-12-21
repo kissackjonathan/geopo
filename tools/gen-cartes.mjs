@@ -2046,4 +2046,49 @@ map({ name:'pa-region', res:'50m', w:1000, h:820, bbox:[-100,5,-70,27], title:'L
   labels:[{text:'ÉTATS-UNIS',at:[-97,26],fs:12,color:'#fff'},{text:'MEXIQUE',at:[-98.3,22.5],fs:13,color:'#fff'},{text:'COLOMBIE',at:[-73.5,6.5],fs:12,color:'#fff'},{text:'VENEZUELA',at:[-71.5,7.5],fs:11,color:'#fff'},{text:'CUBA',at:[-79,21.9],fs:11,color:'#fff'},{text:'MER DES CARAÏBES',at:[-80.6,14.2],fs:13},{text:'GOLFE DU MEXIQUE',at:[-90,25],fs:12},{text:'OCÉAN PACIFIQUE',at:[-92,9],fs:13},{text:'NICARAGUA',at:[-85.4,13.3],fs:10,color:'#fff'}],
   lk:1.1, lpos:'bl', legend:[{text:'Panama',color:O},{text:'Routes maritimes principales',color:W},{text:'Projet nicaraguayen',color:PU},{text:'Tehuantepec (Mexique)',color:G}]});
 }
+if (set === 'bosphore') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'bs-detroits', res:'10m', w:1000, h:700, bbox:[25.6,39.8,29.4,41.4], title:'Les détroits turcs : Dardanelles, mer de Marmara et Bosphore', k:1.3,
+  fills:[{ids:['792'],color:O,op:0.3},{ids:['300'],color:B,op:0.3},{ids:['100'],color:G,op:0.25}],
+  lines:[{coords:[[26.05,40.0],[26.25,40.1],[26.42,40.25],[26.6,40.38],[26.75,40.45],[27.3,40.6],[28.0,40.75],[28.7,40.85],[28.99,41.0],[29.05,41.1],[29.12,41.22]],color:W,width:2.6,dash:'7 4'},
+    {coords:[[28.76,41.0],[28.73,41.1],[28.67,41.2],[28.62,41.3]],color:PU,width:3,dash:'5 3'}],
+  markers:[
+    {at:[28.98,41.01],label:'Istanbul',color:W,r:5.5,dx:10,dy:14},
+    {at:[29.05,41.08],label:'Bosphore (31 km, 700 m au plus étroit)',color:Y,r:4,dx:-10,dy:40,anchor:'end'},
+    {at:[26.41,40.15],label:'Çanakkale',color:W,r:4,dx:10,dy:8},
+    {at:[26.19,40.05],label:'Gallipoli 1915',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[26.24,39.95],label:'Troie',color:W,r:3,dx:10,dy:8},
+    {at:[26.67,40.41],label:'Gelibolu',color:W,r:3,dx:-8,dy:-6,anchor:'end'},
+    {at:[29.92,40.77],label:'',color:W,r:0.01},
+    {at:[27.5,40.98],label:'Tekirdağ',color:W,r:3,dx:-8,dy:-6,anchor:'end'},
+    {at:[28.67,41.2],label:'Projet Kanal Istanbul',color:PU,r:0.01,dx:-10,dy:4,anchor:'end'},
+    {at:[26.56,41.68],label:'',color:W,r:0.01},
+    {at:[29.06,41.25],label:'Pont Yavuz Sultan Selim',color:W,r:3,dx:-10,dy:-6,anchor:'end'},
+  ],
+  labels:[{text:'MER NOIRE',at:[28.6,41.5],fs:13},{text:'MER DE MARMARA',at:[28.0,40.6],fs:13},{text:'MER ÉGÉE',at:[25.85,39.85],fs:12},{text:'TURQUIE (ANATOLIE)',at:[28.3,40.0],fs:13,color:'#fff'},{text:'THRACE ORIENTALE',at:[27.0,41.25],fs:11,color:'#fff'},{text:'GRÈCE',at:[26.1,41.3],fs:11,color:'#fff'},{text:'PRESQU\'ÎLE DE GALLIPOLI',at:[26.45,40.33],fs:8,color:'#cfd8e3'},{text:'DARDANELLES (1,2 km au plus étroit)',at:[27.05,40.22],fs:9,color:'#ffd84a'}],
+  lk:1.1, lpos:'br', legend:[{text:'Route des détroits',color:W},{text:'Projet de canal Istanbul',color:PU},{text:'Bataille des Dardanelles (1915)',color:R}]});
+
+map({ name:'bs-flux', res:'50m', w:1000, h:700, bbox:[20,34,45,48], title:'Les détroits turcs, porte de la mer Noire (2026)', k:1.25,
+  polys:[{coords:[[33.6,46.1],[34.6,46.15],[35.3,46.3],[36.7,45.3],[35.5,44.6],[34.4,44.3],[33.4,44.4],[32.4,45.4],[33.6,46.1]],color:'#8a6a2a',op:0.9}],
+  fills:[{ids:['792'],color:O,op:0.45},{ids:['643'],color:R,op:0.3},{ids:['804'],color:Y,op:0.35},{ids:['642','100','300'],color:B,op:0.35},{ids:['268'],color:G,op:0.3},{ids:['398'],color:PU,op:0.25}],
+  lines:[
+    {coords:[[37.77,44.72],[35,43.6],[31.5,42.2],[29.1,41.2],[28.2,40.7],[26.4,40.2],[25.5,39],[24,36.5]],color:R,width:2.6,dash:'7 4',arrow:true},
+    {coords:[[30.7,46.4],[30.3,45.4],[29.6,44.5],[29.1,43.0],[29.1,41.3]],color:Y,width:2.6,dash:'6 3',arrow:true},
+    {coords:[[38.7,44.32],[37.5,42.8],[36.33,41.29]],color:B,width:2.4},
+    {coords:[[37.4,44.9],[33,43.1],[29.5,42.2],[28.0,41.75]],color:G,width:2.4}
+  ],
+  markers:[
+    {at:[37.77,44.72],label:'Novorossiïsk (pétrole russe et kazakh)',color:R,r:4.5,dx:8,dy:16},
+    {at:[30.73,46.48],label:'Odessa',color:Y,r:4.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[33.52,44.6],label:'Sébastopol',color:R,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[28.98,41.01],label:'Istanbul',color:W,r:5,dx:-8,dy:14,anchor:'end'},
+    {at:[28.65,44.17],label:'Constanța',color:B,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[41.64,41.65],label:'Batoumi',color:G,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[39.7,47.2],label:'',color:W,r:0.01},
+    {at:[37.5,42.8],label:'Blue Stream',color:B,r:0.01,dx:8,dy:4},
+    {at:[28.2,41.8],label:'TurkStream',color:G,r:0.01,dx:-6,dy:-10,anchor:'end'},
+  ],
+  labels:[{text:'MER NOIRE',at:[34.5,43.2],fs:15},{text:'MÉDITERRANÉE',at:[22.5,35],fs:12},{text:'TURQUIE',at:[34,39],fs:15,color:'#fff'},{text:'RUSSIE',at:[41,46.5],fs:14,color:'#fff'},{text:'UKRAINE',at:[32,47.6],fs:13,color:'#fff'},{text:'ROUMANIE',at:[24.5,45.8],fs:11,color:'#fff'},{text:'BULGARIE',at:[24.8,42.7],fs:11,color:'#fff'},{text:'GRÈCE',at:[22.2,39.6],fs:11,color:'#fff'},{text:'GÉORGIE',at:[43.5,42.3],fs:10,color:'#fff'},{text:'MER ÉGÉE',at:[25.0,38.6],fs:10},{text:'CRIMÉE (annexée)',at:[34.3,45.2],fs:9,color:'#fff'}],
+  lk:1.05, lpos:'bl', legend:[{text:'Exportations russes et kazakhes',color:R},{text:'Corridor ukrainien (depuis 2023)',color:Y},{text:'Gazoducs sous-marins vers la Turquie',color:G},{text:'Riverains de l\'OTAN',color:B}]});
+}
 console.log('ok', set);
