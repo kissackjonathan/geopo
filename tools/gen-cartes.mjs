@@ -1952,4 +1952,50 @@ map({ name:'ml-routes', res:'50m', w:1000, h:760, bbox:[78,-12,125,28], title:'L
   labels:[{text:'CHINE',at:[106,26],fs:14,color:'#fff'},{text:'BIRMANIE',at:[96,22],fs:10,color:'#fff'},{text:'INDE',at:[80.5,21],fs:12,color:'#fff'},{text:'INDONÉSIE',at:[112,-3],fs:12,color:'#fff'},{text:'OCÉAN INDIEN',at:[97,-10.5],fs:13},{text:'GOLFE DU BENGALE',at:[87.5,14.5],fs:11},{text:'PHILIPPINES',at:[123.5,12],fs:9}],
   lk:1.1, lpos:'bl', legend:[{text:'Route principale par Malacca',color:W},{text:'Détroit de la Sonde',color:Y},{text:'Détroits de Lombok et Makassar (+ 2 à 3 jours)',color:B},{text:'Oléoduc et gazoduc Birmanie-Chine',color:O},{text:'Projets thaïlandais et présence indienne',color:G}]});
 }
+if (set === 'suez') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'sz-canal', res:'10m', w:1000, h:900, bbox:[29.3,29.3,34.0,31.8], title:'Le canal de Suez : 193 km entre Méditerranée et mer Rouge', k:1.3,
+  fills:[{ids:['818'],color:O,op:0.3},{ids:['376'],color:B,op:0.3}],
+  lines:[
+    {coords:[[32.30,31.27],[32.31,31.0],[32.33,30.8],[32.32,30.6],[32.35,30.45],[32.42,30.35],[32.5,30.25],[32.55,30.1],[32.57,30.0],[32.55,29.93]],color:B,width:3.5},
+    {coords:[[32.36,30.97],[32.40,30.8],[32.38,30.62]],color:Y,width:3},
+    {coords:[[32.36,29.6],[31.5,30.0],[30.6,30.6],[29.85,31.05]],color:G,width:3,dash:'6 4'}
+  ],
+  markers:[
+    {at:[32.30,31.26],label:'Port-Saïd',color:W,r:5,dx:8,dy:-6},
+    {at:[32.27,30.60],label:'Ismaïlia (siège de l\'Autorité du canal)',color:W,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[32.55,29.97],label:'Suez',color:W,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[32.45,30.32],label:'Grand Lac Amer',color:PU,r:4,dx:10,dy:-4},
+    {at:[32.57,30.02],label:'Ever Given (mars 2021)',color:R,r:4,dx:10,dy:6},
+    {at:[32.36,29.6],label:'Aïn Soukhna',color:G,r:4,dx:8,dy:4},
+    {at:[29.85,31.05],label:'Sidi Kerir (oléoduc SUMED)',color:G,r:4,dx:8,dy:16},
+    {at:[31.24,30.04],label:'Le Caire',color:W,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[29.92,31.2],label:'Alexandrie',color:W,r:4,dx:-8,dy:-14,anchor:'end'},
+  ],
+  labels:[{text:'ÉGYPTE',at:[30.7,29.8],fs:15,color:'#fff'},{text:'SINAÏ',at:[33.5,30.2],fs:14,color:'#fff'},{text:'MER MÉDITERRANÉE',at:[31.3,31.6],fs:12},{text:'DELTA DU NIL',at:[31.1,30.9],fs:10,color:'#cfd8e3'},{text:'GOLFE DE SUEZ',at:[32.95,29.45],fs:10},{text:'Nouveau canal (2015)',at:[32.85,30.85],fs:10,color:'#ffd84a'}],
+  lk:1.1, lpos:'tl', legend:[{text:'Canal de Suez (1869)',color:B},{text:'Dérivation parallèle de 2015',color:Y},{text:'Oléoduc SUMED (1977)',color:G},{text:'Lieux de crises',color:R}]});
+
+map({ name:'sz-merrouge', res:'50m', w:1000, h:960, bbox:[31,10.5,46.5,31.5], title:'La mer Rouge, de Suez à Bab el-Mandeb (2026)', k:1.3,
+  fills:[{ids:['818'],color:O,op:0.3},{ids:['682'],color:Y,op:0.3},{ids:['887'],color:R,op:0.35},{ids:['232'],color:PU,op:0.35},{ids:['262'],color:B,op:0.6},{ids:['231'],color:G,op:0.25},{ids:['729'],color:O,op:0.15},{ids:['706'],color:G,op:0.15},{ids:['376','400'],color:B,op:0.3}],
+  lines:[{coords:[[32.55,29.9],[33.6,27.5],[35.5,24.5],[37.8,21],[40,17],[42,14.5],[43.4,12.6],[45.5,11.9]],color:W,width:2.6,dash:'7 4'},
+    {coords:[[49.68,25.94],[46,24.8],[42,24.4],[38.06,24.09]],color:Y,width:2.4,dash:'5 3'}],
+  markers:[
+    {at:[32.55,29.97],label:'Suez',color:W,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[38.06,24.09],label:'Yanbu (pétrole saoudien)',color:Y,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[39.17,21.54],label:'Djeddah',color:W,r:4,dx:8,dy:4},
+    {at:[42.95,14.8],label:'Hodeïda',color:R,r:4,dx:8,dy:4},
+    {at:[43.25,13.32],label:'Mokha',color:R,r:3.5,dx:8,dy:4},
+    {at:[43.42,12.65],label:'Périm (Houthis, sept. 2026)',color:R,r:4,dx:8,dy:26},
+    {at:[43.15,11.6],label:'Djibouti (bases)',color:B,r:4.5,dx:-8,dy:12,anchor:'end'},
+    {at:[42.74,13.0],label:'Assab',color:PU,r:3.5,dx:-8,dy:-4,anchor:'end'},
+    {at:[44.2,15.35],label:'Sanaa',color:R,r:4,dx:8,dy:4},
+    {at:[45.03,12.8],label:'Aden',color:W,r:4,dx:8,dy:-6},
+    {at:[34.95,29.55],label:'Eilat',color:B,r:3.5,dx:8,dy:4},
+    {at:[39.45,15.6],label:'Massaoua',color:PU,r:3,dx:-8,dy:4,anchor:'end'},
+    {at:[37.22,19.62],label:'Port-Soudan',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[42.7,15.7],label:'Îles Hanish',color:PU,r:3,dx:-8,dy:-6,anchor:'end'}
+  ],
+  labels:[{text:'ÉGYPTE',at:[31.9,26],fs:13,color:'#fff'},{text:'ARABIE SAOUDITE',at:[42.5,25.5],fs:13,color:'#fff'},{text:'SOUDAN',at:[33.5,18],fs:12,color:'#fff'},{text:'ÉRYTHRÉE',at:[38.2,16.2],fs:10,color:'#fff'},{text:'ÉTHIOPIE',at:[39.5,12.3],fs:11,color:'#fff'},{text:'YÉMEN',at:[45.8,16.4],fs:12,color:'#fff'},{text:'MER ROUGE',at:[37.5,22.5],fs:13},{text:'GOLFE D\'ADEN',at:[46.0,11.3],fs:10},{text:'BAB EL-MANDEB',at:[41.3,12.5],fs:9,color:'#ffb0b0'}],
+  lk:1.1, lpos:'tr', legend:[{text:'Route maritime Suez-Bab el-Mandeb',color:W},{text:'Oléoduc saoudien Est-Ouest',color:Y},{text:'Yémen (Houthis à l\'ouest)',color:R},{text:'Érythrée',color:PU},{text:'Djibouti (bases étrangères)',color:B}]});
+}
 console.log('ok', set);
