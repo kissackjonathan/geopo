@@ -1699,4 +1699,47 @@ map({ name:'is-nord', res:'10m', w:900, h:820, bbox:[34.85,32.45,36.65,34.05], t
   labels:[{text:'LIBAN',at:[35.85,33.8],fs:14,color:'#fff'},{text:'SYRIE',at:[36.4,33.0],fs:14,color:'#fff'},{text:'ISRAËL',at:[35.25,32.95],fs:13,color:'#fff'},{text:'MÉDITERRANÉE',at:[35.0,33.65],fs:11},{text:'Litani',at:[35.36,33.38],fs:9,color:'#fff'}],
   lk:1.1, lpos:'bl', legend:[{text:'Israël',color:IL},{text:'Golan (occupé en 1967, annexé en 1981)',color:Y},{text:'Zone tampon occupée en Syrie depuis décembre 2024',color:R},{text:'Sud-Liban : zone de la résolution 1701 (sud du Litani)',color:O}]});
 }
+if (set === 'arabie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'sa-carte', res:'50m', w:1000, h:820, bbox:[34,14.8,57,33], title:'L\'Arabie saoudite : lieux saints, pétrole et grands projets', k:1.3,
+  fills:[{ids:['682'],color:G,op:0.4}],
+  lines:[{coords:[[49.9,26.1],[47.5,25.5],[44.5,24.8],[41.5,24.3],[38.06,24.09]],color:Y,width:2.6,dash:'7 4'}],
+  markers:[
+    {at:[46.72,24.71],label:'Riyad',color:W,r:5,dx:-8,dy:-8,anchor:'end'},
+    {at:[39.83,21.42],label:'La Mecque',color:G,r:5,dx:8,dy:4},
+    {at:[39.61,24.47],label:'Médine',color:G,r:5,dx:-8,dy:-6,anchor:'end'},
+    {at:[39.17,21.54],label:'Djedda',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[50.1,26.43],label:'Dhahran (Aramco)',color:Y,r:4.5,dx:8,dy:-8},
+    {at:[49.68,25.94],label:'Abqaiq',color:Y,r:4,dx:8,dy:10},
+    {at:[49.3,25.2],label:'Ghawar',color:Y,r:4.5,dx:8,dy:16},
+    {at:[48.8,27.9],label:'Safaniya',color:Y,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[38.06,24.09],label:'Yanbu',color:Y,r:4.5,dx:6,dy:18},
+    {at:[35.2,27.9],label:'NEOM',color:B,r:4.5,dx:8,dy:4},
+    {at:[37.9,26.6],label:'AlUla',color:B,r:3.5,dx:8,dy:4},
+    {at:[42.5,18.2],label:'Abha',color:W,r:3.5,dx:8,dy:4},
+    {at:[44.2,15.35],label:'Sanaa (Houthis)',color:R,r:4,dx:8,dy:4}
+  ],
+  labels:[{text:'NAJD',at:[44.5,26.6],fs:13,color:'#fff'},{text:'HEDJAZ',at:[38.6,23.0],fs:12,color:'#fff'},{text:'RUB AL-KHALI',at:[50.5,20.5],fs:13,color:'#cfd8e3'},{text:'IRAK',at:[44.5,31.6],fs:11},{text:'JORDANIE',at:[37.0,31.0],fs:10},{text:'KOWEÏT',at:[47.6,29.4],fs:9},{text:'QATAR',at:[51.2,25.0],fs:9},{text:'ÉMIRATS',at:[54.5,23.7],fs:10},{text:'OMAN',at:[56.0,20.5],fs:11},{text:'YÉMEN',at:[47.5,16.2],fs:11},{text:'IRAN',at:[53.5,30.5],fs:11},{text:'ÉGYPTE',at:[34.8,25.0],fs:10},{text:'MER ROUGE',at:[37.2,21.0],fs:11},{text:'GOLFE',at:[51.4,27.4],fs:10}],
+  lk:1.1, lpos:'bl', legend:[{text:'Arabie saoudite : environ 35 millions d\'habitants',color:G},{text:'Pétrole et oléoduc Est-Ouest (vers Yanbu)',color:Y},{text:'Projets de Vision 2030',color:B},{text:'Houthis (Yémen)',color:R}]});
+
+map({ name:'sa-golfe', res:'50m', w:1000, h:700, bbox:[43,20,60,31.5], title:'Les monarchies du Golfe : richesses, bases et rivalités', k:1.3,
+  fills:[{ids:['682'],color:G,op:0.35},{ids:['784'],color:Y,op:0.45},{ids:['634'],color:PU,op:0.6},{ids:['414','048'],color:B,op:0.5},{ids:['512'],color:O,op:0.35},{ids:['364'],color:R,op:0.3}],
+  markers:[
+    {at:[51.53,25.29],label:'Doha',color:W,r:4,dx:8,dy:4},
+    {at:[51.31,25.12],label:'Al-Udeid (base américaine)',color:B,r:4,dx:-8,dy:18,anchor:'end'},
+    {at:[51.53,25.9],label:'Ras Laffan (GNL, frappé en mars 2026)',color:R,r:4.5,dx:8,dy:-10},
+    {at:[50.58,26.22],label:'Manama (Ve flotte)',color:W,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[47.98,29.37],label:'Koweït',color:W,r:4,dx:8,dy:4},
+    {at:[54.37,24.45],label:'Abou Dhabi',color:W,r:4,dx:8,dy:10},
+    {at:[55.27,25.2],label:'Dubaï',color:W,r:4,dx:8,dy:-6},
+    {at:[56.35,25.12],label:'Fujaïrah (oléoduc évitant Ormuz)',color:Y,r:4,dx:8,dy:10},
+    {at:[58.4,23.6],label:'Mascate',color:W,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[46.72,24.71],label:'Riyad',color:W,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[56.3,26.6],label:'Ormuz',color:R,r:4.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[52.6,27.5],label:'South Pars / North Dome',color:Y,r:4,dx:8,dy:-8}
+  ],
+  lines:[{coords:[[54.2,24.0],[55.3,24.6],[56.35,25.12]],color:Y,width:2.2,dash:'6 4'}],
+  labels:[{text:'ARABIE SAOUDITE',at:[47.5,23.0],fs:13,color:'#fff'},{text:'IRAN',at:[54.5,29.8],fs:13,color:'#fff'},{text:'IRAK',at:[45.2,30.8],fs:11},{text:'OMAN',at:[56.8,21.5],fs:12,color:'#fff'},{text:'GOLFE PERSIQUE',at:[50.8,27.9],fs:11},{text:'GOLFE D\'OMAN',at:[59.0,24.2],fs:10}],
+  lk:1.1, lpos:'bl', legend:[{text:'Arabie saoudite',color:G},{text:'Émirats arabes unis',color:Y},{text:'Qatar',color:PU},{text:'Koweït et Bahreïn',color:B},{text:'Oman (médiateur)',color:O},{text:'Iran',color:R}]});
+}
 console.log('ok', set);
