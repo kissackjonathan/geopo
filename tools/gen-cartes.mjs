@@ -2415,4 +2415,42 @@ map({ name:'uk-iles', res:'50m', w:820, h:1000, bbox:[-11,49.6,2.5,61], title:'U
   ],
   lk:1.1, lpos:'tr', legend:[{text:'Royaume-Uni (référendum de 2016 par nation)',color:B},{text:'République d\'Irlande',color:G}]});
 }
+if (set === 'allemagne') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+const RDA=[[10.9,54.6],[14.3,54.6],[14.25,53.9],[14.4,53.3],[14.15,52.95],[14.6,52.6],[14.72,52.0],[14.95,51.5],[15.05,51.1],[14.85,50.9],[14.3,51.05],[14.0,50.88],[13.5,50.7],[13.0,50.55],[12.5,50.42],[12.2,50.32],[11.9,50.42],[11.3,50.45],[10.6,50.35],[10.0,50.6],[10.1,50.85],[9.95,51.1],[10.0,51.4],[10.55,51.6],[10.6,52.0],[10.95,52.3],[11.0,52.6],[11.6,52.9],[11.3,53.1],[10.6,53.35],[10.75,53.6],[10.9,54.0],[10.9,54.6]];
+const EST=[[14.25,53.9],[14.0,55.3],[17.9,55.3],[17.9,54.85],[17.8,54.1],[17.4,53.6],[17.4,53.1],[16.6,53.0],[16.3,52.4],[16.9,51.7],[17.6,51.4],[18.0,50.95],[18.4,50.6],[18.6,50.05],[17.7,50.25],[16.9,50.25],[16.3,50.62],[15.4,50.78],[14.85,50.9],[15.05,51.1],[14.95,51.5],[14.72,52.0],[14.6,52.6],[14.15,52.95],[14.4,53.3],[14.25,53.9]];
+const PRUS=[[19.4,54.3],[19.5,55.2],[21.2,55.4],[22.0,55.1],[22.8,54.9],[22.8,54.3],[22.0,53.6],[21.0,53.45],[20.0,53.6],[19.4,54.3]];
+map({ name:'de-division', res:'50m', w:1000, h:760, bbox:[4.5,46.8,24,55.6], title:'De la division à la réunification : l\'Allemagne de 1945 à 1990', k:1.25,
+  fills:[{ids:['276'],color:B,op:0.45}],
+  polys:[{coords:RDA,color:R,op:0.45},{coords:EST,color:O,op:0.45},{coords:PRUS,color:O,op:0.45}],
+  markers:[
+    {at:[9.3,51.4],label:'RFA (1949)',color:W,r:0.01,anchor:'middle'},
+    {at:[12.4,51.9],label:'RDA (1949)',color:W,r:0.01,anchor:'middle'},
+    {at:[17.0,51.15],label:'Silésie',color:W,r:0.01,anchor:'middle'},
+    {at:[16.0,53.7],label:'Poméranie',color:W,r:0.01,anchor:'middle'},
+    {at:[21.0,54.45],label:'Prusse-Orientale',color:W,r:0.01,anchor:'middle'},
+    {at:[13.4,52.52],label:'Berlin (mur 1961-1989)',color:Y,r:4.5,dx:6,dy:-8},
+    {at:[7.1,50.73],label:'Bonn, capitale de la RFA',color:Y,r:3.5,dx:6,dy:14},
+    {at:[14.6,51.2],label:'Ligne Oder-Neisse',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[11.08,49.45],label:'Nuremberg (procès 1945-1946)',color:Y,r:3,dx:6,dy:12},
+    {at:[13.06,52.4],label:'Potsdam (1945)',color:Y,r:3,dx:-6,dy:12,anchor:'end'},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'République fédérale d\'Allemagne (RFA)',color:B},{text:'République démocratique allemande (RDA)',color:R},{text:'Territoires de l\'Est perdus en 1945 (Pologne, URSS)',color:O}]});
+
+map({ name:'de-europe', res:'50m', w:1000, h:760, bbox:[-1,45,30,60.5], title:'L\'Allemagne au cœur de l\'Europe : énergie et sécurité (2026)', k:1.25,
+  fills:[{ids:['276'],color:B,op:0.7},{ids:['440'],color:G,op:0.4}],
+  lines:[{coords:[[28.6,60.6],[26,59.9],[22,58.6],[19,56.6],[15.5,55.2],[13.65,54.15]],color:R,width:3,dash:'6 3',label:'Nord Stream (saboté en 2022)',labelAt:[17.2,58.7],fs:13}],
+  markers:[
+    {at:[13.65,54.15],label:'Lubmin',color:R,r:4,dx:-6,dy:14,anchor:'end'},
+    {at:[8.1,53.55],label:'Wilhelmshaven (GNL)',color:Y,r:4,dx:-6,dy:-8,anchor:'end'},
+    {at:[7.6,49.44],label:'Ramstein (base américaine)',color:Y,r:4,dx:6,dy:12},
+    {at:[7.08,50.17],label:'Büchel (partage nucléaire)',color:Y,r:4,dx:-6,dy:-6,anchor:'end'},
+    {at:[24.9,54.9],label:'Brigade blindée 45 (Lituanie)',color:G,r:5,dx:-6,dy:16,anchor:'end'},
+    {at:[13.4,52.52],label:'Berlin',color:W,r:4,dx:6,dy:-6},
+    {at:[30.3,59.94],label:'Saint-Pétersbourg',color:W,r:3,dx:-6,dy:14,anchor:'end'},
+    {at:[21.0,52.23],label:'Varsovie',color:W,r:3,dx:6,dy:4},
+    {at:[2.35,48.86],label:'Paris',color:W,r:3,dx:6,dy:4},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Allemagne',color:B},{text:'Lituanie : première brigade allemande stationnée à l\'étranger',color:G},{text:'Gazoducs Nord Stream 1 et 2',color:R},{text:'Infrastructures stratégiques',color:Y}]});
+}
 console.log('ok', set);
