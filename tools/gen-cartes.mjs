@@ -1857,4 +1857,54 @@ map({ name:'pk-monde', res:'110m', w:1000, h:700, bbox:[20,5,125,52], title:'Le 
   labels:[{text:'CHINE',at:[100,35],fs:14,color:'#fff'},{text:'INDE',at:[78.5,21],fs:14,color:'#fff'},{text:'ARABIE',at:[45,20.5],fs:11,color:'#fff'},{text:'IRAN',at:[55,32],fs:12,color:'#fff'},{text:'TURQUIE',at:[36,38.3],fs:10,color:'#fff'},{text:'AFGH.',at:[66,34.5],fs:9,color:'#fff'},{text:'RUSSIE',at:[80,49],fs:12},{text:'OCÉAN INDIEN',at:[72,10],fs:13},{text:'MER D\'ARABIE',at:[63,17],fs:10}],
   lk:1.1, lpos:'bl', legend:[{text:'Pakistan',color:G},{text:'Chine et corridor CPEC',color:B},{text:'Partenaires sunnites (Arabie, Turquie)',color:Y},{text:'Inde, rival existentiel',color:R},{text:'Afghanistan (guerre) et Émirats (tensions)',color:O},{text:'Iran, voisin et médiation',color:PU}]});
 }
+if (set === 'ormuz') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'oz-carte', res:'10m', w:1000, h:780, bbox:[53.2,23.6,58.8,28.0], title:'Le détroit d\'Ormuz : îles, ports et couloirs de navigation', k:1.3,
+  fills:[{ids:['364'],color:R,op:0.3},{ids:['512'],color:O,op:0.4},{ids:['784'],color:Y,op:0.35}],
+  lines:[
+    {coords:[[54.6,26.0],[55.6,26.3],[56.2,26.5],[56.55,26.55],[56.85,26.3],[57.2,25.9],[57.6,25.4]],color:B,width:2.2,dash:'6 4'},
+    {coords:[[54.6,26.15],[55.6,26.45],[56.2,26.65],[56.62,26.68],[56.98,26.38],[57.35,25.95],[57.75,25.45]],color:B,width:2.2,dash:'6 4'},
+    {coords:[[53.65,23.85],[54.6,24.2],[55.5,24.6],[56.34,25.12]],color:Y,width:3},
+    {coords:[[53.2,27.6],[54.5,27.45],[55.8,27.4],[56.8,27.05],[57.3,26.4],[57.77,25.64]],color:G,width:2.4,dash:'3 4'}
+  ],
+  markers:[
+    {at:[56.27,27.18],label:'Bandar Abbas (base navale)',color:W,r:5,dx:8,dy:-8},
+    {at:[55.9,26.78],label:'Qeshm',color:R,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[56.46,27.06],label:'Ormuz (île)',color:R,r:3.5,dx:8,dy:4},
+    {at:[56.36,26.86],label:'Larak',color:R,r:3.5,dx:8,dy:8},
+    {at:[55.3,26.26],label:'Grande Tomb',color:PU,r:3.5,dx:8,dy:-6},
+    {at:[55.15,26.24],label:'Petite Tomb',color:PU,r:3,dx:-8,dy:-6,anchor:'end'},
+    {at:[55.03,25.88],label:'Abou Moussa',color:PU,r:3.5,dx:8,dy:6},
+    {at:[54.54,25.91],label:'Sirri',color:R,r:3,dx:-8,dy:-6,anchor:'end'},
+    {at:[53.98,26.53],label:'Kish',color:R,r:3,dx:-8,dy:4,anchor:'end'},
+    {at:[56.25,26.18],label:'Khasab',color:W,r:3.5,dx:-8,dy:8,anchor:'end'},
+    {at:[56.34,25.12],label:'Fujaïrah (terminal)',color:Y,r:5,dx:8,dy:6},
+    {at:[55.27,25.2],label:'Dubaï',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[55.94,25.79],label:'Ras el-Khaïmah',color:W,r:3,dx:-8,dy:10,anchor:'end'},
+    {at:[57.77,25.64],label:'Jask (terminal iranien)',color:G,r:4.5,dx:8,dy:-6},
+    {at:[54.37,24.47],label:'Abou Dhabi',color:W,r:4,dx:-6,dy:16,anchor:'end'}
+  ],
+  labels:[{text:'IRAN',at:[57.0,27.75],fs:16,color:'#fff'},{text:'OMAN',at:[57.9,24.4],fs:13,color:'#fff'},{text:'MUSANDAM',at:[56.3,25.95],fs:9,color:'#fff'},{text:'(Oman)',at:[56.3,25.82],fs:8,color:'#fff'},{text:'ÉMIRATS ARABES UNIS',at:[55.0,24.1],fs:11,color:'#fff'},{text:'GOLFE PERSIQUE',at:[54.2,26.0],fs:12},{text:'GOLFE D\'OMAN',at:[58.0,25.0],fs:12},{text:'≈ 33 km',at:[56.75,26.72],fs:11,color:'#ffd84a'},{text:'Couloirs de navigation',at:[57.95,26.35],fs:9,color:'#9fdcff'}],
+  lk:1.1, lpos:'tl', legend:[{text:'Iran',color:R},{text:'Oman',color:O},{text:'Émirats arabes unis',color:Y},{text:'Îles disputées (occupées par l\'Iran depuis 1971)',color:PU},{text:'Oléoduc Habshan-Fujaïrah (1,8 Mb/j)',color:Y},{text:'Oléoduc iranien Goreh-Jask',color:G},{text:'Couloirs entrant et sortant',color:B}]});
+
+map({ name:'oz-flux', res:'110m', w:1000, h:640, bbox:[-5,-8,145,52], title:'Ormuz, artère énergétique de l\'Asie : les flux de 2024', k:1.3,
+  fills:[{ids:['682','368','414','784','634','364'],color:Y,op:0.55},{ids:['156'],color:R,op:0.45},{ids:['356'],color:O,op:0.45},{ids:['392','410'],color:B,op:0.5}],
+  lines:[
+    {coords:[[56.4,26.5],[58.5,23.5],[62,20],[72,10],[80,5.5],[95,5.5],[103.8,1.3],[109,8],[114,18],[121.5,30.5]],color:R,width:4},
+    {coords:[[56.4,26.5],[61,23],[66,21],[72.8,19.0]],color:O,width:3},
+    {coords:[[114,18],[121,21.5],[126,28],[129,34.5]],color:B,width:2.6},
+    {coords:[[126,28],[132,31],[139.7,35.2]],color:B,width:2.6},
+    {coords:[[56.4,26.5],[58.5,23.5],[56,18],[51,13.5],[43.4,12.6],[39,18],[34.5,27],[32.5,30],[29,32.5],[20,34.5],[10,37.5]],color:G,width:2,dash:'6 4'},
+    {coords:[[49.68,25.94],[45,24.8],[40.5,24.3],[38.06,24.09]],color:W,width:2,dash:'4 3'}
+  ],
+  markers:[
+    {at:[56.4,26.5],label:'Ormuz : 20 Mb/j, 20 % de la consommation mondiale',color:W,r:5,dx:8,dy:-12},
+    {at:[103.8,1.3],label:'Malacca',color:W,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:W,r:3.5,dx:-8,dy:10,anchor:'end'},
+    {at:[32.5,30],label:'Suez',color:W,r:3.5,dx:-8,dy:-4,anchor:'end'},
+    {at:[38.06,24.09],label:'Yanbu',color:W,r:3.5,dx:-8,dy:4,anchor:'end'}
+  ],
+  labels:[{text:'CHINE',at:[103,35],fs:14,color:'#fff'},{text:'INDE',at:[78.5,22],fs:12,color:'#fff'},{text:'JAPON',at:[140,39.5],fs:10,color:'#fff'},{text:'CORÉE',at:[128.5,37.8],fs:9,color:'#fff'},{text:'EUROPE',at:[12,47],fs:12},{text:'OCÉAN INDIEN',at:[75,-3],fs:12},{text:'AFRIQUE',at:[20,8],fs:12}],
+  lk:1.1, lpos:'bl', legend:[{text:'Exportateurs du Golfe',color:Y},{text:'Vers la Chine (premier client)',color:R},{text:'Vers l\'Inde',color:O},{text:'Vers le Japon et la Corée du Sud',color:B},{text:'Vers l\'Europe par la mer Rouge',color:G},{text:'Oléoduc saoudien Est-Ouest (contournement)',color:W}]});
+}
 console.log('ok', set);
