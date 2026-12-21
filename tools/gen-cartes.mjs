@@ -2091,4 +2091,50 @@ map({ name:'bs-flux', res:'50m', w:1000, h:700, bbox:[20,34,45,48], title:'Les d
   labels:[{text:'MER NOIRE',at:[34.5,43.2],fs:15},{text:'MÉDITERRANÉE',at:[22.5,35],fs:12},{text:'TURQUIE',at:[34,39],fs:15,color:'#fff'},{text:'RUSSIE',at:[41,46.5],fs:14,color:'#fff'},{text:'UKRAINE',at:[32,47.6],fs:13,color:'#fff'},{text:'ROUMANIE',at:[24.5,45.8],fs:11,color:'#fff'},{text:'BULGARIE',at:[24.8,42.7],fs:11,color:'#fff'},{text:'GRÈCE',at:[22.2,39.6],fs:11,color:'#fff'},{text:'GÉORGIE',at:[43.5,42.3],fs:10,color:'#fff'},{text:'MER ÉGÉE',at:[25.0,38.6],fs:10},{text:'CRIMÉE (annexée)',at:[34.3,45.2],fs:9,color:'#fff'}],
   lk:1.05, lpos:'bl', legend:[{text:'Exportations russes et kazakhes',color:R},{text:'Corridor ukrainien (depuis 2023)',color:Y},{text:'Gazoducs sous-marins vers la Turquie',color:G},{text:'Riverains de l\'OTAN',color:B}]});
 }
+if (set === 'frontieres') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'fn-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Murs, barrières et frontières disputées dans le monde (2026)', k:1.5,
+  markers:[
+    {at:[-106,31.5],label:'États-Unis / Mexique',color:R,r:4,dx:-6,dy:14,anchor:'end'},
+    {at:[35.2,31.8],label:'Israël / Cisjordanie',color:R,r:4,dx:6,dy:8},
+    {at:[74.5,34.5],label:'Cachemire',color:Y,r:4,dx:6,dy:-6},
+    {at:[127,38.3],label:'DMZ coréenne',color:R,r:4,dx:6,dy:4},
+    {at:[88.5,24.5],label:'Inde / Bangladesh',color:R,r:3.5,dx:6,dy:2},
+    {at:[-10,26],label:'Sahara occidental',color:R,r:4,dx:-6,dy:4,anchor:'end'},
+    {at:[26,53.5],label:'Front oriental de l\'UE',color:R,r:4,dx:-6,dy:-8,anchor:'end'},
+    {at:[36,48],label:'Front en Ukraine',color:Y,r:4,dx:6,dy:-6},
+    {at:[103,14.3],label:'Thaïlande / Cambodge',color:Y,r:3.5,dx:-6,dy:-4,anchor:'end'},
+    {at:[-60,6.5],label:'Essequibo',color:Y,r:3.5,dx:6,dy:6},
+    {at:[38,14.8],label:'Éthiopie / Érythrée',color:Y,r:3.5,dx:-6,dy:14,anchor:'end'},
+    {at:[-42,72],label:'Groenland',color:PU,r:3.5,dx:6,dy:4},
+    {at:[114,10],label:'Mer de Chine méridionale',color:B,r:3.5,dx:6,dy:16},
+    {at:[33.3,35.1],label:'Chypre',color:R,r:3,dx:-6,dy:-4,anchor:'end'},
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Murs et barrières',color:R},{text:'Frontières terrestres disputées ou en guerre',color:Y},{text:'Frontières maritimes disputées',color:B},{text:'Souveraineté contestée',color:PU}]});
+
+map({ name:'fn-europe', res:'50m', w:1000, h:860, bbox:[-12,35,40,71], title:'L\'espace Schengen et ses frontières (2026)', k:1.3,
+  fills:[{ids:['040','208','250','276','380','528','578','705','752'],color:O,op:0.75},
+    {ids:['056','100','191','203','233','246','300','348','352','428','438','440','442','470','616','620','642','703','724','756'],color:B,op:0.6},
+    {ids:['643','112'],color:R,op:0.35}],
+  lines:[
+    {coords:[[27.9,70.0],[28.8,69.0],[29.5,67.7],[30.1,65.7],[29.6,64.2],[31.5,62.8],[28.0,60.5]],color:R,width:3.5},
+    {coords:[[27.7,57.8],[27.4,56.4],[26.6,55.7],[25.7,54.3],[23.5,53.9],[23.7,52.3],[23.6,51.5]],color:R,width:3.5},
+    {coords:[[20.3,46.2],[19.0,46.15],[18.9,45.9]],color:R,width:3.5},
+    {coords:[[26.3,41.7],[26.6,41.2],[26.1,40.6]],color:R,width:3.5},
+    {coords:[[22.4,54.35],[20.5,54.4],[19.6,54.45]],color:R,width:3.5},
+    {coords:[[27.8,57.6],[28.2,56.2],[27.6,55.8]],color:R,width:3.5}
+  ],
+  markers:[
+    {at:[6.37,49.46],label:'Schengen (1985)',color:W,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[39.5,67.3],label:'Frontière finno-russe fermée (2023)',color:R,r:0.01,dx:0,dy:0,anchor:'end'},
+    {at:[24,52.8],label:'Pologne : « Bouclier Est »',color:R,r:0.01,dx:10,dy:22},
+    {at:[26.4,41.3],label:'Évros (Grèce / Turquie)',color:R,r:0.01,dx:8,dy:14},
+    {at:[19.6,46.1],label:'Hongrie / Serbie (2015)',color:R,r:0.01,dx:-8,dy:16,anchor:'end'},
+    {at:[20.5,54.7],label:'Kaliningrad',color:W,r:3,dx:-8,dy:-6,anchor:'end'},
+    {at:[-5.35,36.0],label:'Ceuta et Melilla',color:R,r:3.5,dx:8,dy:10},
+    {at:[12.6,35.5],label:'Lampedusa',color:Y,r:3.5,dx:8,dy:4},
+  ],
+  labels:[{text:'RUSSIE',at:[36,60],fs:15,color:'#fff'},{text:'BIÉLORUSSIE',at:[28.2,53.3],fs:9,color:'#fff'},{text:'ROYAUME-UNI',at:[-2,53.5],fs:10,color:'#fff'},{text:'IRLANDE',at:[-8.2,53.2],fs:9,color:'#fff'},{text:'UKRAINE',at:[31.5,49],fs:11,color:'#fff'},{text:'TURQUIE',at:[33,39],fs:11,color:'#fff'}],
+  lk:1.1, lpos:'tl', legend:[{text:'Schengen avec contrôles aux frontières intérieures',color:O},{text:'Autres membres de Schengen',color:B},{text:'Clôtures et barrières extérieures',color:R}]});
+}
 console.log('ok', set);
