@@ -1742,4 +1742,50 @@ map({ name:'sa-golfe', res:'50m', w:1000, h:700, bbox:[43,20,60,31.5], title:'Le
   labels:[{text:'ARABIE SAOUDITE',at:[47.5,23.0],fs:13,color:'#fff'},{text:'IRAN',at:[54.5,29.8],fs:13,color:'#fff'},{text:'IRAK',at:[45.2,30.8],fs:11},{text:'OMAN',at:[56.8,21.5],fs:12,color:'#fff'},{text:'GOLFE PERSIQUE',at:[50.8,27.9],fs:11},{text:'GOLFE D\'OMAN',at:[59.0,24.2],fs:10}],
   lk:1.1, lpos:'bl', legend:[{text:'Arabie saoudite',color:G},{text:'Émirats arabes unis',color:Y},{text:'Qatar',color:PU},{text:'Koweït et Bahreïn',color:B},{text:'Oman (médiateur)',color:O},{text:'Iran',color:R}]});
 }
+if (set === 'japon') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'jp-carte', res:'50m', w:1000, h:900, bbox:[122,23,150,46.5], title:'Le Japon : un archipel en première ligne', k:1.3,
+  fills:[{ids:['392'],color:G,op:0.45},{ids:['156'],color:R,op:0.2},{ids:['408'],color:R,op:0.35},{ids:['410'],color:B,op:0.3},{ids:['643'],color:O,op:0.25},{ids:['158'],color:B,op:0.3}],
+  markers:[
+    {at:[139.69,35.69],label:'Tokyo',color:W,r:5,dx:8,dy:4},
+    {at:[135.5,34.69],label:'Osaka',color:W,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[132.46,34.39],label:'Hiroshima',color:W,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[129.87,32.75],label:'Nagasaki',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[141.35,43.06],label:'Sapporo',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[141.03,37.42],label:'Fukushima',color:Y,r:4,dx:8,dy:4},
+    {at:[127.68,26.21],label:'Okinawa (bases américaines)',color:B,r:4.5,dx:8,dy:10},
+    {at:[123.5,25.75],label:'Senkaku / Diaoyu',color:R,r:4.5,dx:8,dy:-16},
+    {at:[131.87,37.24],label:'Takeshima / Dokdo',color:R,r:4.5,dx:8,dy:-6},
+    {at:[147.0,44.4],label:'Kouriles du Sud',color:R,r:4.5,dx:-8,dy:-12,anchor:'end'},
+    {at:[139.35,35.28],label:'Yokosuka (VIIe flotte)',color:B,r:3.5,dx:8,dy:16},
+    {at:[123.0,24.45],label:'Yonaguni (110 km de Taïwan)',color:Y,r:3.5,dx:8,dy:14},
+    {at:[126.98,37.57],label:'Séoul',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[125.75,39.02],label:'Pyongyang',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[121.5,25.05],label:'Taipei',color:W,r:0.01,dx:0,dy:0}
+  ],
+  labels:[{text:'JAPON',at:[138.3,37.0],fs:16,color:'#fff'},{text:'CHINE',at:[124.5,43.5],fs:13,color:'#fff'},{text:'CORÉE DU NORD',at:[128.0,40.8],fs:11,color:'#fff'},{text:'CORÉE DU SUD',at:[128.2,36.0],fs:10,color:'#fff'},{text:'RUSSIE',at:[136.0,45.8],fs:12,color:'#fff'},{text:'TAÏWAN',at:[124.3,23.6],fs:10,color:'#fff'},{text:'MER DU JAPON',at:[134.5,40.5],fs:12},{text:'OCÉAN PACIFIQUE',at:[144.5,33.0],fs:13},{text:'MER DE CHINE ORIENTALE',at:[126.0,30.0],fs:11},{text:'HOKKAIDO',at:[143.0,43.0],fs:10,color:'#cfd8e3'},{text:'HONSHU',at:[140.0,39.0],fs:10,color:'#cfd8e3'},{text:'KYUSHU',at:[131.0,32.0],fs:10,color:'#cfd8e3'},{text:'RYUKYU',at:[129.6,27.8],fs:10,color:'#cfd8e3'}],
+  lk:1.1, lpos:'tl', legend:[{text:'Japon : environ 123 millions d\'habitants',color:G},{text:'Territoires disputés',color:R},{text:'Alliés et bases américaines',color:B},{text:'Fukushima (2011) et îles frontières',color:Y}]});
+
+map({ name:'jp-empire', res:'110m', w:1000, h:760, bbox:[88,-12,170,55], title:'L\'Empire japonais : de Taïwan (1895) à l\'apogée de 1942', k:1.3,
+  fills:[{ids:['392'],color:R,op:0.85},{ids:['158','410','408'],color:R,op:0.6},{ids:['608','360','458','104','704','418','116','096','626'],color:O,op:0.5},{ids:['764'],color:Y,op:0.4}],
+  polys:[
+    {coords:[[118,40],[120,40.5],[121.5,39],[124.5,40],[128,42],[130.5,42.5],[131,44.5],[134,48],[130,48.5],[127.5,50],[125,53],[121,53.3],[119,50],[115.5,47],[119.5,46],[118,42],[118,40]].reverse(),color:R,op:0.5},
+    {coords:[[110,20],[117,23],[119.5,26],[122,30],[121,32],[120.5,36],[118,38],[116,40],[113,40],[112,36],[112,30],[109,24],[110,20]].reverse(),color:O,op:0.45}
+  ],
+  markers:[
+    {at:[139.69,35.69],label:'Tokyo',color:W,r:4.5,dx:8,dy:4},
+    {at:[160.5,22.5],label:'Pearl Harbor (7 déc. 1941) →',color:W,r:0.01,dx:0,dy:0},
+    {at:[160.0,-9.4],label:'Guadalcanal (1942-1943)',color:W,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[103.85,1.29],label:'Singapour (fév. 1942)',color:W,r:4,dx:8,dy:4},
+    {at:[118.78,32.06],label:'Nankin (1937)',color:W,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[125.3,43.9],label:'Mandchoukouo (1932)',color:W,r:0.01,dx:0,dy:-2},
+    {at:[129.87,32.75],label:'Nagasaki',color:Y,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[132.46,34.39],label:'Hiroshima',color:Y,r:3.5,dx:-6,dy:-8,anchor:'end'},
+    {at:[166.6,19.3],label:'Wake',color:W,r:3,dx:-6,dy:14,anchor:'end'},
+    {at:[145.75,15.2],label:'Saipan (1944)',color:W,r:3.5,dx:8,dy:4},
+    {at:[127.68,26.21],label:'Okinawa (1945)',color:W,r:3.5,dx:8,dy:10}
+  ],
+  labels:[{text:'CHINE',at:[103,33],fs:13,color:'#fff'},{text:'URSS',at:[110,52],fs:12},{text:'INDE BRITANNIQUE',at:[92,24],fs:10},{text:'AUSTRALIE',at:[134,-8],fs:12},{text:'OCÉAN PACIFIQUE',at:[155,32],fs:13},{text:'Midway (juin 1942) →',at:[163,27.5],fs:10,color:'#fff'}],
+  lk:1.1, lpos:'bl', legend:[{text:'Japon et colonies (Taïwan 1895, Corée 1910, Mandchourie 1931-1932)',color:R},{text:'Conquêtes de 1937-1942',color:O},{text:'Thaïlande, alliée du Japon',color:Y}]});
+}
 console.log('ok', set);
