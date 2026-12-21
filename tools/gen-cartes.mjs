@@ -1421,4 +1421,48 @@ map({ name:'clim-risques', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1()
   ],
   lk:1.25, lpos:'bl', legend:[{text:'Pays parmi les plus vulnérables',color:R},{text:'Petits États insulaires et glaces',color:B},{text:'Sécheresses',color:O},{text:'Écosystèmes menacés',color:G}]});
 }
+if (set === 'migrations') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2';
+map({ name:'mig-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Réfugiés et déplacés : origines et pays d\'accueil (fin 2025)', k:1.5,
+  fills:[{ids:['004','728','729','760','804','862'],color:R,op:0.55},{ids:['170','276','792','800','364','148','586'],color:B,op:0.5}],
+  markers:[
+    {at:[30,15],label:'Soudan',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[38.5,35],label:'Syrie',color:'#fff',r:0.01,dx:0,dy:-4,anchor:'middle'},
+    {at:[66,34],label:'Afghanistan',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[31,49],label:'Ukraine',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-66,7],label:'Venezuela',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-74,3],label:'Colombie',color:'#fff',r:0.01,dx:-34,dy:14,anchor:'middle'},
+    {at:[10,51],label:'Allemagne',color:'#fff',r:0.01,dx:-6,dy:-8,anchor:'end'},
+    {at:[32.5,1.5],label:'Ouganda',color:'#fff',r:0.01,dx:0,dy:10,anchor:'middle'}
+  ],
+  lines:[
+    {coords:[[66,34],[54,32]],color:Y,width:2.2,arrow:true},
+    {coords:[[38.5,35],[34,39]],color:Y,width:2.2,arrow:true},
+    {coords:[[31,49],[14,51]],color:Y,width:2.2,arrow:true},
+    {coords:[[-66,7],[-73,5]],color:Y,width:2.2,arrow:true},
+    {coords:[[30,10],[19,13]],color:Y,width:2.2,arrow:true},
+    {coords:[[-90,15],[-100,30]],color:O,width:2.2,dash:'5 3',arrow:true},
+    {coords:[[15,32],[13,38]],color:O,width:2.2,dash:'5 3',arrow:true}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Principaux pays d\'origine des réfugiés',color:R},{text:'Principaux pays d\'accueil',color:B},{text:'Flux de réfugiés vers les voisins',color:Y},{text:'Routes migratoires vers le Nord',color:O}]});
+
+map({ name:'mig-routes', res:'50m', w:1000, h:640, bbox:[-20,22,40,52], title:'Les routes migratoires vers l\'Union européenne (2025-2026)', k:1.2,
+  fills:[],
+  lines:[
+    {coords:[[-14.8,25.5],[-15.4,27.6]],color:O,width:3,arrow:true,label:'Afrique de l\'Ouest - Canaries',labelAt:[-19.5,24.6],fs:12},
+    {coords:[[1,35.7],[-1,37.6]],color:Y,width:3,arrow:true,label:'Méditerranée occidentale',labelAt:[-2.5,34.6],fs:12},
+    {coords:[[13,32.9],[12.6,35.5]],color:R,width:3.5,arrow:true,label:'Méditerranée centrale',labelAt:[4.5,33.6],fs:12},
+    {coords:[[22,32.8],[24.5,34.9]],color:R,width:3,arrow:true,label:'Libye orientale - Crète',labelAt:[24.5,32.3],fs:12},
+    {coords:[[27,38],[26.3,39]],color:PU,width:3,arrow:true,label:'Méditerranée orientale',labelAt:[28,37.3],fs:12},
+    {coords:[[26,41.5],[21.5,42.8],[19.5,45.5]],color:B,width:3,dash:'6 3',arrow:true,label:'Balkans occidentaux',labelAt:[22.8,44],fs:12},
+    {coords:[[2.5,50.9],[1.4,51.1]],color:G,width:3,arrow:true,label:'Manche',labelAt:[2.2,49.9],fs:12}
+  ],
+  markers:[
+    {at:[12.6,35.5],label:'Lampedusa',color:'#fff',r:3.5,dx:8,dy:4},
+    {at:[-5.3,35.9],label:'Ceuta',color:'#fff',r:3,dx:-8,dy:12,anchor:'end'},
+    {at:[19.8,41.3],label:'Albanie (centres italiens)',color:'#fff',r:3,dx:-8,dy:-6,anchor:'end'},
+    {at:[13.2,32.9],label:'Tripoli',color:'#fff',r:3,dx:-8,dy:12,anchor:'end'}
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Méditerranée centrale et Crète',color:R},{text:'Méditerranée occidentale',color:Y},{text:'Canaries',color:O},{text:'Méditerranée orientale',color:PU},{text:'Balkans occidentaux',color:B},{text:'Manche (vers le Royaume-Uni)',color:G}]});
+}
 console.log('ok', set);
