@@ -2137,4 +2137,20 @@ map({ name:'fn-europe', res:'50m', w:1000, h:860, bbox:[-12,35,40,71], title:'L\
   labels:[{text:'RUSSIE',at:[36,60],fs:15,color:'#fff'},{text:'BIÉLORUSSIE',at:[28.2,53.3],fs:9,color:'#fff'},{text:'ROYAUME-UNI',at:[-2,53.5],fs:10,color:'#fff'},{text:'IRLANDE',at:[-8.2,53.2],fs:9,color:'#fff'},{text:'UKRAINE',at:[31.5,49],fs:11,color:'#fff'},{text:'TURQUIE',at:[33,39],fs:11,color:'#fff'}],
   lk:1.1, lpos:'tl', legend:[{text:'Schengen avec contrôles aux frontières intérieures',color:O},{text:'Autres membres de Schengen',color:B},{text:'Clôtures et barrières extérieures',color:R}]});
 }
+if (set === 'droit') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'dr-cpi', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La Cour pénale internationale et ses absents (2026)', k:1.5,
+  fills:[{ids:['840','156','643','356','376','792','364','682','360','586','818'],color:R,op:0.5},
+    {ids:['854','466','562','148','862','108','608'],color:O,op:0.7},
+    {ids:['804'],color:Y,op:0.6}],
+  markers:[
+    {at:[4.3,52.08],label:'La Haye (CIJ, CPI)',color:W,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[36.68,-3.37],label:'Arusha (TPIR)',color:B,r:3.5,dx:8,dy:4},
+    {at:[-13.23,8.48],label:'Freetown (TSSL)',color:B,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[104.9,11.55],label:'Phnom Penh (CETC)',color:B,r:3.5,dx:8,dy:4},
+    {at:[4.3,52.08],label:'',color:W,r:0.01},
+    {at:[-77,39],label:'États-Unis : sanctions contre la CPI',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Grandes puissances non membres de la CPI',color:R},{text:'Retraits (Burundi, Philippines, Sahel, Tchad, Venezuela)',color:O},{text:'Ukraine (membre depuis 2025)',color:Y},{text:'Tribunaux pénaux internationaux ou mixtes',color:B}]});
+}
 console.log('ok', set);
