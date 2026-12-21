@@ -1811,4 +1811,50 @@ map({ name:'br-carte', res:'50m', w:1000, h:960, bbox:[-75,-34.5,-33,6], title:'
   labels:[{text:'AMAZONIE',at:[-62,-5],fs:16,color:'#fff'},{text:'CERRADO',at:[-48,-12.5],fs:12,color:'#cfd8e3'},{text:'NORDESTE',at:[-40,-7.5],fs:12,color:'#cfd8e3'},{text:'SUD-EST',at:[-45,-19.5],fs:12,color:'#cfd8e3'},{text:'SUD',at:[-52,-28.5],fs:12,color:'#cfd8e3'},{text:'PANTANAL',at:[-57,-18.5],fs:10,color:'#cfd8e3'},{text:'OCÉAN ATLANTIQUE',at:[-38,-28],fs:13},{text:'VENEZUELA',at:[-65,5.4],fs:10},{text:'COLOMBIE',at:[-73,2.5],fs:10},{text:'PÉROU',at:[-73.5,-10.5],fs:10},{text:'BOLIVIE',at:[-64.5,-17],fs:10},{text:'PARAGUAY',at:[-58.5,-23],fs:9},{text:'ARGENTINE',at:[-63,-29.5],fs:10},{text:'URUGUAY',at:[-55.8,-32.6],fs:9},{text:'GUYANE (France)',at:[-52.5,4.6],fs:8}],
   lk:1.1, lpos:'bl', legend:[{text:'Brésil : 213 millions d\'habitants, 8,5 millions de km²',color:G},{text:'Amazonie (forêt)',color:'#2f9e5b'},{text:'« Arc de la déforestation »',color:O},{text:'Ressources (pétrole, fer, soja)',color:Y},{text:'Infrastructures stratégiques',color:B}]});
 }
+if (set === 'pakistan') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'pk-carte', res:'50m', w:1000, h:860, bbox:[60,23.5,80,39.8], title:'Le Pakistan : un État entre Indus, Cachemire et frontière afghane', k:1.3,
+  fills:[{ids:['586'],color:G,op:0.4},{ids:['356'],color:R,op:0.25},{ids:['004'],color:O,op:0.3},{ids:['156'],color:B,op:0.25},{ids:['364'],color:PU,op:0.2}],
+  lines:[
+    {coords:[[74.65,32.85],[74.1,33.3],[73.9,33.9],[74.1,34.4],[74.6,34.7],[75.4,34.65],[76.1,34.6],[76.7,34.85],[77.05,35.0]],color:R,width:3,dash:'6 4'},
+    {coords:[[75.99,39.47],[75.42,36.85],[74.3,35.92],[73.05,33.69],[70.9,31.83],[66.99,30.18],[64.5,27.5],[62.33,25.13]],color:B,width:2.6,dash:'8 4'},
+    {coords:[[75.6,35.3],[74.5,35.7],[73.5,35.2],[72.6,34.3],[71.9,33.0],[71.2,31.5],[70.7,29.5],[69.5,28.2],[68.5,27.0],[68.3,25.5],[67.5,24.2]],color:'#7fc8ff',width:2.2}
+  ],
+  markers:[
+    {at:[73.05,33.69],label:'Islamabad / Rawalpindi (GHQ)',color:W,r:5,dx:-10,dy:18,anchor:'end'},
+    {at:[74.35,31.55],label:'Lahore',color:W,r:4.5,dx:8,dy:4},
+    {at:[67.0,24.86],label:'Karachi',color:W,r:5,dx:8,dy:10},
+    {at:[71.58,34.01],label:'Peshawar',color:W,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[66.99,30.18],label:'Quetta',color:W,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[62.33,25.13],label:'Gwadar (port chinois)',color:B,r:4.5,dx:8,dy:14},
+    {at:[60.64,25.29],label:'Chabahar (port indo-iranien)',color:PU,r:3.5,dx:4,dy:-10},
+    {at:[69.17,34.53],label:'Kaboul',color:W,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[77.2,28.61],label:'New Delhi',color:W,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[74.8,34.08],label:'Srinagar',color:W,r:3.5,dx:4,dy:20},
+    {at:[73.21,34.15],label:'Abbottabad (Ben Laden, 2011)',color:Y,r:3.5,dx:8,dy:-14},
+    {at:[71.68,29.4],label:'Bahawalpur (frappé en mai 2025)',color:R,r:3.5,dx:8,dy:4},
+    {at:[75.32,34.01],label:'Pahalgam (avril 2025)',color:R,r:3.5,dx:8,dy:6},
+    {at:[77.1,35.4],label:'Siachen',color:R,r:3.5,dx:8,dy:-6},
+    {at:[64.4,28.8],label:'Chagai (essais nucléaires 1998)',color:Y,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[75.42,36.85],label:'Khunjerab',color:B,r:3,dx:8,dy:4}
+  ],
+  labels:[{text:'PENDJAB',at:[72.3,30.8],fs:12,color:'#fff'},{text:'SIND',at:[68.6,26.2],fs:12,color:'#fff'},{text:'BALOUTCHISTAN',at:[65.6,27.3],fs:12,color:'#fff'},{text:'KHYBER',at:[71.3,35.3],fs:10,color:'#fff'},{text:'PAKHTUNKHWA',at:[71.3,34.85],fs:10,color:'#fff'},{text:'GILGIT-BALTISTAN',at:[73.4,36.3],fs:10,color:'#fff'},{text:'AFGHANISTAN',at:[65.5,33.4],fs:13,color:'#fff'},{text:'INDE',at:[76.8,30.0],fs:14,color:'#fff'},{text:'CHINE',at:[78.5,37.8],fs:13,color:'#fff'},{text:'IRAN',at:[61.0,31.0],fs:12,color:'#fff'},{text:'MER D\'ARABIE',at:[64.0,24.0],fs:11},{text:'Ligne Durand',at:[68.6,31.9],fs:9,color:'#ffd0a0'},{text:'Indus',at:[70.2,28.9],fs:10,color:'#7fc8ff'},{text:'Ligne de contrôle',at:[76.4,33.0],fs:9,color:'#ffb0b0'}],
+  lk:1.1, lpos:'tl', legend:[{text:'Pakistan : environ 250 millions d\'habitants',color:G},{text:'Inde et ligne de contrôle au Cachemire',color:R},{text:'Afghanistan des talibans (guerre ouverte en 2026)',color:O},{text:'Corridor économique Chine-Pakistan (CPEC)',color:B},{text:'Indus',color:'#7fc8ff'}]});
+
+map({ name:'pk-monde', res:'110m', w:1000, h:700, bbox:[20,5,125,52], title:'Le Pakistan dans son environnement stratégique (2026)', k:1.3,
+  fills:[{ids:['586'],color:G,op:0.85},{ids:['156'],color:B,op:0.55},{ids:['682'],color:Y,op:0.55},{ids:['792'],color:Y,op:0.35},{ids:['356'],color:R,op:0.5},{ids:['004'],color:O,op:0.55},{ids:['364'],color:PU,op:0.4},{ids:['050'],color:G,op:0.3},{ids:['784'],color:O,op:0.25}],
+  markers:[
+    {at:[73.05,33.69],label:'Islamabad (médiation États-Unis-Iran, 2026)',color:W,r:5,dx:10,dy:22},
+    {at:[116.4,39.9],label:'Pékin : allié « de tous les temps »',color:W,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[46.72,24.71],label:'Riyad (pacte de défense, 2025)',color:W,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[32.86,39.93],label:'Ankara',color:W,r:3.5,dx:8,dy:-6},
+    {at:[51.39,35.69],label:'Téhéran',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[77.2,28.61],label:'New Delhi',color:W,r:4,dx:8,dy:10},
+    {at:[90.41,23.81],label:'Dacca (ex-Pakistan oriental, 1971)',color:W,r:3.5,dx:8,dy:4},
+    {at:[62.33,25.13],label:'Gwadar',color:B,r:3.5,dx:-6,dy:16,anchor:'end'}
+  ],
+  lines:[{coords:[[75.99,39.47],[75.42,36.85],[73.05,33.69],[66.99,30.18],[62.33,25.13]],color:B,width:2.4,dash:'7 4'}],
+  labels:[{text:'CHINE',at:[100,35],fs:14,color:'#fff'},{text:'INDE',at:[78.5,21],fs:14,color:'#fff'},{text:'ARABIE',at:[45,20.5],fs:11,color:'#fff'},{text:'IRAN',at:[55,32],fs:12,color:'#fff'},{text:'TURQUIE',at:[36,38.3],fs:10,color:'#fff'},{text:'AFGH.',at:[66,34.5],fs:9,color:'#fff'},{text:'RUSSIE',at:[80,49],fs:12},{text:'OCÉAN INDIEN',at:[72,10],fs:13},{text:'MER D\'ARABIE',at:[63,17],fs:10}],
+  lk:1.1, lpos:'bl', legend:[{text:'Pakistan',color:G},{text:'Chine et corridor CPEC',color:B},{text:'Partenaires sunnites (Arabie, Turquie)',color:Y},{text:'Inde, rival existentiel',color:R},{text:'Afghanistan (guerre) et Émirats (tensions)',color:O},{text:'Iran, voisin et médiation',color:PU}]});
+}
 console.log('ok', set);

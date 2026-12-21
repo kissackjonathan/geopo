@@ -1,5 +1,5 @@
 // Bump this version each time the app files change, so phones pick up the update.
-const CACHE = 'geopo-v44';
+const CACHE = 'geopo-v45';
 const ASSETS = [
   './',
   'index.html',
@@ -85,6 +85,7 @@ const ASSETS = [
   'cours/arabie.html', 'cours/img/sa-carte.svg', 'cours/img/sa-golfe.svg',
   'cours/japon.html', 'cours/img/jp-carte.svg', 'cours/img/jp-empire.svg',
   'cours/bresil.html', 'cours/img/br-carte.svg',
+  'cours/pakistan.html', 'cours/img/pk-carte.svg', 'cours/img/pk-monde.svg',
   'cours/img/monde-detroits.svg',
   'cours/img/moyen-orient-routes.svg',
   'cours/img/ormuz-zoom.svg',
