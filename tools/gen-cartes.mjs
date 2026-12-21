@@ -1581,4 +1581,44 @@ map({ name:'eo-mernoire', res:'50m', w:1000, h:620, bbox:[26.5,40.3,42,48.2], ti
   ],
   lk:1.0, lpos:'bl', legend:[{text:'Territoires ukrainiens occupés',color:DR},{text:'Riverains membres de l\'OTAN et de l\'UE',color:B},{text:'Corridor maritime ukrainien (depuis 2023)',color:G}]});
 }
+if (set === 'iran') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'ir-carte', res:'50m', w:1000, h:780, bbox:[43,24.5,64,40.5], title:'L\'Iran : un plateau-forteresse et une mosaïque de peuples', k:1.3,
+  fills:[{ids:['364'],color:G,op:0.35}],
+  labels:[{text:'PERSES (environ 60 %)',at:[53.5,33],fs:15,color:'#fff'},{text:'AZÉRIS',at:[48.0,37.0],fs:13,color:Y},{text:'KURDES',at:[46.3,35.4],fs:13,color:Y},{text:'LORS',at:[48.4,33.3],fs:11,color:Y},{text:'ARABES',at:[49.4,30.5],fs:12,color:Y},{text:'BALOUTCHES',at:[60.6,27.6],fs:12,color:Y},{text:'TURKMÈNES',at:[55.6,37.7],fs:11,color:Y},{text:'IRAK',at:[44.2,33],fs:12},{text:'TURQUIE',at:[43.6,39.4],fs:11},{text:'AFGHANISTAN',at:[63.2,33.4],fs:11},{text:'PAKISTAN',at:[63.2,27.2],fs:11},{text:'TURKMÉNISTAN',at:[59.6,39.6],fs:11},{text:'MER CASPIENNE',at:[51,39.7],fs:12},{text:'GOLFE PERSIQUE',at:[51.4,27.2],fs:12},{text:'ZAGROS',at:[50.9,31.6],fs:11,color:'#cfd8e3'},{text:'ELBOURZ',at:[52.6,36.7],fs:11,color:'#cfd8e3'},{text:'DASHT-E KAVIR',at:[55.2,34.4],fs:11,color:'#cfd8e3'}],
+  markers:[
+    {at:[51.39,35.69],label:'Téhéran',color:W,r:5,dx:8,dy:-6},
+    {at:[59.6,36.3],label:'Mechhed',color:W,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[51.67,32.65],label:'Ispahan',color:W,r:4,dx:8,dy:4},
+    {at:[46.29,38.08],label:'Tabriz',color:W,r:4,dx:8,dy:14},
+    {at:[52.53,29.6],label:'Chiraz',color:W,r:4,dx:8,dy:4},
+    {at:[50.88,34.64],label:'Qom',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[48.67,31.32],label:'Ahvaz',color:W,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[56.27,27.18],label:'Bandar Abbas',color:W,r:3.5,dx:8,dy:-4},
+    {at:[60.86,29.5],label:'Zahedan',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[52.89,30.2],label:'Persépolis',color:Y,r:3.5,dx:8,dy:-6},
+    {at:[56.5,26.6],label:'Détroit d\'Ormuz',color:R,r:4,dx:8,dy:14}
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Iran : environ 92 millions d\'habitants',color:G},{text:'Minorités (régions principales)',color:Y},{text:'Grandes villes',color:W}]});
+
+map({ name:'ir-energie', res:'50m', w:1000, h:700, bbox:[44,24,62,38.5], title:'Pétrole, gaz et nucléaire : les sites stratégiques de l\'Iran', k:1.3,
+  fills:[{ids:['364'],color:G,op:0.3},{ids:['634','784','682','368','414','048','512'],color:B,op:0.25}],
+  markers:[
+    {at:[51.73,33.72],label:'Natanz (enrichissement)',color:R,r:4.5,dx:8,dy:4},
+    {at:[50.99,34.88],label:'Fordo',color:R,r:4.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[51.67,32.65],label:'Ispahan (conversion)',color:R,r:4.5,dx:8,dy:12},
+    {at:[49.24,34.37],label:'Arak',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[50.84,28.83],label:'Bouchehr (centrale)',color:R,r:4.5,dx:-8,dy:14,anchor:'end'},
+    {at:[50.32,29.24],label:'Kharg (90 % des exportations de brut)',color:Y,r:4.5,dx:-8,dy:-10,anchor:'end'},
+    {at:[48.3,30.35],label:'Abadan (raffinerie)',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[52.6,27.5],label:'Assalouyeh : South Pars (gaz partagé avec le Qatar)',color:Y,r:4.5,dx:8,dy:-8},
+    {at:[57.77,25.64],label:'Jask',color:Y,r:3.5,dx:8,dy:4},
+    {at:[60.64,25.3],label:'Chabahar (port indien)',color:B,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[56.27,27.18],label:'Bandar Abbas (marine)',color:B,r:4,dx:8,dy:-6},
+    {at:[51.39,35.69],label:'Téhéran',color:W,r:4,dx:8,dy:-6}
+  ],
+  lines:[{coords:[[55.8,26.8],[56.4,26.4],[57.1,25.9]],color:R,width:3,dash:'6 4'}],
+  labels:[{text:'QATAR',at:[51.2,25.0],fs:10},{text:'ÉMIRATS',at:[54.6,24.4],fs:10},{text:'ARABIE SAOUDITE',at:[46.5,25.6],fs:11},{text:'IRAK',at:[44.8,32.5],fs:11},{text:'KOWEÏT',at:[47.4,29.6],fs:9},{text:'OMAN',at:[57.3,24.4],fs:10},{text:'GOLFE PERSIQUE',at:[50.3,27.3],fs:11},{text:'GOLFE D\'OMAN',at:[59.2,24.6],fs:11}],
+  lk:1.1, lpos:'tl', legend:[{text:'Sites nucléaires',color:R},{text:'Pétrole et gaz',color:Y},{text:'Ports et bases navales',color:B},{text:'Détroit d\'Ormuz',color:R}]});
+}
 console.log('ok', set);
