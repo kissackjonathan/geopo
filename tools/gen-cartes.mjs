@@ -2188,4 +2188,41 @@ map({ name:'rl-islam', res:'50m', w:1000, h:700, bbox:[-18,5,75,45], title:'Sunn
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Majorité chiite',color:G},{text:'Forte présence chiite ou zaydite',color:Y},{text:'Majorité sunnite',color:B},{text:'Oman (ibadite)',color:PU}]});
 }
+if (set === 'demographie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+const F1=['562','148','706','180','140','466','024','108','508'];
+const F2=['566','728','729','854','324','694','430','384','120','266','178','800','834','231','646','454','894','716','204','768','478','686','270','624','004','887','232','586','598','090','288','404','368','516','226'];
+const F3=['818','012','360','682','376','862','068','600','320','340','504','748','426','710','072','400','760','434','795','860','762','417','398','218','604','222','558','590','104','262','242','050'];
+const F4=['840','250','356','036','554','484','076','364','608','704','608','352','372','208','616','288','496','031','051','268','144','524','188','214','332','458','512','414','634','048','784','788','203','233','428','440','348','642','112','498','688','807','070','191','008','499','056','528','192','858','604'];
+const F5=['156','410','392','158','643','276','380','724','804','124','826','792','032','152','170','764','703','100','300','620','040','756','246','752','578','702','344','705','630'];
+map({ name:'dm-fecondite', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La fécondité dans le monde (enfants par femme, ordres de grandeur 2024-2025)', k:1.5,
+  fills:[{ids:F5,color:PU,op:0.6},{ids:F4,color:B,op:0.55},{ids:F3,color:G,op:0.55},{ids:F2,color:O,op:0.6},{ids:F1,color:R,op:0.7}],
+  markers:[
+    {at:[127.8,36.5],label:'Corée du Sud 0,8',color:W,r:3,dx:4,dy:20},
+    {at:[139.7,35.7],label:'Japon 1,14',color:W,r:3,dx:8,dy:-6},
+    {at:[116.4,39.9],label:'Chine ~1,0',color:W,r:3,dx:-6,dy:-6,anchor:'end'},
+    {at:[77.2,28.6],label:'Inde 1,9',color:W,r:3,dx:-6,dy:-6,anchor:'end'},
+    {at:[2.35,48.85],label:'France 1,56',color:W,r:3,dx:-6,dy:4,anchor:'end'},
+    {at:[2.1,13.5],label:'Niger ~6',color:W,r:3,dx:-6,dy:12,anchor:'end'},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Moins de 1,5 (très basse)',color:PU},{text:'1,5 à 2,1 (sous le remplacement)',color:B},{text:'2,1 à 3',color:G},{text:'3 à 4,5',color:O},{text:'Plus de 4,5',color:R}]});
+
+const DOWN=['156','392','410','643','804','380','724','616','642','100','300','620','688','191','070','112','498','008','276','348','203','703','440','428','233','764','192','158','268','051'];
+const UP=['562','148','706','180','140','466','024','108','508','566','728','729','854','324','694','430','384','120','266','178','800','834','231','646','454','894','716','204','768','478','686','270','624','004','887','232','586','598','090','288','404','368','516','226','818','012','760','400','760'];
+map({ name:'dm-2050', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Qui gagne et qui perd des habitants d\'ici 2050 ? (projections ONU, variante moyenne)', k:1.5,
+  fills:[{ids:DOWN,color:PU,op:0.6},{ids:UP,color:O,op:0.6}],
+  markers:[
+    {at:[78.9,22.5],label:'Inde ≈ 1,68 Md',color:W,r:4,dx:-6,dy:14,anchor:'end'},
+    {at:[104,35],label:'Chine ≈ 1,26 Md',color:W,r:4,dx:6,dy:-6},
+    {at:[-98,39],label:'États-Unis ≈ 380 M',color:W,r:4,dx:6,dy:-6},
+    {at:[69.3,30.4],label:'Pakistan ≈ 370 M',color:W,r:3.5,dx:-6,dy:-8,anchor:'end'},
+    {at:[8.1,9.1],label:'Nigeria ≈ 360 M',color:W,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[113.9,-1.5],label:'Indonésie ≈ 320 M',color:W,r:3.5,dx:6,dy:12},
+    {at:[-51.9,-10.8],label:'Brésil ≈ 230 M',color:W,r:3.5,dx:6,dy:4},
+    {at:[23.6,-2.9],label:'RDC ≈ 220 M',color:W,r:3.5,dx:-6,dy:12,anchor:'end'},
+    {at:[40.5,9.1],label:'Éthiopie ≈ 215 M',color:W,r:3.5,dx:6,dy:4},
+    {at:[90.4,23.7],label:'Bangladesh ≈ 205 M',color:W,r:3,dx:6,dy:10},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Population en baisse d\'ici 2050',color:PU},{text:'Forte croissance (souvent plus de 40 %)',color:O},{text:'Les 10 pays les plus peuplés en 2050',color:W}]});
+}
 console.log('ok', set);
