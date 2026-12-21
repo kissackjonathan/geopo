@@ -1788,4 +1788,27 @@ map({ name:'jp-empire', res:'110m', w:1000, h:760, bbox:[88,-12,170,55], title:'
   labels:[{text:'CHINE',at:[103,33],fs:13,color:'#fff'},{text:'URSS',at:[110,52],fs:12},{text:'INDE BRITANNIQUE',at:[92,24],fs:10},{text:'AUSTRALIE',at:[134,-8],fs:12},{text:'OCÉAN PACIFIQUE',at:[155,32],fs:13},{text:'Midway (juin 1942) →',at:[163,27.5],fs:10,color:'#fff'}],
   lk:1.1, lpos:'bl', legend:[{text:'Japon et colonies (Taïwan 1895, Corée 1910, Mandchourie 1931-1932)',color:R},{text:'Conquêtes de 1937-1942',color:O},{text:'Thaïlande, alliée du Japon',color:Y}]});
 }
+if (set === 'bresil') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'br-carte', res:'50m', w:1000, h:960, bbox:[-75,-34.5,-33,6], title:'Le Brésil : un pays-continent', k:1.3,
+  fills:[{ids:['076'],color:G,op:0.25}],
+  polys:[{coords:[[-73.8,-7.3],[-72,-10],[-66,-10.5],[-60,-13.5],[-55,-15],[-50.5,-13.5],[-48,-9],[-44,-6],[-44,-2.5],[-50,0],[-51.5,4],[-60,5],[-67,2],[-70,0],[-73.8,-7.3]].reverse(),color:'#2f9e5b',op:0.55}],
+  lines:[{coords:[[-60,-13.5],[-55,-12],[-52,-10],[-49.5,-7],[-48,-4],[-47,-2.5]],color:O,width:3,dash:'7 4'}],
+  markers:[
+    {at:[-47.88,-15.79],label:'Brasília',color:W,r:5,dx:8,dy:-6},
+    {at:[-46.63,-23.55],label:'São Paulo',color:W,r:5,dx:-8,dy:6,anchor:'end'},
+    {at:[-43.2,-22.9],label:'Rio de Janeiro',color:W,r:4.5,dx:8,dy:4},
+    {at:[-38.5,-12.97],label:'Salvador',color:W,r:4,dx:8,dy:4},
+    {at:[-34.88,-8.05],label:'Recife',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-60.02,-3.12],label:'Manaus (zone franche)',color:W,r:4,dx:8,dy:-6},
+    {at:[-48.5,-1.45],label:'Belém (COP30)',color:W,r:4,dx:8,dy:-8},
+    {at:[-54.59,-25.41],label:'Itaipu (barrage binational)',color:B,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-41.5,-24.5],label:'Pré-sal (pétrole offshore)',color:Y,r:5,dx:8,dy:14},
+    {at:[-44.4,-2.37],label:'Alcântara (base spatiale)',color:B,r:3.5,dx:8,dy:4},
+    {at:[-50.15,-6.05],label:'Carajás (fer)',color:Y,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[-56.1,-15.6],label:'Mato Grosso (soja)',color:Y,r:4,dx:-8,dy:4,anchor:'end'}
+  ],
+  labels:[{text:'AMAZONIE',at:[-62,-5],fs:16,color:'#fff'},{text:'CERRADO',at:[-48,-12.5],fs:12,color:'#cfd8e3'},{text:'NORDESTE',at:[-40,-7.5],fs:12,color:'#cfd8e3'},{text:'SUD-EST',at:[-45,-19.5],fs:12,color:'#cfd8e3'},{text:'SUD',at:[-52,-28.5],fs:12,color:'#cfd8e3'},{text:'PANTANAL',at:[-57,-18.5],fs:10,color:'#cfd8e3'},{text:'OCÉAN ATLANTIQUE',at:[-38,-28],fs:13},{text:'VENEZUELA',at:[-65,5.4],fs:10},{text:'COLOMBIE',at:[-73,2.5],fs:10},{text:'PÉROU',at:[-73.5,-10.5],fs:10},{text:'BOLIVIE',at:[-64.5,-17],fs:10},{text:'PARAGUAY',at:[-58.5,-23],fs:9},{text:'ARGENTINE',at:[-63,-29.5],fs:10},{text:'URUGUAY',at:[-55.8,-32.6],fs:9},{text:'GUYANE (France)',at:[-52.5,4.6],fs:8}],
+  lk:1.1, lpos:'bl', legend:[{text:'Brésil : 213 millions d\'habitants, 8,5 millions de km²',color:G},{text:'Amazonie (forêt)',color:'#2f9e5b'},{text:'« Arc de la déforestation »',color:O},{text:'Ressources (pétrole, fer, soja)',color:Y},{text:'Infrastructures stratégiques',color:B}]});
+}
 console.log('ok', set);
