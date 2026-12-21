@@ -2300,4 +2300,39 @@ map({ name:'gm-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.2, lpos:'bl', legend:[{text:'Alliés (frontières actuelles)',color:B},{text:'Axe : Allemagne, Italie, Japon',color:R},{text:'Alliés de l\'Axe',color:O},{text:'Neutres',color:W}]});
 }
+if (set === 'empires') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+const ROME=[[-10,36],[-9.8,43.8],[-4.5,48.7],[-6,50],[-5.5,55],[-1.8,55.1],[2,53],[4.3,51.9],[6.2,51.8],[7.2,50.5],[8.5,50.3],[9.6,49.3],[10.6,48.8],[12,48.9],[13.6,48.5],[16.5,48.2],[18.8,47.8],[19.2,46.4],[21.2,46.2],[22.5,47.6],[24.5,47.9],[26,47.3],[27.2,45.8],[28.3,45.4],[29.7,45.2],[30.5,44],[33,41.5],[40,41.3],[42,41.8],[44.5,41.5],[46,40.2],[45.5,38],[44.5,36],[47.8,31.2],[48.5,30],[46,29.8],[43,31],[39,31],[38.5,29.2],[36.6,27.2],[35,28],[34,27],[33.6,22.5],[30,22.5],[25,29.4],[20,30.3],[15,31],[11.5,32],[10,33.6],[8,34],[5,34.8],[2,35],[-1,34.6],[-4.5,34],[-6.5,33.8],[-8,34.6],[-10,36]];
+const OTT=[[15.8,44.9],[16.6,46.4],[17.5,47.6],[19.5,48.3],[22.2,48.3],[24.5,48.2],[26.6,48.3],[28.5,48.6],[30.3,47.9],[32.5,47],[34.5,46.4],[36.8,45.5],[38,45],[39.5,44],[41.6,41.6],[43.5,41.3],[44.5,40],[44.3,37.7],[45.8,35.5],[46.2,33],[48.2,30.4],[48.5,29.2],[47.5,28.4],[44,29.2],[40.5,27],[39,21.5],[37.2,22.5],[35.5,24.5],[34.5,27.5],[33.6,22],[30,22],[25,29.5],[20,30.3],[15,30.8],[11.5,32],[10,33.2],[8.2,34.2],[2,34.5],[-1.8,35],[-1.8,36.2],[5,38],[9,38.6],[12.2,36.3],[15.6,36.2],[18.8,39.4],[19.2,40.2],[19.3,41.8],[17.5,43],[16.2,43.7],[15.8,44.9]];
+map({ name:'em-mediterranee', res:'50m', w:1000, h:700, bbox:[-11,19,52,57], title:'Deux empires méditerranéens : Rome (117) et les Ottomans (vers 1683)', k:1.3,
+  polys:[{coords:ROME,color:R,op:0.38},{coords:OTT,color:B,op:0.42}],
+  lines:[{coords:[[-5.5,55],[-1.8,55.1]],color:R,width:3,label:'Mur d\'Hadrien',labelAt:[-11,56.3],fs:12},{coords:[[6.2,51.8],[7.2,50.5],[8.5,50.3],[9.6,49.3],[10.6,48.8],[12,48.9],[13.6,48.5],[16.5,48.2]],color:R,width:2.5,dash:'5 3',label:'Limes Rhin-Danube',labelAt:[2.5,50.9],fs:12}],
+  markers:[
+    {at:[12.5,41.9],label:'Rome',color:R,r:5,dx:-8,dy:14,anchor:'end'},
+    {at:[28.97,41.01],label:'Constantinople / Istanbul',color:B,r:5,dx:6,dy:-8},
+    {at:[16.37,48.21],label:'Vienne (sièges 1529, 1683)',color:Y,r:4.5,dx:6,dy:-8},
+    {at:[29.9,31.2],label:'Alexandrie',color:W,r:3.5,dx:-6,dy:16,anchor:'middle'},
+    {at:[44.4,33.3],label:'Bagdad',color:W,r:3.5,dx:6,dy:4},
+    {at:[39.83,21.42],label:'La Mecque',color:W,r:3.5,dx:6,dy:4},
+    {at:[10.3,36.85],label:'Carthage / Tunis',color:W,r:3.5,dx:-6,dy:-8,anchor:'end'},
+    {at:[35.2,31.78],label:'Jérusalem',color:W,r:3,dx:6,dy:-6},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Empire romain à son apogée (Trajan, 117)',color:R},{text:'Empire ottoman vers 1683 (avec vassaux)',color:B},{text:'Zones communes aux deux empires',color:PU}]});
+
+const MONG=[[24,48],[28,52],[36,55],[44,57],[52,58],[60,57],[68,55.5],[78,54],[88,52.5],[98,52.5],[108,52.5],[117,51.5],[122,50],[128,47],[131,43],[129.5,41.5],[127,39.5],[126.5,37.5],[126,34.5],[121.5,31],[121.8,28],[119.5,25],[116,22.5],[111,21],[108.5,21.5],[106.5,22.5],[102,22.5],[98.5,24.5],[97.5,28],[92,28],[86,28],[80,30],[76,33.5],[73,35.5],[70,33],[66,29],[62,25.5],[57,26],[53,27],[50.5,29],[48.5,30],[47,31.5],[45.5,33],[44,34.5],[41.5,36.5],[38.5,37],[36.3,37],[33,37.8],[29.5,39],[28.5,41],[31,41.3],[36,41.6],[40,41.3],[42,42.5],[40,45],[36.5,45.5],[33,46],[30.5,46.6],[27.5,47.2],[24,48]];
+map({ name:'em-mongols', res:'110m', w:1000, h:620, bbox:[18,8,146,64], title:'L\'Empire mongol vers 1279, le plus vaste empire continu de l\'histoire', k:1.3,
+  polys:[{coords:MONG,color:O,op:0.5}],
+  markers:[
+    {at:[102.8,47.2],label:'Karakorum',color:Y,r:5,dx:6,dy:-8},
+    {at:[116.4,39.9],label:'Khanbaliq (Pékin)',color:Y,r:4.5,dx:6,dy:4},
+    {at:[44.4,33.3],label:'Bagdad (sac de 1258)',color:R,r:4.5,dx:8,dy:14},
+    {at:[45.9,48.5],label:'Saraï (Horde d\'Or)',color:W,r:4,dx:6,dy:-6},
+    {at:[66.96,39.65],label:'Samarcande',color:W,r:3.5,dx:6,dy:12},
+    {at:[48.3,38.1],label:'Tabriz (Ilkhanat)',color:W,r:3.5,dx:6,dy:-8},
+    {at:[30.5,50.45],label:'Kiev (prise en 1240)',color:R,r:3.5,dx:6,dy:-8},
+    {at:[35.3,32.55],label:'Aïn Djalout (1260)',color:G,r:3.5,dx:-4,dy:18,anchor:'end'},
+    {at:[130,33.3],label:'Invasions du Japon (1274, 1281)',color:G,r:3.5,dx:-6,dy:22,anchor:'end'},
+  ],
+  lk:1.05, lpos:'br', legend:[{text:'Empire mongol et khanats (vers 1279)',color:O},{text:'Défaites mongoles',color:G}]});
+}
 console.log('ok', set);
