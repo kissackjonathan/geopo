@@ -2262,4 +2262,42 @@ map({ name:'rk-expropriations', res:'110m', w:1000, h:540, proj:d3.geoNaturalEar
   ],
   lk:1.2, lpos:'bl', legend:[{text:'Nationalisation ou expropriation marquante',color:O}]});
 }
+if (set === 'guerres') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b4';
+map({ name:'gm-front', res:'50m', w:1000, h:820, bbox:[-0.5,47.2,8.6,51.6], title:'Le front de l\'Ouest (1914-1918)', k:1.3,
+  fills:[{ids:['250'],color:B,op:0.35},{ids:['056'],color:B,op:0.5},{ids:['276','442'],color:GR,op:0.5},{ids:['528','756'],color:W,op:0.15}],
+  lines:[{coords:[[2.75,51.13],[2.88,50.85],[2.9,50.69],[2.78,50.36],[2.75,50.2],[2.72,50.0],[2.8,49.7],[3.0,49.55],[3.32,49.42],[3.7,49.42],[4.03,49.3],[4.5,49.2],[4.95,49.17],[5.35,49.2],[5.55,48.92],[6.05,48.9],[6.6,48.6],[6.95,48.32],[7.1,47.95],[7.12,47.72],[7.17,47.5]], color:R, width:3, label:'Front stabilisé (1915-1917)', labelAt:[-0.4,50.75], fs:13},
+    {coords:[[2.3,49.6],[2.85,48.95],[3.6,48.8],[4.6,48.75],[5.2,48.95]], color:Y, width:2, dash:'6 4', label:'Avancée allemande maximale (septembre 1914)', labelAt:[0.0,48.6], fs:12}],
+  markers:[
+    {at:[2.35,48.86],label:'Paris',color:W,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[2.13,48.8],label:'Versailles (1919)',color:W,r:3,dx:-8,dy:14,anchor:'end'},
+    {at:[3.2,48.95],label:'La Marne (1914, 1918)',color:Y,r:4,dx:6,dy:16},
+    {at:[5.39,49.16],label:'Verdun (1916)',color:R,r:5,dx:8,dy:4},
+    {at:[2.65,50.0],label:'La Somme (1916)',color:R,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[2.88,50.85],label:'Ypres (1914-1917)',color:R,r:4.5,dx:8,dy:4},
+    {at:[2.77,50.38],label:'Vimy (1917)',color:R,r:3.5,dx:8,dy:4},
+    {at:[3.65,49.44],label:'Chemin des Dames (1917)',color:R,r:4,dx:6,dy:-10},
+    {at:[2.91,49.43],label:'Rethondes (11 nov. 1918)',color:W,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[5.4,50.85],label:'Belgique (neutre envahie)',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[7.5,49.9],label:'Empire allemand',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'br', legend:[{text:'France et Belgique (Alliés)',color:B},{text:'Empire allemand',color:GR},{text:'Ligne de front 1915-1917',color:R},{text:'Avancée allemande de 1914',color:Y}]});
+
+const AX=['276','380','392','040'], AXA=['348','642','100','246','764','703'], NEU=['724','620','756','752','372','792'];
+const AL=['840','826','643','804','112','156','250','124','036','554','710','356','616','056','528','578','300','688','070','191','705','499','807','008','076','484','203','208','442','233','428','440','268','051','031','398','860','417','762','795','498'];
+map({ name:'gm-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La Seconde Guerre mondiale : belligérants et grandes batailles', k:1.5,
+  fills:[{ids:AL,color:B,op:0.5},{ids:AX,color:R,op:0.65},{ids:AXA,color:O,op:0.6},{ids:NEU,color:W,op:0.3}],
+  markers:[
+    {at:[44.5,48.7],label:'Stalingrad',color:Y,r:3.5,dx:6,dy:4},
+    {at:[-0.6,49.3],label:'Normandie',color:Y,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[19.2,50.03],label:'Auschwitz',color:W,r:3,dx:4,dy:-8},
+    {at:[28.9,30.8],label:'El-Alamein',color:Y,r:3.5,dx:-6,dy:10,anchor:'end'},
+    {at:[-157.9,21.35],label:'Pearl Harbor',color:Y,r:3.5,dx:6,dy:4},
+    {at:[-177.4,28.2],label:'Midway',color:Y,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[132.45,34.4],label:'Hiroshima',color:W,r:3.5,dx:6,dy:12},
+    {at:[118.8,32.05],label:'Nankin',color:W,r:3,dx:-6,dy:4,anchor:'end'},
+    {at:[159.9,-9.4],label:'Guadalcanal',color:Y,r:3,dx:-6,dy:14,anchor:'end'},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Alliés (frontières actuelles)',color:B},{text:'Axe : Allemagne, Italie, Japon',color:R},{text:'Alliés de l\'Axe',color:O},{text:'Neutres',color:W}]});
+}
 console.log('ok', set);
