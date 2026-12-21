@@ -1658,4 +1658,45 @@ map({ name:'tr-influence', res:'110m', w:1000, h:700, bbox:[5,-3,72,50], title:'
   labels:[{text:'MONDE TURCIQUE',at:[62,46],fs:14,color:Y},{text:'MER NOIRE',at:[34,43.3],fs:10},{text:'MÉDITERRANÉE',at:[18,35.3],fs:11},{text:'MER ROUGE',at:[38.6,19],fs:10},{text:'OCÉAN INDIEN',at:[62,8],fs:12}],
   lk:1.1, lpos:'bl', legend:[{text:'Turquie',color:G},{text:'États turcophones (Organisation des États turciques)',color:Y},{text:'Partenaires (drones, accords de défense)',color:B},{text:'Présence militaire turque',color:R}]});
 }
+if (set === 'israel') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', IL='#5ec2ff';
+map({ name:'is-region', res:'110m', w:1000, h:760, bbox:[24,10,62,42], title:'Israël dans son environnement stratégique', k:1.3,
+  fills:[{ids:['376'],color:IL,op:0.95},{ids:['818','400'],color:G,op:0.45},{ids:['784','048','504','729'],color:Y,op:0.45},{ids:['364'],color:R,op:0.5},{ids:['887'],color:O,op:0.45},{ids:['422'],color:O,op:0.45},{ids:['682'],color:PU,op:0.3}],
+  lines:[{coords:[[51.4,35.7],[35.2,31.8]],color:R,width:2,dash:'6 4'},{coords:[[44.2,15.4],[35.0,29.6]],color:O,width:2,dash:'6 4'}],
+  markers:[
+    {at:[35.2,31.78],label:'Jérusalem',color:W,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[51.4,35.7],label:'Téhéran (1 600 km)',color:W,r:4,dx:8,dy:-6},
+    {at:[44.2,15.35],label:'Sanaa (Houthis, 2 000 km)',color:W,r:4,dx:8,dy:4},
+    {at:[35.5,33.89],label:'Beyrouth (Hezbollah)',color:W,r:3.5,dx:8,dy:-8},
+    {at:[36.3,33.5],label:'Damas',color:W,r:3.5,dx:8,dy:8},
+    {at:[54.4,24.45],label:'Abou Dhabi',color:W,r:3.5,dx:8,dy:4},
+    {at:[50.6,26.2],label:'Manama',color:W,r:3,dx:-8,dy:-6,anchor:'end'},
+    {at:[31.2,30.05],label:'Le Caire',color:W,r:3.5,dx:-8,dy:4,anchor:'end'}
+  ],
+  labels:[{text:'IRAN',at:[55,32],fs:14,color:'#fff'},{text:'ARABIE SAOUDITE',at:[45,23.5],fs:12,color:'#fff'},{text:'ÉGYPTE',at:[29.5,26.5],fs:12},{text:'YÉMEN',at:[47.5,16],fs:11},{text:'IRAK',at:[43.5,33],fs:11},{text:'SOUDAN',at:[30,15.5],fs:11},{text:'TURQUIE',at:[34,39.3],fs:11},{text:'MER ROUGE',at:[38.2,20.5],fs:10},{text:'MÉDITERRANÉE',at:[28.5,34.0],fs:11}],
+  lk:1.1, lpos:'bl', legend:[{text:'Israël',color:IL},{text:'Traités de paix (Égypte 1979, Jordanie 1994)',color:G},{text:'Accords d\'Abraham (2020)',color:Y},{text:'Arabie saoudite (normalisation suspendue)',color:PU},{text:'Iran et ses alliés (« axe de la résistance »)',color:R},{text:'Alliés de l\'Iran : Hezbollah (Liban), Houthis (Yémen)',color:O}]});
+
+map({ name:'is-nord', res:'10m', w:900, h:820, bbox:[34.85,32.45,36.65,34.05], title:'Le front nord : Liban, Golan et sud de la Syrie', k:1.3,
+  fills:[{ids:['376'],color:IL,op:0.6},{ids:['422'],color:G,op:0.3},{ids:['760'],color:'#9aa5b1',op:0.3},{ids:['400'],color:'#9aa5b1',op:0.25}],
+  polys:[
+    {coords:[[35.69,33.28],[35.86,33.34],[35.96,32.9],[35.88,32.68],[35.65,32.72],[35.69,33.28]],color:Y,op:0.75},
+    {coords:[[35.86,33.34],[35.97,33.38],[36.05,33.1],[36.02,32.82],[35.96,32.9],[35.86,33.34]],color:R,op:0.45},
+    {coords:[[35.1,33.09],[35.1,33.34],[35.25,33.37],[35.48,33.33],[35.52,33.27],[35.5,33.1],[35.1,33.09]],color:O,op:0.5}
+  ],
+  lines:[{coords:[[35.24,33.34],[35.42,33.32],[35.5,33.3],[35.53,33.38],[35.6,33.48]],color:'#fff',width:1.6,dash:'4 3'}],
+  markers:[
+    {at:[35.5,33.89],label:'Beyrouth',color:W,r:4,dx:8,dy:-6},
+    {at:[35.2,33.27],label:'Tyr',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[35.37,33.56],label:'Saïda',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[36.3,33.51],label:'Damas',color:W,r:4,dx:8,dy:4},
+    {at:[34.99,32.8],label:'Haïfa',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[35.57,33.21],label:'Kiryat Shmona',color:W,r:3,dx:8,dy:-6},
+    {at:[35.82,33.42],label:'Mont Hermon',color:Y,r:3.5,dx:8,dy:-6},
+    {at:[35.53,32.8],label:'Lac de Tibériade',color:B,r:0.01,dx:-6,dy:4,anchor:'end'},
+    {at:[35.95,33.25],label:'Kuneitra',color:W,r:3,dx:8,dy:4},
+    {at:[36.1,32.62],label:'Deraa',color:W,r:3,dx:8,dy:4}
+  ],
+  labels:[{text:'LIBAN',at:[35.85,33.8],fs:14,color:'#fff'},{text:'SYRIE',at:[36.4,33.0],fs:14,color:'#fff'},{text:'ISRAËL',at:[35.25,32.95],fs:13,color:'#fff'},{text:'MÉDITERRANÉE',at:[35.0,33.65],fs:11},{text:'Litani',at:[35.36,33.38],fs:9,color:'#fff'}],
+  lk:1.1, lpos:'bl', legend:[{text:'Israël',color:IL},{text:'Golan (occupé en 1967, annexé en 1981)',color:Y},{text:'Zone tampon occupée en Syrie depuis décembre 2024',color:R},{text:'Sud-Liban : zone de la résolution 1701 (sud du Litani)',color:O}]});
+}
 console.log('ok', set);
