@@ -1907,4 +1907,49 @@ map({ name:'oz-flux', res:'110m', w:1000, h:640, bbox:[-5,-8,145,52], title:'Orm
   labels:[{text:'CHINE',at:[103,35],fs:14,color:'#fff'},{text:'INDE',at:[78.5,22],fs:12,color:'#fff'},{text:'JAPON',at:[140,39.5],fs:10,color:'#fff'},{text:'CORÉE',at:[128.5,37.8],fs:9,color:'#fff'},{text:'EUROPE',at:[12,47],fs:12},{text:'OCÉAN INDIEN',at:[75,-3],fs:12},{text:'AFRIQUE',at:[20,8],fs:12}],
   lk:1.1, lpos:'bl', legend:[{text:'Exportateurs du Golfe',color:Y},{text:'Vers la Chine (premier client)',color:R},{text:'Vers l\'Inde',color:O},{text:'Vers le Japon et la Corée du Sud',color:B},{text:'Vers l\'Europe par la mer Rouge',color:G},{text:'Oléoduc saoudien Est-Ouest (contournement)',color:W}]});
 }
+if (set === 'malacca') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'ml-carte', res:'10m', w:1000, h:860, bbox:[94.5,-1.2,105.5,8.0], title:'Le détroit de Malacca : 900 km entre Sumatra et la péninsule malaise', k:1.3,
+  fills:[{ids:['458'],color:O,op:0.35},{ids:['360'],color:R,op:0.3},{ids:['702'],color:B,op:0.9},{ids:['764'],color:Y,op:0.3}],
+  lines:[{coords:[[95.0,6.4],[97.0,5.6],[98.6,4.3],[100.0,3.1],[101.2,2.2],[102.4,1.6],[103.4,1.18],[103.85,1.15],[104.4,1.28],[105.2,2.0]],color:W,width:2.6,dash:'7 4'}],
+  markers:[
+    {at:[103.82,1.29],label:'Singapour',color:B,r:5,dx:8,dy:-10},
+    {at:[103.6,1.12],label:'Phillips Channel (2,7 km)',color:R,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[102.25,2.19],label:'Malacca',color:W,r:4.5,dx:8,dy:-6},
+    {at:[101.39,3.0],label:'Port Klang',color:W,r:4,dx:8,dy:4},
+    {at:[101.69,3.14],label:'Kuala Lumpur',color:W,r:4,dx:8,dy:-10},
+    {at:[100.33,5.41],label:'Penang (1786)',color:W,r:4,dx:8,dy:4},
+    {at:[98.67,3.59],label:'Medan',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[95.32,5.55],label:'Banda Aceh',color:W,r:4,dx:8,dy:14},
+    {at:[104.03,1.1],label:'Batam',color:W,r:3,dx:6,dy:16},
+    {at:[105.4,-0.95],label:'Palembang (Srivijaya) ↓',color:Y,r:0.01,dx:0,dy:0,anchor:'end'},
+    {at:[98.3,7.9],label:'Phuket',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[101.45,1.67],label:'Dumai (pétrole)',color:Y,r:3.5,dx:-8,dy:10,anchor:'end'}
+  ],
+  labels:[{text:'SUMATRA',at:[100.2,0.3],fs:15,color:'#fff'},{text:'(Indonésie)',at:[100.2,-0.05],fs:10,color:'#fff'},{text:'MALAISIE',at:[102.3,4.4],fs:14,color:'#fff'},{text:'PÉNINSULE',at:[102.3,4.0],fs:9,color:'#fff'},{text:'THAÏLANDE',at:[100.9,7.5],fs:11,color:'#fff'},{text:'MER D\'ANDAMAN',at:[96.4,7.3],fs:12},{text:'DÉTROIT DE MALACCA',at:[99.3,3.0],fs:11,color:'#9fdcff'},{text:'MER DE CHINE MÉRIDIONALE',at:[104.6,4.2],fs:10},{text:'Îles Riau',at:[104.7,0.6],fs:9,color:'#fff'}],
+  lk:1.1, lpos:'bl', legend:[{text:'Malaisie',color:O},{text:'Indonésie',color:R},{text:'Singapour',color:B},{text:'Thaïlande',color:Y},{text:'Route maritime principale',color:W}]});
+
+map({ name:'ml-routes', res:'50m', w:1000, h:760, bbox:[78,-12,125,28], title:'Le « dilemme de Malacca » : passages et contournements', k:1.3,
+  fills:[{ids:['156'],color:R,op:0.35},{ids:['104'],color:O,op:0.4},{ids:['360'],color:Y,op:0.25},{ids:['458','702'],color:B,op:0.35},{ids:['356'],color:G,op:0.25}],
+  lines:[
+    {coords:[[80,5.5],[92,6],[96,5.8],[100,3.1],[103.8,1.2],[106,3],[110,8],[114,16],[118,22]],color:W,width:3},
+    {coords:[[90,-2],[100,-7.5],[105.8,-6.0],[107,-4],[108.5,1],[110,8]],color:Y,width:2.2,dash:'6 4'},
+    {coords:[[90,-4],[105,-10],[115.7,-8.8],[117.5,-4],[118.5,1],[120,6],[120.2,10.5],[119.8,14],[120.5,19],[121.5,21]],color:B,width:2.2,dash:'6 4'},
+    {coords:[[93.6,19.4],[96,21.9],[98.5,24],[102.7,25.04]],color:O,width:3},
+    {coords:[[98.3,8.5],[100.4,7.2]],color:G,width:3}
+  ],
+  markers:[
+    {at:[103.8,1.29],label:'Malacca-Singapour',color:W,r:5,dx:8,dy:14},
+    {at:[105.8,-6.0],label:'Sunda (peu profond)',color:Y,r:4,dx:8,dy:4},
+    {at:[115.7,-8.8],label:'Lombok (grands pétroliers)',color:B,r:4,dx:8,dy:14},
+    {at:[118.5,-1],label:'Makassar',color:B,r:3,dx:8,dy:4},
+    {at:[93.6,19.4],label:'Kyaukphyu',color:O,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[102.7,25.04],label:'Kunming (oléoduc et gazoduc)',color:O,r:4,dx:8,dy:-6},
+    {at:[99.3,7.8],label:'Isthme de Kra (projet de « pont terrestre »)',color:G,r:0.01,dx:-6,dy:-16},
+    {at:[92.7,11.6],label:'Andaman-et-Nicobar (Inde)',color:G,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[109.5,10.0],label:'→ mer de Chine méridionale',color:W,r:0.01,dx:0,dy:0}
+  ],
+  labels:[{text:'CHINE',at:[106,26],fs:14,color:'#fff'},{text:'BIRMANIE',at:[96,22],fs:10,color:'#fff'},{text:'INDE',at:[80.5,21],fs:12,color:'#fff'},{text:'INDONÉSIE',at:[112,-3],fs:12,color:'#fff'},{text:'OCÉAN INDIEN',at:[97,-10.5],fs:13},{text:'GOLFE DU BENGALE',at:[87.5,14.5],fs:11},{text:'PHILIPPINES',at:[123.5,12],fs:9}],
+  lk:1.1, lpos:'bl', legend:[{text:'Route principale par Malacca',color:W},{text:'Détroit de la Sonde',color:Y},{text:'Détroits de Lombok et Makassar (+ 2 à 3 jours)',color:B},{text:'Oléoduc et gazoduc Birmanie-Chine',color:O},{text:'Projets thaïlandais et présence indienne',color:G}]});
+}
 console.log('ok', set);
