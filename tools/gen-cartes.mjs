@@ -2153,4 +2153,39 @@ map({ name:'dr-cpi', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotat
   ],
   lk:1.25, lpos:'bl', legend:[{text:'Grandes puissances non membres de la CPI',color:R},{text:'Retraits (Burundi, Philippines, Sahel, Tchad, Venezuela)',color:O},{text:'Ukraine (membre depuis 2025)',color:Y},{text:'Tribunaux pénaux internationaux ou mixtes',color:B}]});
 }
+if (set === 'religions') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b4';
+const MUS=['004','008','012','031','048','050','096','854','148','174','262','818','270','324','360','364','368','400','398','414','417','434','458','462','466','478','504','562','512','586','275','634','682','686','694','706','729','760','762','788','792','795','784','860','887','732','Kosovo'];
+const MIX=['566','232','070','422','384','624','834'];
+const HIN=['356','524'], BUD=['764','104','144','116','418','064','496','392'], NONE=['156','408','704','203','233'];
+const CHR=['840','124','484','076','032','152','170','604','862','218','068','600','858','328','740','320','340','222','558','188','591','192','214','332','388','780','044','826','250','276','380','724','620','056','528','040','756','616','804','643','112','642','100','300','191','705','703','348','440','428','246','752','578','208','372','352','442','688','499','807','268','051','178','180','024','716','710','894','454','508','072','516','426','748','800','404','646','108','140','120','266','226','288','768','204','430','231','728','036','554','598','242','090','548','608','626','498','196','470','304','238'];
+map({ name:'rl-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les religions majoritaires dans le monde', k:1.5,
+  fills:[{ids:CHR,color:B,op:0.55},{ids:MUS,color:G,op:0.6},{ids:MIX,color:GR,op:0.6},{ids:HIN,color:O,op:0.7},{ids:BUD,color:Y,op:0.6},{ids:NONE,color:PU,op:0.55},{ids:['376'],color:W,op:0.8}],
+  markers:[
+    {at:[39.83,21.42],label:'La Mecque',color:W,r:3.5,dx:-6,dy:12,anchor:'end'},
+    {at:[35.23,31.78],label:'Jérusalem',color:W,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[12.45,41.9],label:'Rome (Vatican)',color:W,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[83.0,25.3],label:'Bénarès',color:W,r:3,dx:6,dy:4},
+    {at:[91.1,29.65],label:'Lhassa',color:W,r:3,dx:6,dy:-10},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Majorité chrétienne',color:B},{text:'Majorité musulmane',color:G},{text:'Pays religieusement mixtes',color:GR},{text:'Majorité hindoue',color:O},{text:'Majorité bouddhiste ou shinto-bouddhiste',color:Y},{text:'Majorité sans religion ou religions populaires',color:PU},{text:'Israël (majorité juive)',color:W}]});
+
+map({ name:'rl-islam', res:'50m', w:1000, h:700, bbox:[-18,5,75,45], title:'Sunnites et chiites au Moyen-Orient et en Asie du Sud-Ouest', k:1.3,
+  fills:[{ids:['364','368','048','031'],color:G,op:0.6},{ids:['422','887'],color:Y,op:0.5},{ids:['682','818','792','760','400','784','634','414','586','004','504','012','788','434','729','706','478','795','860','762','398','417','275','262'],color:B,op:0.45},{ids:['512'],color:PU,op:0.55},{ids:['376'],color:W,op:0.7}],
+  markers:[
+    {at:[39.83,21.42],label:'La Mecque',color:W,r:4,dx:-6,dy:12,anchor:'end'},
+    {at:[39.61,24.47],label:'Médine',color:W,r:3.5,dx:-6,dy:-4,anchor:'end'},
+    {at:[44.32,32.0],label:'Najaf',color:G,r:3.5,dx:-6,dy:12,anchor:'end'},
+    {at:[44.02,32.62],label:'Kerbala',color:G,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[50.88,34.64],label:'Qom',color:G,r:3.5,dx:6,dy:4},
+    {at:[59.6,36.3],label:'Mechhed',color:G,r:3.5,dx:6,dy:4},
+    {at:[35.23,31.78],label:'Jérusalem',color:W,r:3.5,dx:-6,dy:4,anchor:'end'},
+    {at:[31.25,30.05],label:'Le Caire (al-Azhar)',color:B,r:3.5,dx:-6,dy:12,anchor:'end'},
+    {at:[43.6,33.3],label:'',color:W,r:0.01},
+    {at:[35.5,33.9],label:'Liban (Hezbollah)',color:Y,r:0.01,dx:-14,dy:-12,anchor:'end'},
+    {at:[44.2,15.35],label:'Houthis (zaydites)',color:Y,r:0.01,dx:8,dy:4},
+    {at:[50.6,26.2],label:'Bahreïn (majorité chiite, roi sunnite)',color:G,r:3,dx:6,dy:-6},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Majorité chiite',color:G},{text:'Forte présence chiite ou zaydite',color:Y},{text:'Majorité sunnite',color:B},{text:'Oman (ibadite)',color:PU}]});
+}
 console.log('ok', set);
