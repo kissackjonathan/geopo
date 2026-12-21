@@ -2531,4 +2531,42 @@ map({ name:'id-histoire', res:'50m', w:1000, h:560, bbox:[92,-12,142,10], title:
   ],
   lk:1.1, lpos:'tl', legend:[{text:'Influence de Sriwijaya (approximative)',color:O},{text:'Cœur de Majapahit (approximatif)',color:R},{text:'Comptoirs et épices',color:Y}]});
 }
+if (set === 'australie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'au-carte', res:'50m', w:1000, h:820, bbox:[111,-44.5,155,-9.5], title:'L\'Australie : un continent-mine tourné vers l\'Asie', k:1.25,
+  fills:[{ids:['036'],color:B,op:0.45},{ids:['598'],color:G,op:0.4},{ids:['360'],color:PU,op:0.3}],
+  markers:[
+    {at:[118.5,-22.3],label:'Pilbara (minerai de fer)',color:O,r:5,dx:6,dy:14},
+    {at:[116.4,-20.6],label:'Plateau du Nord-Ouest (GNL)',color:O,r:4,dx:6,dy:-8},
+    {at:[121.0,-31.5],label:'Lithium (Greenbushes, Goldfields)',color:O,r:4,dx:6,dy:12},
+    {at:[148.5,-22.5],label:'Bassin de Bowen (charbon)',color:O,r:4,dx:-6,dy:4,anchor:'end'},
+    {at:[136.9,-30.4],label:'Olympic Dam (cuivre, uranium)',color:O,r:4,dx:6,dy:4},
+    {at:[115.68,-32.24],label:'HMAS Stirling (sous-marins AUKUS)',color:Y,r:4.5,dx:8,dy:16},
+    {at:[130.84,-12.46],label:'Darwin (marines américains, port à bail chinois)',color:Y,r:4.5,dx:6,dy:-6},
+    {at:[133.74,-23.8],label:'Pine Gap (renseignement)',color:Y,r:4,dx:6,dy:4},
+    {at:[132.4,-14.5],label:'Tindal (bombardiers)',color:Y,r:3.5,dx:6,dy:10},
+    {at:[149.13,-35.28],label:'Canberra',color:W,r:4,dx:-6,dy:4,anchor:'end'},
+    {at:[151.21,-33.87],label:'Sydney',color:W,r:4,dx:6,dy:4},
+    {at:[144.96,-37.81],label:'Melbourne',color:W,r:3.5,dx:-6,dy:12,anchor:'end'},
+    {at:[138.6,-34.93],label:'Adélaïde (chantiers navals)',color:W,r:3.5,dx:-6,dy:14,anchor:'end'},
+    {at:[153.03,-27.47],label:'Brisbane',color:W,r:3.5,dx:-6,dy:-6,anchor:'end'},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Australie',color:B},{text:'Ressources minières et énergétiques',color:O},{text:'Sites militaires et alliés',color:Y}]});
+
+const PAC=['090','548','242','520','798','296','882','776','583','585','584'];
+map({ name:'au-pacifique', res:'50m', w:1000, h:700, bbox:[128,-30,179.8,4], title:'La compétition pour le Pacifique Sud (2026)', k:1.25,
+  fills:[{ids:['036'],color:B,op:0.45},{ids:['598'],color:G,op:0.55},{ids:PAC,color:O,op:0.5},{ids:['554'],color:B,op:0.3},{ids:['360'],color:PU,op:0.25}],
+  markers:[
+    {at:[147.2,-9.45],label:'Papouasie-Nouvelle-Guinée : traité Pukpuk (2026)',color:G,r:4.5,dx:6,dy:20},
+    {at:[159.95,-9.43],label:'Salomon : pacte avec la Chine (2022)',color:R,r:4.5,dx:8,dy:-10},
+    {at:[166.93,-0.52],label:'Nauru : traité avec l\'Australie (2024)',color:Y,r:4,dx:6,dy:-6},
+    {at:[179.2,-8.5],label:'Tuvalu : union Falepili (2023)',color:Y,r:4,dx:-6,dy:-8,anchor:'end'},
+    {at:[168.3,-17.73],label:'Vanuatu',color:W,r:3.5,dx:6,dy:4},
+    {at:[178.44,-18.14],label:'Fidji',color:W,r:3.5,dx:-6,dy:14,anchor:'end'},
+    {at:[166.45,-22.27],label:'Nouvelle-Calédonie (France)',color:W,r:3.5,dx:6,dy:12},
+    {at:[147.15,-2.05],label:'Manus (base navale de Lombrum)',color:Y,r:3.5,dx:6,dy:-6},
+    {at:[130.84,-12.46],label:'Darwin',color:W,r:3.5,dx:6,dy:4},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Australie et Nouvelle-Zélande',color:B},{text:'Papouasie-Nouvelle-Guinée, alliée depuis 2026',color:G},{text:'États insulaires du Pacifique',color:O},{text:'Accords de sécurité avec l\'Australie',color:Y},{text:'Pacte avec la Chine',color:R}]});
+}
 console.log('ok', set);
