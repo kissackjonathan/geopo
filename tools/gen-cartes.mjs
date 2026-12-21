@@ -1621,4 +1621,41 @@ map({ name:'ir-energie', res:'50m', w:1000, h:700, bbox:[44,24,62,38.5], title:'
   labels:[{text:'QATAR',at:[51.2,25.0],fs:10},{text:'ÉMIRATS',at:[54.6,24.4],fs:10},{text:'ARABIE SAOUDITE',at:[46.5,25.6],fs:11},{text:'IRAK',at:[44.8,32.5],fs:11},{text:'KOWEÏT',at:[47.4,29.6],fs:9},{text:'OMAN',at:[57.3,24.4],fs:10},{text:'GOLFE PERSIQUE',at:[50.3,27.3],fs:11},{text:'GOLFE D\'OMAN',at:[59.2,24.6],fs:11}],
   lk:1.1, lpos:'tl', legend:[{text:'Sites nucléaires',color:R},{text:'Pétrole et gaz',color:Y},{text:'Ports et bases navales',color:B},{text:'Détroit d\'Ormuz',color:R}]});
 }
+if (set === 'turquie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'tr-carte', res:'50m', w:1000, h:620, bbox:[25.3,35.3,45.2,42.6], title:'La Turquie : un pont entre Europe et Asie, entre trois mers', k:1.3,
+  fills:[{ids:['792'],color:G,op:0.35},{ids:['196'],color:PU,op:0.35}],
+  polys:[{coords:[[37.0,36.7],[37.6,38.3],[38.8,38.9],[40.5,39.4],[42.5,40.0],[44.0,39.5],[44.2,37.3],[42.3,37.1],[40.5,37.0],[38.5,36.8],[37.0,36.7]],color:O,op:0.5}],
+  labels:[{text:'ANATOLIE',at:[33.2,39.0],fs:16,color:'#fff'},{text:'THRACE',at:[27.0,41.55],fs:11,color:'#fff'},{text:'KURDES (sud-est)',at:[41.2,38.6],fs:13,color:'#fff'},{text:'MER NOIRE',at:[34.5,42.3],fs:13},{text:'MER ÉGÉE',at:[26.5,38.9],fs:11},{text:'MÉDITERRANÉE',at:[31.0,35.7],fs:13},{text:'GRÈCE',at:[26.0,41.0],fs:10},{text:'BULGARIE',at:[26.2,42.35],fs:10},{text:'SYRIE',at:[38.6,35.6],fs:11},{text:'IRAK',at:[43.6,36.2],fs:11},{text:'IRAN',at:[44.7,38.6],fs:10},{text:'GÉORGIE',at:[43.0,42.2],fs:10},{text:'ARMÉNIE',at:[44.6,40.55],fs:9},{text:'CHYPRE',at:[33.2,35.4],fs:10,color:PU},{text:'TAURUS',at:[32.6,37.5],fs:11,color:'#cfd8e3'},{text:'PONTIQUES',at:[39.0,40.6],fs:11,color:'#cfd8e3'}],
+  markers:[
+    {at:[32.86,39.93],label:'Ankara',color:W,r:5,dx:8,dy:-6},
+    {at:[28.98,41.01],label:'Istanbul',color:W,r:5,dx:-8,dy:14,anchor:'end'},
+    {at:[27.14,38.42],label:'Izmir',color:W,r:4,dx:8,dy:4},
+    {at:[30.7,36.9],label:'Antalya',color:W,r:3.5,dx:8,dy:12},
+    {at:[35.32,37.0],label:'Adana',color:W,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[35.42,36.98],label:'Incirlik (base OTAN)',color:B,r:4,dx:8,dy:14},
+    {at:[40.23,37.91],label:'Diyarbakır',color:W,r:4,dx:8,dy:4},
+    {at:[29.0,41.15],label:'Bosphore',color:R,r:3.5,dx:8,dy:-14},
+    {at:[26.4,40.2],label:'Dardanelles',color:R,r:3.5,dx:8,dy:14},
+    {at:[38.4,39.0],label:'Kürecik (radar OTAN)',color:B,r:3.5,dx:8,dy:-6},
+    {at:[38.32,38.3],label:'Barrage Atatürk',color:B,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[43.0,37.3],label:'Qandil (PKK), en Irak →',color:R,r:0.01,dx:-4,dy:16,anchor:'end'}
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Turquie : environ 86 millions d\'habitants',color:G},{text:'Zone à majorité kurde',color:O},{text:'Détroits turcs',color:R},{text:'Installations de l\'OTAN',color:B}]});
+
+map({ name:'tr-influence', res:'110m', w:1000, h:700, bbox:[5,-3,72,50], title:'La projection de la Turquie : bases, alliés et monde turcique', k:1.3,
+  fills:[{ids:['792'],color:G,op:0.6},{ids:['031','398','417','860','795'],color:Y,op:0.4},{ids:['434','706','634','008','070','499','804','586'],color:B,op:0.3}],
+  markers:[
+    {at:[51.3,25.2],label:'Qatar (base Tariq ibn Ziyad)',color:R,r:4.5,dx:8,dy:4},
+    {at:[45.3,2.0],label:'Somalie (camp TURKSOM)',color:R,r:4.5,dx:8,dy:4},
+    {at:[13.2,32.9],label:'Libye (Tripoli, Al-Watiya)',color:R,r:4.5,dx:8,dy:14},
+    {at:[38.0,36.6],label:'Nord de la Syrie',color:R,r:4.5,dx:6,dy:20},
+    {at:[43.8,37.0],label:'Kurdistan irakien (Bachiqa)',color:R,r:4.5,dx:8,dy:4},
+    {at:[33.4,35.25],label:'Chypre du Nord',color:R,r:4.5,dx:-8,dy:14,anchor:'end'},
+    {at:[49.9,40.4],label:'Azerbaïdjan',color:R,r:4.5,dx:8,dy:-6},
+    {at:[32.9,39.9],label:'Ankara',color:W,r:5,dx:-8,dy:-8,anchor:'end'}
+  ],
+  labels:[{text:'MONDE TURCIQUE',at:[62,46],fs:14,color:Y},{text:'MER NOIRE',at:[34,43.3],fs:10},{text:'MÉDITERRANÉE',at:[18,35.3],fs:11},{text:'MER ROUGE',at:[38.6,19],fs:10},{text:'OCÉAN INDIEN',at:[62,8],fs:12}],
+  lk:1.1, lpos:'bl', legend:[{text:'Turquie',color:G},{text:'États turcophones (Organisation des États turciques)',color:Y},{text:'Partenaires (drones, accords de défense)',color:B},{text:'Présence militaire turque',color:R}]});
+}
 console.log('ok', set);
