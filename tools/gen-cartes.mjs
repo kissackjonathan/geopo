@@ -12,13 +12,13 @@ const out = process.argv[2];
 const set = process.argv[3] || 'mers';
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
-function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1, fills = [], polys = [], legend = [], lk, lpos = 'bl' }) {
+function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, labels = [], k = 1, fills = [], polys = [], legend = [], lk, lpos = 'bl', fit, landbox }) {
   let p;
   if (bbox) {
     const [x0,y0,x1,y1] = bbox;
     const poly = { type:'MultiPoint', coordinates:[[x0,y0],[x1,y1]] };
     p = d3.geoMercator().fitExtent([[0,0],[w,h]], poly);
-  } else { p = proj.fitExtent([[6,6],[w-6,h-6]], { type:'Sphere' }); }
+  } else if (fit) { p = proj.fitExtent([[0,0],[w,h]], fit); p.clipExtent([[-5,-5],[w+5,h+5]]); } else { p = proj.fitExtent([[6,6],[w-6,h-6]], { type:'Sphere' }); }
   const path = d3.geoPath(p).digits(1);
   // clip land to viewport by clipExtent
   if (bbox) p.clipExtent([[-5,-5],[w+5,h+5]]);
@@ -27,7 +27,7 @@ function map({ name, res, w, h, proj, bbox, markers = [], lines = [], title, lab
   s += `<rect width="${w}" height="${h}" fill="#0e2a47"/>`;
   if (!bbox) { s += `<path d="${d3.geoPath(p)(d3.geoGraticule10())}" fill="none" stroke="#1d4268" stroke-width="0.5"/>`; }
   let land = L[res];
-  if (bbox) { const [x0,y0,x1,y1]=bbox; const all = (land.features||[land]).flatMap(f => f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates); const polys = all.filter(pc => { let a=1e9,b=1e9,c=-1e9,d=-1e9; for (const [x,y] of pc[0]) { if(x<a)a=x; if(x>c)c=x; if(y<b)b=y; if(y>d)d=y; } return !(c < x0-1 || a > x1+1 || d < y0-1 || b > y1+1); }); land = {type:'MultiPolygon', coordinates: polys}; }
+  if (bbox||landbox) { const [x0,y0,x1,y1]=bbox||landbox; const all = (land.features||[land]).flatMap(f => f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates); const polys = all.filter(pc => { let a=1e9,b=1e9,c=-1e9,d=-1e9; for (const [x,y] of pc[0]) { if(x<a)a=x; if(x>c)c=x; if(y<b)b=y; if(y>d)d=y; } return !(c < x0-1 || a > x1+1 || d < y0-1 || b > y1+1); }); land = {type:'MultiPolygon', coordinates: polys}; }
   s += `<path d="${path(land)}" fill="#2b3a4f" stroke="#4d6280" stroke-width="0.5"/>`;
   if (fills.length) {
     const fs_ = countries(res);
@@ -2568,5 +2568,46 @@ map({ name:'au-pacifique', res:'50m', w:1000, h:700, bbox:[128,-30,179.8,4], tit
     {at:[130.84,-12.46],label:'Darwin',color:W,r:3.5,dx:6,dy:4},
   ],
   lk:1.1, lpos:'bl', legend:[{text:'Australie et Nouvelle-Zélande',color:B},{text:'Papouasie-Nouvelle-Guinée, alliée depuis 2026',color:G},{text:'États insulaires du Pacifique',color:O},{text:'Accords de sécurité avec l\'Australie',color:Y},{text:'Pacte avec la Chine',color:R}]});
+}
+if (set === 'canada') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+const fitCA={type:'MultiPoint',coordinates:[[-138,42],[-47,46],[-60,82],[-125,74],[-95,40]]};
+map({ name:'ca-carte', res:'110m', w:1000, h:800, proj:d3.geoConicConformal().parallels([49,77]).rotate([96,0]), fit:fitCA, landbox:[-175,30,-15,85], title:'Le Canada : un pays-continent adossé aux États-Unis', k:1.25,
+  fills:[{ids:['124'],color:B,op:0.45},{ids:['840'],color:GR,op:0.35},{ids:['304'],color:G,op:0.4}],
+  lines:[{coords:[[-60,74.5],[-74,74.3],[-82,74.3],[-90,74.4],[-97,74.1],[-104,73.6],[-112,74.2],[-118,74.6],[-124,74],[-128,71.5],[-136,70.2],[-141,70.2],[-150,71]],color:Y,width:2.4,dash:'6 4',label:'Passage du Nord-Ouest',labelAt:[-105,76.4],fs:12},
+         {coords:[[-113.5,53.5],[-118.6,53.0],[-120.3,50.7],[-122.9,49.2]],color:O,width:2.4,label:'Trans Mountain',labelAt:[-133,50.6],fs:11},
+         {coords:[[-79.4,43.6],[-75.7,45.4],[-73.6,45.5],[-71.2,46.8],[-66,49.5],[-62,50]],color:B,width:2,label:'Saint-Laurent',labelAt:[-68.5,50.9],fs:11}],
+  markers:[
+    {at:[-75.7,45.42],label:'Ottawa',color:W,r:4.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[-79.38,43.65],label:'Toronto',color:W,r:4,dx:-7,dy:12,anchor:'end'},
+    {at:[-73.57,45.5],label:'Montréal',color:W,r:4,dx:7,dy:12},
+    {at:[-71.21,46.81],label:'Québec',color:W,r:3.5,dx:7,dy:4},
+    {at:[-123.1,49.28],label:'Vancouver',color:W,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[-114.07,51.05],label:'Calgary',color:W,r:3.5,dx:7,dy:12},
+    {at:[-111.38,56.73],label:'Sables bitumineux (Fort McMurray)',color:O,r:5,dx:-7,dy:-8,anchor:'end'},
+    {at:[-48.8,46.75],label:'Hibernia (pétrole offshore)',color:O,r:4,dx:-7,dy:16,anchor:'end'},
+    {at:[-68.52,63.75],label:'Iqaluit (Nunavut)',color:W,r:3.5,dx:7,dy:4},
+    {at:[-62.35,82.5],label:'Alert (station militaire)',color:Y,r:3.5,dx:7,dy:4},
+    {at:[-94.83,74.7],label:'Resolute',color:Y,r:3,dx:7,dy:-8},
+    {at:[-66.45,80.83],label:'Île Hans (partagée, 2022)',color:Y,r:3.5,dx:7,dy:12},
+    {at:[-94.16,58.77],label:'Churchill (port arctique)',color:Y,r:3.5,dx:7,dy:4},
+    {at:[-133.7,68.36],label:'Inuvik',color:Y,r:3,dx:7,dy:4},
+    {at:[-104.6,50.45],label:'Potasse (Saskatchewan)',color:O,r:4,dx:-7,dy:16,anchor:'end'},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Canada',color:B},{text:'Énergie et mines',color:O},{text:'Arctique et souveraineté',color:Y},{text:'Groenland',color:G}]});
+
+const EU=['040','056','100','191','196','203','208','233','246','250','276','300','348','372','380','428','440','442','470','528','616','620','642','703','705','724','752'];
+const CPTPP=['036','096','152','392','458','484','554','604','702','704','826'];
+map({ name:'ca-commerce', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([30,0]), title:'Le Canada cherche à diversifier son commerce (2026)', k:1.5,
+  fills:[{ids:['124'],color:B,op:0.75},{ids:['840'],color:R,op:0.6},{ids:EU,color:Y,op:0.55},{ids:CPTPP,color:G,op:0.55},{ids:['356','360'],color:PU,op:0.6},{ids:['156'],color:O,op:0.6},{ids:['076','032','600','858'],color:GR,op:0.5}],
+  markers:[
+    {at:[-100,39],label:'États-Unis : ≈ 75 % des exportations',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[10,50],label:'AECG/CETA (2017)',color:Y,r:0.01,dx:0,dy:-30,anchor:'middle'},
+    {at:[104,35],label:'Chine : accord de janvier 2026',color:O,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[78,22],label:'Inde : libre-échange (déc. 2026)',color:PU,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[114,-4],label:'Indonésie (2026)',color:PU,r:0.01,dx:0,dy:10,anchor:'middle'},
+    {at:[-58,-20],label:'Mercosur, Brésil : négociations',color:GR,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Canada',color:B},{text:'États-Unis (ACEUM en révision)',color:R},{text:'Union européenne (AECG)',color:Y},{text:'Membres du PTPGP (CPTPP)',color:G},{text:'Accords récents : Inde, Indonésie',color:PU},{text:'Chine',color:O}]});
 }
 console.log('ok', set);
