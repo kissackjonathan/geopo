@@ -2335,4 +2335,40 @@ map({ name:'em-mongols', res:'110m', w:1000, h:620, bbox:[18,8,146,64], title:'L
   ],
   lk:1.05, lpos:'br', legend:[{text:'Empire mongol et khanats (vers 1279)',color:O},{text:'Défaites mongoles',color:G}]});
 }
+if (set === 'france') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'fr-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La France dans le monde : outre-mer, bases et forces prépositionnées (2026)', k:1.5,
+  fills:[{ids:['250'],color:B,op:0.75}],
+  markers:[
+    {at:[-53,4],label:'Guyane (Kourou)',color:B,r:4,dx:6,dy:12},
+    {at:[-61.5,16],label:'Antilles',color:B,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[-56.3,46.9],label:'Saint-Pierre-et-Miquelon',color:B,r:3,dx:-6,dy:-4,anchor:'end'},
+    {at:[55.5,-21.1],label:'La Réunion',color:B,r:4,dx:6,dy:10},
+    {at:[45.2,-12.8],label:'Mayotte',color:B,r:3.5,dx:-6,dy:12,anchor:'end'},
+    {at:[165.6,-21.3],label:'Nouvelle-Calédonie',color:B,r:4,dx:-6,dy:14,anchor:'end'},
+    {at:[-149.5,-17.6],label:'Polynésie française',color:B,r:4,dx:6,dy:4},
+    {at:[-176.2,-13.3],label:'Wallis-et-Futuna',color:B,r:3,dx:-6,dy:-6,anchor:'end'},
+    {at:[69.5,-49.3],label:'Terres australes (Kerguelen)',color:B,r:3,dx:6,dy:4},
+    {at:[43.15,11.6],label:'Djibouti',color:Y,r:4,dx:6,dy:4},
+    {at:[54.4,24.45],label:'Abou Dhabi',color:Y,r:4,dx:6,dy:-4},
+    {at:[9.45,0.4],label:'Libreville (camp partagé)',color:Y,r:3.5,dx:6,dy:14},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'France métropolitaine et outre-mer',color:B},{text:'Bases et forces prépositionnées à l\'étranger',color:Y}]});
+
+const LEFT=['466','854','562','148','686','384','140'];
+map({ name:'fr-afrique', res:'50m', w:1000, h:860, bbox:[-18,-6,46,24], title:'La fin des bases françaises en Afrique (2022-2025)', k:1.3,
+  fills:[{ids:LEFT,color:R,op:0.5},{ids:['262'],color:Y,op:0.6},{ids:['266'],color:O,op:0.55}],
+  markers:[
+    {at:[-2.5,18.5],label:'Mali (août 2022)',color:W,r:0.01,anchor:'middle'},
+    {at:[-1.6,12.6],label:'Burkina (2023)',color:W,r:0.01,anchor:'middle'},
+    {at:[9.5,17.5],label:'Niger (déc. 2023)',color:W,r:0.01,anchor:'middle'},
+    {at:[18.6,15.8],label:'Tchad (janv. 2025)',color:W,r:0.01,anchor:'middle'},
+    {at:[-17.4,17.2],label:'Sénégal (juil. 2025)',color:W,r:0.01},
+    {at:[-5.6,7.8],label:'Côte d\'Ivoire (fév. 2025)',color:W,r:0.01,anchor:'middle'},
+    {at:[20.5,6.6],label:'Centrafrique (2022)',color:W,r:0.01,anchor:'middle'},
+    {at:[11.7,-0.8],label:'Gabon : camp partagé',color:W,r:0.01,anchor:'middle'},
+    {at:[43.15,11.6],label:'Djibouti : principale base maintenue',color:Y,r:4.5,dx:-6,dy:-10,anchor:'end'},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Départ des forces françaises',color:R},{text:'Présence réduite et partagée',color:O},{text:'Base maintenue',color:Y}]});
+}
 console.log('ok', set);
