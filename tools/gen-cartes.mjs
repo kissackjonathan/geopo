@@ -2225,4 +2225,41 @@ map({ name:'dm-2050', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rota
   ],
   lk:1.2, lpos:'bl', legend:[{text:'Population en baisse d\'ici 2050',color:PU},{text:'Forte croissance (souvent plus de 40 %)',color:O},{text:'Les 10 pays les plus peuplés en 2050',color:W}]});
 }
+if (set === 'risque') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'rk-carte', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les points chauds du risque géopolitique en 2026', k:1.5,
+  fills:[{ids:['804','364','729','104','466','854','562','180','887','728','706','332'],color:R,op:0.6},{ids:['643','376','275','422','760','368','586','356','408','862','158','624','231','566'],color:O,op:0.45}],
+  markers:[
+    {at:[56.3,26.6],label:'Ormuz',color:Y,r:4,dx:6,dy:12},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:Y,r:3.5,dx:-6,dy:12,anchor:'end'},
+    {at:[120.5,24.5],label:'Détroit de Taïwan',color:Y,r:4,dx:6,dy:4},
+    {at:[114,12],label:'Mer de Chine du Sud',color:Y,r:3.5,dx:6,dy:10},
+    {at:[127,38.3],label:'Corée',color:Y,r:3.5,dx:6,dy:-6},
+    {at:[20,57],label:'Baltique (sabotages)',color:Y,r:3.5,dx:-6,dy:-6,anchor:'end'},
+    {at:[-79.7,9.1],label:'Panama (sécheresse)',color:Y,r:3.5,dx:-6,dy:4,anchor:'end'},
+    {at:[-66.9,10.5],label:'Venezuela',color:Y,r:3.5,dx:6,dy:-6},
+    {at:[75,34],label:'Cachemire',color:Y,r:3.5,dx:6,dy:-6},
+    {at:[-1,15.5],label:'Sahel',color:W,r:0.01,dx:0,dy:4,anchor:'middle'},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Guerre ou conflit armé majeur',color:R},{text:'Tensions fortes, sanctions ou instabilité',color:O},{text:'Point de passage ou zone de friction',color:Y}]});
+
+map({ name:'rk-expropriations', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Un siècle de nationalisations et d\'expropriations', k:1.5,
+  fills:[{ids:['484','364','818','152','068','862','032','643','716','562','466','854','591'],color:O,op:0.5}],
+  markers:[
+    {at:[-99.1,19.4],label:'Mexique 1938 (pétrole)',color:W,r:3.5,dx:-6,dy:4,anchor:'end'},
+    {at:[51.4,35.7],label:'Iran 1951 (Anglo-Iranian)',color:W,r:3.5,dx:6,dy:-6},
+    {at:[32.3,30.6],label:'Égypte 1956 (canal de Suez)',color:W,r:3.5,dx:-6,dy:-8,anchor:'end'},
+    {at:[-70.6,-33.4],label:'Chili 1971 (cuivre)',color:W,r:3.5,dx:-6,dy:4,anchor:'end'},
+    {at:[-68.1,-16.5],label:'Bolivie 2006 (gaz)',color:W,r:3.5,dx:6,dy:4},
+    {at:[-66.9,10.5],label:'Venezuela 2007 (pétrole)',color:W,r:3.5,dx:2,dy:22},
+    {at:[-58.4,-34.6],label:'Argentine 2012 (YPF)',color:W,r:3.5,dx:6,dy:8},
+    {at:[37.6,55.75],label:'Russie 2022-2023 (actifs occidentaux)',color:W,r:3.5,dx:6,dy:-6},
+    {at:[31.0,-17.8],label:'Zimbabwe 2000 (terres)',color:W,r:3.5,dx:6,dy:4},
+    {at:[7.4,18.7],label:'Niger 2024-2025 (uranium)',color:W,r:3.5,dx:6,dy:-6},
+    {at:[-11.4,13.0],label:'Mali 2025 (or)',color:W,r:3.5,dx:-6,dy:-8,anchor:'end'},
+    {at:[-1.5,12.4],label:'Burkina Faso (mines d\'or)',color:W,r:3,dx:6,dy:14},
+    {at:[-79.9,9.35],label:'Panama 2026 (ports)',color:W,r:3.5,dx:-6,dy:12,anchor:'end'},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Nationalisation ou expropriation marquante',color:O}]});
+}
 console.log('ok', set);
