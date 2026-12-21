@@ -1545,4 +1545,40 @@ map({ name:'tech-asie', res:'50m', w:1000, h:640, bbox:[98,8,146,44], title:'Le 
   lines:[{coords:[[119.6,26.5],[119.9,23.2]],color:Y,width:2,dash:'6 4'}],
   lk:1.1, lpos:'bl', legend:[{text:'Taïwan et Corée : fabrication avancée',color:R},{text:'Japon : équipements, matériaux, relance',color:G},{text:'Chine : rattrapage sous sanctions',color:O},{text:'Détroit de Taïwan (180 km)',color:Y}]});
 }
+if (set === 'europeest') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', DR='#a83240';
+map({ name:'eo-carte', res:'50m', w:1000, h:700, bbox:[12,38.5,42,60], title:'Europe orientale et Balkans : entre l\'Union européenne et la Russie (fin 2026)', k:1.2,
+  fills:[
+    {ids:['616','440','428','233','642','100','348','703','203','705','191','300','246','040','276','752'],color:B,op:0.45},
+    {ids:['804','498','499','008','688','807','070','268'],color:O,op:0.55},{ids:['Kosovo'],color:Y,op:0.55},
+    {ids:['643','112'],color:R,op:0.5}
+  ],
+  polys:[{coords:[[40.2,49.6],[40.1,48.9],[39.7,47.6],[38.2,47.1],[37.0,47.0],[35.3,46.3],[36.7,45.3],[35.5,44.6],[34.4,44.3],[33.4,44.4],[32.4,45.4],[33.6,46.1],[32.4,46.5],[33.5,46.85],[35.0,47.6],[36.2,47.6],[37.4,47.9],[37.7,48.5],[38.0,49.4],[40.2,49.6]],color:DR,op:0.85}],
+  labels:[{text:'UKRAINE',at:[30.5,49.6],fs:15,color:'#fff'},{text:'BIÉLORUSSIE',at:[28,53.6],fs:13,color:'#fff'},{text:'RUSSIE',at:[38.5,55.5],fs:15,color:'#fff'},{text:'POLOGNE',at:[19.3,52.2],fs:13,color:'#fff'},{text:'ROUMANIE',at:[24.8,45.9],fs:12,color:'#fff'},{text:'MOLDAVIE',at:[28.6,47.6],fs:9,color:'#fff'},{text:'BULGARIE',at:[25.3,42.7],fs:11,color:'#fff'},{text:'HONGRIE',at:[19.3,47.1],fs:11,color:'#fff'},{text:'SERBIE',at:[20.8,44],fs:10,color:'#fff'},{text:'BALTES',at:[24.5,56.6],fs:11,color:'#fff'},{text:'TURQUIE',at:[33,39.6],fs:12,color:'#fff'},{text:'MER NOIRE',at:[34,43.2],fs:12}],
+  markers:[
+    {at:[20.5,54.7],label:'Kaliningrad',color:'#fff',r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[23.5,54.2],label:'Corridor de Suwałki',color:Y,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[29.6,46.85],label:'Transnistrie',color:Y,r:3.5,dx:8,dy:16},
+    {at:[36.2,51.7],label:'',color:'#fff',r:0.01}
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Membres de l\'UE',color:B},{text:'Candidats à l\'UE',color:O},{text:'Kosovo (candidature déposée)',color:Y},{text:'Russie et Biélorussie',color:R},{text:'Territoires ukrainiens occupés',color:DR}]});
+
+map({ name:'eo-mernoire', res:'50m', w:1000, h:620, bbox:[26.5,40.3,42,48.2], title:'La mer Noire, front maritime de la guerre d\'Ukraine', k:1.25,
+  fills:[{ids:['804','498','268'],color:O,op:0.5},{ids:['643'],color:R,op:0.45},{ids:['642','100'],color:B,op:0.5},{ids:['792'],color:G,op:0.4}],
+  polys:[{coords:[[40.2,49.6],[40.1,48.9],[39.7,47.6],[38.2,47.1],[37.0,47.0],[35.3,46.3],[36.7,45.3],[35.5,44.6],[34.4,44.3],[33.4,44.4],[32.4,45.4],[33.6,46.1],[32.4,46.5],[33.5,46.85],[35.0,47.6],[36.2,47.6],[37.4,47.9],[37.7,48.5],[38.0,49.4],[40.2,49.6]],color:DR,op:0.85}],
+  lines:[{coords:[[30.6,46.2],[30.3,45.4],[29.6,44.5],[29.1,43.0]],color:G,width:3,dash:'7 4',arrow:true}],
+  labels:[{text:'UKRAINE',at:[31,47.6],fs:14,color:'#fff'},{text:'RUSSIE',at:[40.5,46.6],fs:14,color:'#fff'},{text:'TURQUIE',at:[34,40.9],fs:14,color:'#fff'},{text:'ROUMANIE',at:[26.9,45.9],fs:11,color:'#fff'},{text:'BULGARIE',at:[26.9,42.6],fs:11,color:'#fff'},{text:'GÉORGIE',at:[41.6,42.15],fs:10,color:'#fff'},{text:'MER NOIRE',at:[34.5,43],fs:16},{text:'CRIMÉE',at:[34.2,45.25],fs:11,color:'#fff'},{text:'MER D\'AZOV',at:[36.6,46.25],fs:9}],
+  markers:[
+    {at:[30.73,46.48],label:'Odessa',color:'#fff',r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[33.52,44.6],label:'Sébastopol',color:'#fff',r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[37.77,44.72],label:'Novorossiïsk',color:'#fff',r:3.5,dx:8,dy:12},
+    {at:[28.65,44.17],label:'Constanța (OTAN)',color:'#fff',r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[29.0,41.1],label:'Bosphore (Montreux)',color:'#fff',r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[30.2,45.25],label:'Île aux Serpents',color:Y,r:3.5,dx:8,dy:4},
+    {at:[36.5,45.3],label:'Pont de Kertch',color:Y,r:3.5,dx:8,dy:-6},
+    {at:[37.55,47.1],label:'Marioupol',color:'#fff',r:3,dx:8,dy:-4},
+    {at:[29.6,46.85],label:'Transnistrie',color:Y,r:3.5,dx:-8,dy:-8,anchor:'end'}
+  ],
+  lk:1.0, lpos:'bl', legend:[{text:'Territoires ukrainiens occupés',color:DR},{text:'Riverains membres de l\'OTAN et de l\'UE',color:B},{text:'Corridor maritime ukrainien (depuis 2023)',color:G}]});
+}
 console.log('ok', set);
