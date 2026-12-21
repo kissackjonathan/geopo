@@ -2371,4 +2371,48 @@ map({ name:'fr-afrique', res:'50m', w:1000, h:860, bbox:[-18,-6,46,24], title:'L
   ],
   lk:1.1, lpos:'bl', legend:[{text:'Départ des forces françaises',color:R},{text:'Présence réduite et partagée',color:O},{text:'Base maintenue',color:Y}]});
 }
+if (set === 'royaumeuni') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+const CW=['028','036','044','050','052','084','072','096','120','124','196','212','748','242','266','270','288','308','328','356','388','404','296','426','454','458','462','470','480','508','516','520','554','566','586','598','646','659','662','670','882','690','694','702','090','710','144','834','768','776','780','798','800','548','894'];
+map({ name:'uk-monde', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Le Royaume-Uni dans le monde : Commonwealth, territoires et bases (2026)', k:1.5,
+  fills:[{ids:CW,color:G,op:0.45},{ids:['826'],color:B,op:0.85}],
+  markers:[
+    {at:[-5.35,36.14],label:'Gibraltar',color:Y,r:3.5,dx:-8,dy:18,anchor:'end'},
+    {at:[33.0,34.6],label:'Akrotiri (Chypre)',color:Y,r:3.5,dx:6,dy:-6},
+    {at:[50.6,26.2],label:'Bahreïn',color:Y,r:3.5,dx:6,dy:-4},
+    {at:[57.7,19.6],label:'Duqm (Oman)',color:Y,r:3.5,dx:6,dy:10},
+    {at:[72.4,-7.3],label:'Diego Garcia (Chagos)',color:R,r:4,dx:6,dy:12},
+    {at:[114.9,4.9],label:'Brunei',color:Y,r:3.5,dx:6,dy:-4},
+    {at:[103.8,1.3],label:'Singapour',color:Y,r:3,dx:-6,dy:-8,anchor:'end'},
+    {at:[-59,-51.7],label:'Malouines',color:B,r:4,dx:6,dy:4},
+    {at:[-36.5,-54.3],label:'Géorgie du Sud',color:B,r:3,dx:6,dy:10},
+    {at:[-14.4,-7.9],label:'Ascension',color:B,r:3,dx:6,dy:-4},
+    {at:[-5.7,-15.9],label:'Sainte-Hélène',color:B,r:3,dx:6,dy:10},
+    {at:[-64.8,32.3],label:'Bermudes',color:B,r:3,dx:6,dy:-4},
+    {at:[-81.3,19.3],label:'Caïmans',color:B,r:3,dx:-6,dy:-6,anchor:'end'},
+    {at:[-128.3,-24.4],label:'Pitcairn',color:B,r:3,dx:6,dy:4},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Royaume-Uni et territoires d\'outre-mer',color:B},{text:'Membres du Commonwealth (56)',color:G},{text:'Bases et facilités militaires',color:Y},{text:'Diego Garcia : souveraineté contestée',color:R}]});
+
+map({ name:'uk-iles', res:'50m', w:820, h:1000, bbox:[-11,49.6,2.5,61], title:'Un royaume désuni ? Les quatre nations en 2026', k:1.2,
+  fills:[{ids:['826'],color:B,op:0.35},{ids:['372'],color:G,op:0.45}],
+  markers:[
+    {at:[-4.3,57.9],label:'Écosse',color:W,r:0.01,anchor:'middle'},
+    {at:[-4.3,57.5],label:'Remain 62 % (2016)',color:W,r:0.01,anchor:'middle'},
+    {at:[-4.3,57.1],label:'SNP 58 sièges sur 129 (2026)',color:W,r:0.01,anchor:'middle'},
+    {at:[-1.0,53.5],label:'Angleterre',color:W,r:0.01,anchor:'middle'},
+    {at:[-1.0,53.1],label:'Leave 53,4 % (2016)',color:W,r:0.01,anchor:'middle'},
+    {at:[-3.75,52.7],label:'Pays de Galles',color:W,r:0.01,anchor:'middle'},
+    {at:[-3.75,52.3],label:'Leave 52,5 %',color:W,r:0.01,anchor:'middle'},
+    {at:[-6.9,54.95],label:'Irlande du Nord',color:W,r:0.01,anchor:'middle'},
+    {at:[-7.0,54.45],label:'Remain 55,8 %',color:W,r:0.01,anchor:'middle'},
+    {at:[-8.0,53.0],label:'République d\'Irlande (UE)',color:W,r:0.01,anchor:'middle'},
+    {at:[-4.82,56.07],label:'Faslane (sous-marins Trident)',color:Y,r:4,dx:-8,dy:16,anchor:'end'},
+    {at:[-0.13,51.5],label:'Londres',color:Y,r:4,dx:6,dy:4},
+    {at:[-5.93,54.6],label:'Belfast',color:Y,r:3,dx:8,dy:4},
+    {at:[-3.19,55.95],label:'Édimbourg',color:Y,r:3,dx:6,dy:-2},
+    {at:[-3.18,51.48],label:'Cardiff',color:Y,r:3,dx:6,dy:10},
+  ],
+  lk:1.1, lpos:'tr', legend:[{text:'Royaume-Uni (référendum de 2016 par nation)',color:B},{text:'République d\'Irlande',color:G}]});
+}
 console.log('ok', set);
