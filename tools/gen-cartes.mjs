@@ -2453,4 +2453,42 @@ map({ name:'de-europe', res:'50m', w:1000, h:760, bbox:[-1,45,30,60.5], title:'L
   ],
   lk:1.1, lpos:'bl', legend:[{text:'Allemagne',color:B},{text:'Lituanie : première brigade allemande stationnée à l\'étranger',color:G},{text:'Gazoducs Nord Stream 1 et 2',color:R},{text:'Infrastructures stratégiques',color:Y}]});
 }
+if (set === 'coreedusud') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'ks-carte', res:'50m', w:900, h:1000, bbox:[123.5,33,132.5,40.8], title:'La Corée du Sud, une presqu\'île devenue île', k:1.2,
+  fills:[{ids:['410'],color:B,op:0.6},{ids:['408'],color:R,op:0.45},{ids:['156'],color:O,op:0.25},{ids:['392'],color:PU,op:0.3}],
+  lines:[
+    {coords:[[126.1,37.7],[126.7,37.75],[127.1,38.0],[127.6,38.3],[128.2,38.4],[128.4,38.6]],color:Y,width:3,label:'DMZ (ligne d\'armistice de 1953)',labelAt:[127.5,38.85],fs:12},
+    {coords:[[124.6,37.85],[125.5,37.75],[126.1,37.7]],color:Y,width:2,dash:'5 3',label:'Ligne de limite nord (NLL)',labelAt:[123.7,37.4],fs:11}],
+  markers:[
+    {at:[126.98,37.57],label:'Séoul (25 millions d\'habitants avec sa région)',color:W,r:5,dx:8,dy:14},
+    {at:[125.75,39.03],label:'Pyongyang',color:W,r:4.5,dx:6,dy:-6},
+    {at:[127.03,36.96],label:'Camp Humphreys (Pyeongtaek, forces américaines)',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[129.04,35.1],label:'Busan',color:W,r:4,dx:6,dy:12},
+    {at:[129.3,35.55],label:'Ulsan (chantiers navals, automobile)',color:W,r:3.5,dx:6,dy:-4},
+    {at:[126.53,33.25],label:'Base navale de Jeju',color:Y,r:3.5,dx:6,dy:4},
+    {at:[131.87,37.24],label:'Dokdo / Takeshima',color:PU,r:3.5,dx:-6,dy:-8,anchor:'end'},
+    {at:[125.7,37.67],label:'Yeonpyeong (2010)',color:R,r:3.5,dx:-6,dy:14,anchor:'end'},
+    {at:[126.68,37.66],label:'Kaesong',color:W,r:0.01,dx:-6,dy:-14,anchor:'end'},
+    {at:[127.05,35.85],label:'Corée du Sud',color:W,r:0.01,anchor:'middle'},
+    {at:[127.0,40.1],label:'Corée du Nord',color:W,r:0.01,anchor:'middle'},
+    {at:[126.85,35.16],label:'Gwangju (1980)',color:W,r:3.5,dx:-6,dy:12,anchor:'end'},
+  ],
+  lk:1.1, lpos:'br', legend:[{text:'Corée du Sud',color:B},{text:'Corée du Nord',color:R},{text:'Chine',color:O},{text:'Japon',color:PU}]});
+
+const K2=['616','642','578','246','233','036','818','356','608','368','458','784','682','360','792'];
+map({ name:'ks-defense', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-30,0]), title:'K-défense : les clients de l\'industrie d\'armement sud-coréenne (2026)', k:1.5,
+  fills:[{ids:K2,color:G,op:0.55},{ids:['410'],color:B,op:0.9}],
+  markers:[
+    {at:[19.4,52.1],label:'Pologne : chars K2, obusiers K9, FA-50',color:W,r:3.5,dx:-6,dy:-10,anchor:'end'},
+    {at:[25,46],label:'Roumanie : K9',color:W,r:3,dx:6,dy:10},
+    {at:[45,24],label:'Arabie et Émirats : défense antiaérienne',color:W,r:3,dx:6,dy:-10},
+    {at:[30.8,26.8],label:'Égypte : K9',color:W,r:3,dx:-6,dy:14,anchor:'end'},
+    {at:[78,22],label:'Inde : K9 Vajra',color:W,r:3,dx:6,dy:14},
+    {at:[122,12],label:'Philippines : FA-50',color:W,r:3,dx:6,dy:4},
+    {at:[134,-25],label:'Australie : K9 Huntsman',color:W,r:3,dx:6,dy:4},
+    {at:[127.8,36.4],label:'Corée du Sud',color:B,r:4.5,dx:6,dy:-6},
+  ],
+  lk:1.2, lpos:'bl', legend:[{text:'Corée du Sud',color:B},{text:'Pays clients des grands contrats d\'armement coréens',color:G}]});
+}
 console.log('ok', set);
