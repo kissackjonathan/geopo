@@ -1998,4 +1998,52 @@ map({ name:'sz-merrouge', res:'50m', w:1000, h:960, bbox:[31,10.5,46.5,31.5], ti
   labels:[{text:'ÉGYPTE',at:[31.9,26],fs:13,color:'#fff'},{text:'ARABIE SAOUDITE',at:[42.5,25.5],fs:13,color:'#fff'},{text:'SOUDAN',at:[33.5,18],fs:12,color:'#fff'},{text:'ÉRYTHRÉE',at:[38.2,16.2],fs:10,color:'#fff'},{text:'ÉTHIOPIE',at:[39.5,12.3],fs:11,color:'#fff'},{text:'YÉMEN',at:[45.8,16.4],fs:12,color:'#fff'},{text:'MER ROUGE',at:[37.5,22.5],fs:13},{text:'GOLFE D\'ADEN',at:[46.0,11.3],fs:10},{text:'BAB EL-MANDEB',at:[41.3,12.5],fs:9,color:'#ffb0b0'}],
   lk:1.1, lpos:'tr', legend:[{text:'Route maritime Suez-Bab el-Mandeb',color:W},{text:'Oléoduc saoudien Est-Ouest',color:Y},{text:'Yémen (Houthis à l\'ouest)',color:R},{text:'Érythrée',color:PU},{text:'Djibouti (bases étrangères)',color:B}]});
 }
+if (set === 'panama') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+map({ name:'pa-canal', res:'10m', w:1000, h:860, bbox:[-80.35,8.75,-79.3,9.5], title:'Le canal de Panama : 80 km entre Atlantique et Pacifique', k:1.3,
+  fills:[{ids:['591'],color:O,op:0.25}],
+  polys:[{coords:[[-79.95,9.25],[-79.85,9.27],[-79.75,9.2],[-79.68,9.12],[-79.7,9.05],[-79.78,9.07],[-79.88,9.12],[-79.97,9.17],[-79.95,9.25]],color:B,op:0.55}],
+  lines:[
+    {coords:[[-79.92,9.38],[-79.92,9.27],[-79.85,9.2],[-79.75,9.13],[-79.69,9.10],[-79.66,9.05],[-79.63,9.0],[-79.6,8.95],[-79.55,8.88],[-79.52,8.82]],color:B,width:3.5},
+    {coords:[[-80.0,9.15],[-80.1,9.05],[-80.2,8.95]],color:G,width:2.5,dash:'5 3'}
+  ],
+  markers:[
+    {at:[-79.90,9.36],label:'Colón',color:W,r:5,dx:10,dy:2},
+    {at:[-79.88,9.35],label:'Cristóbal (port)',color:Y,r:4,dx:-12,dy:10,anchor:'end'},
+    {at:[-79.92,9.27],label:'Écluses de Gatún et Agua Clara',color:W,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-79.69,9.10],label:'Gamboa (rio Chagres)',color:W,r:3.5,dx:8,dy:-6},
+    {at:[-79.65,9.02],label:'Coupe Culebra (Gaillard)',color:R,r:3.5,dx:8,dy:-4},
+    {at:[-79.61,8.98],label:'Pedro Miguel',color:W,r:3.5,dx:-8,dy:2,anchor:'end'},
+    {at:[-79.59,8.96],label:'Miraflores et Cocolí',color:W,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[-79.56,8.95],label:'Balboa (port)',color:Y,r:4,dx:8,dy:-4},
+    {at:[-79.52,8.98],label:'Panama (ville)',color:W,r:5.5,dx:8,dy:8},
+    {at:[-79.56,8.88],label:'Pont des Amériques',color:W,r:3,dx:8,dy:10},
+    {at:[-80.2,8.95],label:'Projet de lac du rio Indio',color:G,r:4,dx:-10,dy:20},
+    {at:[-79.57,9.22],label:'Lac Alhajuela',color:B,r:3.5,dx:8,dy:4},
+  ],
+  labels:[{text:'MER DES CARAÏBES',at:[-79.95,9.47],fs:12},{text:'OCÉAN PACIFIQUE',at:[-79.6,8.8],fs:12},{text:'LAC GATÚN',at:[-79.86,9.17],fs:12,color:'#fff'},{text:'PANAMA',at:[-79.42,9.12],fs:15,color:'#fff'}],
+  lk:1.1, lpos:'br', legend:[{text:'Canal et chenaux',color:B},{text:'Ports (concession annulée 2026)',color:Y},{text:'Projet du rio Indio',color:G},{text:'Coupe Culebra',color:R}]});
+
+map({ name:'pa-region', res:'50m', w:1000, h:820, bbox:[-100,5,-70,27], title:'Le canal dans son espace : Caraïbes, Amérique centrale et routes rivales', k:1.25,
+  fills:[{ids:['591'],color:O,op:0.6},{ids:['840'],color:B,op:0.25},{ids:['484'],color:G,op:0.25},{ids:['558'],color:PU,op:0.35},{ids:['170'],color:Y,op:0.25},{ids:['862'],color:R,op:0.25},{ids:['192'],color:R,op:0.35}],
+  lines:[
+    {coords:[[-83.9,11.0],[-85.0,11.3],[-85.9,11.45]],color:PU,width:3,dash:'5 3'},
+    {coords:[[-94.42,18.13],[-94.8,17.4],[-95.2,16.2]],color:G,width:3,dash:'5 3'},
+    {coords:[[-79.9,9.4],[-77,14],[-74.3,18.8],[-73.9,20.1],[-73.3,22],[-75,26.5]],color:W,width:2,dash:'7 4'},
+    {coords:[[-79.55,8.85],[-79.6,7.2],[-83,6.6],[-88,9.8],[-96,14]],color:W,width:2,dash:'7 4'}
+  ],
+  markers:[
+    {at:[-79.7,9.1],label:'Canal de Panama',color:O,r:5.5,dx:10,dy:14},
+    {at:[-84.8,11.3],label:'Projet de canal nicaraguayen (abandonné)',color:PU,r:4,dx:-8,dy:-10,anchor:'end'},
+    {at:[-94.8,17.2],label:'Corridor interocéanique de Tehuantepec',color:G,r:4,dx:10,dy:4},
+    {at:[-75.5,10.4],label:'Carthagène',color:Y,r:3.5,dx:8,dy:-4},
+    {at:[-77.5,8.0],label:'Darién',color:R,r:3.5,dx:8,dy:10},
+    {at:[-82.4,23.1],label:'La Havane',color:W,r:3.5,dx:8,dy:-4},
+    {at:[-80.2,25.8],label:'Miami',color:W,r:3.5,dx:8,dy:4},
+    {at:[-90.1,29.9],label:'',color:W,r:0.01},
+    {at:[-76.8,18.0],label:'Kingston',color:W,r:3,dx:8,dy:4},
+  ],
+  labels:[{text:'ÉTATS-UNIS',at:[-97,26],fs:12,color:'#fff'},{text:'MEXIQUE',at:[-98.3,22.5],fs:13,color:'#fff'},{text:'COLOMBIE',at:[-73.5,6.5],fs:12,color:'#fff'},{text:'VENEZUELA',at:[-71.5,7.5],fs:11,color:'#fff'},{text:'CUBA',at:[-79,21.9],fs:11,color:'#fff'},{text:'MER DES CARAÏBES',at:[-80.6,14.2],fs:13},{text:'GOLFE DU MEXIQUE',at:[-90,25],fs:12},{text:'OCÉAN PACIFIQUE',at:[-92,9],fs:13},{text:'NICARAGUA',at:[-85.4,13.3],fs:10,color:'#fff'}],
+  lk:1.1, lpos:'bl', legend:[{text:'Panama',color:O},{text:'Routes maritimes principales',color:W},{text:'Projet nicaraguayen',color:PU},{text:'Tehuantepec (Mexique)',color:G}]});
+}
 console.log('ok', set);
