@@ -2491,4 +2491,44 @@ map({ name:'ks-defense', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().r
   ],
   lk:1.2, lpos:'bl', legend:[{text:'Corée du Sud',color:B},{text:'Pays clients des grands contrats d\'armement coréens',color:G}]});
 }
+if (set === 'indonesie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff';
+const NDL=[[108.5,3.6],[109.6,6.2],[111.2,7.8],[112.6,9.6],[114.6,11.0]];
+map({ name:'id-carte', res:'50m', w:1000, h:560, bbox:[94,-11.5,141.5,8], title:'L\'Indonésie : un archipel de 17 000 îles entre deux océans', k:1.25,
+  fills:[{ids:['360'],color:B,op:0.6},{ids:['626'],color:G,op:0.5},{ids:['598'],color:PU,op:0.3},{ids:['458'],color:O,op:0.3}],
+  lines:[{coords:NDL,color:R,width:2.5,dash:'6 3',label:'Ligne en neuf traits chinoise',labelAt:[110.8,7.4],fs:11}],
+  markers:[
+    {at:[106.85,-6.2],label:'Jakarta',color:Y,r:5,dx:6,dy:-8},
+    {at:[116.7,-0.97],label:'Nusantara (future capitale)',color:Y,r:4,dx:6,dy:-6},
+    {at:[95.3,5.55],label:'Aceh (autonomie 2005)',color:W,r:3.5,dx:6,dy:-6},
+    {at:[138.5,-4.2],label:'Papouasie (conflit)',color:R,r:4,dx:-6,dy:16,anchor:'end'},
+    {at:[125.6,-8.6],label:'Timor oriental (indépendant en 2002)',color:G,r:3.5,dx:6,dy:14},
+    {at:[108.2,4.0],label:'Natuna',color:W,r:3.5,dx:-6,dy:4,anchor:'end'},
+    {at:[122.2,-2.8],label:'Morowali (nickel)',color:O,r:3.5,dx:6,dy:4},
+    {at:[127.9,0.5],label:'Weda Bay (nickel)',color:O,r:3.5,dx:6,dy:-4},
+    {at:[115.2,-8.65],label:'Bali',color:W,r:3,dx:-6,dy:-6,anchor:'end'},
+    {at:[100.5,2.5],label:'Détroit de Malacca',color:W,r:0.01,anchor:'middle'},
+    {at:[104.3,-6.9],label:'Détroit de la Sonde',color:W,r:0.01,anchor:'end'},
+    {at:[116.0,-10.2],label:'Détroit de Lombok',color:W,r:0.01,anchor:'middle'},
+    {at:[118.4,-2.5],label:'Makassar',color:W,r:0.01,anchor:'middle'},
+    {at:[103.8,1.35],label:'Singapour',color:W,r:3,dx:6,dy:-6},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Indonésie',color:B},{text:'Timor oriental',color:G},{text:'Ligne revendiquée par la Chine',color:R},{text:'Sites du nickel',color:O}]});
+
+map({ name:'id-histoire', res:'50m', w:1000, h:560, bbox:[92,-12,142,10], title:'Des empires maritimes aux Indes néerlandaises', k:1.25,
+  fills:[{ids:['360'],color:B,op:0.35}],
+  polys:[
+    {coords:[[95,6],[104,6],[106,1],[110,-3],[106,-7],[101,-4],[95,2],[95,6]],color:O,op:0.35},
+    {coords:[[105,-5.5],[115,-6],[124,-7.5],[124,-10],[114,-9],[105,-7.5],[105,-5.5]],color:R,op:0.35}],
+  markers:[
+    {at:[104.75,-2.98],label:'Palembang, cœur de Sriwijaya (VIIe-XIIIe s.)',color:O,r:4,dx:8,dy:4},
+    {at:[112.4,-7.55],label:'Trowulan, capitale de Majapahit (1293-vers 1500)',color:R,r:4,dx:6,dy:22},
+    {at:[102.25,2.2],label:'Malacca (sultanat, puis portugaise 1511)',color:W,r:3.5,dx:6,dy:-6},
+    {at:[106.8,-6.13],label:'Batavia (VOC, 1619)',color:Y,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[127.4,0.8],label:'Moluques, îles aux épices',color:Y,r:4,dx:6,dy:-6},
+    {at:[129.9,-4.5],label:'Banda (muscade)',color:Y,r:3.5,dx:6,dy:10},
+    {at:[107.6,-6.9],label:'Bandung (conférence de 1955)',color:G,r:3.5,dx:-6,dy:18,anchor:'end'},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Influence de Sriwijaya (approximative)',color:O},{text:'Cœur de Majapahit (approximatif)',color:R},{text:'Comptoirs et épices',color:Y}]});
+}
 console.log('ok', set);
