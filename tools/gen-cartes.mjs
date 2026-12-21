@@ -1465,4 +1465,51 @@ map({ name:'mig-routes', res:'50m', w:1000, h:640, bbox:[-20,22,40,52], title:'L
   ],
   lk:1.1, lpos:'tl', legend:[{text:'Méditerranée centrale et Crète',color:R},{text:'Méditerranée occidentale',color:Y},{text:'Canaries',color:O},{text:'Méditerranée orientale',color:PU},{text:'Balkans occidentaux',color:B},{text:'Manche (vers le Royaume-Uni)',color:G}]});
 }
+if (set === 'espace') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2';
+map({ name:'esp-blocs', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La Lune divise le monde : accords Artemis et station lunaire sino-russe (fin 2026)', k:1.5,
+  fills:[
+    {ids:['036','124','380','392','442','784','826','840','804','410','554','076','616','484','376','642','048','702','170','250','682','566','646','203','724','218','356','032','276','352','528','100','024','056','300','858','756','752','705','440','604','703','051','214','233','196','152','208','591','040','438','246','050','578','348','458','608','620','512','428','400','504','470','372','600','072','480','792','262','008','191','384','674'],color:B,op:0.5},
+    {ids:['156','643','862','710','031','586','112','818','558','398'],color:R,op:0.55},
+    {ids:['764','686','688'],color:PU,op:0.7}
+  ],
+  markers:[
+    {at:[-100,40],label:'États-Unis',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[100,62],label:'Russie',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[104,34],label:'Chine',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[79,22],label:'Inde',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-52,-10],label:'Brésil',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[134,-25],label:'Australie',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[24,-30],label:'Afr. du Sud',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-66,7],label:'Venezuela',color:'#fff',r:0.01,dx:0,dy:0,anchor:'middle'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'Signataires des accords Artemis (76)',color:B},{text:'Partenaires de la station lunaire ILRS',color:R},{text:'Membres des deux (Thaïlande, Sénégal, Serbie)',color:PU}]});
+
+map({ name:'esp-bases', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les puissances spatiales et leurs principales bases de lancement', k:1.5,
+  fills:[
+    {ids:['840','643','156','392','356','376','364','408','410'],color:R,op:0.5},
+    {ids:['250','276','380','724','056','528','752','578','208','246','756','040','620','372','300','203','616','642','348','442','233','826'],color:B,op:0.45}
+  ],
+  markers:[
+    {at:[-80.6,28.5],label:'Cap Canaveral',color:Y,r:3.5,dx:8,dy:10},
+    {at:[-120.6,34.7],label:'Vandenberg',color:Y,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-97.2,26],label:'Starbase',color:Y,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[-52.8,5.2],label:'Kourou',color:Y,r:4,dx:8,dy:4},
+    {at:[-44.4,-2.3],label:'Alcântara',color:Y,r:3,dx:8,dy:8},
+    {at:[16,69.3],label:'Andøya',color:Y,r:3,dx:-8,dy:-4,anchor:'end'},
+    {at:[40.6,62.9],label:'Plesetsk',color:Y,r:3,dx:8,dy:-4},
+    {at:[63.3,45.9],label:'Baïkonour',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[128.3,51.9],label:'Vostotchny',color:Y,r:3.5,dx:8,dy:-4},
+    {at:[100.3,41],label:'Jiuquan',color:Y,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[102,28.2],label:'Xichang',color:Y,r:3,dx:8,dy:4},
+    {at:[110.9,19.6],label:'Wenchang',color:Y,r:3.5,dx:8,dy:12},
+    {at:[80.2,13.7],label:'Sriharikota',color:Y,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[131,30.4],label:'Tanegashima',color:Y,r:3.5,dx:8,dy:10},
+    {at:[124.7,39.7],label:'Sohae',color:Y,r:3,dx:6,dy:-6},
+    {at:[53.9,35.2],label:'Semnan',color:Y,r:3,dx:-6,dy:-8,anchor:'end'},
+    {at:[34.7,31.9],label:'Palmachim',color:Y,r:3,dx:-8,dy:10,anchor:'end'},
+    {at:[177.9,-39.3],label:'Mahia (Rocket Lab)',color:Y,r:3,dx:-8,dy:14,anchor:'end'}
+  ],
+  lk:1.25, lpos:'bl', legend:[{text:'États capables de lancer leurs propres satellites',color:R},{text:'États membres de l\'ESA (lanceurs européens)',color:B},{text:'Principales bases de lancement',color:Y}]});
+}
 console.log('ok', set);
