@@ -3505,4 +3505,32 @@ map({ name:'fm-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Nodules polymétalliques',color:Y},{text:'Sulfures des dorsales',color:O},{text:'Projets et contrats sensibles',color:R},{text:'Sites historiques et scientifiques',color:W}]});
 }
+if (set === 'gibraltar') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'gd-europe', res:'50m', w:1100, h:820, bbox:[-12,31,42,62], title:'Les détroits européens : passages, enjeux et tensions', k:1.4,
+  fills:[{ids:['724'],color:O,op:0.35},{ids:['504'],color:Y,op:0.3},{ids:['826'],color:B,op:0.3},{ids:['208'],color:G,op:0.35},{ids:['792'],color:P,op:0.3}],
+  lines:[
+    {coords:[[-9,36.2],[-5.6,35.95],[-2,36.6],[3,37.8],[9.5,37.5],[12,37.4],[18,35],[25,35.4],[26.2,40.1]],color:W,width:1.6,dash:'5 4'},
+    {coords:[[-5.6,48.4],[-2,49.9],[1.5,50.95],[4,52],[7.8,57.6],[10.7,57.9],[11.6,56.3],[12.6,55.9],[12.9,55.2],[14.5,55],[19,57],[24,59.6],[28.5,60]],color:W,width:1.6,dash:'5 4'},
+    {coords:[[29,41],[31,42.5],[33,44],[36.2,45.1],[37.5,47]],color:W,width:1.6,dash:'5 4'},
+  ],
+  labels:[{at:[-9,45.5],text:'ATLANTIQUE',fs:11},{at:[5,39.5],text:'MÉDITERRANÉE',fs:11},{at:[34,43.2],text:'MER NOIRE',fs:10},{at:[3,55.5],text:'MER DU NORD',fs:10},{at:[19.5,58.6],text:'BALTIQUE',fs:10}],
+  markers:[
+    {at:[-5.6,35.95],label:'Gibraltar',color:R,r:6,dx:-10,dy:-6,anchor:'end'},
+    {at:[-5.32,35.89],label:'Ceuta',color:O,r:3.5,dx:0,dy:20,anchor:'middle'},
+    {at:[-2.94,35.29],label:'Melilla',color:O,r:3.5,dx:8,dy:6},
+    {at:[1.5,50.95],label:'Pas-de-Calais',color:R,r:6,dx:-8,dy:-8,anchor:'end'},
+    {at:[12.6,55.9],label:'Øresund et Belts',color:R,r:6,dx:10,dy:-4},
+    {at:[10.6,57.7],label:'Skagerrak',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[26.4,40.2],label:'Dardanelles',color:P,r:5,dx:-8,dy:14,anchor:'end'},
+    {at:[29.05,41.1],label:'Bosphore',color:P,r:5,dx:8,dy:-6},
+    {at:[36.5,45.3],label:'Kertch',color:R,r:6,dx:8,dy:4},
+    {at:[19,40.3],label:'Otrante',color:Y,r:4.5,dx:-8,dy:10,anchor:'end'},
+    {at:[11.5,37.2],label:'Canal de Sicile',color:Y,r:4.5,dx:-8,dy:14,anchor:'end'},
+    {at:[15.6,38.2],label:'Messine',color:Y,r:3.5,dx:8,dy:2},
+    {at:[9.2,41.3],label:'Bonifacio',color:Y,r:3.5,dx:8,dy:2},
+    {at:[22.9,60.0],label:'Golfe de Finlande',color:W,r:3.5,dx:-8,dy:-8,anchor:'end'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Détroits majeurs sous tension',color:R},{text:'Détroits turcs (convention de Montreux)',color:P},{text:'Détroits secondaires',color:Y},{text:'Grandes routes maritimes (schématique)',color:W}]});
+}
 console.log('ok', set);
