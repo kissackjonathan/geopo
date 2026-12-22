@@ -3533,4 +3533,37 @@ map({ name:'gd-europe', res:'50m', w:1100, h:820, bbox:[-12,31,42,62], title:'Le
   ],
   lk:1.05, lpos:'tl', legend:[{text:'Détroits majeurs sous tension',color:R},{text:'Détroits turcs (convention de Montreux)',color:P},{text:'Détroits secondaires',color:Y},{text:'Grandes routes maritimes (schématique)',color:W}]});
 }
+if (set === 'ports') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'po-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-30,0]), title:'Les grands ports mondiaux et la géopolitique des terminaux', k:1.4,
+  fills:[],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[165,10],text:'PACIFIQUE',fs:11},{at:[78,-20],text:'OCÉAN INDIEN',fs:11}],
+  markers:[
+    {at:[121.5,31.2],label:'Shanghai (1er mondial)',color:B,r:7,dx:-10,dy:-8,anchor:'end'},
+    {at:[121.9,29.9],label:'Ningbo-Zhoushan',color:B,r:6,dx:10,dy:14},
+    {at:[114.1,22.5],label:'Shenzhen',color:B,r:5,dx:8,dy:16},
+    {at:[103.8,1.3],label:'Singapour',color:B,r:6,dx:-8,dy:10,anchor:'end'},
+    {at:[129,35.1],label:'Busan',color:B,r:4.5,dx:8,dy:-8},
+    {at:[4.4,51.9],label:'Rotterdam',color:B,r:5.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[4.3,51.2],label:'Anvers',color:B,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[10,53.5],label:'Hambourg (COSCO 24,99 %)',color:R,r:4.5,dx:8,dy:-6},
+    {at:[55.0,25.0],label:'Jebel Ali (DP World)',color:O,r:5,dx:-6,dy:16,anchor:'end'},
+    {at:[23.6,37.9],label:'Le Pirée (COSCO)',color:R,r:5.5,dx:-8,dy:-4,anchor:'end'},
+    {at:[-5.5,35.9],label:'Tanger Med',color:O,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[43.1,11.6],label:'Djibouti (Doraleh)',color:R,r:5,dx:-8,dy:12,anchor:'end'},
+    {at:[62.3,25.1],label:'Gwadar',color:R,r:5,dx:4,dy:-12,anchor:'middle'},
+    {at:[81.1,6.1],label:'Hambantota',color:R,r:5,dx:8,dy:10},
+    {at:[35.5,33.9],label:'Beyrouth (2020)',color:W,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[30.7,46.5],label:'Odessa',color:W,r:4,dx:8,dy:-6},
+    {at:[-77.3,-11.6],label:'Chancay (COSCO)',color:R,r:5.5,dx:-8,dy:8,anchor:'end'},
+    {at:[-79.6,9.0],label:'Balboa et Cristóbal',color:O,r:5,dx:-8,dy:-8,anchor:'end'},
+    {at:[-118.2,33.7],label:'Los Angeles / Long Beach',color:B,r:5,dx:6,dy:16},
+    {at:[-46.3,-23.9],label:'Santos',color:B,r:4,dx:8,dy:8},
+    {at:[3.9,6.4],label:'Lekki (Lagos)',color:R,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[-79.9,-2.2],label:'Guayaquil',color:W,r:3.5,dx:-8,dy:-2,anchor:'end'},
+    {at:[93.4,19.4],label:'Kyaukpyu',color:R,r:4,dx:0,dy:18,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Premiers ports à conteneurs',color:B},{text:'Ports et terminaux à participation chinoise',color:R},{text:'Autres enjeux stratégiques (Émirats, Maroc, Panama)',color:O},{text:'Ports dans les crises et trafics',color:W}]});
+}
 console.log('ok', set);
