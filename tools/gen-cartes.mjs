@@ -3641,7 +3641,7 @@ map({ name:'dg-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
     {coords:[[66,34],[58,32],[50,35],[40,39],[29,41],[22,43],[15,47],[6,51]],color:O,width:2.2},
     {coords:[[36.5,34],[40,30],[46.7,24.6]],color:P,width:2.2},
   ],
-  labels:[{at:[-35,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-140,0],text:'PACIFIQUE',fs:11}],
+  labels:[{at:[-35,25],text:'ATLANTIQUE',fs:11},{at:[80,-32],text:'OCÉAN INDIEN',fs:11},{at:[-140,0],text:'PACIFIQUE',fs:11}],
   markers:[
     {at:[-74,4.6],label:'Colombie (coca)',color:G,r:5,dx:10,dy:16},
     {at:[-80,-2.2],label:'Guayaquil',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
@@ -4175,5 +4175,52 @@ map({ name:'nr-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
     {at:[12.5,41.9],label:'Italie (sortie 2023)',color:P,r:3.5,dx:-8,dy:12,anchor:'end'},
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Chine',color:R},{text:'Ceinture économique terrestre',color:O},{text:'Route maritime de la soie',color:B},{text:'Grands ports et projets',color:G},{text:'Lancement en 2013',color:Y},{text:'Pays sortis de l\'initiative',color:P},{text:'Hambantota, symbole du « piège de la dette »',color:R}]});
+}
+if (set === 'paradisfiscaux') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'pf-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1(), title:'La géographie des paradis fiscaux et des places offshore', k:1.4,
+  fills:[{ids:['840'],color:B,op:0.35},{ids:['826'],color:P,op:0.45},{ids:['756','442','528','372'],color:O,op:0.55},{ids:['643'],color:R,op:0.25}],
+  labels:[{at:[-35,20],text:'ATLANTIQUE',fs:11},{at:[80,-32],text:'OCÉAN INDIEN',fs:11},{at:[-140,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-75.5,39.2],label:'Delaware',color:B,r:4,dx:8,dy:4},
+    {at:[-100.3,44.4],label:'Dakota du Sud (trusts)',color:B,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[-81.3,19.3],label:'Îles Caïmans',color:P,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[-64.6,18.4],label:'Îles Vierges britanniques',color:P,r:4,dx:8,dy:10},
+    {at:[-64.75,32.3],label:'Bermudes',color:P,r:4,dx:8,dy:-4},
+    {at:[-77.35,25.05],label:'Bahamas',color:Y,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-79.5,9.0],label:'Panama',color:Y,r:4,dx:-8,dy:8,anchor:'end'},
+    {at:[-0.09,51.51],label:'City de Londres',color:P,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[8.5,47.4],label:'Suisse',color:O,r:4,dx:10,dy:6},
+    {at:[33.4,35.1],label:'Chypre',color:Y,r:3.5,dx:8,dy:-4},
+    {at:[55.3,25.2],label:'Dubaï',color:Y,r:4,dx:8,dy:4},
+    {at:[57.5,-20.2],label:'Maurice',color:Y,r:3.5,dx:8,dy:4},
+    {at:[103.8,1.35],label:'Singapour',color:Y,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[114.2,22.3],label:'Hong Kong',color:Y,r:4,dx:8,dy:4},
+    {at:[168.3,-17.7],label:'Vanuatu',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-170.7,-14.3],label:'Samoa américaines',color:R,r:4,dx:8,dy:4},
+    {at:[134.6,7.5],label:'Palaos',color:R,r:3.5,dx:8,dy:-4},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'États-Unis : Delaware, trusts et FATCA',color:B},{text:'Royaume-Uni et sa « toile » offshore',color:P},{text:'Paradis européens (Suisse, Luxembourg, Pays-Bas, Irlande)',color:O},{text:'Autres places offshore',color:Y},{text:'Liste noire de l\'UE (octobre 2026)',color:R}]});
+map({ name:'pf-europe', res:'50m', w:900, h:760, proj:d3.geoConicConformal().rotate([-10,0]).center([0,48]).parallels([40,55]), bbox:[-12,34,36,61], title:'L\'Europe offshore : la toile britannique et les paradis du continent', k:1.3,
+  fills:[{ids:['826'],color:P,op:0.4},{ids:['756','442','528','372','438','492','470','196'],color:O,op:0.55}],
+  markers:[
+    {at:[-0.09,51.51],label:'City de Londres',color:P,r:4.5,dx:-8,dy:16,anchor:'end'},
+    {at:[-2.13,49.21],label:'Jersey',color:P,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[-2.58,49.45],label:'Guernesey',color:P,r:4,dx:-8,dy:-4,anchor:'end'},
+    {at:[-4.5,54.2],label:'Île de Man',color:P,r:4,dx:8,dy:-4},
+    {at:[-5.35,36.14],label:'Gibraltar',color:P,r:4,dx:8,dy:10},
+    {at:[-6.26,53.35],label:'Dublin',color:O,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[4.9,52.37],label:'Amsterdam',color:O,r:4,dx:8,dy:-4},
+    {at:[6.13,49.61],label:'Luxembourg',color:O,r:4,dx:8,dy:-2},
+    {at:[8.54,47.37],label:'Zurich',color:O,r:4,dx:-6,dy:-8,anchor:'end'},
+    {at:[6.14,46.2],label:'Genève',color:O,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[9.52,47.14],label:'Liechtenstein',color:O,r:4,dx:8,dy:-6},
+    {at:[7.42,43.74],label:'Monaco',color:O,r:4,dx:8,dy:10},
+    {at:[1.52,42.51],label:'Andorre',color:Y,r:3.5,dx:-8,dy:10,anchor:'end'},
+    {at:[14.51,35.9],label:'Malte',color:O,r:4,dx:8,dy:4},
+    {at:[33.4,35.1],label:'Chypre',color:O,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[24.75,59.43],label:'Tallinn (Danske)',color:R,r:4,dx:8,dy:4},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Royaume-Uni et dépendances de la Couronne',color:P},{text:'Paradis et places financières de l\'UE et de Suisse',color:O},{text:'Micro-États',color:Y},{text:'Grand scandale de blanchiment',color:R}]});
 }
 console.log('ok', set);
