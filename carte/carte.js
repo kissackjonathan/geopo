@@ -1,7 +1,7 @@
 // Carte live : dessin sur canvas (d3-geo), fiches pays, couches et menu Actu.
-// Données : carte/monde.json (frontières), carte/reference.js (couches) et la branche « data » du dépôt (chiffres et actualité).
+// Données : carte/monde.json (frontières), carte/reference.js (couches), carte/controle.js et zones.json (qui contrôle quoi dans les pays divisés) et la branche « data » du dépôt (chiffres et actualité).
 window.GeopoCarte = (() => {
-  const R = window.GEOPO_REF;
+  const R = window.GEOPO_REF, C = window.GEOPO_CONTROLE;
   const COURS_PAR_ID = Object.fromEntries((window.GEOPO_COURS || []).map(c => [c.id, c]));
   // Le robot écrit dans la branche « data » ; la copie locale sert de secours si elle est injoignable.
   const LIVE = 'https://raw.githubusercontent.com/kissackjonathan/geopo/data/';
@@ -13,6 +13,7 @@ window.GeopoCarte = (() => {
   const COUCHES = [
     { id: 'chaud', nom: '🔥 Zones chaudes' },
     { id: 'conflits', nom: '⚔️ Conflits' },
+    { id: 'divises', nom: '🧩 Pays divisés' },
     { id: 'alliances', nom: '🤝 Alliances' },
     { id: 'detroits', nom: '⚓ Détroits' },
     { id: 'ressources', nom: '⛏️ Ressources' },
@@ -24,7 +25,7 @@ window.GeopoCarte = (() => {
   const THEMES = { tout: 'Tout', conflit: 'Conflits', diplomatie: 'Diplomatie', economie: 'Économie', politique: 'Politique' };
 
   let infos = {}, formes = [], parId = {}, proj, W = 0, H = 0, vue = geo.zoomIdentity, zoom, hauteurMonde = 500;
-  let pays = null, actu = null, choisi = null, marque = null, alliance = R.alliances[0], theme = 'tout';
+  let pays = null, actu = null, choisi = null, groupe = null, zones = {}, marque = null, alliance = R.alliances[0], theme = 'tout';
   let actives = new Set(['chaud', 'conflits']);
   try { const s = JSON.parse(localStorage.getItem('geopo-couches')); if (Array.isArray(s)) actives = new Set(s.filter(x => COUCHES.some(c => c.id === x))); } catch { /* stockage indisponible */ }
 
@@ -71,7 +72,7 @@ window.GeopoCarte = (() => {
     dessiner();
     if (!tiroir.hidden) remplirActu();
     // Ne pas remplacer une fiche en cours de lecture si elle a déjà ses chiffres.
-    if (choisi && !fiche.hidden && !fiche.dataset.complet) remplirFiche(choisi);
+    if (choisi && !groupe && !fiche.hidden && !fiche.dataset.complet) remplirFiche(choisi);
   }
   const rangs = {};
   function classer() {
@@ -82,7 +83,7 @@ window.GeopoCarte = (() => {
   }
 
   /* ---------- Dessin ---------- */
-  function preparer(monde) {
+  function preparer(monde, controle) {
     infos = monde.infos;
     proj = geo.geoNaturalEarth1().fitWidth(LARGEUR, { type: 'Sphere' });
     const chemin = geo.geoPath(proj).digits(2);
@@ -94,6 +95,14 @@ window.GeopoCarte = (() => {
       return { id: f.id, f, p: new Path2D(chemin(f)), b: chemin.bounds(f), bg: chemin.bounds(gros), c: proj(infos[f.id].p) };
     });
     parId = Object.fromEntries(formes.map(s => [s.id, s]));
+    for (const [id, { at, z }] of Object.entries(controle)) {
+      if (!parId[id] || !C.pays[id]) continue;
+      zones[id] = { at, z: z.map(({ g, i, at, c }) => {
+        const p = new Path2D();
+        for (const anneau of c.flat()) { anneau.forEach((q, n) => { const [x, y] = proj(q); if (n) p.lineTo(x, y); else p.moveTo(x, y); }); p.closePath(); }
+        return { g, i, at, p };
+      }) };
+    }
   }
 
   function remplissage(id) {
@@ -122,6 +131,8 @@ window.GeopoCarte = (() => {
     ctx.strokeStyle = '#0b1c33';
     const visibles = formes.filter(({ b }) => b[1][0] * k + x > 0 && b[0][0] * k + x < W && b[1][1] * k + y > 0 && b[0][1] * k + y < H);
     for (const s of visibles) { ctx.fillStyle = s.id === choisi && !actives.has('alliances') && !actives.has('sanctions') ? '#4b6488' : remplissage(s.id); ctx.fill(s.p); ctx.stroke(s.p); }
+    if (actives.has('divises') && !zones[choisi]) for (const s of visibles) if (zones[s.id]) peindreZones(s);
+    if (zones[choisi]) peindreZones(parId[choisi]);
     if (choisi && parId[choisi]) { ctx.lineWidth = 2 / k; ctx.strokeStyle = '#fff'; ctx.stroke(parId[choisi].p); }
     ctx.setTransform(d, 0, 0, d, 0, 0);
     marques = calculerMarques();
@@ -129,15 +140,73 @@ window.GeopoCarte = (() => {
     for (const m of marques) peindreMarque(m);
   }
 
+  // Hachures : groupe présent ou influent, sans contrôle complet.
+  const motifs = {};
+  function hachures(couleur, k) {
+    if (!motifs[couleur]) {
+      const c = document.createElement('canvas'), x = c.getContext('2d');
+      c.width = c.height = 32;
+      x.strokeStyle = couleur; x.lineWidth = 11;
+      for (const d of [-32, 0, 32]) { x.beginPath(); x.moveTo(d - 8, 40); x.lineTo(d + 40, -8); x.stroke(); }
+      motifs[couleur] = ctx.createPattern(c, 'repeat');
+    }
+    motifs[couleur].setTransform(new DOMMatrix().scale(0.3 / k));
+    return motifs[couleur];
+  }
+  function peindreZones(s) {
+    const { k } = vue, defaut = C.pays[s.id].defaut, actif = s.id === choisi && groupe, ton = g => actif && g !== groupe ? 0.28 : 0.8;
+    ctx.save();
+    ctx.clip(s.p);
+    ctx.fillStyle = '#1b2a40'; ctx.fill(s.p);
+    ctx.globalAlpha = ton(defaut); ctx.fillStyle = C.groupes[defaut].c; ctx.fill(s.p);
+    for (const { g, i, p } of zones[s.id].z) {
+      // Un fond neutre sous chaque zone, pour que les couleurs ne se mélangent pas.
+      if (!i) { ctx.globalAlpha = 1; ctx.fillStyle = '#1b2a40'; ctx.fill(p, 'evenodd'); }
+      ctx.globalAlpha = i ? Math.min(1, ton(g) + 0.15) : ton(g);
+      ctx.fillStyle = i ? hachures(C.groupes[g].c, k) : C.groupes[g].c;
+      ctx.fill(p, 'evenodd');
+      ctx.globalAlpha = 1; ctx.lineWidth = (actif && g === groupe ? 2.5 : 0.8) / k; ctx.strokeStyle = actif && g === groupe ? '#fff' : '#0b1c33';
+      ctx.stroke(p);
+    }
+    ctx.restore();
+  }
+  // Noms des groupes et grandes villes du pays divisé que l'on regarde
+  function nomsZones(pris) {
+    const { defaut, villes } = C.pays[choisi], place = b => b[0] > 0 && b[2] < W && !pris.some(p => p[0] < b[2] && p[2] > b[0] && p[1] < b[3] && p[3] > b[1]) && pris.push(b);
+    const vus = new Set();
+    ctx.font = '700 13px -apple-system, system-ui, sans-serif';
+    ctx.lineWidth = 3.5; ctx.strokeStyle = 'rgba(11, 18, 32, .85)'; ctx.fillStyle = '#fff';
+    for (const { g, at } of [{ g: defaut, at: zones[choisi].at }, ...zones[choisi].z]) {
+      if (vus.has(g)) continue;
+      const nom = C.groupes[g].court, l = ctx.measureText(nom).width, [x, y] = ecran(at);
+      if (!place([x - l / 2, y - 8, x + l / 2, y + 8])) continue;
+      vus.add(g);
+      ctx.strokeText(nom, x, y); ctx.fillText(nom, x, y);
+    }
+    ctx.font = '500 11px -apple-system, system-ui, sans-serif';
+    ctx.lineWidth = 3; ctx.textAlign = 'left';
+    for (const [nom, lon, lat] of villes) {
+      const l = ctx.measureText(nom).width, [x, y] = ecran([lon, lat]);
+      const cote = place([x - 3, y - 6, x + 7 + l, y + 6]) ? 1 : place([x - 7 - l, y - 6, x + 3, y + 6]) ? -1 : 0;
+      if (!cote) continue;
+      ctx.beginPath(); ctx.arc(x, y, 2.5, 0, 7); ctx.fill();
+      ctx.textAlign = cote > 0 ? 'left' : 'right';
+      ctx.strokeText(nom, x + 6 * cote, y); ctx.fillText(nom, x + 6 * cote, y);
+    }
+    ctx.textAlign = 'center';
+  }
+
   function noms(visibles) {
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
+    const pris = marques.map(m => [m.x - m.r, m.y - m.r, m.x + m.r, m.y + m.r]);
+    if (zones[choisi]) nomsZones(pris);
     ctx.font = '600 11px -apple-system, system-ui, sans-serif';
     ctx.lineWidth = 3;
     ctx.strokeStyle = 'rgba(11, 28, 51, .75)';
     ctx.fillStyle = '#e6edf7';
-    const pris = marques.map(m => [m.x - m.r, m.y - m.r, m.x + m.r, m.y + m.r]);
     for (const s of [...visibles].sort((a, b) => infos[a.id].r - infos[b.id].r)) {
+      if (s.id === choisi && zones[choisi]) continue;
       const nom = infos[s.id].n, l = ctx.measureText(nom).width, large = (s.bg[1][0] - s.bg[0][0]) * vue.k, cx = s.c[0] * vue.k + vue.x, cy = s.c[1] * vue.k + vue.y;
       if (large < l * 0.95 && s.id !== choisi) continue;
       const boite = [cx - l / 2, cy - 7, cx + l / 2, cy + 7];
@@ -150,6 +219,8 @@ window.GeopoCarte = (() => {
 
   let marques = [];
   function calculerMarques() {
+    // Dans un pays divisé, les repères des autres couches cacheraient les zones et voleraient le toucher.
+    if (zones[choisi]) return [];
     const l = [], z = Math.min(1.5, Math.max(1, vue.k / 2.5));
     const poser = (at, r, couleur, type, data, ico) => { const [x, y] = ecran(at); if (x > -30 && x < W + 30 && y > -30 && y < H + 30) l.push({ x, y, r: r * z, couleur, type, data, ico }); };
     if (actives.has('chaud')) for (const p of actu?.points || []) poser([p.lo, p.la], 3 + Math.min(7, Math.sqrt(p.m)), CHAUD, 'chaud', p);
@@ -210,6 +281,14 @@ window.GeopoCarte = (() => {
   function cadrerPays(id) {
     const s = parId[id];
     if (!s) return;
+    if (zones[id]) {
+      // Pays divisé : on le montre en entier, ou sur la région qui compte, dans la partie de carte laissée libre.
+      let [[x0, y0], [x1, y1]] = s.b;
+      const cadre = C.pays[id].cadre;
+      if (cadre) { const [o, su, e, n] = cadre, q = [[o, su], [o, n], [e, su], [e, n]].map(proj); [x0, x1] = [Math.min(...q.map(v => v[0])), Math.max(...q.map(v => v[0]))]; [y0, y1] = [Math.min(...q.map(v => v[1])), Math.max(...q.map(v => v[1]))]; }
+      const haut = large() ? H : H * 0.54, k = Math.min(60, 0.88 * Math.min((large() ? libre() : W) / (x1 - x0), haut / (y1 - y0)));
+      return aller(k, (x0 + x1) / 2, (y0 + y1) / 2, large() ? milieu()[0] : W / 2, haut / 2);
+    }
     const [[x0, y0], [x1, y1]] = s.bg, [ex, ey] = milieu();
     const k = Math.max(W / LARGEUR, Math.min(14, 0.6 * Math.min((large() ? libre() : W) / (x1 - x0), (large() ? H : H * 0.4) / (y1 - y0))));
     aller(k, (x0 + x1) / 2, (y0 + y1) / 2, ex, ey);
@@ -225,6 +304,7 @@ window.GeopoCarte = (() => {
     let s = formes.find(f => wx >= f.b[0][0] && wx <= f.b[1][0] && wy >= f.b[0][1] && wy <= f.b[1][1] && ctx.isPointInPath(f.p, wx, wy));
     // Micro-États : on accepte un doigt un peu à côté.
     if (!s) s = formes.map(f => [Math.hypot(f.c[0] - wx, f.c[1] - wy) * vue.k, f]).filter(([d, f]) => d < 22 && (f.bg[1][0] - f.bg[0][0]) * vue.k < 24).sort((a, b) => a[0] - b[0])[0]?.[1];
+    if (s && s.id === choisi && zones[choisi]) return ouvrirGroupe(zones[choisi].z.findLast(z => ctx.isPointInPath(z.p, wx, wy, 'evenodd'))?.g || C.pays[choisi].defaut);
     if (s) ouvrirPays(s.id, false); else fermerFiche();
   }
 
@@ -248,6 +328,7 @@ window.GeopoCarte = (() => {
   }
   function montrer(...contenu) {
     fiche.replaceChildren(...contenu);
+    fiche.classList.toggle('divise', !!zones[choisi]);
     fiche.hidden = false;
     fiche.scrollTop = 0;
     section.classList.add('avec-fiche');
@@ -255,7 +336,7 @@ window.GeopoCarte = (() => {
     dessiner();
   }
   function fermerFiche() {
-    choisi = marque = null;
+    choisi = groupe = marque = null;
     fiche.hidden = true;
     fiche.classList.remove('grand');
     section.classList.remove('avec-fiche');
@@ -267,13 +348,43 @@ window.GeopoCarte = (() => {
 
   function ouvrirPays(id, cadrer = true) {
     if (!parId[id]) return;
-    choisi = id; marque = null;
+    choisi = id; groupe = marque = null;
     fiche.classList.remove('grand');
     history.replaceState(null, '', '#carte/' + id);
     remplirFiche(id);
-    if (cadrer || recouvert(parId[id])) cadrerPays(id);
+    if (cadrer || zones[id] || recouvert(parId[id])) cadrerPays(id);
   }
   const recouvert = s => { const x = s.c[0] * vue.k + vue.x, y = s.c[1] * vue.k + vue.y; return large() ? x < 400 : y > H * 0.4; };
+
+  /* ---------- Pays divisés : qui contrôle quoi ---------- */
+  const pastille = c => el('i', { class: 'z-pastille', style: 'background:' + c });
+  const groupesDe = id => [...new Set([C.pays[id].defaut, ...zones[id].z.map(z => z.g), ...(C.pays[id].autres || [])])];
+  function quiControle(id) {
+    const autres = C.pays[id].autres || [], tenus = groupesDe(id).filter(g => !autres.includes(g));
+    const ligne = g => { const d = C.groupes[g], flou = zones[id].z.some(z => z.g === g) && zones[id].z.filter(z => z.g === g).every(z => z.i);
+      return el('button', { type: 'button', class: 'z-groupe', onclick: () => ouvrirGroupe(g) }, el('i', { class: 'z-pastille', style: flou ? `background:repeating-linear-gradient(135deg, ${d.c} 0 4px, #1b2a40 4px 7px)` : 'background:' + d.c }), el('span', null, d.nom, el('small', null, d.type)), el('span', { 'aria-hidden': 'true' }, '›')); };
+    return el('div', { class: 'z-bloc' }, el('h3', null, 'Qui contrôle quoi'), el('p', null, C.pays[id].txt),
+      el('div', { class: 'z-liste' }, tenus.map(ligne)), autres.length > 0 && [el('p', { class: 'p-sous' }, 'Sans territoire net'), el('div', { class: 'z-liste' }, autres.map(ligne))],
+      el('p', { class: 'p-sous' }, `Touche une zone ou un nom pour ouvrir sa fiche.${zones[id].z.some(z => z.i) ? ' Hachures : présence ou influence, sans contrôle complet.' : ''} Tracés approximatifs, point au ${C.maj}.`));
+  }
+  function ouvrirGroupe(g) {
+    // Un allié ou un adversaire peut vivre dans un autre pays : on y va.
+    if (!choisi || !zones[choisi] || !groupesDe(choisi).includes(g)) { const ailleurs = Object.keys(zones).find(id => groupesDe(id).includes(g)); if (!ailleurs) return; ouvrirPays(ailleurs); }
+    const d = C.groupes[g], id = choisi, presents = Object.keys(zones).filter(p => p !== id && groupesDe(p).includes(g));
+    groupe = g;
+    const tag = x => infos[x] ? etiquettePays(x) : C.groupes[x] ? el('button', { type: 'button', class: 'p-tag', onclick: () => ouvrirGroupe(x) }, pastille(C.groupes[x].c), C.groupes[x].court) : el('span', { class: 'p-tag' }, x);
+    const liste = (titre, l) => l.length > 0 && [el('h3', null, titre), el('div', { class: 'p-tags' }, l.map(tag))];
+    const cours = [...new Set([d.cours, ...(R.cours[id] || [])])].slice(0, 2).map(lienCours).filter(Boolean);
+    montrer(tete(d.nom, `${d.type} · ${infos[id].n}`, pastille(d.c), fermerFiche), el('div', { class: 'p-corps' },
+      el('button', { type: 'button', class: 'z-retour', onclick: () => ouvrirPays(id) }, `‹ Voir tous les groupes et la fiche : ${infos[id].n}`),
+      el('p', { class: 'p-chef' }, el('span', null, 'Dirigeant'), el('b', null, d.chef)),
+      el('h3', null, 'Histoire'), el('p', null, d.h),
+      el('h3', null, 'Ce qu\'il veut'), el('p', null, d.but),
+      d.note && el('p', { class: 'p-info' }, d.note),
+      liste('Alliés et soutiens', d.al), liste('Adversaires', d.en), liste('Présent aussi dans', presents),
+      cours.length > 0 && [el('h3', null, 'Aller plus loin dans la Base'), ...cours],
+      el('p', { class: 'p-sources' }, `Point au ${C.maj}. Tracés approximatifs, d'après les cours de la Base, les suivis de Critical Threats, du Council on Foreign Relations et la presse. Les lignes de front bougent et les camps se contredisent.`)));
+  }
 
   function kpi(nom, v, format, rang) {
     const src = { BM: 'Banque mondiale', FMI: 'estimation FMI' };
@@ -295,6 +406,7 @@ window.GeopoCarte = (() => {
     fiche.dataset.complet = pays && actu ? '1' : '';
     const capitale = R.capitales[id] || d.cap?.nom;
 
+    if (zones[id]) corps.append(quiControle(id));
     const chef = (role, c) => el('div', { class: 'p-chef' }, el('span', null, c.titre || role), el('b', null, c.nom, el('small', null, depuis(c.depuis))));
     if (d.etat || d.gouv) corps.append(el('div', { class: 'p-chefs' }, d.etat && d.gouv && d.etat.nom === d.gouv.nom
       ? chef("Chef de l'État et du gouvernement", d.etat)
@@ -324,7 +436,7 @@ window.GeopoCarte = (() => {
     const ress = R.ressources.filter(r => r[0] === id);
     if (ress.length) corps.append(el('h3', null, 'Ressources stratégiques'), ...ress.map(r => el('p', { class: 'p-info', style: 'border-color:' + R.ressTypes[r[1]].couleur }, r[3])));
 
-// D'abord les titres qui nomment le pays, puis ceux dont le résumé l'évoque.
+    // D'abord les titres qui nomment le pays, puis ceux dont le résumé l'évoque.
     const tous = actu?.articles || [], nommes = tous.filter(a => a.p.includes(id)), art = [...nommes, ...tous.filter(a => a.m?.includes(id))].slice(0, 6).sort((a, b) => b.d - a.d);
     corps.append(el('h3', null, 'Dernières nouvelles'), ...(art.length ? art.map(a => article(a, id)) : [el('p', { class: 'p-sous' }, actu ? 'Aucun titre sur ce pays ces sept derniers jours.' : "L'actualité n'est pas encore chargée.")]));
 
@@ -335,7 +447,7 @@ window.GeopoCarte = (() => {
   }
 
   function ouvrirMarque(m) {
-    choisi = null; marque = m;
+    choisi = groupe = null; marque = m;
     fiche.classList.remove('grand');
     if (location.hash.startsWith('#carte/')) history.replaceState(null, '', '#carte');
     const c = m.data, corps = el('div', { class: 'p-corps' });
@@ -422,6 +534,7 @@ window.GeopoCarte = (() => {
     if (vue1 === 'alliances') { l.push([alliance.couleur, alliance.nom]); if (alliance.associes) l.push([alliance.couleur + '66', alliance.assocNom]); }
     if (vue1 === 'sanctions') for (const n of R.sanctions.niveaux) l.push([n.couleur, n.nom]);
     if (vue1 === 'conflits') for (const [n, c] of Object.values(NIVEAUX)) l.push([c, n]);
+    if (vue1 === 'divises') l.push(['#38bdf8', 'Touche un pays coloré pour voir qui le contrôle']);
     if (vue1 === 'detroits') for (const [n, c] of Object.values(ETATS)) l.push([c, 'Passage ' + n.toLowerCase()]);
     if (vue1 === 'ressources') for (const t of Object.values(R.ressTypes)) l.push([t.couleur, t.nom]);
     if (actives.has('chaud')) l.push([CHAUD, 'Zones chaudes (24 h)']);
@@ -454,8 +567,10 @@ window.GeopoCarte = (() => {
     document.querySelector('.carte-cherche').addEventListener('submit', e => { e.preventDefault(); const r = chercher(); if (r.length) choisir(r[0]); });
     document.addEventListener('keydown', e => { if (e.key !== 'Escape' || section.hidden) return; if (!tiroir.hidden) fermerActu(); else fermerFiche(); });
     boutons();
-    return fetch('carte/monde.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(m => {
-      preparer(m);
+    const json = f => fetch(f).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    // Sans les zones de contrôle, la carte marche quand même.
+    return Promise.all([json('carte/monde.json'), json('carte/zones.json').catch(() => ({}))]).then(([m, z]) => {
+      preparer(m, z);
       mesurer();
       new ResizeObserver(() => { mesurer(); peindre(); }).observe(section);
     });
