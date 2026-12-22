@@ -3116,4 +3116,53 @@ map({ name:'ant-ocean', res:'50m', w:900, h:900, proj:P(), title:'L\'océan Aust
   ],
   lk:1.25, lpos:'bl', legend:[{text:'Aires marines protégées existantes',color:G},{text:'Aires proposées (Domaine 1, Weddell, Est), bloquées',color:Y},{text:'Principale zone de pêche au krill',color:R},{text:'Glaciers et plateformes',color:B}]});
 }
+if (set === 'caraibes') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'cb-carte', res:'50m', w:1100, h:760, bbox:[-93,6,-58,27.5], title:'Caraïbes et Amérique centrale : un archipel d\'États et de territoires', k:1.2,
+  fills:[{ids:['320','084','340','222','558','188','591'],color:G,op:0.45},{ids:['192','332','214','388','044','780','052','028','212','308','662','670'],color:Y,op:0.5},{ids:['630','840'],color:B,op:0.45},{ids:['250'],color:PU,op:0.55},{ids:['528','531','533','534'],color:O,op:0.6},{ids:['826','796','092','136','500','660'],color:R,op:0.5},{ids:['328','740'],color:Y,op:0.35},{ids:['484','170','862'],color:GR,op:0.2}],
+  labels:[{at:[-75,15],text:'MER DES CARAÏBES',fs:14},{at:[-89,24.6],text:'Golfe du Mexique',fs:11},{at:[-68,24.5],text:'OCÉAN ATLANTIQUE',fs:11}],
+  markers:[
+    {at:[-82.37,23.13],label:'La Havane',color:W,r:4.5,dx:7,dy:-6},
+    {at:[-75.15,19.9],label:'Guantánamo (base américaine)',color:B,r:4,dx:-7,dy:16,anchor:'end'},
+    {at:[-72.34,18.54],label:'Port-au-Prince',color:R,r:4.5,dx:-7,dy:14,anchor:'end'},
+    {at:[-69.93,18.48],label:'Saint-Domingue',color:W,r:4,dx:7,dy:12},
+    {at:[-76.79,17.99],label:'Kingston',color:W,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[-66.1,18.45],label:'San Juan (Porto Rico)',color:B,r:4,dx:7,dy:-6},
+    {at:[-61.53,16.24],label:'Guadeloupe',color:PU,r:3.5,dx:7,dy:4},
+    {at:[-61.0,14.64],label:'Martinique',color:PU,r:3.5,dx:7,dy:4},
+    {at:[-79.52,8.98],label:'Panama',color:W,r:4,dx:7,dy:14},
+    {at:[-89.22,13.69],label:'San Salvador',color:W,r:4,dx:-7,dy:14,anchor:'end'},
+    {at:[-90.51,14.63],label:'Guatemala',color:W,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[-87.21,14.07],label:'Tegucigalpa',color:W,r:3.5,dx:7,dy:-4},
+    {at:[-86.25,12.13],label:'Managua',color:W,r:3.5,dx:7,dy:4},
+    {at:[-84.08,9.93],label:'San José',color:W,r:3.5,dx:7,dy:4},
+    {at:[-66.9,10.5],label:'Caracas',color:W,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[-58.16,6.8],label:'Georgetown',color:W,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[-69.97,12.52],label:'Aruba (Pays-Bas)',color:O,r:3.5,dx:-7,dy:-6,anchor:'end'},
+  ],
+  lk:1.0, lpos:'bl', legend:[{text:'Amérique centrale',color:G},{text:'États insulaires (Grandes et Petites Antilles)',color:Y},{text:'États-Unis et Porto Rico',color:B},{text:'France (Antilles, Guyane)',color:PU},{text:'Pays-Bas (Aruba, Curaçao, BES)',color:O},{text:'Territoires britanniques',color:R}]});
+
+map({ name:'cb-crises', res:'50m', w:1100, h:760, bbox:[-93,4,-56,27.5], title:'Crises et rivalités dans le bassin caribéen (2026)', k:1.2,
+  fills:[{ids:['192'],color:R,op:0.5},{ids:['332'],color:R,op:0.65},{ids:['862'],color:O,op:0.45},{ids:['328'],color:Y,op:0.5},{ids:['222'],color:PU,op:0.6},{ids:['558'],color:O,op:0.45},{ids:['484','170','320','340','188','591','214','388','044','084','740'],color:GR,op:0.2}],
+  polys:[{coords:[[-61.4,8.5],[-60.3,8.6],[-59.0,8.0],[-58.6,7.1],[-58.6,6.3],[-57.9,5.9],[-58.0,4.9],[-58.5,4.0],[-59.8,4.0],[-59.6,4.7],[-60.2,5.2],[-60.7,5.2],[-61.4,5.9],[-61.1,6.7],[-61.4,8.5]],color:O,op:0.55}],
+  lines:[
+    {coords:[[-74.0,11.2],[-78.5,13.5],[-83.0,15.5],[-86.5,17.0]],color:R,width:2,dash:'5 4',arrow:true},
+    {coords:[[-71.5,12.0],[-70.5,15.5],[-70.5,17.5]],color:R,width:2,dash:'5 4',arrow:true},
+    {coords:[[-80.5,7.5],[-86.0,10.0],[-91.5,13.0]],color:R,width:2,dash:'5 4',arrow:true},
+  ],
+  markers:[
+    {at:[-79.0,22.0],label:'Cuba : blocus pétrolier américain (2026)',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-72.34,18.54],label:'Haïti : gangs et force de suppression des gangs',color:R,r:5,dx:7,dy:-10},
+    {at:[-66.9,10.5],label:'Venezuela : Maduro capturé (janvier 2026)',color:O,r:5,dx:-7,dy:-8,anchor:'end'},
+    {at:[-59.5,6.2],label:'Essequibo revendiqué',color:O,r:0.01,dx:-8,dy:0,anchor:'end'},
+    {at:[-58.0,7.6],label:'Champs pétroliers (Stabroek)',color:Y,r:5,dx:-7,dy:-8,anchor:'end'},
+    {at:[-89.0,13.5],label:'El Salvador : modèle Bukele, CECOT',color:PU,r:5,dx:-20,dy:24},
+    {at:[-86.25,12.13],label:'Nicaragua : coprésidence Ortega-Murillo',color:O,r:4,dx:7,dy:16},
+    {at:[-75.15,19.9],label:'Guantánamo',color:B,r:4,dx:-7,dy:16,anchor:'end'},
+    {at:[-66.5,18.2],label:'Porto Rico (bases américaines)',color:B,r:4,dx:7,dy:-6},
+    {at:[-77.5,18.1],label:'Ouragan Melissa (2025)',color:B,r:0.01,dx:0,dy:28,anchor:'middle'},
+    {at:[-84.0,13.0],label:'Routes de la cocaïne',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.0, lpos:'tl', legend:[{text:'Crises humanitaires et politiques (Cuba, Haïti)',color:R},{text:'Régimes autoritaires (Venezuela, Nicaragua)',color:O},{text:'Guyana et ses champs pétroliers',color:Y},{text:'El Salvador',color:PU},{text:'Flux de drogue vers le nord',color:R}]});
+}
 console.log('ok', set);
