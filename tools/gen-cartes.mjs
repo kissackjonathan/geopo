@@ -3934,4 +3934,33 @@ map({ name:'gi-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Régimes de censure et de propagande d\'État',color:R},{text:'Cibles d\'ingérences récentes (élections)',color:Y},{text:'Espaces des campagnes prorusses en Afrique',color:O},{text:'Médias et plateformes globaux',color:B},{text:'Repères historiques',color:W}]});
 }
+if (set === 'crime') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'mf-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Mafias, cartels et économies criminelles dans le monde', k:1.4,
+  fills:[
+    {ids:['484','170','218','332','862','604','068'],color:R,op:0.45},
+    {ids:['104','116','418'],color:O,op:0.5},
+    {ids:['380','392'],color:P,op:0.45},
+    {ids:['784'],color:B,op:0.5},
+  ],
+  lines:[],
+  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[13.36,38.12],label:'Palerme (Cosa Nostra)',color:P,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[16.3,38.6],label:'Calabre (\'Ndrangheta)',color:P,r:3.5,dx:8,dy:12},
+    {at:[14.25,40.85],label:'Naples (Camorra)',color:P,r:3.5,dx:8,dy:-4},
+    {at:[4.4,51.2],label:'Anvers et Rotterdam (cocaïne)',color:Y,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-87.6,41.9],label:'Chicago 1920-1931 (Al Capone)',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-107.4,24.8],label:'Culiacán (Sinaloa)',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-79.9,-2.2],label:'Guayaquil',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-72.3,18.55],label:'Port-au-Prince (gangs)',color:R,r:4,dx:8,dy:-4},
+    {at:[-89.2,13.7],label:'San Salvador (maras)',color:R,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[135.2,34.7],label:'Kobe (Yamaguchi-gumi)',color:P,r:3.5,dx:8,dy:4},
+    {at:[114.2,22.3],label:'Hong Kong (triades)',color:W,r:3.5,dx:8,dy:10},
+    {at:[98.5,16.7],label:'Myawaddy (centres d\'escroquerie)',color:O,r:4,dx:-8,dy:18,anchor:'end'},
+    {at:[103.5,10.6],label:'Sihanoukville',color:O,r:3.5,dx:-8,dy:24,anchor:'end'},
+    {at:[55.3,25.2],label:'Dubaï (blanchiment)',color:B,r:4,dx:8,dy:12},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Amériques : cartels, gangs et violence criminelle',color:R},{text:'Mékong : industrie des escroqueries en ligne',color:O},{text:'Mafias historiques (Italie, Japon)',color:P},{text:'Places de blanchiment',color:B},{text:'Ports d\'entrée de la cocaïne en Europe',color:Y}]});
+}
 console.log('ok', set);
