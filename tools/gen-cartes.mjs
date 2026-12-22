@@ -3918,7 +3918,7 @@ map({ name:'gi-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
     {ids:['466','854','562','140'],color:O,op:0.5},
   ],
   lines:[],
-  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  labels:[{at:[-5,20],text:'AFRIQUE',fs:11},{at:[75,12],text:'OCÉAN INDIEN',fs:11},{at:[90,52],text:'ASIE',fs:11},{at:[0,56],text:'EUROPE',fs:10}],
   markers:[
     {at:[8.27,50.0],label:'Mayence 1455 (Gutenberg)',color:W,r:3.5,dx:-8,dy:-14,anchor:'end'},
     {at:[12.65,51.87],label:'Wittenberg 1517',color:W,r:3.5,dx:-10,dy:2,anchor:'end'},
@@ -3944,7 +3944,7 @@ map({ name:'mf-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
     {ids:['784'],color:B,op:0.5},
   ],
   lines:[],
-  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  labels:[{at:[-5,20],text:'AFRIQUE',fs:11},{at:[75,12],text:'OCÉAN INDIEN',fs:11},{at:[90,52],text:'ASIE',fs:11},{at:[0,56],text:'EUROPE',fs:10}],
   markers:[
     {at:[13.36,38.12],label:'Palerme (Cosa Nostra)',color:P,r:3.5,dx:-8,dy:14,anchor:'end'},
     {at:[16.3,38.6],label:'Calabre (\'Ndrangheta)',color:P,r:3.5,dx:8,dy:12},
@@ -3973,7 +3973,7 @@ map({ name:'jo-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
     {ids:['504','724','620'],color:Y,op:0.45},
   ],
   lines:[],
-  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  labels:[{at:[-5,20],text:'AFRIQUE',fs:11},{at:[75,12],text:'OCÉAN INDIEN',fs:11},{at:[90,52],text:'ASIE',fs:11},{at:[0,56],text:'EUROPE',fs:10}],
   markers:[
     {at:[23.7,37.97],label:'Athènes 1896',color:W,r:3.5,dx:8,dy:6},
     {at:[13.4,52.5],label:'Berlin 1936',color:W,r:3.5,dx:-6,dy:-10,anchor:'end'},
@@ -4004,7 +4004,7 @@ map({ name:'dp-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
     {ids:['784','682','634'],color:Y,op:0.45},
   ],
   lines:[],
-  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  labels:[{at:[-5,20],text:'AFRIQUE',fs:11},{at:[75,12],text:'OCÉAN INDIEN',fs:11},{at:[90,52],text:'ASIE',fs:11},{at:[0,56],text:'EUROPE',fs:10}],
   markers:[
     {at:[-118.3,34.1],label:'Hollywood',color:B,r:4,dx:-8,dy:4,anchor:'end'},
     {at:[126.98,37.57],label:'Séoul (hallyu)',color:B,r:4,dx:8,dy:-4},
@@ -4018,5 +4018,30 @@ map({ name:'dp-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
     {at:[120.98,14.6],label:'Manille (travailleurs émigrés)',color:O,r:3.5,dx:-8,dy:18,anchor:'end'},
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Grands pays d\'émigration et de diasporas',color:O},{text:'Nations dont la diaspora dépasse ou égale la population',color:P},{text:'Grandes puissances de soft power',color:B},{text:'Pays d\'immigration de travail du Golfe',color:Y},{text:'Répression transnationale',color:R}]});
+}
+if (set === 'guerre') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'ag-monde', res:'50m', w:1100, h:640, proj:d3.geoNaturalEarth1().rotate([-55,0]), fit:{type:'MultiPoint',coordinates:[[-22,4],[124,4],[-22,64],[124,64]]}, title:'L\'art de la guerre : grandes batailles et penseurs de la stratégie', k:1.4,
+  fills:[],
+  lines:[],
+  labels:[{at:[-5,20],text:'AFRIQUE',fs:11},{at:[75,12],text:'OCÉAN INDIEN',fs:11},{at:[90,52],text:'ASIE',fs:11},{at:[0,56],text:'EUROPE',fs:10}],
+  markers:[
+    {at:[23.97,38.12],label:'Marathon (-490)',color:Y,r:4,dx:8,dy:8},
+    {at:[16.13,41.3],label:'Cannes (-216)',color:Y,r:4,dx:9,dy:-6},
+    {at:[16.76,49.13],label:'Austerlitz 1805',color:O,r:4,dx:4,dy:18,anchor:'middle'},
+    {at:[4.4,50.68],label:'Waterloo 1815',color:O,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[5.39,49.16],label:'Verdun 1916',color:R,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[44.5,48.7],label:'Stalingrad 1942-1943',color:R,r:4.5,dx:10,dy:6},
+    {at:[36.2,51.7],label:'Koursk 1943',color:R,r:4,dx:8,dy:-8},
+    {at:[105.0,21.4],label:'Diên Biên Phu 1954',color:P,r:4.5,dx:-10,dy:4,anchor:'end'},
+    {at:[47.0,29.5],label:'Tempête du désert 1991',color:B,r:4,dx:-10,dy:4,anchor:'end'},
+    {at:[38.0,48.6],label:'Bakhmout 2023',color:R,r:4,dx:-6,dy:18,anchor:'middle'},
+    {at:[56.3,26.6],label:'Ormuz 2026',color:B,r:4.5,dx:10,dy:6},
+    {at:[120.6,31.3],label:'Royaume de Wu (Sun Tzu)',color:W,r:4.5,dx:-10,dy:18,anchor:'end'},
+    {at:[13.4,52.5],label:'Berlin (Clausewitz)',color:W,r:4,dx:4,dy:-10,anchor:'middle'},
+    {at:[-3.7,40.4],label:'Espagne 1808 (guérilla)',color:G,r:4,dx:-6,dy:18,anchor:'middle'},
+    {at:[69.2,34.5],label:'Afghanistan 1979-2021',color:P,r:4.5,dx:10,dy:4},
+  ],
+      lk:1.05, lpos:'bl', legend:[{text:'Batailles antiques',color:Y},{text:'Guerres napoléoniennes',color:O},{text:'Guerres totales et front de l\'Est',color:R},{text:'Guerres modernes et aéronavales',color:B},{text:'Guerres révolutionnaires et insurrections',color:P},{text:'Penseurs de la stratégie',color:W}]});
 }
 console.log('ok', set);
