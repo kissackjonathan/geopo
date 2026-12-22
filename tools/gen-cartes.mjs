@@ -2649,4 +2649,47 @@ map({ name:'mx-flux', res:'50m', w:1000, h:760, bbox:[-120,-4,-66,38], title:'Dr
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Mexique',color:G},{text:'Pays producteurs de coca',color:O},{text:'Triangle du Nord et Nicaragua (migrants)',color:PU},{text:'Venezuela',color:R},{text:'Routes migratoires',color:PU}]});
 }
+if (set === 'egypte') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'eg-carte', res:'50m', w:900, h:900, bbox:[24.5,21.6,37.2,32.2], title:'L\'Égypte : un don du Nil entre deux mers', k:1.25,
+  fills:[{ids:['818'],color:O,op:0.35},{ids:['376','275'],color:GR,op:0.4}],
+  polys:[{coords:[[30.0,31.55],[32.3,31.3],[31.6,30.2],[31.3,29.0],[31.0,27.2],[32.2,26.0],[32.9,24.2],[33.0,22.2],[32.6,22.2],[32.6,24.0],[31.6,25.9],[30.7,27.0],[30.6,29.2],[30.9,30.1],[29.8,30.9],[30.0,31.55]],color:G,op:0.75}],
+  lines:[{coords:[[32.36,31.26],[32.32,30.6],[32.55,29.97]],color:B,width:3,label:'Canal de Suez',labelAt:[32.75,30.75],fs:12},
+         {coords:[[36.9,22.0],[33.2,22.0]],color:Y,width:2,dash:'4 3'},
+         {coords:[[34.2,31.32],[34.9,29.5]],color:GR,width:1.6,dash:'4 3'}],
+  markers:[
+    {at:[31.24,30.04],label:'Le Caire',color:W,r:5,dx:-7,dy:4,anchor:'end'},
+    {at:[31.75,30.02],label:'Nouvelle capitale administrative',color:Y,r:4,dx:-4,dy:22,anchor:'start'},
+    {at:[29.92,31.2],label:'Alexandrie',color:W,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[32.3,31.26],label:'Port-Saïd',color:B,r:3.5,dx:-6,dy:-8,anchor:'end'},
+    {at:[32.55,29.97],label:'Suez',color:B,r:3.5,dx:7,dy:4},
+    {at:[32.89,24.09],label:'Assouan (haut barrage, lac Nasser)',color:B,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[32.64,25.69],label:'Louxor',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[34.33,27.91],label:'Charm el-Cheikh',color:W,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[34.25,31.28],label:'Rafah (Gaza)',color:R,r:4,dx:7,dy:-6},
+    {at:[33.3,29.3],label:'Sinaï (insurrection 2011-2023)',color:R,r:0.01,dx:0,dy:0},
+    {at:[31.8,33.0],label:'',color:O,r:0.01},
+    {at:[32.4,31.95],label:'Zohr (gaz offshore)',color:O,r:4.5,dx:7,dy:-4},
+    {at:[27.8,31.1],label:'Ras el-Hekma (investissement émirati)',color:Y,r:4,dx:-7,dy:16,anchor:'start'},
+    {at:[35.6,22.6],label:'Triangle de Halayeb (disputé)',color:Y,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[34.7,22.1],label:'',color:Y,r:0.01},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Vallée et delta du Nil (95 % de la population)',color:G},{text:'Égypte (désert)',color:O},{text:'Eau et canal',color:B},{text:'Zones de tension',color:R},{text:'Grands projets et litiges',color:Y}]});
+
+map({ name:'eg-region', res:'50m', w:1000, h:860, bbox:[18,-3,52,35.5], title:'L\'Égypte au milieu des crises (2026)', k:1.3,
+  fills:[{ids:['818'],color:G,op:0.6},{ids:['729'],color:R,op:0.45},{ids:['231'],color:O,op:0.5},{ids:['232','706','262'],color:B,op:0.4},{ids:['434'],color:PU,op:0.4},{ids:['682'],color:Y,op:0.35},{ids:['887'],color:R,op:0.3},{ids:['376','275'],color:GR,op:0.45}],
+  lines:[{coords:[[35.1,11.2],[34.2,14],[33.5,15.6],[32.5,15.6],[32.5,19],[33.3,20.5],[32.9,24.0],[31.2,30.0]],color:B,width:2.4,label:'Nil Bleu et Nil',labelAt:[28.6,17.2],fs:12}],
+  markers:[
+    {at:[35.09,11.21],label:'Grand barrage de la Renaissance (GERD)',color:O,r:5,dx:7,dy:14},
+    {at:[24.4,13.6],label:'Darfour (El-Facher tombé en 2025)',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[20.07,32.12],label:'Benghazi (Haftar)',color:PU,r:4,dx:7,dy:-6},
+    {at:[43.3,12.6],label:'Bab el-Mandeb (Houthis)',color:R,r:4.5,dx:7,dy:4},
+    {at:[45.34,2.04],label:'Mogadiscio (troupes égyptiennes)',color:B,r:4,dx:-7,dy:4,anchor:'end'},
+    {at:[38.93,15.33],label:'Asmara (alliée du Caire)',color:B,r:4,dx:7,dy:-6},
+    {at:[34.4,31.4],label:'Gaza',color:R,r:4,dx:7,dy:-4},
+    {at:[38.06,24.09],label:'Yanbu',color:Y,r:3.5,dx:7,dy:4},
+    {at:[32.55,29.97],label:'Canal de Suez',color:W,r:4,dx:-7,dy:16,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Égypte',color:G},{text:'Soudan et Yémen en guerre',color:R},{text:'Éthiopie',color:O},{text:'Érythrée, Somalie, Djibouti',color:B},{text:'Libye',color:PU},{text:'Arabie saoudite',color:Y}]});
+}
 console.log('ok', set);
