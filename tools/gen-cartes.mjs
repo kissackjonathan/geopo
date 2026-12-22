@@ -3658,4 +3658,32 @@ map({ name:'dg-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Coca et routes de la cocaïne',color:G},{text:'Pavot et route des Balkans',color:O},{text:'Drogues de synthèse (fentanyl)',color:R},{text:'Captagon',color:P},{text:'Grands marchés',color:B}]});
 }
+if (set === 'dollar') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'dl-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La géographie monétaire du monde : dollar, euro, yuan et crises de la dette', k:1.4,
+  fills:[
+    {ids:['840','218','222','591'],color:B,op:0.45},
+    {ids:['040','056','191','196','233','246','250','276','300','372','380','428','440','442','470','528','620','703','705','724','100'],color:Y,op:0.4},
+    {ids:['204','854','384','624','466','562','686','768','120','140','148','178','226','266'],color:O,op:0.4},
+    {ids:['076','643','356','156','710','818','231','364','784','360'],color:R,op:0.3},
+  ],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-74,40.7],label:'New York (Fed, Wall Street)',color:B,r:5,dx:8,dy:-6},
+    {at:[-71.3,44.26],label:'Bretton Woods (1944)',color:W,r:3.5,dx:-8,dy:-10,anchor:'end'},
+    {at:[8.7,50.1],label:'Francfort (BCE)',color:Y,r:4.5,dx:-4,dy:20,anchor:'middle'},
+    {at:[-0.1,51.5],label:'Londres (City)',color:W,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[121.5,31.2],label:'Shanghai (yuan, CIPS)',color:R,r:4.5,dx:8,dy:4},
+    {at:[-58.4,-34.6],label:'Argentine (défauts)',color:P,r:5,dx:8,dy:6},
+    {at:[-72.3,18.5],label:'Haïti (dette de 1825)',color:P,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[35.5,33.9],label:'Liban',color:P,r:4,dx:-6,dy:-6,anchor:'end'},
+    {at:[80,7],label:'Sri Lanka',color:P,r:4,dx:8,dy:8},
+    {at:[28.3,-15.4],label:'Zambie',color:P,r:4,dx:8,dy:6},
+    {at:[32.3,30.6],label:'Suez (1956)',color:W,r:3.5,dx:8,dy:10},
+    {at:[46.7,24.7],label:'Riyad (pétrodollar)',color:B,r:4,dx:8,dy:8},
+    {at:[37.6,55.75],label:'Moscou (réserves gelées)',color:R,r:4.5,dx:8,dy:-8},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Dollar (États-Unis et pays dollarisés)',color:B},{text:'Zone euro (21 pays en 2026)',color:Y},{text:'Zones franc CFA',color:O},{text:'Membres des BRICS',color:R},{text:'Crises de la dette',color:P}]});
+}
 console.log('ok', set);
