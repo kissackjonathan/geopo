@@ -3829,4 +3829,32 @@ map({ name:'mc-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Wagner puis Africa Corps (présence récente)',color:R},{text:'Grands marchés des SMP occidentales',color:B},{text:'Autres interventions de sociétés privées',color:O},{text:'Les « affreux » des années 1960-1990',color:Y},{text:'Mercenariat historique en Europe',color:W}]});
 }
+if (set === 'drones') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'dn-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les drones militaires : producteurs et grandes frappes (1982-2026)', k:1.4,
+  fills:[
+    {ids:['840'],color:B,op:0.45},
+    {ids:['156'],color:O,op:0.45},
+    {ids:['792','376'],color:P,op:0.55},
+    {ids:['364','643'],color:R,op:0.4},
+    {ids:['804'],color:Y,op:0.55},
+  ],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[35.9,33.8],label:'Bekaa 1982',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[44.4,33.3],label:'Bagdad 2020 (Soleimani)',color:W,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[49.7,25.9],label:'Abqaiq 2019',color:W,r:3.5,dx:8,dy:10},
+    {at:[44,15.5],label:'Yémen : 2002, puis Houthis',color:W,r:3.5,dx:-8,dy:22,anchor:'end'},
+    {at:[70,33],label:'Zones tribales pakistanaises',color:W,r:3.5,dx:8,dy:4},
+    {at:[46.8,39.8],label:'Haut-Karabakh 2020',color:W,r:3.5,dx:8,dy:-8},
+    {at:[37.2,19.6],label:'Port-Soudan 2025',color:W,r:3.5,dx:-8,dy:2,anchor:'end'},
+    {at:[22.5,52.5],label:'Pologne 2025',color:Y,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[12.6,55.6],label:'Copenhague 2025',color:Y,r:3.5,dx:-8,dy:-14,anchor:'end'},
+    {at:[103.1,52.7],label:'Toile d\'araignée 2025',color:Y,r:4,dx:8,dy:-6},
+    {at:[121,23.7],label:'Taïwan',color:W,r:3.5,dx:8,dy:6},
+    {at:[51.4,35.7],label:'Iran : Shahed',color:R,r:4,dx:8,dy:-6},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'États-Unis (Predator, Reaper)',color:B},{text:'Chine (Wing Loong, essaims)',color:O},{text:'Turquie et Israël (TB2, Heron)',color:P},{text:'Iran et Russie (Shahed, Geran)',color:R},{text:'Ukraine, laboratoire de la guerre des drones',color:Y},{text:'Frappes célèbres',color:W}]});
+}
 console.log('ok', set);
