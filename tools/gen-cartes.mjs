@@ -4120,4 +4120,30 @@ map({ name:'kd-carte', res:'50m', w:1000, h:760, bbox:[34.5,30.5,50,41], title:'
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Zone de peuplement kurde (approximative)',color:Y},{text:'Turquie : guerre du PKK, villes kurdes',color:R},{text:'Irak : région autonome du Kurdistan',color:B},{text:'Syrie : Nord-Est (ex-Rojava)',color:G},{text:'Iran : Kurdistan iranien',color:P}]});
 }
+if (set === 'diplomatie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'gn-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grandes négociations de l\'histoire : de Westphalie à Islamabad', k:1.4,
+  fills:[],
+  lines:[],
+  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[7.6,52.0],label:'Westphalie 1648',color:Y,r:3.5,dx:-8,dy:-14,anchor:'end'},
+    {at:[16.37,48.2],label:'Vienne 1815 et 2015',color:Y,r:3.5,dx:8,dy:-6},
+    {at:[2.13,48.8],label:'Versailles 1919, Paris 2015',color:O,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[34.16,44.5],label:'Yalta 1945',color:O,r:3.5,dx:8,dy:8},
+    {at:[-122.4,37.8],label:'San Francisco 1945',color:O,r:3.5,dx:0,dy:17,anchor:'middle'},
+    {at:[-77.5,39.6],label:'Camp David 1978',color:B,r:3.5,dx:-4,dy:-12,anchor:'end'},
+    {at:[24.94,60.17],label:'Helsinki 1975',color:B,r:3.5,dx:8,dy:-6},
+    {at:[10.75,59.9],label:'Oslo 1993',color:G,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-84.2,39.76],label:'Dayton 1995',color:G,r:3.5,dx:-6,dy:30,anchor:'middle'},
+    {at:[135.77,35.0],label:'Kyoto 1997',color:G,r:3.5,dx:8,dy:4},
+    {at:[51.53,25.29],label:'Doha 2020',color:P,r:3.5,dx:-4,dy:-10,anchor:'middle'},
+    {at:[34.33,27.9],label:'Charm el-Cheikh 2025',color:P,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[73.05,33.69],label:'Islamabad 2026',color:R,r:4,dx:8,dy:-4},
+    {at:[54.37,24.45],label:'Abu Dhabi 2026',color:R,r:4,dx:8,dy:12},
+    {at:[6.14,46.2],label:'Genève',color:W,r:3.5,dx:4,dy:16,anchor:'middle'},
+    {at:[-74.0,40.7],label:'New York (ONU)',color:W,r:3.5,dx:8,dy:4},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Congrès européens (1648-1815)',color:Y},{text:'Conférences des guerres mondiales',color:O},{text:'Guerre froide',color:B},{text:'Après 1990',color:G},{text:'Médiations du Golfe et de l\'Égypte',color:P},{text:'Négociations de 2026',color:R},{text:'Capitales de la diplomatie multilatérale',color:W}]});
+}
 console.log('ok', set);
