@@ -3423,4 +3423,24 @@ map({ name:'cy-ile', res:'50m', w:1100, h:720, bbox:[32.2,34.45,34.65,35.75], ti
   ],
   lk:1.05, lpos:'tl', legend:[{text:'République de Chypre (membre de l\u2019UE)',color:B},{text:'Nord occupé par la Turquie depuis 1974',color:R},{text:'Bases souveraines britanniques',color:P}]});
 }
+if (set === 'venezuela') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'vz-carte', res:'50m', w:1100, h:820, bbox:[-74.5,0.6,-56.5,13.4], title:'Le Venezuela en 2026 : pétrole, frontières et tutelle américaine', k:1.2,
+  fills:[{ids:['862'],color:G,op:0.35},{ids:['328'],color:O,op:0.35},{ids:['170'],color:'#888',op:0.25},{ids:['076'],color:'#888',op:0.2},{ids:['780'],color:B,op:0.4},{ids:['740'],color:'#888',op:0.2}],
+  polys:[{coords:[[-67.3,9.0],[-64.5,9.1],[-62.3,8.9],[-62.5,8.2],[-64.5,8.0],[-67.3,7.7],[-67.3,9.0]],color:Y,op:0.35},{coords:[[-66.5,7.3],[-64.0,7.6],[-61.9,7.5],[-61.8,6.0],[-63.0,5.3],[-65.0,5.4],[-66.5,6.2],[-66.5,7.3]],color:O,op:0.3}],
+  lines:[{coords:[[-58.55,6.85],[-58.6,6.2],[-58.65,5.4],[-58.8,4.7],[-58.65,4.0],[-58.9,3.3],[-59.3,2.6],[-59.6,2.0],[-59.9,1.3]],color:R,width:2.5,dash:'6 4'}],
+  labels:[{at:[-67.0,12.9],text:'MER DES CARAÏBES',fs:12},{at:[-73.0,5.5],text:'COLOMBIE',fs:13},{at:[-63.0,2.0],text:'BRÉSIL',fs:13},{at:[-59.8,5.7],text:'ESSEQUIBO',fs:11},{at:[-59.8,5.35],text:'(revendiqué)',fs:9},{at:[-64.9,8.55],text:'Ceinture de l\u2019Orénoque',fs:10},{at:[-63.5,6.2],text:'Arc minier',fs:10},{at:[-57.3,4.0],text:'GUYANA',fs:11}],
+  markers:[
+    {at:[-66.9,10.5],label:'Caracas',color:W,r:5.5,dx:8,dy:-6},
+    {at:[-71.64,10.65],label:'Maracaibo',color:Y,r:4.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-64.65,10.1],label:'Jose (terminal pétrolier)',color:Y,r:4,dx:8,dy:-6},
+    {at:[-62.65,8.3],label:'Ciudad Guayana',color:G,r:4,dx:8,dy:-8},
+    {at:[-72.5,7.9],label:'Cúcuta (frontière)',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-58.16,6.8],label:'Georgetown',color:O,r:4.5,dx:8,dy:-6},
+    {at:[-57.4,8.2],label:'Bloc Stabroek (pétrole)',color:Y,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[-69.0,12.2],label:'Curaçao / Aruba',color:W,r:3.5,dx:8,dy:-4},
+    {at:[-61.25,10.45],label:'Trinité-et-Tobago',color:B,r:3.5,dx:8,dy:-8},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Venezuela',color:G},{text:'Pétrole (ceinture de l\u2019Orénoque, gisements)',color:Y},{text:'Arc minier de l\u2019Orénoque (or, coltan)',color:O},{text:'Revendication vénézuélienne sur l\u2019Essequibo',color:R}]});
+}
 console.log('ok', set);
