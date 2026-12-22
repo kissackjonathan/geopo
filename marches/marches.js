@@ -11,6 +11,10 @@ window.GeopoMarches = (() => {
       { id: 'cuivre', nom: 'Cuivre', sous: 'Contrat à terme, New York', unite: '$ la livre', dec: 2, tonne: 2204.62, cours: 'metaux', pourquoi: "Présent dans tous les réseaux électriques, il sert de baromètre de l'industrie mondiale. Le Chili et le Pérou dominent la production." },
       { id: 'fer', nom: 'Minerai de fer', sous: 'Teneur 62 %, livré en Chine', unite: '$ la tonne', dec: 2, cours: 'australie', pourquoi: "La Chine achète l'essentiel du minerai transporté par mer, surtout à l'Australie et au Brésil. Son prix suit la construction et l'acier chinois." },
     ]],
+    ['Énergie', [
+      { id: 'petrole', nom: 'Pétrole', sous: 'Baril de Brent, mer du Nord', unite: '$ le baril', dec: 2, cours: 'petrole', pourquoi: "Le prix de référence mondial. Il réagit aux décisions de l'OPEP+, aux sanctions et aux tensions autour d'Ormuz et de la mer Rouge." },
+      { id: 'gaz', nom: 'Gaz européen', sous: 'Référence TTF, Pays-Bas', unite: '€ le MWh', dec: 2, cours: 'energie', pourquoi: "Le prix qui compte pour l'Europe. Il a explosé en 2022 quand la Russie a réduit ses livraisons, et dépend maintenant surtout du gaz liquéfié importé par bateau." },
+    ]],
     ['Actions', [
       { id: 'tesla', nom: 'Tesla', sous: 'Nasdaq, TSLA', unite: '$', dec: 2, cours: 'metaux', pourquoi: "Exposée à la rivalité entre Washington et Pékin : usine à Shanghai, batteries, droits de douane et concurrence chinoise." },
       { id: 'apple', nom: 'Apple', sous: 'Nasdaq, AAPL', unite: '$', dec: 2, cours: 'mondialisation', pourquoi: "Ses chaînes de production en Asie en font un bon indicateur des tensions commerciales entre les États-Unis et la Chine." },
@@ -18,6 +22,9 @@ window.GeopoMarches = (() => {
     ['Indices', [
       { id: 'sp500', nom: 'S&P 500', sous: '500 grandes entreprises américaines', unite: 'points', dec: 0, cours: 'etatsunis', pourquoi: "Le thermomètre de la bourse américaine, qui donne le ton aux autres places." },
       { id: 'msci', nom: 'MSCI World', sous: 'Grandes entreprises de 23 pays développés', unite: 'points', dec: 0, cours: 'mondialisation', pourquoi: "Malgré son nom, il ne contient ni la Chine ni l'Inde, et les États-Unis y pèsent de loin le plus lourd." },
+    ]],
+    ['Crypto', [
+      { id: 'bitcoin', nom: 'Bitcoin', sous: 'Coté jour et nuit, week-end compris', unite: '$', dec: 0, cours: 'sanctions', pourquoi: "Hors du contrôle des États et des banques, il sert à spéculer, mais aussi parfois à contourner des sanctions ou une monnaie qui s'effondre." },
     ]],
   ];
   const PERIODES = [['1 mois', 31], ['6 mois', 183], ['1 an', 366], ['5 ans', 1830]];
