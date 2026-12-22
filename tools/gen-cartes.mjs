@@ -3594,4 +3594,33 @@ map({ name:'pc-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Chine : première flotte de pêche lointaine',color:R},{text:'Conflits historiques de l\u2019Atlantique Nord',color:B},{text:'Zones de pêche disputées ou pillées',color:Y},{text:'Grandes pêcheries (anchois, thon)',color:G}]});
 }
+if (set === 'forets') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'fo-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-20,0]), title:'Les forêts du monde : grands massifs et fronts de déforestation', k:1.4,
+  fills:[
+    {ids:['076','604','170','068','862','218','328','740'],color:G,op:0.45},
+    {ids:['180','178','266','120','140','226'],color:G,op:0.45},
+    {ids:['360','458','598'],color:G,op:0.45},
+    {ids:['124','643'],color:B,op:0.25},
+  ],
+  lines:[{coords:[[-62,-9],[-56,-10],[-50,-7],[-47,-4]],color:R,width:3,dash:'5 3'}],
+  labels:[{at:[-35,20],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-130,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-48.5,-1.45],label:'Belém (COP30)',color:W,r:4.5,dx:8,dy:4},
+    {at:[-47,-9.5],label:'Arc de la déforestation',color:R,r:0.01,dx:6,dy:4},
+    {at:[-76,-1],label:'Yasuní',color:Y,r:4,dx:-8,dy:-10,anchor:'end'},
+    {at:[-73.5,-2.5],label:'Putumayo (caoutchouc)',color:P,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[-55.1,-3.8],label:'Fordlândia',color:P,r:3.5,dx:0,dy:-12,anchor:'middle'},
+    {at:[-63,-17],label:'Bolivie (incendies)',color:R,r:4.5,dx:-8,dy:14,anchor:'end'},
+    {at:[22,-1],label:'Bassin du Congo',color:G,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[15.3,-4.3],label:'Kinshasa',color:W,r:3.5,dx:-8,dy:10,anchor:'end'},
+    {at:[113.5,0.5],label:'Bornéo (huile de palme)',color:R,r:5,dx:-8,dy:-10,anchor:'end'},
+    {at:[116.7,-0.97],label:'Nusantara',color:W,r:3.5,dx:8,dy:10},
+    {at:[102,0.5],label:'Sumatra',color:R,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[143,-6],label:'Papouasie',color:G,r:0.01,dx:0,dy:18,anchor:'middle'},
+    {at:[-100,56],label:'Forêt boréale (incendies du Canada)',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[100,62],label:'Taïga sibérienne',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Grands pays forestiers tropicaux',color:G},{text:'Forêts boréales',color:B},{text:'Fronts de déforestation et d\u2019incendies',color:R},{text:'Lieux historiques du caoutchouc',color:P}]});
+}
 console.log('ok', set);
