@@ -3994,4 +3994,29 @@ map({ name:'jo-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Hôtes de la Coupe du monde 2026',color:G},{text:'Monarchies du Golfe : stratégie sportive',color:P},{text:'Russie et Biélorussie suspendues',color:R},{text:'Hôtes de la Coupe du monde 2030',color:Y},{text:'Grands Jeux olympiques récents ou à venir',color:B}]});
 }
+if (set === 'diasporas') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'dp-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Diasporas et soft power : des peuples dispersés et des puissances d\'attraction', k:1.4,
+  fills:[
+    {ids:['356','156','484','608','050','566'],color:O,op:0.45},
+    {ids:['051','422','372'],color:P,op:0.45},
+    {ids:['840','410','392','250','826'],color:B,op:0.35},
+    {ids:['784','682','634'],color:Y,op:0.45},
+  ],
+  lines:[],
+  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-118.3,34.1],label:'Hollywood',color:B,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[126.98,37.57],label:'Séoul (hallyu)',color:B,r:4,dx:8,dy:-4},
+    {at:[72.88,19.08],label:'Bombay (Bollywood)',color:O,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[2.35,48.86],label:'Paris 1883 (Alliance française)',color:B,r:3.5,dx:8,dy:-12},
+    {at:[44.5,40.18],label:'Erevan',color:P,r:3.5,dx:8,dy:-6},
+    {at:[35.5,33.89],label:'Beyrouth',color:P,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[-122.85,49.19],label:'Surrey 2023 (meurtre de Nijjar)',color:R,r:4,dx:8,dy:-6},
+    {at:[28.98,41.01],label:'Istanbul (séries turques)',color:W,r:3.5,dx:8,dy:10},
+    {at:[55.3,25.2],label:'Dubaï (90 % d\'étrangers)',color:Y,r:4,dx:8,dy:12},
+    {at:[120.98,14.6],label:'Manille (travailleurs émigrés)',color:O,r:3.5,dx:-8,dy:18,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Grands pays d\'émigration et de diasporas',color:O},{text:'Nations dont la diaspora dépasse ou égale la population',color:P},{text:'Grandes puissances de soft power',color:B},{text:'Pays d\'immigration de travail du Golfe',color:Y},{text:'Répression transnationale',color:R}]});
+}
 console.log('ok', set);
