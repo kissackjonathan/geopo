@@ -25,4 +25,9 @@ Les cartes SVG sont générées par `tools/gen-cartes.mjs`.
 - Lancer le robot à la main : onglet **Actions** > « Données de la carte live » > **Run workflow**. GitHub met en pause les tâches planifiées après 60 jours sans activité dans le dépôt : il suffit alors de les réactiver au même endroit.
 - `carte/data/` est une copie de secours. `carte/monde.json` et `carte/vendor.js` se régénèrent avec `tools/gen-monde.mjs`.
 
+## Marchés
+- `marches/marches.js` affiche les cours ; la liste suivie est en haut du fichier (`LIGNES`), avec son pendant `COURS` dans `tools/maj-marches.mjs`.
+- Le robot lit Yahoo Finance (or, cuivre, fer, actions, indices) et FRED, avec la Fed de New York en secours (taux de la Fed) toutes les heures, dans la même tâche que la carte, et écrit `marches.json` dans la branche `data`. Yahoo Finance n'est pas une API officielle : en cas de panne, l'app garde la dernière valeur avec sa date.
+- `marches/marches.json` est la copie de secours.
+
 Crédits : Natural Earth (frontières, vue française), Banque mondiale (CC BY 4.0), FMI, SIPRI, Wikidata (CC0), [The GDELT Project](https://www.gdeltproject.org/), mledoze/countries (ODbL).

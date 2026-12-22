@@ -1,6 +1,6 @@
 name: Données de la carte live
 
-# Toutes les heures : actualité et zones chaudes. Une fois par jour : chiffres et dirigeants.
+# Toutes les heures : actualité, zones chaudes et cours de bourse. Une fois par jour : chiffres et dirigeants.
 # Le résultat va dans la branche « data » (un seul commit, réécrit à chaque passage), que l'app lit directement.
 on:
   schedule:
@@ -35,6 +35,9 @@ jobs:
         env:
           OPTIONS: ${{ inputs.tout && '--tout' || '' }}
         run: node tools/maj-donnees.mjs /tmp/donnees $OPTIONS
+      - name: Relever les cours de bourse
+        if: ${{ !cancelled() }}
+        run: node tools/maj-marches.mjs /tmp/donnees
       - name: Publier dans la branche data
         if: ${{ !cancelled() }}
         run: |

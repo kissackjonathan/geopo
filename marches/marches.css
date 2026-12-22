@@ -1,0 +1,28 @@
+.m-groupe h2 { margin: 22px 4px 8px; font-size: 14px; font-weight: 700; color: var(--muted); }
+.m-carte { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.m-item + .m-item { border-top: 1px solid var(--line); }
+.m-rang { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; padding: 12px 16px; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.m-rang:focus-visible, .m-periodes button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.m-g, .m-d { display: flex; flex-direction: column; min-width: 0; }
+.m-d { align-items: flex-end; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+.m-nom { font-weight: 700; font-size: 17px; }
+.m-sous, .m-date { color: var(--muted); font-size: 13px; line-height: 1.35; }
+.m-prix { font-weight: 700; font-size: 17px; }
+.m-prix small { font-size: 13px; font-weight: 500; color: var(--muted); }
+.m-var { font-size: 14px; font-weight: 600; }
+.m-var.hausse { color: #4ade80; }
+.m-var.baisse { color: #f87171; }
+.m-detail { padding: 4px 16px 16px; }
+.m-periodes { display: flex; gap: 6px; }
+.m-periodes button { flex: 1; min-height: 40px; border: 1px solid var(--line); border-radius: 10px; background: none; color: var(--muted); font: inherit; font-size: 14px; font-weight: 600; }
+.m-periodes button[aria-pressed="true"] { background: rgba(56, 189, 248, .14); border-color: var(--accent); color: var(--text); }
+.m-graph svg { display: block; width: 100%; height: auto; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.m-lecture { margin: 12px 0 4px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.m-ligne { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.m-grille { stroke: var(--line); stroke-width: 1; }
+.m-curseur { stroke: var(--muted); stroke-width: 1; }
+.m-rond { fill: var(--accent); stroke: var(--panel); stroke-width: 2; }
+.m-axe { fill: var(--muted); font-size: 11.5px; }
+.m-pourquoi { margin: 10px 0 8px; font-size: 15px; }
+.m-note { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+.m-lien { display: inline-block; padding: 6px 0; color: var(--accent); font-weight: 600; font-size: 15px; text-decoration: none; }

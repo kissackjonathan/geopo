@@ -3,7 +3,7 @@ const tabs = document.querySelectorAll('.tabbar a');
 const title = document.getElementById('page-title');
 const COURS = window.GEOPO_COURS || [];
 
-// Routes: #carte, #carte/<pays>, #base, #podcast, #cours/<id>
+// Routes: #carte, #carte/<pays>, #marches, #base, #podcast, #cours/<id>
 function show() {
   const hash = (location.hash || '#carte').slice(1);
   const [route, arg] = hash.split('/');
@@ -14,6 +14,7 @@ function show() {
   title.textContent = target.dataset.title;
   document.body.classList.toggle('sur-carte', target.id === 'carte');
   if (target.id === 'carte') GeopoCarte.afficher(route === 'carte' ? arg : null);
+  if (target.id === 'marches') GeopoMarches.afficher();
   if (target.id === 'base') showBase(route === 'cours' ? arg : null);
   window.scrollTo(0, 0);
 }
