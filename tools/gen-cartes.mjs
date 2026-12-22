@@ -4044,4 +4044,32 @@ map({ name:'ag-monde', res:'50m', w:1100, h:640, proj:d3.geoNaturalEarth1().rota
   ],
       lk:1.05, lpos:'bl', legend:[{text:'Batailles antiques',color:Y},{text:'Guerres napoléoniennes',color:O},{text:'Guerres totales et front de l\'Est',color:R},{text:'Guerres modernes et aéronavales',color:B},{text:'Guerres révolutionnaires et insurrections',color:P},{text:'Penseurs de la stratégie',color:W}]});
 }
+if (set === 'afghanistan') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'af-carte', res:'50m', w:1000, h:760, bbox:[59.5,28.6,76,39.6], title:'L\'Afghanistan : carrefour montagneux entre Asie centrale, Iran et sous-continent', k:1.3,
+  fills:[{ids:['004'],color:O,op:0.35},{ids:['586'],color:G,op:0.25},{ids:['364'],color:P,op:0.2},{ids:['762','860','795'],color:B,op:0.2}],
+  lines:[],
+  labels:[{at:[66,33.6],text:'AFGHANISTAN',fs:15},{at:[70.5,30.0],text:'PAKISTAN',fs:13},{at:[60.4,33.2],text:'IRAN',fs:12},{at:[61.5,38.3],text:'TURKMÉNISTAN',fs:11},{at:[66.5,38.9],text:'OUZBÉKISTAN',fs:11},{at:[70.5,38.6],text:'TADJIKISTAN',fs:11},{at:[66.2,35.5],text:'HINDOU KOUCH',fs:10}],
+  markers:[
+    {at:[69.17,34.53],label:'Kaboul',color:W,r:5.5,dx:-10,dy:16,anchor:'end'},
+    {at:[69.27,34.95],label:'Bagram',color:B,r:4,dx:9,dy:-4},
+    {at:[69.7,35.4],label:'Panjshir',color:G,r:4,dx:8,dy:-6},
+    {at:[65.71,31.61],label:'Kandahar',color:R,r:5,dx:9,dy:4},
+    {at:[62.2,34.35],label:'Hérat',color:W,r:4.5,dx:9,dy:4},
+    {at:[67.11,36.71],label:'Mazar-e Charif',color:W,r:4.5,dx:-9,dy:-6,anchor:'end'},
+    {at:[70.45,34.43],label:'Jalalabad',color:W,r:4,dx:-4,dy:-10,anchor:'middle'},
+    {at:[67.82,34.82],label:'Bamiyan',color:Y,r:4,dx:-9,dy:-6,anchor:'end'},
+    {at:[70.18,34.1],label:'Tora Bora',color:R,r:4,dx:-9,dy:12,anchor:'end'},
+    {at:[71.1,34.1],label:'Passe de Khyber',color:Y,r:4,dx:6,dy:-10},
+    {at:[71.58,34.01],label:'Peshawar',color:W,r:4,dx:-2,dy:20,anchor:'middle'},
+    {at:[73.05,33.69],label:'Islamabad',color:W,r:4.5,dx:9,dy:4},
+    {at:[67.0,30.18],label:'Quetta',color:W,r:4,dx:9,dy:4},
+    {at:[64.36,31.6],label:'Helmand',color:R,r:4,dx:-9,dy:14,anchor:'end'},
+    {at:[73.5,37.0],label:'Corridor du Wakhan',color:Y,r:4,dx:-6,dy:-10,anchor:'end'},
+    {at:[68.87,36.73],label:'Kunduz',color:W,r:4,dx:9,dy:-4},
+    {at:[70.9,34.9],label:'Kounar (séisme 2025)',color:R,r:4,dx:9,dy:-8},
+    {at:[62.5,30.9],label:'Nimroz',color:R,r:4,dx:9,dy:4},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Capitales et grandes villes',color:W},{text:'Combats, attentats, frappes',color:R},{text:'Sites historiques et passages',color:Y},{text:'Ancienne base américaine',color:B},{text:'Résistance anti-taliban',color:G}]});
+}
 console.log('ok', set);
