@@ -2854,4 +2854,42 @@ map({ name:'mg-sahara', res:'50m', w:900, h:860, bbox:[-18.5,20.3,-4,30.5], titl
   ],
   lk:1.05, lpos:'tl', legend:[{text:'Sahara occidental',color:R},{text:'Algérie',color:G},{text:'Mauritanie',color:PU},{text:'Mur de défense marocain',color:Y}]});
 }
+if (set === 'sahel') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'sh-carte', res:'50m', w:1000, h:700, bbox:[-17.5,8,24.5,25], title:'Le Sahel central : juntes, djihadistes et rébellions (2026)', k:1.25,
+  fills:[{ids:['466','854','562'],color:R,op:0.4},{ids:['148'],color:O,op:0.35},{ids:['478'],color:PU,op:0.3},{ids:['204','768','288','384','566'],color:Y,op:0.25}],
+  polys:[{coords:[[-2.5,13.0],[-0.5,16.5],[2.5,16.0],[3.5,14.0],[1.5,12.0],[-1.0,12.0],[-2.5,13.0]],color:R,op:0.35}],
+  markers:[
+    {at:[-8.0,12.64],label:'Bamako (blocus du JNIM)',color:W,r:5,dx:-7,dy:16,anchor:'end'},
+    {at:[-8.18,12.87],label:'Kati (ministre tué, avril 2026)',color:R,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[1.41,18.44],label:'Kidal (perdue puis reprise, 2026)',color:R,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-0.04,16.27],label:'Gao',color:W,r:4,dx:-7,dy:-4,anchor:'end'},
+    {at:[-3.0,16.77],label:'Tombouctou',color:W,r:4,dx:-7,dy:-4,anchor:'end'},
+    {at:[2.4,15.9],label:'Ménaka (État islamique)',color:R,r:4,dx:7,dy:4},
+    {at:[-4.2,14.5],label:'Mopti, Sévaré',color:W,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[-1.53,12.37],label:'Ouagadougou',color:W,r:4.5,dx:-7,dy:14,anchor:'end'},
+    {at:[-1.63,14.1],label:'Djibo (assiégée)',color:R,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[2.11,13.51],label:'Niamey (aéroport attaqué, 2026)',color:W,r:4.5,dx:7,dy:12},
+    {at:[7.4,18.74],label:'Arlit (uranium)',color:Y,r:4,dx:7,dy:4},
+    {at:[7.99,16.97],label:'Agadez',color:W,r:4,dx:7,dy:4},
+    {at:[15.04,12.11],label:'N\'Djamena',color:W,r:4.5,dx:7,dy:12},
+    {at:[14.2,13.2],label:'Lac Tchad (Boko Haram, ISWAP)',color:R,r:4,dx:7,dy:-6},
+    {at:[0.6,15.1],label:'Liptako-Gourma',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Alliance des États du Sahel (Mali, Burkina, Niger)',color:R},{text:'Tchad',color:O},{text:'Mauritanie',color:PU},{text:'États côtiers menacés',color:Y},{text:'Zone des « trois frontières »',color:R}]});
+
+map({ name:'sh-puissances', res:'50m', w:1000, h:700, bbox:[-17.5,4,24.5,25], title:'Le Sahel, des soldats français aux mercenaires russes', k:1.25,
+  fills:[{ids:['466','854','562'],color:R,op:0.45},{ids:['148','686','384'],color:B,op:0.35},{ids:['478','204','768','288','566','324','694','430','270','624','120','140','012','434'],color:GR,op:0.15}],
+  markers:[
+    {at:[-8.0,12.64],label:'Mali : départ français août 2022, Wagner puis Africa Corps',color:R,r:5,dx:7,dy:-10},
+    {at:[-1.53,12.37],label:'Burkina : départ français février 2023',color:R,r:4.5,dx:7,dy:20},
+    {at:[2.11,13.51],label:'Niamey : départ français déc. 2023, Africa Corps',color:R,r:4.5,dx:7,dy:-8},
+    {at:[7.99,16.97],label:'Agadez : base américaine quittée en août 2024',color:Y,r:4.5,dx:7,dy:4},
+    {at:[15.04,12.11],label:'N\'Djamena : départ français janvier 2025',color:B,r:4.5,dx:0,dy:24,anchor:'middle'},
+    {at:[-17.45,14.69],label:'Dakar : bases françaises rendues en 2025',color:B,r:4.5,dx:7,dy:-8},
+    {at:[-4.0,5.33],label:'Abidjan : base rendue en 2025',color:B,r:4.5,dx:7,dy:4},
+    {at:[2.42,6.37],label:'Bénin : attaques du JNIM au nord',color:GR,r:4,dx:7,dy:4},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'AES : partenariat avec la Russie',color:R},{text:'Anciens pays hôtes des bases françaises',color:B},{text:'Autres États',color:GR}]});
+}
 console.log('ok', set);
