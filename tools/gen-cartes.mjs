@@ -3741,4 +3741,32 @@ map({ name:'ot-carte', res:'110m', w:1100, h:860, proj:d3.geoConicConformal().ro
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Membres fondateurs (1949)',color:B},{text:'Élargissements de guerre froide (1952-1982)',color:G},{text:'Élargissements à l\'Est (1999-2020)',color:Y},{text:'Finlande (2023) et Suède (2024)',color:P},{text:'Russie et Biélorussie',color:R},{text:'Partenaires candidats (Ukraine, Moldavie, Géorgie)',color:O}]});
 }
+if (set === 'renseignement') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'rs-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grandes puissances du renseignement et quelques opérations célèbres', k:1.4,
+  fills:[
+    {ids:['840','826','124','036','554'],color:B,op:0.45},
+    {ids:['250','276','528','578','752','246','616','392','410'],color:G,op:0.35},
+    {ids:['376'],color:P,op:0.6},
+    {ids:['643','156','364','408'],color:R,op:0.4},
+  ],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-77.15,38.95],label:'Langley (CIA), Fort Meade (NSA)',color:B,r:5,dx:-8,dy:-8,anchor:'end'},
+    {at:[-2.1,51.9],label:'Cheltenham (GCHQ), Bletchley Park',color:B,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[133.7,-23.8],label:'Pine Gap',color:B,r:4,dx:8,dy:4},
+    {at:[2.4,48.87],label:'Paris (DGSE)',color:G,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[37.6,55.75],label:'Moscou (FSB, SVR, GRU)',color:R,r:5,dx:8,dy:-6},
+    {at:[116.4,39.9],label:'Pékin (MSS)',color:R,r:5,dx:8,dy:-4},
+    {at:[34.8,32.1],label:'Tel-Aviv (Mossad)',color:P,r:4.5,dx:-8,dy:-10,anchor:'end'},
+    {at:[51.4,35.7],label:'Téhéran 2026',color:R,r:4,dx:8,dy:-8},
+    {at:[73.2,34.2],label:'Abbottabad 2011',color:W,r:3.5,dx:2,dy:20},
+    {at:[-82.4,22.5],label:'Cuba 1962 (U-2)',color:W,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[-66.9,10.5],label:'Caracas 2026',color:W,r:3.5,dx:8,dy:8},
+    {at:[30.5,50.45],label:'Ukraine (Toile d\'araignée 2025)',color:Y,r:4,dx:8,dy:12},
+    {at:[35.5,33.9],label:'Liban (bipeurs 2024)',color:W,r:3.5,dx:-8,dy:40,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Five Eyes',color:B},{text:'Autres grands services alliés',color:G},{text:'Israël',color:P},{text:'Grands services adverses',color:R},{text:'Opérations célèbres',color:W}]});
+}
 console.log('ok', set);
