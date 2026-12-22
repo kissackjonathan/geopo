@@ -3333,4 +3333,25 @@ map({ name:'ye-carte', res:'50m', w:1100, h:760, bbox:[41.0,11.2,53.5,19.4], tit
   ],
   lk:1.1, lpos:'tl', legend:[{text:'Zone tenue par les Houthis (approx.)',color:R},{text:'Gouvernement reconnu et alliés',color:G},{text:'Arabie saoudite',color:B},{text:'Détroit de Bab el-Mandeb',color:Y}]});
 }
+if (set === 'soudan') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff';
+map({ name:'sd-carte', res:'50m', w:1000, h:900, bbox:[21.5,8.5,38.8,22.5], title:'Le Soudan fin 2026 : un pays coupé en deux', k:1.2,
+  fills:[{ids:['729'],color:G,op:0.35},{ids:['728'],color:'#888',op:0.25},{ids:['818'],color:'#888',op:0.2},{ids:['148'],color:'#888',op:0.2},{ids:['140'],color:'#888',op:0.2},{ids:['231'],color:'#888',op:0.2},{ids:['232'],color:'#888',op:0.2},{ids:['434'],color:'#888',op:0.2},{ids:['682'],color:'#888',op:0.15}],
+  polys:[{coords:[[23.9,16.2],[27.8,16.2],[27.9,13.3],[28.6,12.3],[29.3,11.2],[28.8,10.2],[27.5,10.4],[26.2,10.3],[24.5,10.1],[23.7,10.3],[22.8,11.2],[22.4,12.6],[22.35,13.5],[22.9,15.0],[23.9,16.2]],color:R,op:0.55}],
+  labels:[{at:[25.0,14.2],text:'DARFOUR',fs:13},{at:[29.5,12.9],text:'KORDOFAN',fs:12},{at:[30.5,19.6],text:'NIL',fs:10},{at:[37.6,20.5],text:'MER ROUGE',fs:11}],
+  markers:[
+    {at:[32.53,15.6],label:'Khartoum / Omdourman',color:G,r:5.5,dx:8,dy:-6},
+    {at:[37.22,19.62],label:'Port-Soudan',color:G,r:5,dx:-8,dy:-6,anchor:'end'},
+    {at:[33.52,14.4],label:'Wad Madani',color:G,r:4,dx:8,dy:4},
+    {at:[30.22,13.18],label:'El Obeid',color:G,r:4.5,dx:8,dy:4},
+    {at:[29.7,11.0],label:'Kadugli',color:G,r:4,dx:8,dy:4},
+    {at:[27.95,11.33],label:'Babanusa',color:R,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[25.35,13.63],label:'El Fasher (tombée en oct. 2025)',color:R,r:4.5,dx:8,dy:-8},
+    {at:[24.88,12.05],label:'Nyala (gouvernement RSF)',color:R,r:4.5,dx:8,dy:10},
+    {at:[22.45,13.45],label:'El Geneina',color:R,r:4,dx:8,dy:4},
+    {at:[34.37,11.85],label:'Damazin (Nil Bleu)',color:G,r:4,dx:8,dy:4},
+    {at:[29.5,9.85],label:'Heglig (pétrole)',color:Y,r:4,dx:-8,dy:12,anchor:'end'},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Armée soudanaise (FAS) et alliés',color:G},{text:'Forces de soutien rapide (FSR), approx.',color:R},{text:'Champs pétroliers',color:Y}]});
+}
 console.log('ok', set);
