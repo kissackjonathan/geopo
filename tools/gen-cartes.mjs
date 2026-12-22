@@ -3623,4 +3623,39 @@ map({ name:'fo-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Grands pays forestiers tropicaux',color:G},{text:'Forêts boréales',color:B},{text:'Fronts de déforestation et d\u2019incendies',color:R},{text:'Lieux historiques du caoutchouc',color:P}]});
 }
+if (set === 'drogues') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'dg-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-20,0]), title:'La géopolitique des drogues : production, routes et marchés', k:1.4,
+  fills:[
+    {ids:['170','604','068'],color:G,op:0.5},
+    {ids:['004','104'],color:O,op:0.5},
+    {ids:['484'],color:R,op:0.4},
+    {ids:['760'],color:P,op:0.45},
+    {ids:['840'],color:B,op:0.3},
+  ],
+  lines:[
+    {coords:[[-75,5],[-80,10],[-88,15],[-100,22],[-105,30],[-98,36]],color:G,width:2.4},
+    {coords:[[-80,-2],[-80,8],[-78,20],[-77,27]],color:G,width:2},
+    {coords:[[-74,4],[-60,8],[-40,10],[-17,12],[-5,20],[0,30],[2,40],[4,51]],color:G,width:2.2,dash:'6 3'},
+    {coords:[[-75,8],[-50,25],[-20,40],[-9,43],[3,50.5],[4.4,51.2]],color:G,width:2.2},
+    {coords:[[66,34],[58,32],[50,35],[40,39],[29,41],[22,43],[15,47],[6,51]],color:O,width:2.2},
+    {coords:[[36.5,34],[40,30],[46.7,24.6]],color:P,width:2.2},
+  ],
+  labels:[{at:[-35,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-140,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-74,4.6],label:'Colombie (coca)',color:G,r:5,dx:10,dy:16},
+    {at:[-80,-2.2],label:'Guayaquil',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-103.3,20.7],label:'Mexique (cartels, fentanyl)',color:R,r:5,dx:-30,dy:22,anchor:'middle'},
+    {at:[-66.9,10.5],label:'Venezuela',color:W,r:3.5,dx:6,dy:-8},
+    {at:[-15.6,11.9],label:'Guinée-Bissau',color:Y,r:4,dx:6,dy:14},
+    {at:[4.4,51.2],label:'Anvers, Rotterdam',color:B,r:4.5,dx:8,dy:-6},
+    {at:[66,34],label:'Afghanistan (pavot)',color:O,r:5,dx:10,dy:-10},
+    {at:[97,21],label:'Myanmar (1er producteur d\u2019opium)',color:O,r:5,dx:8,dy:4},
+    {at:[121,31],label:'Chine (précurseurs du fentanyl)',color:R,r:4.5,dx:8,dy:-8},
+    {at:[36.5,34],label:'Syrie (captagon)',color:P,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[46.7,24.6],label:'Golfe',color:P,r:3.5,dx:8,dy:8},
+    {at:[-98,38],label:'États-Unis (1er marché)',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Coca et routes de la cocaïne',color:G},{text:'Pavot et route des Balkans',color:O},{text:'Drogues de synthèse (fentanyl)',color:R},{text:'Captagon',color:P},{text:'Grands marchés',color:B}]});
+}
 console.log('ok', set);
