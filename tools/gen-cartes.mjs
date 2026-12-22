@@ -3882,4 +3882,31 @@ map({ name:'sg-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'États sortis de l\'OMS (États-Unis, Argentine)',color:R},{text:'Épidémie d\'Ebola 2014-2016',color:O},{text:'Derniers foyers de polio sauvage',color:Y},{text:'Grandes épidémies et origines',color:W},{text:'Éradication de la variole',color:G}]});
 }
+if (set === 'democraties') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'dt-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Démocraties et autocraties : la carte des basculements (2020-2026)', k:1.4,
+  fills:[
+    {ids:['156','643','364','408','112','192','760','784','682','704'],color:R,op:0.45},
+    {ids:['466','854','562','324','624','450','266','729','104','148'],color:O,op:0.5},
+    {ids:['840','348','222','268','688','356','792'],color:Y,op:0.4},
+    {ids:['050','068','072','320','480','144'],color:G,op:0.5},
+  ],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[23.7,37.97],label:'Athènes (Ve s. av. J.-C.)',color:W,r:3.5,dx:6,dy:16},
+    {at:[-75.2,39.95],label:'Philadelphie 1787',color:W,r:3.5,dx:8,dy:4},
+    {at:[2.35,48.86],label:'Paris 1789',color:W,r:3.5,dx:-8,dy:2,anchor:'end'},
+    {at:[13.4,52.5],label:'Berlin 1989',color:W,r:3.5,dx:-4,dy:-10,anchor:'end'},
+    {at:[10.2,36.8],label:'Tunis 2011',color:W,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[19.04,47.5],label:'Budapest 2026',color:G,r:4,dx:8,dy:6},
+    {at:[116.4,39.9],label:'Pékin 1989',color:R,r:4,dx:8,dy:4},
+    {at:[37.6,55.75],label:'Moscou',color:R,r:4,dx:8,dy:-4},
+    {at:[-77.0,38.9],label:'Washington 6 janv. 2021',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[-15.6,11.86],label:'Bissau 2025',color:O,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[47.5,-18.9],label:'Antananarivo 2025',color:O,r:3.5,dx:8,dy:4},
+    {at:[90.4,23.8],label:'Dacca 2024-2026',color:G,r:3.5,dx:8,dy:10},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Autocraties fermées ou hégémoniques',color:R},{text:'Régimes militaires issus de coups d\'État',color:O},{text:'Démocraties en recul (selon V-Dem ou Freedom House)',color:Y},{text:'Transitions ou redressements démocratiques',color:G}]});
+}
 console.log('ok', set);
