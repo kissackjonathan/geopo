@@ -3264,4 +3264,23 @@ map({ name:'co-peninsule', res:'50m', w:820, h:1000, bbox:[124.0,33.0,131.0,43.0
   ],
   lk:1.1, lpos:'bl', legend:[{text:'Corée du Nord',color:R},{text:'Corée du Sud',color:B},{text:'Ligne de démarcation (1953)',color:Y},{text:'Frontière maritime contestée (NLL)',color:O}]});
 }
+if (set === 'cachemire') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff';
+map({ name:'km-carte', res:'50m', w:1000, h:820, bbox:[71.5,31.0,81.0,37.3], title:'Le Cachemire partagé : Inde, Pakistan, Chine', k:1.2,
+  fills:[{ids:['356'],color:O,op:0.35},{ids:['586'],color:G,op:0.35},{ids:['156'],color:R,op:0.3},{ids:['004'],color:'#888',op:0.2}],
+  labels:[{at:[79.5,35.2],text:'AKSAI CHIN',fs:12},{at:[75.0,36.2],text:'GILGIT-BALTISTAN',fs:11},{at:[77.3,33.25],text:'LADAKH',fs:12},{at:[73.95,34.8],text:'LoC',fs:12,color:Y},{at:[78.75,32.2],text:'LAC',fs:12,color:R},{at:[75.7,33.45],text:'JAMMU-ET-CACHEMIRE',fs:10}],
+  markers:[
+    {at:[74.8,34.08],label:'Srinagar',color:O,r:5,dx:8,dy:4},
+    {at:[74.86,32.73],label:'Jammu',color:O,r:4.5,dx:8,dy:4},
+    {at:[75.32,34.01],label:'Pahalgam (attentat 2025)',color:R,r:4,dx:8,dy:10},
+    {at:[77.58,34.16],label:'Leh',color:O,r:4,dx:8,dy:4},
+    {at:[76.13,34.55],label:'Kargil (1999)',color:O,r:4,dx:-8,dy:-10,anchor:'end'},
+    {at:[77.1,35.4],label:'Glacier de Siachen',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[73.47,34.37],label:'Muzaffarabad',color:G,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[74.31,35.92],label:'Gilgit',color:G,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[73.05,33.69],label:'Islamabad',color:G,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[76.7,36.2],label:'Vallée de Shaksgam (cédée à la Chine, 1963)',color:R,r:3.5,dx:8,dy:-6},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Administré par l\'Inde',color:O},{text:'Administré par le Pakistan',color:G},{text:'Administré par la Chine',color:R},{text:'Frontières de fait : tracés indicatifs',color:Y}]});
+}
 console.log('ok', set);
