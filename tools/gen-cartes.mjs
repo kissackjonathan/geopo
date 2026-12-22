@@ -3909,4 +3909,29 @@ map({ name:'dt-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Autocraties fermées ou hégémoniques',color:R},{text:'Régimes militaires issus de coups d\'État',color:O},{text:'Démocraties en recul (selon V-Dem ou Freedom House)',color:Y},{text:'Transitions ou redressements démocratiques',color:G}]});
 }
+if (set === 'information') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'gi-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'La guerre de l\'information : propagande, censure et ingérences', k:1.4,
+  fills:[
+    {ids:['156','643','364','408','112','232'],color:R,op:0.45},
+    {ids:['250','276','498','051','348','642','840'],color:Y,op:0.4},
+    {ids:['466','854','562','140'],color:O,op:0.5},
+  ],
+  lines:[],
+  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[8.27,50.0],label:'Mayence 1455 (Gutenberg)',color:W,r:3.5,dx:-8,dy:-14,anchor:'end'},
+    {at:[12.65,51.87],label:'Wittenberg 1517',color:W,r:3.5,dx:-10,dy:2,anchor:'end'},
+    {at:[11.58,48.14],label:'Munich 1951 (Radio Free Europe)',color:B,r:3.5,dx:8,dy:22},
+    {at:[30.3,59.94],label:'Saint-Pétersbourg (IRA, 2013)',color:R,r:4,dx:8,dy:-6},
+    {at:[37.6,55.75],label:'Moscou (RT, GRU)',color:R,r:4,dx:8,dy:10},
+    {at:[116.4,39.9],label:'Pékin (censure)',color:R,r:4,dx:8,dy:4},
+    {at:[51.4,35.7],label:'Téhéran (coupures d\'Internet)',color:R,r:4,dx:8,dy:12},
+    {at:[51.53,25.29],label:'Doha (Al Jazeera, 1996)',color:B,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[-77.0,38.9],label:'Washington (VOA démantelée 2025)',color:Y,r:4,dx:6,dy:30},
+    {at:[-122.1,37.4],label:'Silicon Valley (plateformes)',color:B,r:4,dx:6,dy:-36},
+    {at:[-1.5,12.37],label:'Sahel : campagnes prorusses',color:O,r:3.5,dx:-8,dy:16,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Régimes de censure et de propagande d\'État',color:R},{text:'Cibles d\'ingérences récentes (élections)',color:Y},{text:'Espaces des campagnes prorusses en Afrique',color:O},{text:'Médias et plateformes globaux',color:B},{text:'Repères historiques',color:W}]});
+}
 console.log('ok', set);
