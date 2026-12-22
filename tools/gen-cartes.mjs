@@ -2610,4 +2610,43 @@ map({ name:'ca-commerce', res:'110m', w:1000, h:540, proj:d3.geoNaturalEarth1().
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Canada',color:B},{text:'États-Unis (ACEUM en révision)',color:R},{text:'Union européenne (AECG)',color:Y},{text:'Membres du PTPGP (CPTPP)',color:G},{text:'Accords récents : Inde, Indonésie',color:PU},{text:'Chine',color:O}]});
 }
+if (set === 'mexique') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'mx-carte', res:'50m', w:1000, h:700, bbox:[-118,13.5,-86,33.5], title:'Le Mexique : un pays tourné vers le Nord', k:1.25,
+  fills:[{ids:['484'],color:G,op:0.4},{ids:['840'],color:GR,op:0.35},{ids:['320','084'],color:PU,op:0.3}],
+  lines:[{coords:[[-95.2,16.2],[-94.9,17.2],[-94.6,18.1]],color:Y,width:3,label:'Corridor interocéanique',labelAt:[-98.6,15.4],fs:11},
+         {coords:[[-91.4,17.6],[-90.5,19.85],[-89.6,20.97],[-87.07,20.63],[-87.45,18.5],[-88.3,18.5],[-89.4,18.4],[-91.0,17.8],[-92.0,17.5]],color:B,width:2,dash:'5 4',label:'Train Maya',labelAt:[-91.8,21.9],fs:11}],
+  markers:[
+    {at:[-99.13,19.43],label:'Mexico',color:W,r:5,dx:7,dy:18},
+    {at:[-103.35,20.67],label:'Guadalajara',color:W,r:4,dx:-7,dy:12,anchor:'end'},
+    {at:[-100.31,25.69],label:'Monterrey (industrie)',color:O,r:4.5,dx:7,dy:4},
+    {at:[-117.04,32.52],label:'Tijuana',color:O,r:4,dx:7,dy:14},
+    {at:[-106.49,31.69],label:'Ciudad Juárez',color:O,r:4,dx:7,dy:12},
+    {at:[-99.51,27.48],label:'Nuevo Laredo (1er poste frontière commercial)',color:O,r:4,dx:7,dy:-4},
+    {at:[-107.39,24.8],label:'Culiacán (cartel de Sinaloa)',color:R,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-103.73,19.95],label:'Tapalpa (mort d\'El Mencho, 2026)',color:R,r:4,dx:-7,dy:16,anchor:'end'},
+    {at:[-101.18,19.7],label:'Michoacán',color:R,r:3.5,dx:0,dy:20,anchor:'middle'},
+    {at:[-92.1,19.5],label:'Cantarell (pétrole offshore)',color:Y,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[-93.2,18.4],label:'Dos Bocas (raffinerie)',color:Y,r:3.5,dx:7,dy:12},
+    {at:[-104.32,19.05],label:'Manzanillo (port)',color:Y,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[-92.26,14.68],label:'Frontière sud (migrants)',color:PU,r:4,dx:7,dy:8},
+    {at:[-86.85,21.16],label:'Cancún',color:W,r:3.5,dx:-7,dy:-6,anchor:'end'},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Mexique',color:G},{text:'Pôles industriels et frontaliers',color:O},{text:'Énergie et infrastructures',color:Y},{text:'Violence des cartels',color:R},{text:'Amérique centrale',color:PU}]});
+
+map({ name:'mx-flux', res:'50m', w:1000, h:760, bbox:[-120,-4,-66,38], title:'Drogues, armes et migrants : les flux qui traversent le Mexique', k:1.3,
+  fills:[{ids:['484'],color:G,op:0.4},{ids:['840'],color:B,op:0.3},{ids:['170','604','068','218'],color:O,op:0.4},{ids:['320','340','222','558'],color:PU,op:0.4},{ids:['862'],color:R,op:0.3},{ids:['156'],color:Y,op:0.3}],
+  lines:[{coords:[[-74,4.6],[-79,8.5],[-84,12],[-88,15],[-92,17],[-97,22],[-99,26.5],[-104,30],[-110,32.3]],color:O,width:2.6,dash:'6 4',arrow:true,label:'Cocaïne andine',labelAt:[-80.5,4.2],fs:12},
+         {coords:[[-93.5,32],[-99,27.8],[-101.5,24.5],[-105,22]],color:B,width:2.4,arrow:true,label:'Armes (≈ 200 000 par an)',labelAt:[-95.5,33.6],fs:12},
+         {coords:[[-89,14.8],[-92.2,15.2],[-95,18],[-98.5,20.5],[-101,25],[-106.4,31.2]],color:PU,width:2.4,arrow:true},
+         {coords:[[-77.3,8.1],[-79.8,8.8],[-83,10.5],[-86.3,13],[-88.5,14.2]],color:PU,width:2,dash:'3 4',label:'Darién (migrants)',labelAt:[-78.5,11.2],fs:11},
+         {coords:[[-112,21],[-110.6,26],[-113,31.5]],color:Y,width:2,dash:'2 4',arrow:true,label:'Précurseurs du fentanyl (Asie)',labelAt:[-119.6,17.0],fs:11}],
+  markers:[
+    {at:[-107.39,24.8],label:'Sinaloa',color:R,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-103.35,20.67],label:'Jalisco (CJNG)',color:R,r:4.5,dx:-7,dy:12,anchor:'end'},
+    {at:[-117.04,32.52],label:'Tijuana / San Diego',color:W,r:4,dx:7,dy:-8},
+    {at:[-99.13,19.43],label:'Mexico',color:W,r:4,dx:7,dy:12},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Mexique',color:G},{text:'Pays producteurs de coca',color:O},{text:'Triangle du Nord et Nicaragua (migrants)',color:PU},{text:'Venezuela',color:R},{text:'Routes migratoires',color:PU}]});
+}
 console.log('ok', set);
