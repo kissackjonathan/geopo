@@ -82,6 +82,10 @@ button.p-tag { min-height: 34px; }
 #carte-actu .puces { margin: 10px -16px 0; padding: 0 16px 2px; }
 .vieux { color: #f5b942; }
 
+/* Territoires éloignés */
+.t-point { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; border: 2px solid #fbbf24; background: #fbbf24; }
+.t-point.rev { background: none; }
+
 /* Pays divisés : fiche plus basse sur téléphone, pour laisser voir les zones */
 #carte-fiche.divise:not(.grand) { max-height: 46%; }
 .z-pastille { display: inline-block; flex: none; width: 16px; height: 16px; border-radius: 5px; border: 1px solid rgba(255, 255, 255, .35); }

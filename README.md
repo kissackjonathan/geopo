@@ -20,6 +20,7 @@ Les cartes SVG sont générées par `tools/gen-cartes.mjs`.
 
 ## Carte live
 - `carte/carte.js` dessine la carte ; `carte/reference.js` contient les couches tenues à la main (alliances, sanctions, conflits, détroits, ressources, liens vers les cours).
+- `carte/territoires.js` : outre-mer, îles lointaines, exclaves et revendications de chaque pays, affichés quand on le touche.
 - Pays divisés : `carte/controle.js` contient les fiches des groupes (histoire, alliés, adversaires) et `carte/zones.json` les tracés, générés par `tools/gen-controle.mjs`. Tout est tenu à la main et daté (`maj`) : à revoir quand un front bouge.
 - `tools/maj-donnees.mjs` est le robot : actualité (flux RSS) et zones chaudes (GDELT) toutes les heures, chiffres (Banque mondiale, FMI) et dirigeants (Wikidata) une fois par jour. `.github/workflows/donnees.yml` le lance et publie dans la branche `data`, que l'app lit directement.
 - Lancer le robot à la main : onglet **Actions** > « Données de la carte live » > **Run workflow**. GitHub met en pause les tâches planifiées après 60 jours sans activité dans le dépôt : il suffit alors de les réactiver au même endroit.

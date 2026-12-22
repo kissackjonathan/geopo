@@ -6,7 +6,7 @@ const ASSETS = [
   'index.html',
   'styles.css',
   'app.js',
-  'carte/vendor.js', 'carte/reference.js', 'carte/controle.js', 'carte/zones.json', 'carte/carte.js', 'carte/carte.css', 'carte/monde.json',
+  'carte/vendor.js', 'carte/reference.js', 'carte/controle.js', 'carte/zones.json', 'carte/territoires.js', 'carte/carte.js', 'carte/carte.css', 'carte/monde.json',
   'carte/data/actu.json', 'carte/data/pays.json',
   'marches/marches.js', 'marches/marches.css', 'marches/marches.json',
   'cours/catalogue.js',
