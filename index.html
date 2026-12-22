@@ -13,20 +13,29 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" href="icons/favicon-32.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="carte/carte.css">
 </head>
 <body>
   <header class="topbar">
     <h1 id="page-title">Carte</h1>
+    <button id="btn-actu" type="button" aria-expanded="false" aria-controls="carte-actu">📰 Actu</button>
   </header>
 
   <main>
     <section id="carte" class="page" data-title="Carte">
-      <div class="card hero">
-        <div class="globe" aria-hidden="true">🌍</div>
-        <h2>Carte géopolitique live</h2>
-        <p>Touche un pays pour voir ses indicateurs en direct : PIB, budget de défense, chef d'État, population…</p>
-        <span class="badge">Arrive au jour 2</span>
+      <canvas id="carte-toile" role="img" aria-label="Carte du monde interactive. Touche un pays pour ouvrir sa fiche, ou utilise la recherche."></canvas>
+      <div class="carte-haut">
+        <form class="carte-cherche" role="search">
+          <input id="carte-q" type="search" placeholder="Chercher un pays" aria-label="Chercher un pays" autocomplete="off" autocorrect="off" enterkeyhint="search">
+          <div id="carte-resultats" hidden></div>
+        </form>
+        <div id="carte-couches" class="puces" role="group" aria-label="Couches de la carte"></div>
+        <div id="carte-sous" class="puces" role="group" aria-label="Choix de l'alliance" hidden></div>
+        <div id="carte-legende" hidden></div>
       </div>
+      <div class="carte-zoom"><button type="button" data-z="1.7" aria-label="Agrandir">+</button><button type="button" data-z="0.6" aria-label="Réduire">−</button></div>
+      <aside id="carte-fiche" class="panneau" aria-label="Fiche" hidden></aside>
+      <aside id="carte-actu" class="panneau" aria-label="Actualité" hidden></aside>
     </section>
 
     <section id="base" class="page" data-title="Base" hidden>
@@ -58,6 +67,9 @@
   </nav>
 
   <script src="cours/catalogue.js"></script>
+  <script src="carte/vendor.js"></script>
+  <script src="carte/reference.js"></script>
+  <script src="carte/carte.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

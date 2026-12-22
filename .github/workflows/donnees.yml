@@ -1,0 +1,49 @@
+name: Données de la carte live
+
+# Toutes les heures : actualité et zones chaudes. Une fois par jour : chiffres et dirigeants.
+# Le résultat va dans la branche « data » (un seul commit, réécrit à chaque passage), que l'app lit directement.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+    inputs:
+      tout:
+        description: Rafraîchir aussi les chiffres et les dirigeants
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: donnees
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Reprendre les dernières données
+        run: |
+          mkdir -p /tmp/donnees
+          if git fetch --depth 1 origin data; then git archive FETCH_HEAD | tar -x -C /tmp/donnees; fi
+      - name: Interroger les sources
+        env:
+          OPTIONS: ${{ inputs.tout && '--tout' || '' }}
+        run: node tools/maj-donnees.mjs /tmp/donnees $OPTIONS
+      - name: Publier dans la branche data
+        if: ${{ !cancelled() }}
+        run: |
+          test -s /tmp/donnees/actu.json || exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout --orphan data-tmp
+          git rm -rfq .
+          cp /tmp/donnees/*.json .
+          git add ./*.json
+          git commit -qm 'Données de la carte'
+          git push -f origin HEAD:data

@@ -17,3 +17,11 @@ Après chaque modification, incrémenter `CACHE` dans `sw.js` (`geopo-v2`, `geop
 2. Ajouter l'entrée et le quiz dans `cours/catalogue.js`.
 3. Ajouter les fichiers dans `ASSETS` de `sw.js` et incrémenter `CACHE`.
 Les cartes SVG sont générées par `tools/gen-cartes.mjs`.
+
+## Carte live
+- `carte/carte.js` dessine la carte ; `carte/reference.js` contient les couches tenues à la main (alliances, sanctions, conflits, détroits, ressources, liens vers les cours).
+- `tools/maj-donnees.mjs` est le robot : actualité (flux RSS) et zones chaudes (GDELT) toutes les heures, chiffres (Banque mondiale, FMI) et dirigeants (Wikidata) une fois par jour. `.github/workflows/donnees.yml` le lance et publie dans la branche `data`, que l'app lit directement.
+- Lancer le robot à la main : onglet **Actions** > « Données de la carte live » > **Run workflow**. GitHub met en pause les tâches planifiées après 60 jours sans activité dans le dépôt : il suffit alors de les réactiver au même endroit.
+- `carte/data/` est une copie de secours. `carte/monde.json` et `carte/vendor.js` se régénèrent avec `tools/gen-monde.mjs`.
+
+Crédits : Natural Earth (frontières, vue française), Banque mondiale (CC BY 4.0), FMI, SIPRI, Wikidata (CC0), [The GDELT Project](https://www.gdeltproject.org/), mledoze/countries (ODbL).

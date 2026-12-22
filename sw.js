@@ -1,10 +1,13 @@
 // Bump this version each time the app files change, so phones pick up the update.
-const CACHE = 'geopo-v116';
+const CACHE = 'geopo-v117';
+const DATA = 'https://raw.githubusercontent.com/kissackjonathan/geopo/data/';
 const ASSETS = [
   './',
   'index.html',
   'styles.css',
   'app.js',
+  'carte/vendor.js', 'carte/reference.js', 'carte/carte.js', 'carte/carte.css', 'carte/monde.json',
+  'carte/data/actu.json', 'carte/data/pays.json',
   'cours/catalogue.js',
   'cours/mers.html',
   'cours/petrole.html',
@@ -186,12 +189,14 @@ self.addEventListener('fetch', e => {
   e.respondWith(
     fetch(e.request)
       .then(res => {
-        if (res.ok && new URL(e.request.url).origin === location.origin) {
+        const url = new URL(e.request.url);
+        // Live map data comes from the repo's "data" branch: keep the last copy for offline use.
+        if (res.ok && (url.origin === location.origin || url.href.startsWith(DATA))) {
           const copy = res.clone();
           caches.open(CACHE).then(c => c.put(e.request, copy));
         }
         return res;
       })
-      .catch(() => caches.match(e.request).then(r => r || caches.match('./')))
+      .catch(() => caches.match(e.request).then(r => r || (e.request.mode === 'navigate' ? caches.match('./') : Response.error())))
   );
 });
