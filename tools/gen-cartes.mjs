@@ -3476,4 +3476,33 @@ map({ name:'sm-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Grands axes de câbles (schématique)',color:B},{text:'2Africa (Meta et partenaires)',color:G},{text:'Route arctique en projet',color:W},{text:'Points d\u2019étranglement et zones d\u2019incidents',color:R}]});
 }
+if (set === 'fondsmarins') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'fm-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-170,0]), title:'Les ressources et les enjeux des grands fonds marins', k:1.4,
+  fills:[],
+  lines:[
+    {coords:[[-157,17],[-136,15],[-115,14],[-115,6],[-136,4],[-157,6],[-157,17]],color:Y,width:2.4},
+    {coords:[[72,-10],[82,-10],[82,-17],[72,-17],[72,-10]],color:Y,width:2},
+    {coords:[[-40,45],[-30,35],[-43,20],[-45,10],[-15,-5],[-13,-25],[-15,-45]],color:O,width:2,dash:'5 4'},
+    {coords:[[55,-25],[65,-28],[70,-22],[68,-5],[60,8]],color:O,width:2,dash:'5 4'},
+    {coords:[[-5,72],[5,73.5],[15,76],[25,78]],color:O,width:2,dash:'5 4'},
+  ],
+  labels:[{at:[-136,0],text:'ZONE DE CLARION-CLIPPERTON',fs:10},{at:[-30,-30],text:'ATLANTIQUE',fs:11},{at:[-150,-42],text:'PACIFIQUE',fs:11},{at:[90,-30],text:'OCÉAN INDIEN',fs:11}],
+  markers:[
+    {at:[153.98,24.3],label:'Minamitorishima (terres rares, Japon)',color:R,r:5,dx:-8,dy:-8,anchor:'end'},
+    {at:[142.2,11.35],label:'Fosse des Mariannes (−10 900 m)',color:W,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[-159.8,-21.2],label:'Îles Cook (nodules)',color:R,r:4.5,dx:8,dy:10},
+    {at:[166.9,-0.5],label:'Nauru (NORI)',color:R,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[178,-10],label:'Encroûtements cobaltifères',color:Y,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[77,-13.5],label:'Bassin central indien',color:Y,r:0.01,dx:0,dy:-14,anchor:'middle'},
+    {at:[8,72.5],label:'Norvège : sulfures (projet suspendu)',color:O,r:4,dx:8,dy:-8},
+    {at:[-14,-12],label:'Dorsale médio-atlantique',color:O,r:0.01,dx:-6,dy:0,anchor:'end'},
+    {at:[-49.9,41.7],label:'Titanic (−3 800 m)',color:W,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[-178,40],label:'K-129 (projet Azorian)',color:P,r:4,dx:8,dy:-6},
+    {at:[-157.9,21.3],label:'Hawaï',color:W,r:3,dx:-8,dy:-8,anchor:'end'},
+    {at:[-90.5,-0.5],label:'Galápagos (sources hydrothermales)',color:G,r:4,dx:6,dy:16,anchor:'middle'},
+    {at:[150,82],label:'Dorsale de Lomonossov',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Nodules polymétalliques',color:Y},{text:'Sulfures des dorsales',color:O},{text:'Projets et contrats sensibles',color:R},{text:'Sites historiques et scientifiques',color:W}]});
+}
 console.log('ok', set);
