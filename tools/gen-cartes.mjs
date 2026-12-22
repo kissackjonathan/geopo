@@ -2954,7 +2954,7 @@ map({ name:'as-carte', res:'50m', w:1000, h:820, bbox:[91,-11.5,142,28.5], title
 
 map({ name:'as-conflits', res:'50m', w:1000, h:820, bbox:[91,-1,128,28.5], title:'Conflits et tensions en Asie du Sud-Est (2026)', k:1.25,
   fills:[{ids:['104'],color:R,op:0.4},{ids:['764','116'],color:O,op:0.35},{ids:['608','704'],color:Y,op:0.3},{ids:['458','360','702','096','418'],color:GR,op:0.2},{ids:['156'],color:GR,op:0.12}],
-  lines:[{coords:[[109.0,17.5],[109.5,15.5],[110.0,12.0],[109.0,8.0],[110.5,6.0],[112.0,4.0],[114.5,4.5],[116.0,7.5],[117.5,8.5],[118.5,10.5],[119.0,13.0],[119.5,15.5],[120.0,18.5],[121.5,20.5]],color:R,width:2.2,dash:'6 4',label:'« Ligne en neuf traits » (approximative)',labelAt:0.32,fs:12}],
+  lines:[{coords:[[109.0,17.5],[109.5,15.5],[110.0,12.0],[109.0,8.0],[110.5,6.0],[112.0,4.0],[114.5,4.5],[116.0,7.5],[117.5,8.5],[118.5,10.5],[119.0,13.0],[119.5,15.5],[120.0,18.5],[121.5,20.5]],color:R,width:2.2,dash:'6 4',label:'« Ligne en neuf traits » (approximative)',labelAt:[109.6,9.5],fs:12}],
   markers:[
     {at:[96.2,25.8],label:'BIRMANIE : guerre civile depuis 2021',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
     {at:[93.5,20.5],label:'Rakhine (Armée d\'Arakan, Rohingyas)',color:R,r:4,dx:7,dy:18},
@@ -2969,5 +2969,53 @@ map({ name:'as-conflits', res:'50m', w:1000, h:820, bbox:[91,-1,128,28.5], title
     {at:[101.3,6.5],label:'Sud de la Thaïlande (insurrection malaise)',color:O,r:3.5,dx:7,dy:14},
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Birmanie (guerre civile)',color:R},{text:'Thaïlande et Cambodge (conflit frontalier)',color:O},{text:'Philippines et Vietnam (face à la Chine en mer)',color:Y},{text:'Revendications chinoises',color:R}]});
+}
+if (set === 'med') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'me-carte', res:'50m', w:1100, h:660, bbox:[-7,29.5,37.5,46.5], title:'La Méditerranée : une mer, trois continents, des fractures (2026)', k:1.2,
+  fills:[{ids:['724','250','380','470','705','191','070','499','008','300','196'],color:B,op:0.35},{ids:['504','012','788','434','818'],color:O,op:0.3},{ids:['376','275','422','760','792'],color:Y,op:0.3}],
+  lines:[
+    {coords:[[13.2,32.9],[12.6,35.5]],color:R,width:2.4,arrow:true},
+    {coords:[[11.0,33.2],[12.4,35.4]],color:R,width:2.4,arrow:true},
+    {coords:[[22.0,32.8],[24.0,34.9]],color:R,width:2.4,arrow:true},
+    {coords:[[-2.0,35.3],[-3.0,36.6]],color:R,width:2.0,arrow:true},
+    {coords:[[27.0,38.6],[26.2,39.0]],color:R,width:2.0,arrow:true},
+  ],
+  labels:[{at:[18.0,34.0],text:'MER MÉDITERRANÉE',fs:14},{at:[25.0,36.2],text:'Mer Égée',fs:11},{at:[16.5,42.3],text:'Adriatique',fs:10},{at:[3.5,39.8],text:'Baléares',fs:10}],
+  markers:[
+    {at:[-5.6,36.0],label:'Gibraltar',color:B,r:4.5,dx:4,dy:16},
+    {at:[32.55,30.6],label:'Canal de Suez',color:B,r:4.5,dx:-7,dy:16,anchor:'end'},
+    {at:[29.0,41.1],label:'Bosphore',color:B,r:4.5,dx:7,dy:-4},
+    {at:[12.6,35.5],label:'Lampedusa',color:R,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[24.9,35.2],label:'Crète',color:R,r:0.01,dx:0,dy:-14,anchor:'middle'},
+    {at:[13.19,32.89],label:'Tripoli',color:W,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[20.07,32.12],label:'Benghazi',color:W,r:3.5,dx:7,dy:14},
+    {at:[2.35,41.39],label:'Barcelone (processus, 1995)',color:W,r:4,dx:7,dy:-4},
+    {at:[5.37,43.3],label:'Marseille',color:W,r:3.5,dx:7,dy:-4},
+    {at:[14.5,35.9],label:'Malte',color:W,r:3.5,dx:7,dy:4},
+    {at:[35.95,35.0],label:'Tartous (base russe)',color:PU,r:4.5,dx:-7,dy:-14,anchor:'end'},
+    {at:[14.25,40.83],label:'Naples (VIe flotte US)',color:B,r:4,dx:7,dy:4},
+    {at:[33.0,35.0],label:'Chypre (divisée)',color:Y,r:0.01,dx:-10,dy:24,anchor:'middle'},
+  ],
+  lk:1.0, lpos:'tl', legend:[{text:'Rive nord (UE et Balkans)',color:B},{text:'Rive sud (Maghreb, Libye, Égypte)',color:O},{text:'Rive est (Levant, Turquie)',color:Y},{text:'Routes migratoires principales',color:R}]});
+
+map({ name:'me-est', res:'50m', w:1000, h:720, bbox:[22,30.5,36.5,38.5], title:'Méditerranée orientale : gaz, frontières maritimes et câbles (2026)', k:1.2,
+  fills:[{ids:['300'],color:B,op:0.35},{ids:['792'],color:R,op:0.3},{ids:['196'],color:B,op:0.5},{ids:['376'],color:G,op:0.45},{ids:['818','434'],color:O,op:0.3},{ids:['422','760','275'],color:GR,op:0.25}],
+  polys:[{coords:[[32.27,35.1],[32.7,35.2],[33.4,35.4],[34.6,35.7],[33.9,35.25],[33.9,35.08],[33.0,35.1],[32.27,35.1]],color:R,op:0.45}],
+  lines:[
+    {coords:[[28.5,36.6],[27.3,34.6],[26.0,33.2],[24.0,32.5]],color:R,width:2.2,dash:'6 4',label:'Mémorandum turco-libyen (2019)',labelAt:[24.6,33.4],fs:11},
+    {coords:[[23.8,35.5],[26.5,34.6],[29.5,34.0],[32.5,34.7],[34.6,32.2]],color:Y,width:2.2,dash:'2 4',label:'GSI (câble Crète-Chypre-Israël, en suspens)',labelAt:[25.2,33.85],fs:11},
+  ],
+  markers:[
+    {at:[33.6,32.95],label:'Léviathan',color:G,r:5,dx:-7,dy:16,anchor:'end'},
+    {at:[34.1,33.1],label:'Tamar',color:G,r:4,dx:7,dy:4},
+    {at:[32.35,32.95],label:'Zohr (Égypte)',color:O,r:5,dx:-7,dy:4,anchor:'end'},
+    {at:[33.75,33.45],label:'Aphrodite (Chypre)',color:B,r:4.5,dx:7,dy:4},
+    {at:[32.6,34.2],label:'Kronos et Calypso',color:B,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[29.59,36.15],label:'Kastellorizo',color:B,r:4,dx:7,dy:14},
+    {at:[29.9,31.2],label:'Damiette / Idku (GNL)',color:O,r:4,dx:-7,dy:16,anchor:'end'},
+    {at:[29.4,35.75],label:'Parc marin turc (2026)',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Grèce et Chypre (UE)',color:B},{text:'Turquie et « RTCN »',color:R},{text:'Israël',color:G},{text:'Égypte et Libye',color:O}]});
 }
 console.log('ok', set);
