@@ -2931,4 +2931,43 @@ map({ name:'cr-bases', res:'50m', w:1000, h:860, bbox:[30,-3,58,30], title:'La m
   ],
   lk:1.05, lpos:'tl', legend:[{text:'Djibouti',color:B},{text:'Somaliland',color:Y},{text:'Yémen (Houthis au nord)',color:R},{text:'Arabie saoudite et Émirats',color:O}]});
 }
+if (set === 'asean') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'as-carte', res:'50m', w:1000, h:820, bbox:[91,-11.5,142,28.5], title:'L\'ASEAN : onze États, de la fondation (1967) à l\'élargissement (2025)', k:1.25,
+  fills:[{ids:['360','458','608','702','764'],color:G,op:0.45},{ids:['096'],color:B,op:0.5},{ids:['704','418','104','116'],color:Y,op:0.45},{ids:['626'],color:PU,op:0.6},{ids:['156','356'],color:GR,op:0.15}],
+  markers:[
+    {at:[106.85,-6.2],label:'Jakarta (secrétariat de l\'ASEAN)',color:W,r:5,dx:7,dy:-10},
+    {at:[100.5,13.75],label:'Bangkok (déclaration de 1967)',color:W,r:4.5,dx:7,dy:16},
+    {at:[103.82,1.35],label:'Singapour',color:W,r:4.5,dx:7,dy:4},
+    {at:[101.69,3.14],label:'Kuala Lumpur',color:W,r:4,dx:-7,dy:4,anchor:'end'},
+    {at:[120.98,14.6],label:'Manille (présidence 2026)',color:W,r:4.5,dx:7,dy:4},
+    {at:[105.85,21.03],label:'Hanoï',color:W,r:4,dx:7,dy:-4},
+    {at:[96.13,19.75],label:'Naypyidaw',color:W,r:4,dx:7,dy:4},
+    {at:[104.92,11.56],label:'Phnom Penh',color:W,r:4,dx:-7,dy:12,anchor:'end'},
+    {at:[102.6,17.97],label:'Vientiane',color:W,r:3.5,dx:7,dy:-4},
+    {at:[114.94,4.89],label:'Bandar Seri Begawan',color:W,r:3.5,dx:7,dy:-4},
+    {at:[125.57,-8.56],label:'Dili (11e membre, 2025)',color:PU,r:4.5,dx:7,dy:12},
+    {at:[101.5,2.5],label:'Détroit de Malacca',color:B,r:0.01,dx:-14,dy:28,anchor:'end'},
+    {at:[115.0,16.0],label:'Mer de Chine méridionale',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Membres fondateurs (1967)',color:G},{text:'Brunei (1984)',color:B},{text:'Vietnam (1995), Laos et Birmanie (1997), Cambodge (1999)',color:Y},{text:'Timor oriental (2025)',color:PU}]});
+
+map({ name:'as-conflits', res:'50m', w:1000, h:820, bbox:[91,-1,128,28.5], title:'Conflits et tensions en Asie du Sud-Est (2026)', k:1.25,
+  fills:[{ids:['104'],color:R,op:0.4},{ids:['764','116'],color:O,op:0.35},{ids:['608','704'],color:Y,op:0.3},{ids:['458','360','702','096','418'],color:GR,op:0.2},{ids:['156'],color:GR,op:0.12}],
+  lines:[{coords:[[109.0,17.5],[109.5,15.5],[110.0,12.0],[109.0,8.0],[110.5,6.0],[112.0,4.0],[114.5,4.5],[116.0,7.5],[117.5,8.5],[118.5,10.5],[119.0,13.0],[119.5,15.5],[120.0,18.5],[121.5,20.5]],color:R,width:2.2,dash:'6 4',label:'« Ligne en neuf traits » (approximative)',labelAt:0.32,fs:12}],
+  markers:[
+    {at:[96.2,25.8],label:'BIRMANIE : guerre civile depuis 2021',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[93.5,20.5],label:'Rakhine (Armée d\'Arakan, Rohingyas)',color:R,r:4,dx:7,dy:18},
+    {at:[97.4,23.5],label:'Lashio (prise en 2024, rendue en 2025)',color:R,r:3.5,dx:7,dy:-4},
+    {at:[95.97,21.97],label:'Mandalay (séisme de 2025)',color:Y,r:4,dx:7,dy:4},
+    {at:[104.68,14.39],label:'Preah Vihear (guerre frontalière, 2025)',color:O,r:4.5,dx:7,dy:-6},
+    {at:[116.1,10.9],label:'Spratleys',color:R,r:4,dx:7,dy:4},
+    {at:[112.0,16.5],label:'Paracels',color:R,r:4,dx:7,dy:4},
+    {at:[117.75,15.15],label:'Scarborough',color:R,r:4,dx:7,dy:-4},
+    {at:[115.53,9.73],label:'Second Thomas Shoal',color:Y,r:3.5,dx:7,dy:12},
+    {at:[124.5,7.2],label:'Mindanao (Bangsamoro)',color:O,r:4,dx:-7,dy:18,anchor:'end'},
+    {at:[101.3,6.5],label:'Sud de la Thaïlande (insurrection malaise)',color:O,r:3.5,dx:7,dy:14},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Birmanie (guerre civile)',color:R},{text:'Thaïlande et Cambodge (conflit frontalier)',color:O},{text:'Philippines et Vietnam (face à la Chine en mer)',color:Y},{text:'Revendications chinoises',color:R}]});
+}
 console.log('ok', set);
