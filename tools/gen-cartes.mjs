@@ -3194,4 +3194,28 @@ map({ name:'ua-front', res:'50m', w:1100, h:760, bbox:[21.5,43.8,41.5,53.2], tit
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Ukraine sous contrôle de Kyiv',color:B},{text:'Territoires occupés par la Russie (approximatif, fin 2026)',color:R},{text:'Villes clés du front de 2026',color:Y}]});
 }
+if (set === 'palestine') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', GR='#9aa7b8';
+map({ name:'pl-terrain', res:'10m', w:820, h:1000, bbox:[33.95,30.95,35.7,32.6], title:'Gaza et Cisjordanie en 2026 : occupation, colonisation, « ligne jaune »', k:1.25,
+  fills:[{ids:['376'],color:B,op:0.3},{ids:['275'],color:G,op:0.5},{ids:['400','818','760','422'],color:GR,op:0.2}],
+  lines:[{coords:[[34.52,31.585],[34.47,31.52],[34.43,31.46],[34.37,31.39],[34.31,31.33],[34.26,31.27]],color:Y,width:3,dash:'6 4'}],
+  labels:[{at:[34.3,31.95],text:'MER MÉDITERRANÉE',fs:11},{at:[35.52,31.45],text:'Mer Morte',fs:10},{at:[35.62,32.35],text:'Jourdain',fs:10}],
+  markers:[
+    {at:[35.21,31.78],label:'Jérusalem',color:W,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[35.31,31.8],label:'E1 / Maale Adoumim',color:R,r:4.5,dx:8,dy:4},
+    {at:[35.2,31.9],label:'Ramallah (Autorité palestinienne)',color:G,r:4.5,dx:8,dy:-4},
+    {at:[35.26,32.22],label:'Naplouse',color:G,r:4,dx:8,dy:4},
+    {at:[35.3,32.46],label:'Jénine (opération 2025)',color:G,r:4,dx:8,dy:4},
+    {at:[35.03,32.31],label:'Tulkarem',color:G,r:3.5,dx:8,dy:-6},
+    {at:[35.1,31.53],label:'Hébron',color:G,r:4,dx:8,dy:4},
+    {at:[35.17,32.1],label:'Ariel (colonie)',color:R,r:4,dx:8,dy:4},
+    {at:[34.78,32.08],label:'Tel-Aviv',color:W,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[34.45,31.52],label:'Gaza',color:G,r:4.5,dx:-8,dy:-4,anchor:'end'},
+    {at:[34.3,31.34],label:'Khan Younès',color:G,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[34.25,31.28],label:'Rafah',color:G,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[34.28,31.23],label:'Kerem Shalom',color:W,r:3.5,dx:8,dy:10},
+    {at:[34.48,31.42],label:'« Ligne jaune »',color:Y,r:0.01,dx:12,dy:0},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Territoires palestiniens (Cisjordanie, Gaza)',color:G},{text:'Israël',color:B},{text:'Colonies et projet E1',color:R},{text:'Ligne de retrait à Gaza (approx. ; ~60 % sous contrôle israélien)',color:Y}]});
+}
 console.log('ok', set);
