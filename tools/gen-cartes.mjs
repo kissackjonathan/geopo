@@ -2892,4 +2892,43 @@ map({ name:'sh-puissances', res:'50m', w:1000, h:700, bbox:[-17.5,4,24.5,25], ti
   ],
   lk:1.05, lpos:'tl', legend:[{text:'AES : partenariat avec la Russie',color:R},{text:'Anciens pays hôtes des bases françaises',color:B},{text:'Autres États',color:GR}]});
 }
+if (set === 'corne') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'cr-somalie', res:'50m', w:900, h:900, bbox:[40,-2,52,12.5], title:'La Somalie : un État fédéral fragmenté (2026)', k:1.25,
+  fills:[{ids:['706'],color:G,op:0.35},{ids:['Somaliland'],color:Y,op:0.45},{ids:['231'],color:GR,op:0.2},{ids:['404'],color:GR,op:0.2},{ids:['262'],color:B,op:0.35}],
+  polys:[{coords:[[42.0,3.8],[45.5,5.5],[46.5,3.5],[45.0,1.6],[42.8,0.2],[41.6,1.2],[42.0,3.8]],color:R,op:0.35}],
+  markers:[
+    {at:[45.34,2.04],label:'Mogadiscio (capitale fédérale)',color:W,r:5,dx:7,dy:4},
+    {at:[44.06,9.56],label:'Hargeisa (Somaliland)',color:Y,r:4.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[45.01,10.44],label:'Berbera (port émirati, base israélienne)',color:Y,r:4.5,dx:7,dy:-6},
+    {at:[49.18,11.28],label:'Bosaso (Puntland)',color:W,r:4,dx:-7,dy:16,anchor:'end'},
+    {at:[47.36,8.48],label:'Las Anod (disputée)',color:R,r:4,dx:7,dy:4},
+    {at:[49.82,7.98],label:'Eyl',color:O,r:3.5,dx:7,dy:4},
+    {at:[47.9,6.24],label:'Garacad (piraterie)',color:O,r:3.5,dx:7,dy:4},
+    {at:[42.55,-0.36],label:'Kismayo (Jubaland)',color:W,r:4,dx:7,dy:4},
+    {at:[43.65,3.12],label:'Baidoa',color:W,r:3.5,dx:-7,dy:-4,anchor:'end'},
+    {at:[43.15,11.59],label:'Djibouti',color:B,r:4.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[48.5,9.6],label:'PUNTLAND',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[43.9,2.9],label:'Zones du Shebab',color:R,r:0.01,dx:0,dy:22,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Somalie fédérale',color:G},{text:'Somaliland (indépendance proclamée en 1991)',color:Y},{text:'Principales zones d\'influence du Shebab (approximatif)',color:R},{text:'Foyers de piraterie',color:O}]});
+
+map({ name:'cr-bases', res:'50m', w:1000, h:860, bbox:[30,-3,58,30], title:'La mer Rouge et la Corne, carrefour des bases étrangères', k:1.25,
+  fills:[{ids:['262'],color:B,op:0.6},{ids:['Somaliland'],color:Y,op:0.4},{ids:['706','231','232','729','728','404'],color:GR,op:0.2},{ids:['887'],color:R,op:0.3},{ids:['682','784'],color:O,op:0.25},{ids:['818'],color:GR,op:0.2}],
+  markers:[
+    {at:[43.15,11.59],label:'Djibouti : bases française, américaine, chinoise, japonaise, italienne',color:B,r:5,dx:7,dy:22},
+    {at:[45.01,10.44],label:'Berbera : Émirats, Israël',color:Y,r:4.5,dx:7,dy:22},
+    {at:[42.75,13.0],label:'Assab : ancienne base émiratie',color:R,r:4,dx:-7,dy:-8,anchor:'end'},
+    {at:[37.22,19.61],label:'Port-Soudan : projet de base russe',color:R,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[37.33,19.11],label:'Suakin : concession turque',color:O,r:3.5,dx:-7,dy:16,anchor:'end'},
+    {at:[45.34,2.04],label:'Mogadiscio : base turque Turksom',color:O,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[49.18,11.28],label:'Bosaso : Émirats',color:O,r:4,dx:7,dy:-6},
+    {at:[42.95,14.8],label:'Hodeïda (Houthis)',color:R,r:4,dx:7,dy:4},
+    {at:[39.17,21.49],label:'Djeddah',color:W,r:4,dx:7,dy:4},
+    {at:[32.55,29.97],label:'Suez',color:W,r:4,dx:7,dy:4},
+        {at:[38.0,22.5],label:'Mer Rouge',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[52.5,13.9],label:'Golfe d\'Aden',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Djibouti',color:B},{text:'Somaliland',color:Y},{text:'Yémen (Houthis au nord)',color:R},{text:'Arabie saoudite et Émirats',color:O}]});
+}
 console.log('ok', set);
