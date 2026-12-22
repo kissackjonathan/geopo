@@ -3240,4 +3240,28 @@ map({ name:'tw-chaines', res:'50m', w:1000, h:900, bbox:[114,17,134,34], title:'
   ],
   lk:1.1, lpos:'bl', legend:[{text:'Taïwan (République de Chine)',color:G},{text:'République populaire de Chine',color:R},{text:'Alliés des États-Unis',color:B},{text:'Première chaîne d\'îles',color:Y}]});
 }
+if (set === 'corees') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff';
+map({ name:'co-peninsule', res:'50m', w:820, h:1000, bbox:[124.0,33.0,131.0,43.0], title:'La péninsule coréenne : une frontière de guerre froide', k:1.25,
+  fills:[{ids:['408'],color:R,op:0.35},{ids:['410'],color:B,op:0.35},{ids:['156'],color:'#888',op:0.2},{ids:['392'],color:'#888',op:0.2}],
+  lines:[{coords:[[126.62,37.76],[126.85,37.95],[127.05,38.1],[127.35,38.3],[127.8,38.3],[128.1,38.3],[128.35,38.62]],color:Y,width:3,label:'Zone démilitarisée (DMZ)',labelAt:[127.9,38.05],fs:11},
+         {coords:[[126.55,37.68],[126.0,37.6],[125.6,37.62],[125.15,37.65],[124.75,37.85],[124.6,38.05]],color:O,width:2,dash:'5 4',label:'Ligne de limite nord (NLL)',labelAt:[124.9,37.35],fs:10}],
+  labels:[{at:[130.2,39.6],text:'MER DE L\'EST / MER DU JAPON',fs:11},{at:[124.6,36.2],text:'MER JAUNE',fs:11}],
+  markers:[
+    {at:[125.75,39.03],label:'Pyongyang',color:R,r:5.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[125.9,39.8],label:'Yongbyon (nucléaire)',color:R,r:4,dx:8,dy:4},
+    {at:[129.08,41.28],label:'Punggye-ri (essais)',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[124.7,39.66],label:'Sohae (lanceur)',color:R,r:4,dx:8,dy:10},
+    {at:[126.55,37.97],label:'Kaesong',color:R,r:4,dx:-8,dy:-4,anchor:'end'},
+    {at:[126.68,37.96],label:'Panmunjom',color:Y,r:3.5,dx:8,dy:-8},
+    {at:[126.98,37.57],label:'Séoul',color:B,r:5.5,dx:8,dy:10},
+    {at:[127.03,36.97],label:'Camp Humphreys (US)',color:B,r:4,dx:8,dy:4},
+    {at:[125.69,37.66],label:'Yeonpyeong',color:B,r:3.5,dx:-6,dy:14,anchor:'end'},
+    {at:[129.07,35.18],label:'Busan',color:B,r:4.5,dx:8,dy:4},
+    {at:[128.3,36.14],label:'Seongju (THAAD)',color:B,r:3.5,dx:8,dy:4},
+    {at:[130.65,42.42],label:'Rason',color:R,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[124.4,40.1],label:'Dandong / Sinuiju',color:R,r:3.5,dx:8,dy:-8},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Corée du Nord',color:R},{text:'Corée du Sud',color:B},{text:'Ligne de démarcation (1953)',color:Y},{text:'Frontière maritime contestée (NLL)',color:O}]});
+}
 console.log('ok', set);
