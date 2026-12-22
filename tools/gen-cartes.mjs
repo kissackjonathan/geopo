@@ -3769,4 +3769,35 @@ map({ name:'rs-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Five Eyes',color:B},{text:'Autres grands services alliés',color:G},{text:'Israël',color:P},{text:'Grands services adverses',color:R},{text:'Opérations célèbres',color:W}]});
 }
+if (set === 'armement') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'ar-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Le commerce mondial des armes (2021-2025) : exportateurs et importateurs', k:1.4,
+  fills:[
+    {ids:['840'],color:B,op:0.5},
+    {ids:['250','276','380','826','724','752','528'],color:G,op:0.45},
+    {ids:['643'],color:R,op:0.45},
+    {ids:['156'],color:O,op:0.45},
+    {ids:['376','792','410'],color:P,op:0.5},
+  ],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-100,33],label:'États-Unis : 42 %',color:B,r:0.01,dx:0,dy:0},
+    {at:[2.3,46.5],label:'France : 9,8 %',color:G,r:4.5,dx:-8,dy:6,anchor:'end'},
+    {at:[10,51.5],label:'Allemagne : 5,7 %',color:G,r:4,dx:-10,dy:-10,anchor:'end'},
+    {at:[60,58],label:'Russie : 6,8 % (−64 %)',color:R,r:0.01,dx:0,dy:0},
+    {at:[103,35],label:'Chine',color:O,r:0.01,dx:0,dy:0},
+    {at:[31,49],label:'Ukraine : 9,7 % des importations',color:Y,r:5,dx:8,dy:-4},
+    {at:[78,22],label:'Inde : 2e importateur',color:Y,r:5,dx:8,dy:-8},
+    {at:[45,24],label:'Arabie saoudite : 6,8 %',color:Y,r:5,dx:-8,dy:14,anchor:'end'},
+    {at:[51.2,25.3],label:'Qatar : 6,4 %',color:Y,r:4,dx:4,dy:26},
+    {at:[69,30],label:'Pakistan',color:Y,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[30,26.5],label:'Égypte',color:Y,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[19.5,52],label:'Pologne',color:Y,r:4,dx:6,dy:-8},
+    {at:[139,36],label:'Japon',color:Y,r:4,dx:8,dy:4},
+    {at:[134,-25],label:'Australie',color:Y,r:4,dx:8,dy:4},
+    {at:[35,31.5],label:'Israël',color:P,r:0.01,dx:-6,dy:-6,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'États-Unis, premier exportateur',color:B},{text:'Exportateurs européens',color:G},{text:'Russie, en net recul',color:R},{text:'Chine',color:O},{text:'Puissances montantes (Israël, Turquie, Corée du Sud)',color:P},{text:'Grands importateurs',color:Y}]});
+}
 console.log('ok', set);
