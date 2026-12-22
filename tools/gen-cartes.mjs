@@ -3018,4 +3018,52 @@ map({ name:'me-est', res:'50m', w:1000, h:720, bbox:[22,30.5,36.5,38.5], title:'
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Grèce et Chypre (UE)',color:B},{text:'Turquie et « RTCN »',color:R},{text:'Israël',color:G},{text:'Égypte et Libye',color:O}]});
 }
+if (set === 'oceanie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+const PJ = () => d3.geoMercator().rotate([-175,0]);
+const FIT = {type:'MultiPoint',coordinates:[[128,-47],[-134,26]]};
+map({ name:'oc-carte', res:'50m', w:1000, h:700, proj:PJ(), fit:FIT, title:'L\'Océanie : Mélanésie, Micronésie, Polynésie', k:1.2,
+  fills:[{ids:['036','554'],color:B,op:0.35},{ids:['598','090','548','242','540'],color:G,op:0.5},{ids:['585','583','584','296','520','316','580'],color:Y,op:0.6},{ids:['882','776','258','184','570','876','016'],color:O,op:0.6}],
+  labels:[{at:[158,-14],text:'MÉLANÉSIE',fs:14},{at:[156,9],text:'MICRONÉSIE',fs:14},{at:[-160,-8],text:'POLYNÉSIE',fs:14},{at:[-150,-38],text:'OCÉAN PACIFIQUE',fs:13}],
+  markers:[
+    {at:[166.45,-22.27],label:'Nouméa',color:W,r:4,dx:7,dy:12},
+    {at:[159.95,-9.43],label:'Honiara',color:W,r:4,dx:7,dy:-4},
+    {at:[147.18,-9.44],label:'Port Moresby',color:W,r:4,dx:-7,dy:12,anchor:'end'},
+    {at:[155.5,-6.2],label:'Bougainville',color:R,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[178.44,-18.14],label:'Suva',color:W,r:4,dx:7,dy:12},
+    {at:[179.2,-8.52],label:'Tuvalu',color:W,r:3.5,dx:7,dy:4},
+    {at:[173.0,1.33],label:'Tarawa (Kiribati)',color:W,r:3.5,dx:7,dy:4},
+    {at:[166.93,-0.52],label:'Nauru',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[165.4,11.6],label:'Bikini (essais américains)',color:R,r:4.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[144.8,13.45],label:'Guam (base américaine)',color:B,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-157.95,21.35],label:'Hawaï (commandement Indo-Pacifique)',color:B,r:4.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[-138.9,-21.83],label:'Moruroa (essais français)',color:R,r:4.5,dx:-7,dy:16,anchor:'end'},
+    {at:[-149.57,-17.53],label:'Papeete',color:W,r:4,dx:7,dy:4},
+    {at:[-159.78,-21.2],label:'Rarotonga (îles Cook)',color:W,r:3.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[-171.76,-13.83],label:'Apia',color:W,r:3.5,dx:7,dy:4},
+    {at:[-175.2,-21.14],label:'Nuku\'alofa',color:W,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[134.48,7.5],label:'Palaos',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[151.2,-33.87],label:'Sydney',color:W,r:3.5,dx:7,dy:4},
+    {at:[174.78,-41.29],label:'Wellington',color:W,r:3.5,dx:7,dy:4},
+  ],
+  lk:1.0, lpos:'bl', legend:[{text:'Australie et Nouvelle-Zélande',color:B},{text:'Mélanésie',color:G},{text:'Micronésie',color:Y},{text:'Polynésie',color:O}]});
+
+map({ name:'oc-rivalites', res:'50m', w:1000, h:700, proj:PJ(), fit:FIT, title:'Le Pacifique, entre Chine, États-Unis et Australie (2026)', k:1.2,
+  fills:[{ids:['036','554'],color:B,op:0.35},{ids:['585','584'],color:Y,op:0.7},{ids:['090','296','520'],color:R,op:0.6},{ids:['583'],color:PU,op:0.6},{ids:['598'],color:G,op:0.5},{ids:['540','258','876'],color:GR,op:0.5}],
+  markers:[
+    {at:[159.95,-9.43],label:'Salomon : reconnaît Pékin (2019), pacte de sécurité (2022)',color:R,r:4.5,dx:7,dy:18},
+    {at:[173.0,1.33],label:'Kiribati : reconnaît Pékin (2019)',color:R,r:4,dx:7,dy:4},
+    {at:[166.93,-0.52],label:'Nauru : reconnaît Pékin (2024), traité avec l\'Australie',color:R,r:4,dx:-7,dy:-10,anchor:'end'},
+    {at:[179.2,-8.52],label:'Tuvalu : Taïwan + union Falepili',color:Y,r:4,dx:7,dy:-8},
+    {at:[134.48,7.5],label:'Palaos : Taïwan, accord de libre association',color:Y,r:4,dx:7,dy:-8},
+    {at:[171.38,7.09],label:'Marshall : Taïwan, Kwajalein',color:Y,r:4,dx:7,dy:4},
+    {at:[147.18,-9.44],label:'PNG : traité Pukpuk avec l\'Australie (2026)',color:G,r:4.5,dx:7,dy:36},
+    {at:[147.15,-2.05],label:'Manus (Lombrum)',color:B,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[144.8,13.45],label:'Guam',color:B,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-159.78,-21.2],label:'Îles Cook : partenariat avec la Chine (2025)',color:O,r:4,dx:7,dy:4},
+    {at:[166.45,-22.27],label:'Nouvelle-Calédonie (France)',color:GR,r:4,dx:7,dy:12},
+    {at:[-149.57,-17.53],label:'Polynésie française',color:GR,r:4,dx:7,dy:4},
+  ],
+  lk:1.0, lpos:'bl', legend:[{text:'Reconnaissent Taïwan',color:Y},{text:'Passés à Pékin depuis 2019',color:R},{text:'Micronésie (libre association avec les États-Unis)',color:PU},{text:'Australie, Nouvelle-Zélande, PNG (Pukpuk)',color:B},{text:'Territoires français',color:GR}]});
+}
 console.log('ok', set);
