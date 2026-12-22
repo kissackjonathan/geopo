@@ -2692,4 +2692,41 @@ map({ name:'eg-region', res:'50m', w:1000, h:860, bbox:[18,-3,52,35.5], title:'L
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Égypte',color:G},{text:'Soudan et Yémen en guerre',color:R},{text:'Éthiopie',color:O},{text:'Érythrée, Somalie, Djibouti',color:B},{text:'Libye',color:PU},{text:'Arabie saoudite',color:Y}]});
 }
+if (set === 'nigeria') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'ng-carte', res:'50m', w:1000, h:820, bbox:[2.4,3.6,14.9,15.6], title:'Le Nigeria : un géant aux fractures multiples', k:1.25,
+  fills:[{ids:['566'],color:G,op:0.35}],
+  polys:[{coords:[[5.0,4.3],[5.0,6.2],[6.6,6.5],[8.3,6.2],[8.6,4.5],[7.0,4.3],[5.0,4.3]],color:O,op:0.5}],
+  markers:[
+    {at:[3.38,6.45],label:'Lagos (≈ 20 millions d\'hab.)',color:W,r:5,dx:7,dy:-8},
+    {at:[3.98,6.43],label:'Raffinerie Dangote',color:Y,r:4,dx:7,dy:14},
+    {at:[7.49,9.06],label:'Abuja (capitale depuis 1991)',color:W,r:5,dx:7,dy:4},
+    {at:[8.52,12.0],label:'Kano',color:W,r:4,dx:7,dy:4},
+    {at:[13.16,11.85],label:'Maiduguri (Boko Haram, ISWAP)',color:R,r:4.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[5.24,13.06],label:'Sokoto (frappes américaines, 2025)',color:R,r:4.5,dx:7,dy:-6},
+    {at:[6.74,11.0],label:'Zamfara (« bandits »)',color:R,r:4,dx:7,dy:4},
+    {at:[8.89,9.9],label:'Plateau (violences intercommunautaires)',color:R,r:4,dx:7,dy:12},
+    {at:[7.0,4.82],label:'Port Harcourt (pétrole du delta)',color:O,r:4.5,dx:7,dy:14},
+    {at:[6.25,4.6],label:'Oloibiri (1er puits, 1956)',color:O,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[7.49,6.45],label:'Enugu (ex-capitale du Biafra)',color:Y,r:4,dx:7,dy:-4},
+    {at:[14.2,13.2],label:'Lac Tchad',color:B,r:0.01,dx:0,dy:0,anchor:'end'},
+    {at:[9.5,11.3],label:'NORD : majorité musulmane',color:PU,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[5.3,7.6],label:'SUD : majorité chrétienne',color:Y,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Delta du Niger (pétrole)',color:O},{text:'Foyers d\'insécurité',color:R},{text:'Infrastructures et mémoire du Biafra',color:Y}]});
+
+const ECO=['566','288','384','686','324','694','430','270','624','132','204','768'];
+map({ name:'ng-afrique', res:'50m', w:1000, h:680, bbox:[-18,1,25,24], title:'Le Nigeria et l\'Afrique de l\'Ouest (2026)', k:1.25,
+  fills:[{ids:ECO,color:B,op:0.4},{ids:['566'],color:G,op:0.75},{ids:['466','854','562'],color:R,op:0.45},{ids:['148','120'],color:Y,op:0.3}],
+  markers:[
+    {at:[7.49,9.06],label:'Abuja (siège de la CEDEAO)',color:W,r:5,dx:7,dy:4},
+    {at:[2.43,6.37],label:'Cotonou (putsch déjoué, déc. 2025)',color:Y,r:4,dx:-7,dy:16,anchor:'end'},
+    {at:[2.11,13.51],label:'Niamey (putsch de 2023)',color:R,r:4,dx:7,dy:-6},
+    {at:[-8.0,12.64],label:'Bamako',color:R,r:4,dx:7,dy:4},
+    {at:[-1.52,12.37],label:'Ouagadougou',color:R,r:4,dx:7,dy:12},
+    {at:[14.0,13.0],label:'Bassin du lac Tchad',color:R,r:4,dx:7,dy:-4},
+    {at:[5.5,2.6],label:'Golfe de Guinée (piraterie, pétrole)',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Nigeria',color:G},{text:'États membres de la CEDEAO',color:B},{text:'Alliance des États du Sahel (sortis en 2025)',color:R},{text:'Cameroun et Tchad (lac Tchad)',color:Y}]});
+}
 console.log('ok', set);
