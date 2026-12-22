@@ -3347,11 +3347,33 @@ map({ name:'sd-carte', res:'50m', w:1000, h:900, bbox:[21.5,8.5,38.8,22.5], titl
     {at:[29.7,11.0],label:'Kadugli',color:G,r:4,dx:8,dy:4},
     {at:[27.95,11.33],label:'Babanusa',color:R,r:4,dx:-8,dy:10,anchor:'end'},
     {at:[25.35,13.63],label:'El Fasher (tombée en oct. 2025)',color:R,r:4.5,dx:8,dy:-8},
-    {at:[24.88,12.05],label:'Nyala (gouvernement RSF)',color:R,r:4.5,dx:8,dy:10},
+    {at:[24.88,12.05],label:'Nyala (gouvernement FSR)',color:R,r:4.5,dx:8,dy:10},
     {at:[22.45,13.45],label:'El Geneina',color:R,r:4,dx:8,dy:4},
     {at:[34.37,11.85],label:'Damazin (Nil Bleu)',color:G,r:4,dx:8,dy:4},
     {at:[29.5,9.85],label:'Heglig (pétrole)',color:Y,r:4,dx:-8,dy:12,anchor:'end'},
   ],
   lk:1.1, lpos:'tl', legend:[{text:'Armée soudanaise (FAS) et alliés',color:G},{text:'Forces de soutien rapide (FSR), approx.',color:R},{text:'Champs pétroliers',color:Y}]});
+}
+if (set === 'rdc') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'rd-kivu', res:'50m', w:900, h:1000, bbox:[26.4,-4.7,31.4,2.3], title:"L'est de la RDC fin 2026 : Kivu, Ituri et Grands Lacs", k:1.2,
+  fills:[{ids:['180'],color:G,op:0.3},{ids:['646'],color:O,op:0.45},{ids:['800'],color:'#888',op:0.3},{ids:['108'],color:B,op:0.35},{ids:['834'],color:'#888',op:0.2}],
+  polys:[{coords:[[28.5,-0.7],[29.2,-0.6],[29.5,-1.0],[29.58,-1.35],[29.18,-1.66],[29.0,-1.95],[28.9,-2.2],[28.83,-2.45],[28.85,-2.6],[28.92,-2.8],[28.98,-3.05],[28.75,-3.15],[28.45,-2.85],[28.15,-2.35],[27.9,-1.85],[27.95,-1.3],[28.25,-0.9],[28.5,-0.7]],color:R,op:0.5}],
+  labels:[{at:[27.2,-0.3],text:'RÉPUBLIQUE',fs:13},{at:[27.2,-0.55],text:'DÉMOCRATIQUE DU CONGO',fs:13},{at:[30.9,0.6],text:'OUGANDA',fs:12},{at:[30.05,-2.2],text:'RWANDA',fs:11},{at:[30.05,-3.75],text:'BURUNDI',fs:11},{at:[30.6,-4.45],text:'TANZANIE',fs:10},
+    {at:[29.0,1.75],text:'ITURI',fs:11},{at:[27.5,-1.3],text:'NORD-KIVU',fs:11},{at:[27.6,-3.5],text:'SUD-KIVU',fs:11}],
+  markers:[
+    {at:[29.22,-1.68],label:'Goma (M23 depuis janv. 2025)',color:R,r:5.5,dx:-9,dy:16,anchor:'end'},
+    {at:[28.86,-2.51],label:'Bukavu (fév. 2025)',color:R,r:5,dx:-9,dy:4,anchor:'end'},
+    {at:[29.14,-3.39],label:'Uvira',color:O,r:4.5,dx:-9,dy:10,anchor:'end'},
+    {at:[28.88,-1.55],label:'Rubaya (coltan)',color:Y,r:4,dx:8,dy:-8,anchor:'start',anchor:'end'},
+    {at:[28.05,-1.42],label:'Walikale',color:G,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[29.29,0.13],label:'Butembo',color:G,r:4,dx:8,dy:4},
+    {at:[29.47,0.49],label:'Beni (ADF)',color:G,r:4,dx:8,dy:4},
+    {at:[30.25,1.56],label:'Bunia',color:G,r:4,dx:8,dy:4},
+    {at:[28.9,-3.62],label:'Minembwe',color:O,r:3.5,dx:-8,dy:10,anchor:'end'},
+    {at:[30.06,-1.95],label:'Kigali',color:W,r:5,dx:8,dy:-6},
+    {at:[29.36,-3.38],label:'Bujumbura',color:W,r:4.5,dx:8,dy:4},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Zone FRN/M23 (approx.)',color:R},{text:'Fronts actifs fin 2026',color:O},{text:'Rwanda',color:O},{text:'Burundi (troupes en RDC)',color:B},{text:'Mines',color:Y}]});
 }
 console.log('ok', set);
