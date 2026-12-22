@@ -3443,4 +3443,37 @@ map({ name:'vz-carte', res:'50m', w:1100, h:820, bbox:[-74.5,0.6,-56.5,13.4], ti
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Venezuela',color:G},{text:'Pétrole (ceinture de l\u2019Orénoque, gisements)',color:Y},{text:'Arc minier de l\u2019Orénoque (or, coltan)',color:O},{text:'Revendication vénézuélienne sur l\u2019Essequibo',color:R}]});
 }
+if (set === 'cables') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'sm-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les grandes routes des câbles sous-marins et leurs points de vulnérabilité', k:1.4,
+  fills:[],
+  lines:[
+    {coords:[[-74,40.5],[-40,48],[-5.5,50.8]],color:B,width:2},
+    {coords:[[-76,36.8],[-40,42],[-2.9,43.4]],color:B,width:2},
+    {coords:[[-73,40],[-40,45],[-2.0,46.7]],color:B,width:2},
+    {coords:[[-38.5,-3.7],[-20,15],[-8.9,37.95]],color:B,width:2},
+    {coords:[[-38.5,-3.7],[-10,-6],[13.2,-8.8]],color:B,width:1.6},
+    {coords:[[5.37,43.3],[12,37.5],[29.9,31.6],[32.4,29.8],[38,20],[43.3,12.6],[52,12],[72.8,19],[80,6],[95,6],[103.8,1.3],[114.2,22.3],[121.5,25.0],[139.8,35]],color:B,width:2.4},
+    {coords:[[-120.6,35.3],[-160,40],[150,38],[139.9,35.0]],color:B,width:2},
+    {coords:[[-118.4,33.9],[-157.9,21.3],[170,-15],[151.2,-33.9]],color:B,width:1.6},
+    {coords:[[-122,45.5],[-170,35],[150,25],[121.6,24.8]],color:B,width:1.6},
+    {coords:[[-5.5,50.1],[-10,44],[-11,36],[-13.5,28],[-18,21],[-17.8,14.7],[-15,10],[-8,4],[3.4,5.6],[8.3,3],[8.6,-2],[11,-6],[11.3,-15],[13.5,-25],[17.5,-34.6],[25,-35.4],[33,-30],[36.5,-24],[41,-15],[40.6,-5],[45.5,2],[51.6,11.5],[43.4,11.8]],color:G,width:2},
+    {coords:[[140,43],[-165,65],[-100,74],[-40,64],[15,69.5]],color:W,width:1.6,dash:'5 4'},
+  ],
+  labels:[{at:[-40,32],text:'ATLANTIQUE',fs:11},{at:[-150,8],text:'PACIFIQUE',fs:11},{at:[75,-15],text:'OCÉAN INDIEN',fs:11}],
+  markers:[
+    {at:[38.5,18],label:'Mer Rouge / Bab el-Mandeb',color:R,r:5,dx:-8,dy:-6,anchor:'end'},
+    {at:[31.5,30.5],label:'Égypte (Suez)',color:R,r:5,dx:-8,dy:-12,anchor:'end'},
+    {at:[103.8,1.3],label:'Singapour / Malacca',color:R,r:5,dx:8,dy:12},
+    {at:[121,20.5],label:'Détroit de Luçon / Taïwan',color:R,r:5,dx:8,dy:4},
+    {at:[20,58],label:'Baltique',color:R,r:5,dx:8,dy:-6},
+    {at:[5.37,43.3],label:'Marseille',color:W,r:4,dx:-8,dy:-4,anchor:'end'},
+    {at:[-5.5,50.1],label:'Cornouailles',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[-76,36.8],label:'Virginia Beach',color:W,r:3.5,dx:-8,dy:8,anchor:'end'},
+    {at:[-38.5,-3.7],label:'Fortaleza',color:W,r:3.5,dx:-8,dy:8,anchor:'end'},
+    {at:[43.15,11.6],label:'Djibouti',color:W,r:3.5,dx:8,dy:10},
+    {at:[139.8,35],label:'Japon',color:W,r:3.5,dx:8,dy:-6},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Grands axes de câbles (schématique)',color:B},{text:'2Africa (Meta et partenaires)',color:G},{text:'Route arctique en projet',color:W},{text:'Points d\u2019étranglement et zones d\u2019incidents',color:R}]});
+}
 console.log('ok', set);
