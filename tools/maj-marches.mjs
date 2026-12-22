@@ -11,10 +11,13 @@ export const COURS = {
   or: [{ sym: 'GC=F' }],
   cuivre: [{ sym: 'HG=F' }],
   fer: [{ sym: 'TIO=F' }],
+  petrole: [{ sym: 'BZ=F' }],
+  gaz: [{ sym: 'TTF=F' }],
   tesla: [{ sym: 'TSLA' }],
   apple: [{ sym: 'AAPL' }],
   sp500: [{ sym: '^GSPC' }],
   msci: [{ sym: '^990100-USD-STRD' }, { sym: 'URTH', etf: 'ETF iShares MSCI World (URTH)' }],
+  bitcoin: [{ sym: 'BTC-USD' }],
 };
 
 async function get(url, essais = 3) {
