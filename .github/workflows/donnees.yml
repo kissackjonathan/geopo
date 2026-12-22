@@ -4,7 +4,8 @@ name: Données de la carte live
 # Le résultat va dans la branche « data » (un seul commit, réécrit à chaque passage), que l'app lit directement.
 on:
   schedule:
-    - cron: '23 * * * *'
+    # Deux créneaux par heure : GitHub en saute souvent un quand il est chargé.
+    - cron: '11,41 * * * *'
   workflow_dispatch:
     inputs:
       tout:
