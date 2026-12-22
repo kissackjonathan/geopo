@@ -4072,4 +4072,23 @@ map({ name:'af-carte', res:'50m', w:1000, h:760, bbox:[59.5,28.6,76,39.6], title
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Capitales et grandes villes',color:W},{text:'Combats, attentats, frappes',color:R},{text:'Sites historiques et passages',color:Y},{text:'Ancienne base américaine',color:B},{text:'Résistance anti-taliban',color:G}]});
 }
+if (set === 'brics') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'bx-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Les BRICS et le Sud global en 2026 : membres, partenaires et G7', k:1.4,
+  fills:[{ids:['076','643','356','156','710'],color:R,op:0.6},{ids:['818','231','364','784','360'],color:O,op:0.55},{ids:['682'],color:Y,op:0.5},{ids:['112','068','398','192','458','764','800','860','566','704'],color:G,op:0.45},{ids:['840','124','826','250','276','380','392'],color:B,op:0.4}],
+  lines:[],
+  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[60.6,56.8],label:'Iekaterinbourg 2009',color:W,r:3.5,dx:8,dy:-6},
+    {at:[49.1,55.8],label:'Kazan 2024',color:W,r:3.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[121.5,31.2],label:'Shanghai (NDB)',color:W,r:4,dx:8,dy:4},
+    {at:[77.2,28.6],label:'New Delhi 2026',color:W,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[28.0,-26.2],label:'Johannesburg 2023',color:W,r:3.5,dx:8,dy:4},
+    {at:[-43.2,-22.9],label:'Rio 2025',color:W,r:3.5,dx:8,dy:8},
+    {at:[-38.5,-3.7],label:'Fortaleza 2014',color:W,r:3.5,dx:8,dy:-4},
+    {at:[107.6,-6.9],label:'Bandung 1955',color:Y,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[20.46,44.8],label:'Belgrade 1961',color:Y,r:3.5,dx:-8,dy:4,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Membres fondateurs',color:R},{text:'Nouveaux membres (2024-2025)',color:O},{text:'Arabie saoudite (adhésion ambiguë)',color:Y},{text:'Pays partenaires (2025)',color:G},{text:'G7',color:B},{text:'Sommets et conférences',color:W}]});
+}
 console.log('ok', set);
