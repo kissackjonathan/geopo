@@ -2766,4 +2766,48 @@ map({ name:'za-afrique', res:'50m', w:1000, h:900, bbox:[10,-36,52,0], title:'L\
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Afrique du Sud',color:G},{text:'États membres de la SADC',color:B},{text:'RD Congo (guerre à l\'Est)',color:R},{text:'Mozambique (Cabo Delgado)',color:O},{text:'Zimbabwe (migrations)',color:Y}]});
 }
+if (set === 'ethiopie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'et-carte', res:'50m', w:1000, h:820, bbox:[32.5,3.0,48.5,15.5], title:'L\'Éthiopie : un empire des hauts plateaux, une fédération fracturée', k:1.25,
+  fills:[{ids:['231'],color:G,op:0.35},{ids:['232'],color:R,op:0.35},{ids:['262','706','Somaliland'],color:GR,op:0.3}],
+  markers:[
+    {at:[38.74,9.03],label:'Addis-Abeba (siège de l\'Union africaine)',color:W,r:5,dx:7,dy:4},
+    {at:[39.47,13.5],label:'Mekele (prise par l\'armée, oct. 2026)',color:R,r:4.5,dx:7,dy:4},
+    {at:[38.72,14.12],label:'Axoum',color:Y,r:3.5,dx:-7,dy:-4,anchor:'end'},
+    {at:[39.06,12.03],label:'Lalibela',color:Y,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[37.47,12.6],label:'Gondar',color:Y,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[37.39,11.59],label:'Bahir Dar, lac Tana',color:B,r:4,dx:7,dy:-6},
+    {at:[35.09,11.21],label:'GERD (grand barrage de la Renaissance)',color:B,r:5,dx:8,dy:36},
+    {at:[38.9,7.5],label:'OROMIA (OLA)',color:PU,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[38.4,11.0],label:'AMHARA (Fano)',color:O,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[38.4,13.25],label:'TIGRAY',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[42.5,6.8],label:'SOMALI (Ogaden)',color:PU,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[40.8,11.8],label:'AFAR',color:O,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[42.75,13.0],label:'Assab',color:R,r:4,dx:7,dy:-4},
+    {at:[38.93,15.33],label:'Asmara',color:R,r:4,dx:7,dy:4},
+    {at:[43.15,11.59],label:'Djibouti (95 % du commerce éthiopien)',color:W,r:4.5,dx:7,dy:4},
+    {at:[45.01,10.44],label:'Berbera (Somaliland)',color:W,r:4,dx:7,dy:4},
+    {at:[41.86,9.59],label:'Dire Dawa',color:W,r:3.5,dx:7,dy:4},
+    {at:[36.0,14.6],label:'Badmé, Humera',color:R,r:3.5,dx:-7,dy:-4,anchor:'end'},
+  ],
+  lines:[{coords:[[38.74,9.03],[41.86,9.59],[43.15,11.59]],color:Y,width:2.2,dash:'6 4',label:'Chemin de fer Addis-Djibouti',labelAt:0.35,fs:13}],
+  lk:1.1, lpos:'bl', legend:[{text:'Éthiopie',color:G},{text:'Érythrée (rupture diplomatique, oct. 2026)',color:R},{text:'Djibouti, Somaliland, Somalie',color:GR},{text:'Patrimoine de l\'empire',color:Y},{text:'Nil Bleu et barrage',color:B}]});
+
+map({ name:'et-corne', res:'50m', w:1000, h:860, bbox:[22,-3,55,32], title:'La Corne de l\'Afrique, du Nil à la mer Rouge (2026)', k:1.25,
+  fills:[{ids:['231'],color:G,op:0.7},{ids:['818','232','729'],color:R,op:0.4},{ids:['706'],color:R,op:0.25},{ids:['Somaliland'],color:Y,op:0.45},{ids:['784','682'],color:O,op:0.3},{ids:['262','404','728'],color:B,op:0.3}],
+  lines:[{coords:[[35.09,11.21],[33.0,15.6],[32.5,19.0],[32.9,24.0],[31.2,30.0]],color:B,width:2.4,arrow:true,label:'Nil Bleu puis Nil',labelAt:0.55,fs:13}],
+  markers:[
+    {at:[35.09,11.21],label:'GERD (inauguré en 2025)',color:B,r:5,dx:-7,dy:16,anchor:'end'},
+    {at:[31.23,30.04],label:'Le Caire',color:W,r:4.5,dx:7,dy:4},
+    {at:[32.53,15.59],label:'Khartoum',color:W,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[38.74,9.03],label:'Addis-Abeba',color:W,r:5,dx:7,dy:4},
+    {at:[43.15,11.59],label:'Djibouti (bases étrangères)',color:W,r:4,dx:7,dy:14},
+    {at:[45.01,10.44],label:'Berbera',color:Y,r:4,dx:7,dy:20},
+    {at:[42.75,13.0],label:'Assab',color:R,r:4,dx:7,dy:-6},
+    {at:[45.34,2.04],label:'Mogadiscio',color:W,r:4,dx:7,dy:4},
+    {at:[43.4,12.6],label:'Bab el-Mandeb',color:B,r:0.01,dx:12,dy:0},
+    {at:[38.5,20.5],label:'Mer Rouge',color:B,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Éthiopie (sans accès à la mer depuis 1993)',color:G},{text:'Axe Égypte, Érythrée, Soudan, Somalie',color:R},{text:'Somaliland (reconnu par Israël, 2025)',color:Y},{text:'Émirats et Arabie saoudite',color:O},{text:'Djibouti, Kenya, Soudan du Sud',color:B}]});
+}
 console.log('ok', set);
