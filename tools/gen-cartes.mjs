@@ -3686,4 +3686,32 @@ map({ name:'dl-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Dollar (États-Unis et pays dollarisés)',color:B},{text:'Zone euro (21 pays en 2026)',color:Y},{text:'Zones franc CFA',color:O},{text:'Membres des BRICS',color:R},{text:'Crises de la dette',color:P}]});
 }
+if (set === 'sanctions') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'sn-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Le monde des sanctions en 2026 : qui sanctionne, qui est sanctionné', k:1.4,
+  fills:[
+    {ids:['840','124','826','392','036','554','410','578','756'],color:B,op:0.35},
+    {ids:['040','056','191','196','233','246','250','276','300','372','380','428','440','442','528','620','703','705','724','100','203','208','348','616','642','752'],color:B,op:0.35},
+    {ids:['643','364','408','112'],color:R,op:0.45},
+    {ids:['192','104','004','729'],color:O,op:0.45},
+    {ids:['862','760'],color:G,op:0.4},
+  ],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[-77,38.9],label:'Washington (OFAC)',color:B,r:5,dx:8,dy:10},
+    {at:[4.35,50.85],label:'Bruxelles (UE, Euroclear, SWIFT)',color:B,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[37.6,55.75],label:'Russie : 21 paquets européens',color:R,r:5,dx:8,dy:-8},
+    {at:[51.4,35.7],label:'Iran (snapback 2025)',color:R,r:4.5,dx:8,dy:8},
+    {at:[125.7,39],label:'Corée du Nord',color:R,r:4.5,dx:8,dy:-4},
+    {at:[-82.4,23.1],label:'Cuba (embargo depuis 1962)',color:O,r:4.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[-66.9,10.5],label:'Venezuela (allègements 2026)',color:G,r:4.5,dx:8,dy:8},
+    {at:[36.3,33.5],label:'Syrie (levée 2025)',color:G,r:4.5,dx:-8,dy:12,anchor:'end'},
+    {at:[28,-26],label:'Afrique du Sud (apartheid)',color:W,r:4,dx:8,dy:6},
+    {at:[44.4,33.3],label:'Irak (1990-2003)',color:W,r:4,dx:6,dy:16},
+    {at:[12.5,41.9],label:'Italie (1935)',color:W,r:3.5,dx:4,dy:16},
+    {at:[139.7,35.7],label:'Japon (1941)',color:W,r:3.5,dx:8,dy:10},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'États qui sanctionnent (États-Unis, UE, alliés)',color:B},{text:'Sous sanctions maximales',color:R},{text:'Autres régimes de sanctions',color:O},{text:'Sanctions levées ou allégées',color:G},{text:'Cas historiques',color:W}]});
+}
 console.log('ok', set);
