@@ -3566,4 +3566,32 @@ map({ name:'po-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Premiers ports à conteneurs',color:B},{text:'Ports et terminaux à participation chinoise',color:R},{text:'Autres enjeux stratégiques (Émirats, Maroc, Panama)',color:O},{text:'Ports dans les crises et trafics',color:W}]});
 }
+if (set === 'peche') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'pc-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-60,0]), title:'La géopolitique de la pêche : flottes, conflits et zones de pillage', k:1.4,
+  fills:[{ids:['156'],color:R,op:0.35},{ids:['352'],color:B,op:0.4},{ids:['578'],color:B,op:0.3},{ids:['604'],color:G,op:0.35},{ids:['392'],color:O,op:0.3}],
+  lines:[
+    {coords:[[-58,-38],[-55,-42],[-58,-46],[-62,-48]],color:Y,width:3,dash:'4 3'},
+    {coords:[[-93,2],[-88,-3],[-86,0],[-93,2]],color:Y,width:2.4},
+  ],
+  labels:[{at:[-38,28],text:'ATLANTIQUE',fs:11},{at:[-150,-25],text:'PACIFIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11}],
+  markers:[
+    {at:[-57,-44],label:'Mile 201 (Argentine)',color:Y,r:0.01,dx:12,dy:4},
+    {at:[-90,-1],label:'Galápagos',color:Y,r:0.01,dx:-10,dy:-10,anchor:'end'},
+    {at:[-80,-12],label:'Pérou (anchois)',color:G,r:4,dx:-8,dy:8,anchor:'end'},
+    {at:[-59,-51.7],label:'Malouines',color:O,r:4,dx:8,dy:10},
+    {at:[-18,65],label:'Guerres de la morue',color:B,r:5,dx:-8,dy:-8,anchor:'end'},
+    {at:[-2.1,49.2],label:'Jersey / Manche',color:O,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[15,78],label:'Svalbard',color:B,r:4,dx:8,dy:4},
+    {at:[-17.4,14.7],label:'Sénégal, Mauritanie',color:R,r:5,dx:-8,dy:-4,anchor:'end'},
+    {at:[-1,5],label:'Ghana, golfe de Guinée',color:R,r:4.5,dx:-8,dy:12,anchor:'end'},
+    {at:[48,7],label:'Somalie (pêche et piraterie)',color:R,r:5,dx:8,dy:12},
+    {at:[173,1.5],label:'Kiribati, accord de Nauru (thon)',color:G,r:5,dx:-6,dy:18,anchor:'middle'},
+    {at:[114,12],label:'Mer de Chine (milice maritime)',color:R,r:5,dx:10,dy:4},
+    {at:[125,30],label:'Mer de Chine orientale',color:R,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[136,40],label:'Japon (chasse baleinière)',color:O,r:4,dx:8,dy:-6},
+    {at:[90,-8],label:'Thon de l’océan Indien',color:G,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Chine : première flotte de pêche lointaine',color:R},{text:'Conflits historiques de l\u2019Atlantique Nord',color:B},{text:'Zones de pêche disputées ou pillées',color:Y},{text:'Grandes pêcheries (anchois, thon)',color:G}]});
+}
 console.log('ok', set);
