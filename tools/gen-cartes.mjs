@@ -3311,4 +3311,26 @@ map({ name:'sy-carte', res:'50m', w:1000, h:860, bbox:[34.5,32.2,42.6,37.4], tit
   ],
   lk:1.1, lpos:'tl', legend:[{text:'Gouvernement de Damas',color:G},{text:'Zone FDS en cours d\'intégration',color:V},{text:'Golan annexé par Israël (1981)',color:B},{text:'Zone tampon occupée par Israël depuis 2024',color:R},{text:'Ports et bases russes',color:O}]});
 }
+if (set === 'yemen') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', V='#c39bff';
+map({ name:'ye-carte', res:'50m', w:1100, h:760, bbox:[41.0,11.2,53.5,19.4], title:'Le Yémen fin 2026 : un pays coupé en deux', k:1.2,
+  fills:[{ids:['887'],color:G,op:0.35},{ids:['682'],color:B,op:0.25},{ids:['512'],color:'#888',op:0.2},{ids:['262'],color:'#888',op:0.25},{ids:['232'],color:'#888',op:0.25},{ids:['706'],color:'#888',op:0.2}],
+  polys:[{coords:[[42.7,16.38],[43.2,16.65],[43.4,17.3],[44.5,17.38],[45.4,17.3],[45.7,16.3],[45.3,15.3],[45.0,14.5],[44.7,13.9],[44.0,13.65],[43.6,13.0],[43.1,13.0],[42.7,15.0],[42.7,16.38]],color:R,op:0.55}],
+  labels:[{at:[47.5,12.6],text:'GOLFE D\'ADEN',fs:12},{at:[41.9,15.6],text:'MER ROUGE',fs:11},{at:[49.5,16.6],text:'HADRAMAOUT',fs:12},{at:[52.0,17.6],text:'MAHRA',fs:11},{at:[46.4,18.6],text:'ARABIE SAOUDITE',fs:12}],
+  markers:[
+    {at:[44.21,15.35],label:'Sanaa (Houthis)',color:R,r:5.5,dx:-8,dy:-8,anchor:'end'},
+    {at:[42.95,14.8],label:'Hodeïda',color:R,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[43.25,13.32],label:'Mokha (prise en 2026)',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[43.42,12.65],label:'Périm / Bab el-Mandeb',color:Y,r:4,dx:8,dy:8},
+    {at:[43.75,17.0],label:'Saada',color:R,r:4,dx:8,dy:-6},
+    {at:[44.02,13.58],label:'Taëz',color:G,r:4.5,dx:8,dy:4},
+    {at:[45.32,15.46],label:'Marib',color:G,r:4.5,dx:8,dy:4},
+    {at:[45.03,12.79],label:'Aden (gouvernement)',color:G,r:5.5,dx:8,dy:10},
+    {at:[49.12,14.54],label:'Moukalla',color:G,r:4.5,dx:8,dy:10},
+    {at:[48.79,15.94],label:'Seyoun',color:G,r:3.5,dx:8,dy:4},
+    {at:[43.15,11.59],label:'Djibouti (bases)',color:B,r:4,dx:8,dy:-8},
+    {at:[42.72,16.89],label:'Jizan',color:B,r:4,dx:8,dy:-4},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Zone tenue par les Houthis (approx.)',color:R},{text:'Gouvernement reconnu et alliés',color:G},{text:'Arabie saoudite',color:B},{text:'Détroit de Bab el-Mandeb',color:Y}]});
+}
 console.log('ok', set);
