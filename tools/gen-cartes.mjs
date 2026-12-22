@@ -3165,4 +3165,33 @@ map({ name:'cb-crises', res:'50m', w:1100, h:760, bbox:[-93,4,-56,27.5], title:'
   ],
   lk:1.0, lpos:'tl', legend:[{text:'Crises humanitaires et politiques (Cuba, Haïti)',color:R},{text:'Régimes autoritaires (Venezuela, Nicaragua)',color:O},{text:'Guyana et ses champs pétroliers',color:Y},{text:'El Salvador',color:PU},{text:'Flux de drogue vers le nord',color:R}]});
 }
+if (set === 'ukraine') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', GR='#9aa7b8';
+map({ name:'ua-front', res:'50m', w:1100, h:760, bbox:[21.5,43.8,41.5,53.2], title:'La guerre en Ukraine : la ligne de front fin 2026', k:1.2,
+  fills:[{ids:['804'],color:B,op:0.4},{ids:['643'],color:R,op:0.35},{ids:['112'],color:R,op:0.18},{ids:['616','642','703','348','498'],color:GR,op:0.2}],
+  polys:[{coords:[[37.75,50.08],[38.2,50.05],[39.2,49.9],[40.05,49.6],[40.15,49.25],[39.9,48.85],[40.2,48.3],[39.8,47.85],[38.9,47.45],[38.25,47.1],[36.5,46.6],[35.0,46.1],[33.5,45.5],[32.2,45.6],[31.6,46.0],[32.3,46.45],[32.9,46.6],[33.4,46.85],[33.8,47.2],[34.2,47.5],[34.6,47.4],[35.3,47.35],[35.85,47.55],[36.3,47.7],[36.75,47.9],[37.1,48.2],[37.4,48.4],[37.7,48.55],[37.95,48.75],[38.05,49.0],[37.8,49.3],[37.9,49.7],[37.75,50.08]],color:R,op:0.5}],
+  markers:[
+    {at:[30.52,50.45],label:'Kyiv',color:W,r:5,dx:7,dy:-6},
+    {at:[36.23,49.99],label:'Kharkiv',color:W,r:4.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[30.73,46.48],label:'Odessa',color:W,r:4.5,dx:-7,dy:14,anchor:'end'},
+    {at:[35.14,47.84],label:'Zaporijjia (centrale nucléaire à Enerhodar)',color:Y,r:4.5,dx:-7,dy:18,anchor:'end'},
+    {at:[32.62,46.64],label:'Kherson (libérée 2022)',color:W,r:4,dx:-7,dy:-8,anchor:'end'},
+    {at:[37.8,48.0],label:'Donetsk',color:R,r:4.5,dx:7,dy:14},
+    {at:[39.3,48.57],label:'Louhansk',color:R,r:4,dx:7,dy:4},
+    {at:[37.55,47.1],label:'Marioupol (2022)',color:R,r:4,dx:7,dy:12},
+    {at:[37.55,48.72],label:'Kramatorsk',color:Y,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[37.7,48.52],label:'Kostiantynivka',color:Y,r:3.5,dx:-7,dy:12,anchor:'end'},
+    {at:[37.18,48.28],label:'Pokrovsk (tombée fin 2025)',color:R,r:3.5,dx:-7,dy:14,anchor:'end'},
+    {at:[38.0,48.6],label:'Bakhmout (2023)',color:R,r:3.5,dx:7,dy:-4},
+    {at:[33.53,44.6],label:'Sébastopol',color:R,r:4,dx:7,dy:12},
+    {at:[34.1,45.3],label:'CRIMÉE (annexée en 2014)',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[30.3,51.39],label:'Tchornobyl',color:W,r:3.5,dx:7,dy:4},
+    {at:[30.2,50.55],label:'Boutcha',color:R,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[36.19,51.73],label:'Koursk (incursion ukrainienne 2024-2025)',color:B,r:4,dx:-7,dy:-8,anchor:'end'},
+    {at:[36.6,45.3],label:'Pont de Kertch',color:R,r:3.5,dx:7,dy:12},
+    {at:[28.0,52.6],label:'BIÉLORUSSIE',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[40.3,52.9],label:'RUSSIE',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Ukraine sous contrôle de Kyiv',color:B},{text:'Territoires occupés par la Russie (approximatif, fin 2026)',color:R},{text:'Villes clés du front de 2026',color:Y}]});
+}
 console.log('ok', set);
