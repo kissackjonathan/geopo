@@ -1,7 +1,9 @@
 // Carte live : dessin sur canvas (d3-geo), fiches pays, couches et menu Actu.
-// Données : carte/monde.json (frontières), carte/reference.js (couches), carte/controle.js et zones.json (qui contrôle quoi dans les pays divisés) et la branche « data » du dépôt (chiffres et actualité).
+// Données : carte/monde.json (frontières), carte/reference.js (couches), carte/controle.js et zones.json (qui contrôle quoi dans les pays divisés), carte/territoires.js (outre-mer) et la branche « data » du dépôt (chiffres et actualité).
 window.GeopoCarte = (() => {
   const R = window.GEOPO_REF, C = window.GEOPO_CONTROLE;
+  const T = Object.fromEntries(Object.entries(window.GEOPO_TERRITOIRES).map(([pays, l]) => [pays, l.map(([nom, lon, lat, texte, code]) => ({ pays, nom, at: [lon, lat], texte, id: /^[A-Z]{3}$/.test(code || '') ? code : null, exclave: code === 'exclave', rev: code === 'revendique' }))]));
+  const RATTACHE = Object.fromEntries(Object.values(T).flat().filter(t => t.id).map(t => [t.id, t]));
   const COURS_PAR_ID = Object.fromEntries((window.GEOPO_COURS || []).map(c => [c.id, c]));
   // Le robot écrit dans la branche « data » ; la copie locale sert de secours si elle est injoignable.
   const LIVE = 'https://raw.githubusercontent.com/kissackjonathan/geopo/data/';
@@ -25,7 +27,7 @@ window.GeopoCarte = (() => {
   const THEMES = { tout: 'Tout', conflit: 'Conflits', diplomatie: 'Diplomatie', economie: 'Économie', politique: 'Politique' };
 
   let infos = {}, formes = [], parId = {}, proj, W = 0, H = 0, vue = geo.zoomIdentity, zoom, hauteurMonde = 500;
-  let pays = null, actu = null, choisi = null, groupe = null, zones = {}, marque = null, alliance = R.alliances[0], theme = 'tout';
+  let pays = null, actu = null, choisi = null, groupe = null, terr = null, zones = {}, marque = null, alliance = R.alliances[0], theme = 'tout';
   let actives = new Set(['chaud', 'conflits']);
   try { const s = JSON.parse(localStorage.getItem('geopo-couches')); if (Array.isArray(s)) actives = new Set(s.filter(x => COUCHES.some(c => c.id === x))); } catch { /* stockage indisponible */ }
 
@@ -72,7 +74,7 @@ window.GeopoCarte = (() => {
     dessiner();
     if (!tiroir.hidden) remplirActu();
     // Ne pas remplacer une fiche en cours de lecture si elle a déjà ses chiffres.
-    if (choisi && !groupe && !fiche.hidden && !fiche.dataset.complet) remplirFiche(choisi);
+    if (choisi && !groupe && !terr && !fiche.hidden && !fiche.dataset.complet) remplirFiche(choisi);
   }
   const rangs = {};
   function classer() {
@@ -130,12 +132,14 @@ window.GeopoCarte = (() => {
     ctx.lineWidth = 0.7 / k;
     ctx.strokeStyle = '#0b1c33';
     const visibles = formes.filter(({ b }) => b[1][0] * k + x > 0 && b[0][0] * k + x < W && b[1][1] * k + y > 0 && b[0][1] * k + y < H);
-    for (const s of visibles) { ctx.fillStyle = s.id === choisi && !actives.has('alliances') && !actives.has('sanctions') ? '#4b6488' : remplissage(s.id); ctx.fill(s.p); ctx.stroke(s.p); }
+    const lies = new Set((T[choisi] || []).map(t => t.id).filter(Boolean));
+    for (const s of visibles) { ctx.fillStyle = lies.has(s.id) || (s.id === choisi && T[choisi]) ? '#3b78d8' : s.id === choisi && !actives.has('alliances') && !actives.has('sanctions') ? '#4b6488' : remplissage(s.id); ctx.fill(s.p); ctx.stroke(s.p); }
     if (actives.has('divises') && !zones[choisi]) for (const s of visibles) if (zones[s.id]) peindreZones(s);
     if (zones[choisi]) peindreZones(parId[choisi]);
     if (choisi && parId[choisi]) { ctx.lineWidth = 2 / k; ctx.strokeStyle = '#fff'; ctx.stroke(parId[choisi].p); }
     ctx.setTransform(d, 0, 0, d, 0, 0);
     marques = calculerMarques();
+    epingles = (T[choisi] || []).map(t => { const [x, y] = ecran(t.at); return { x, y, r: 5, t }; });
     noms(visibles);
     for (const m of marques) peindreMarque(m);
   }
@@ -170,6 +174,39 @@ window.GeopoCarte = (() => {
     }
     ctx.restore();
   }
+  // Territoires éloignés du pays choisi : un point pour chacun, car la plupart sont trop petits pour se voir.
+  let epingles = [], nomPose = false;
+  function peindreEpingles(pris) {
+    ctx.font = '600 11.5px -apple-system, system-ui, sans-serif';
+    for (const { x, y, r, t } of epingles) {
+      ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
+      ctx.fillStyle = t.rev ? '#0b1220' : '#fbbf24'; ctx.fill();
+      ctx.lineWidth = t.rev ? 2 : 1.2; ctx.strokeStyle = t.rev ? '#fbbf24' : '#0b1220'; ctx.stroke();
+      if (t === terr) { ctx.beginPath(); ctx.arc(x, y, r + 5, 0, 7); ctx.lineWidth = 2; ctx.strokeStyle = '#fff'; ctx.stroke(); }
+    }
+    ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(11, 18, 32, .85)';
+    // Carte dézoomée : le nom du pays se met au-dessus de lui, sinon ses propres points le cachent.
+    const s = parId[choisi];
+    if (epingles.length && !zones[choisi] && (s.bg[1][0] - s.bg[0][0]) * vue.k < 60) {
+      const nom = infos[choisi].n, l = ctx.measureText(nom).width, x = (s.bg[0][0] + s.bg[1][0]) / 2 * vue.k + vue.x, y = Math.max(10, s.bg[0][1] * vue.k + vue.y - 9);
+      pris.push([x - l / 2, y - 7, x + l / 2, y + 7]);
+      ctx.fillStyle = '#fff'; ctx.strokeText(nom, x, y); ctx.fillText(nom, x, y);
+      nomPose = true;
+    } else nomPose = false;
+    ctx.fillStyle = '#fde68a';
+    for (const { x, y, t } of terr ? [...epingles].sort((a, b) => (b.t === terr) - (a.t === terr)) : epingles) {
+      const nom = t.nom.replace(/ \(.*/, ''), l = ctx.measureText(nom).width;
+      for (const cote of [1, -1]) {
+        const b = cote > 0 ? [x + 6, y - 7, x + 10 + l, y + 7] : [x - 10 - l, y - 7, x - 6, y + 7];
+        if (b[0] < 2 || b[2] > W - 2 || pris.some(p => p[0] < b[2] && p[2] > b[0] && p[1] < b[3] && p[3] > b[1])) continue;
+        pris.push(b);
+        ctx.textAlign = cote > 0 ? 'left' : 'right';
+        ctx.strokeText(nom, x + 9 * cote, y); ctx.fillText(nom, x + 9 * cote, y);
+        break;
+      }
+    }
+    ctx.textAlign = 'center';
+  }
   // Noms des groupes et grandes villes du pays divisé que l'on regarde
   function nomsZones(pris) {
     const { defaut, villes } = C.pays[choisi], place = b => b[0] > 0 && b[2] < W && !pris.some(p => p[0] < b[2] && p[2] > b[0] && p[1] < b[3] && p[3] > b[1]) && pris.push(b);
@@ -199,14 +236,15 @@ window.GeopoCarte = (() => {
   function noms(visibles) {
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    const pris = marques.map(m => [m.x - m.r, m.y - m.r, m.x + m.r, m.y + m.r]);
+    const pris = [...marques, ...epingles].map(m => [m.x - m.r, m.y - m.r, m.x + m.r, m.y + m.r]);
+    peindreEpingles(pris);
     if (zones[choisi]) nomsZones(pris);
     ctx.font = '600 11px -apple-system, system-ui, sans-serif';
     ctx.lineWidth = 3;
     ctx.strokeStyle = 'rgba(11, 28, 51, .75)';
     ctx.fillStyle = '#e6edf7';
     for (const s of [...visibles].sort((a, b) => infos[a.id].r - infos[b.id].r)) {
-      if (s.id === choisi && zones[choisi]) continue;
+      if (s.id === choisi && (zones[choisi] || nomPose)) continue;
       const nom = infos[s.id].n, l = ctx.measureText(nom).width, large = (s.bg[1][0] - s.bg[0][0]) * vue.k, cx = s.c[0] * vue.k + vue.x, cy = s.c[1] * vue.k + vue.y;
       if (large < l * 0.95 && s.id !== choisi) continue;
       const boite = [cx - l / 2, cy - 7, cx + l / 2, cy + 7];
@@ -219,8 +257,8 @@ window.GeopoCarte = (() => {
 
   let marques = [];
   function calculerMarques() {
-    // Dans un pays divisé, les repères des autres couches cacheraient les zones et voleraient le toucher.
-    if (zones[choisi]) return [];
+    // Zones de contrôle et territoires : les repères des autres couches les cacheraient et voleraient le toucher.
+    if (zones[choisi] || T[choisi]) return [];
     const l = [], z = Math.min(1.5, Math.max(1, vue.k / 2.5));
     const poser = (at, r, couleur, type, data, ico) => { const [x, y] = ecran(at); if (x > -30 && x < W + 30 && y > -30 && y < H + 30) l.push({ x, y, r: r * z, couleur, type, data, ico }); };
     if (actives.has('chaud')) for (const p of actu?.points || []) poser([p.lo, p.la], 3 + Math.min(7, Math.sqrt(p.m)), CHAUD, 'chaud', p);
@@ -244,6 +282,8 @@ window.GeopoCarte = (() => {
   }
 
   /* ---------- Déplacement ---------- */
+  // Les limites de déplacement suivent la partie visible : sinon, carte dézoomée, le monde glisserait sous la fiche.
+  const cadreVisible = () => zoom.extent([[0, 0], [W, fiche.hidden || large() ? H : H * 0.42]]);
   function mesurer() {
     const r = section.getBoundingClientRect();
     if (!r.width || (r.width === W && r.height === H)) return;
@@ -252,7 +292,8 @@ window.GeopoCarte = (() => {
     const d = devicePixelRatio || 1;
     toile.width = Math.round(W * d); toile.height = Math.round(H * d);
     const min = Math.min(W / LARGEUR, H / hauteurMonde);
-    zoom.extent([[0, 0], [W, H]]).scaleExtent([min, 60]).translateExtent([[-60, -120], [LARGEUR + 60, hauteurMonde + 160]]);
+    cadreVisible();
+    zoom.scaleExtent([min, 60]).translateExtent([[-60, -120], [LARGEUR + 60, hauteurMonde + 160]]);
     // Sur téléphone le monde entier serait minuscule : on part de l'Europe, l'Afrique et le Moyen-Orient.
     const k = premier ? Math.max(W / LARGEUR, H / hauteurMonde * 0.95) : vue.k;
     const [cx, cy] = premier ? (W < 700 ? proj([28, 22]) : [LARGEUR / 2, hauteurMonde * 0.46]) : centre;
@@ -289,14 +330,19 @@ window.GeopoCarte = (() => {
       const haut = large() ? H : H * 0.54, k = Math.min(60, 0.88 * Math.min((large() ? libre() : W) / (x1 - x0), haut / (y1 - y0)));
       return aller(k, (x0 + x1) / 2, (y0 + y1) / 2, large() ? milieu()[0] : W / 2, haut / 2);
     }
-    const [[x0, y0], [x1, y1]] = s.bg, [ex, ey] = milieu();
-    const k = Math.max(W / LARGEUR, Math.min(14, 0.6 * Math.min((large() ? libre() : W) / (x1 - x0), (large() ? H : H * 0.4) / (y1 - y0))));
+    let [[x0, y0], [x1, y1]] = s.bg;
+    const [ex, ey] = milieu();
+    // Avec ses territoires lointains, sauf l'Antarctique qui écraserait tout.
+    for (const t of T[id] || []) if (t.at[1] > -60) { const [x, y] = proj(t.at); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    const k = Math.max(W / LARGEUR, Math.min(14, 0.6 * Math.min((large() ? libre() : W) / (x1 - x0), (large() ? H : H * 0.4) / (y1 - y0)) * (T[id] ? 1.25 : 1)));
     aller(k, (x0 + x1) / 2, (y0 + y1) / 2, ex, ey);
   }
 
   function toucher(ev) {
     const r = toile.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
     $('carte-q').blur();
+    const pin = epingles.map(e => [Math.hypot(e.x - x, e.y - y), e]).filter(([d]) => d < 17).sort((a, b) => a[0] - b[0])[0];
+    if (pin) return ouvrirTerritoire(pin[1].t);
     const proche = marques.map(m => [Math.hypot(m.x - x, m.y - y) - m.r, m]).filter(([d]) => d < 10).sort((a, b) => a[0] - b[0])[0];
     if (proche) return ouvrirMarque(proche[1]);
     const [wx, wy] = vue.invert([x, y]);
@@ -330,14 +376,16 @@ window.GeopoCarte = (() => {
     fiche.replaceChildren(...contenu);
     fiche.classList.toggle('divise', !!zones[choisi]);
     fiche.hidden = false;
+    cadreVisible();
     fiche.scrollTop = 0;
     section.classList.add('avec-fiche');
     if (!large()) fermerActu();
     dessiner();
   }
   function fermerFiche() {
-    choisi = groupe = marque = null;
+    choisi = groupe = terr = marque = null;
     fiche.hidden = true;
+    cadreVisible();
     fiche.classList.remove('grand');
     section.classList.remove('avec-fiche');
     if (location.hash.startsWith('#carte/')) history.replaceState(null, '', '#carte');
@@ -348,13 +396,32 @@ window.GeopoCarte = (() => {
 
   function ouvrirPays(id, cadrer = true) {
     if (!parId[id]) return;
-    choisi = id; groupe = marque = null;
+    choisi = id; groupe = terr = marque = null;
     fiche.classList.remove('grand');
     history.replaceState(null, '', '#carte/' + id);
     remplirFiche(id);
-    if (cadrer || zones[id] || recouvert(parId[id])) cadrerPays(id);
+    if (cadrer || zones[id] || T[id] || recouvert(parId[id])) cadrerPays(id);
   }
   const recouvert = s => { const x = s.c[0] * vue.k + vue.x, y = s.c[1] * vue.k + vue.y; return large() ? x < 400 : y > H * 0.4; };
+
+  /* ---------- Territoires éloignés ---------- */
+  const retourPays = t => el('button', { type: 'button', class: 'z-retour', onclick: () => ouvrirPays(t.pays) }, `‹ ${infos[t.pays].n} et tous ses territoires`);
+  function listeTerritoires(id) {
+    const puce = t => el('button', { type: 'button', class: 'p-tag', onclick: () => ouvrirTerritoire(t) }, el('i', { class: 't-point' + (t.rev ? ' rev' : '') }), t.nom);
+    const tenus = T[id].filter(t => !t.rev), rev = T[id].filter(t => t.rev);
+    return [tenus.length > 0 && [el('h3', { id: 'p-territoires' }, `Outre-mer et territoires éloignés (${tenus.length})`), el('div', { class: 'p-tags' }, tenus.map(puce))],
+      rev.length > 0 && [el('h3', { id: tenus.length ? null : 'p-territoires' }, 'Territoires revendiqués'), el('div', { class: 'p-tags' }, rev.map(puce))]].flat(2);
+  }
+  function ouvrirTerritoire(t) {
+    // Ceux qui ont leurs propres chiffres ont une vraie fiche pays, sauf s'ils sont seulement revendiqués.
+    if (t.id) return ouvrirPays(t.id);
+    terr = t; groupe = marque = null;
+    const cours = [...new Set([...(R.cours[t.pays] || []), 'outremer'])].slice(0, 2).map(lienCours).filter(Boolean);
+    montrer(tete(t.nom, (t.rev ? 'Revendiqué par : ' : t.exclave ? 'Séparé du reste du pays : ' : 'Territoire : ') + infos[t.pays].n, drapeau(infos[t.pays].a2), fermerFiche),
+      el('div', { class: 'p-corps' }, retourPays(t), el('p', null, t.texte), cours.length > 0 && [el('h3', null, 'Aller plus loin dans la Base'), ...cours]));
+    const [x, y] = proj(t.at), [ex, ey] = milieu();
+    aller(Math.max(5, Math.min(vue.k, 14)), x, y, ex, ey);
+  }
 
   /* ---------- Pays divisés : qui contrôle quoi ---------- */
   const pastille = c => el('i', { class: 'z-pastille', style: 'background:' + c });
@@ -371,7 +438,7 @@ window.GeopoCarte = (() => {
     // Un allié ou un adversaire peut vivre dans un autre pays : on y va.
     if (!choisi || !zones[choisi] || !groupesDe(choisi).includes(g)) { const ailleurs = Object.keys(zones).find(id => groupesDe(id).includes(g)); if (!ailleurs) return; ouvrirPays(ailleurs); }
     const d = C.groupes[g], id = choisi, presents = Object.keys(zones).filter(p => p !== id && groupesDe(p).includes(g));
-    groupe = g;
+    groupe = g; terr = null;
     const tag = x => infos[x] ? etiquettePays(x) : C.groupes[x] ? el('button', { type: 'button', class: 'p-tag', onclick: () => ouvrirGroupe(x) }, pastille(C.groupes[x].c), C.groupes[x].court) : el('span', { class: 'p-tag' }, x);
     const liste = (titre, l) => l.length > 0 && [el('h3', null, titre), el('div', { class: 'p-tags' }, l.map(tag))];
     const cours = [...new Set([d.cours, ...(R.cours[id] || [])])].slice(0, 2).map(lienCours).filter(Boolean);
@@ -406,11 +473,15 @@ window.GeopoCarte = (() => {
     fiche.dataset.complet = pays && actu ? '1' : '';
     const capitale = R.capitales[id] || d.cap?.nom;
 
+    if (RATTACHE[id]) corps.append(retourPays(RATTACHE[id]), el('p', null, RATTACHE[id].texte));
+    if (T[id]) corps.append(el('button', { type: 'button', class: 'z-retour', onclick: () => $('p-territoires').scrollIntoView({ block: 'center' }) }, `🏝️ ${T[id].length} ${T[id].length > 1 ? 'territoires affichés' : 'territoire affiché'} sur la carte ›`));
     if (zones[id]) corps.append(quiControle(id));
     const chef = (role, c) => el('div', { class: 'p-chef' }, el('span', null, c.titre || role), el('b', null, c.nom, el('small', null, depuis(c.depuis))));
+    // Pour un territoire, Wikidata donne souvent le gouverneur : ce n'est pas un chef d'État.
+    const parent = RATTACHE[id] && pays?.pays[RATTACHE[id].pays]?.d?.etat?.nom, nomEtat = RATTACHE[id] && d.etat?.nom !== parent ? "Représentant de l'État ou gouverneur" : "Chef de l'État";
     if (d.etat || d.gouv) corps.append(el('div', { class: 'p-chefs' }, d.etat && d.gouv && d.etat.nom === d.gouv.nom
       ? chef("Chef de l'État et du gouvernement", d.etat)
-      : [d.etat && chef("Chef de l'État", d.etat), d.gouv && chef('Chef du gouvernement', d.gouv)]));
+      : [d.etat && chef(nomEtat, d.etat), d.gouv && chef('Chef du gouvernement', d.gouv)]));
 
     const cases = [
       kpi('PIB', k.pib, v => grand(v, '$'), rangs.pib?.[id]), kpi('PIB par habitant', k.pibh, v => nf(v) + ' $'),
@@ -423,6 +494,8 @@ window.GeopoCarte = (() => {
     if (cases.length) corps.append(el('dl', { class: 'p-kpi' }, cases));
     if (!pays) corps.append(el('p', { class: 'p-sous' }, "Les chiffres ne sont pas encore chargés. Vérifie ta connexion."));
     if (R.notes[id]) corps.append(el('p', { class: 'p-info' }, R.notes[id]));
+
+    if (T[id]) corps.append(...listeTerritoires(id).filter(Boolean));
 
     const al = R.alliances.filter(a => a.membres.includes(id) || a.associes?.includes(id));
     if (al.length || R.nucleaire.includes(id)) corps.append(el('h3', null, 'Alliances et statut'), el('div', { class: 'p-tags' },
@@ -447,7 +520,7 @@ window.GeopoCarte = (() => {
   }
 
   function ouvrirMarque(m) {
-    choisi = groupe = null; marque = m;
+    choisi = groupe = terr = null; marque = m;
     fiche.classList.remove('grand');
     if (location.hash.startsWith('#carte/')) history.replaceState(null, '', '#carte');
     const c = m.data, corps = el('div', { class: 'p-corps' });

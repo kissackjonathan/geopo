@@ -1,12 +1,12 @@
 // Bump this version each time the app files change, so phones pick up the update.
-const CACHE = 'geopo-v118';
+const CACHE = 'geopo-v119';
 const DATA = 'https://raw.githubusercontent.com/kissackjonathan/geopo/data/';
 const ASSETS = [
   './',
   'index.html',
   'styles.css',
   'app.js',
-  'carte/vendor.js', 'carte/reference.js', 'carte/controle.js', 'carte/zones.json', 'carte/carte.js', 'carte/carte.css', 'carte/monde.json',
+  'carte/vendor.js', 'carte/reference.js', 'carte/controle.js', 'carte/zones.json', 'carte/territoires.js', 'carte/carte.js', 'carte/carte.css', 'carte/monde.json',
   'carte/data/actu.json', 'carte/data/pays.json',
   'cours/catalogue.js',
   'cours/mers.html',
