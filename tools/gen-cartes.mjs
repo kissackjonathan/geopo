@@ -3714,4 +3714,31 @@ map({ name:'sn-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'États qui sanctionnent (États-Unis, UE, alliés)',color:B},{text:'Sous sanctions maximales',color:R},{text:'Autres régimes de sanctions',color:O},{text:'Sanctions levées ou allégées',color:G},{text:'Cas historiques',color:W}]});
 }
+if (set === 'otan') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'ot-carte', res:'110m', w:1100, h:860, proj:d3.geoConicConformal().rotate([-12,0]).parallels([40,65]), fit:{type:'MultiPoint',coordinates:[[-38,31],[46,33],[-30,71],[50,71]]}, title:'L\'Alliance atlantique en 2026 : 32 membres et le front oriental', k:1.4,
+  fills:[
+    {ids:['840','124','826','250','056','528','442','578','208','352','380','620','304'],color:B,op:0.45},
+    {ids:['300','792','276','724'],color:G,op:0.45},
+    {ids:['616','203','348','100','233','428','440','642','703','705','008','191','499','807'],color:Y,op:0.4},
+    {ids:['246','752'],color:P,op:0.5},
+    {ids:['643','112'],color:R,op:0.4},
+    {ids:['804','498','268'],color:O,op:0.35},
+  ],
+  lines:[],
+  labels:[{at:[-22,45],text:'ATLANTIQUE NORD',fs:12},{at:[-30,52],text:'← États-Unis et Canada (fondateurs)',fs:11}],
+  markers:[
+    {at:[4.4,50.85],label:'Bruxelles (siège)',color:B,r:4.5,dx:-10,dy:2,anchor:'end'},
+    {at:[3.9,50.5],label:'Mons (SHAPE)',color:B,r:3.5,dx:-10,dy:16,anchor:'end'},
+    {at:[4.3,52.08],label:'La Haye 2025 (5 %)',color:W,r:3.5,dx:-10,dy:-10,anchor:'end'},
+    {at:[32.85,39.93],label:'Ankara 2026',color:W,r:4,dx:6,dy:14},
+    {at:[-38,70],label:'Groenland (crise de 2026)',color:O,r:0.01,dx:0,dy:0},
+    {at:[20.5,54.7],label:'Kaliningrad',color:R,r:4,dx:-6,dy:14,anchor:'end'},
+    {at:[23.5,54.0],label:'Trouée de Suwałki',color:Y,r:3.5,dx:8,dy:10},
+    {at:[30.5,50.45],label:'Ukraine',color:O,r:4,dx:8,dy:6},
+    {at:[37.6,55.75],label:'Moscou',color:R,r:4.5,dx:8,dy:-4},
+    {at:[-14.6,64],label:'Islande (sans armée)',color:B,r:3.5,dx:-8,dy:-8,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Membres fondateurs (1949)',color:B},{text:'Élargissements de guerre froide (1952-1982)',color:G},{text:'Élargissements à l\'Est (1999-2020)',color:Y},{text:'Finlande (2023) et Suède (2024)',color:P},{text:'Russie et Biélorussie',color:R},{text:'Partenaires candidats (Ukraine, Moldavie, Géorgie)',color:O}]});
+}
 console.log('ok', set);
