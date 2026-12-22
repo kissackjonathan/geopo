@@ -3857,4 +3857,29 @@ map({ name:'dn-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'États-Unis (Predator, Reaper)',color:B},{text:'Chine (Wing Loong, essaims)',color:O},{text:'Turquie et Israël (TB2, Heron)',color:P},{text:'Iran et Russie (Shahed, Geran)',color:R},{text:'Ukraine, laboratoire de la guerre des drones',color:Y},{text:'Frappes célèbres',color:W}]});
 }
+if (set === 'sante') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'sg-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Épidémies et géopolitique de la santé : de la peste noire à Ebola 2026', k:1.4,
+  fills:[
+    {ids:['840','032'],color:R,op:0.4},
+    {ids:['324','694','430'],color:O,op:0.5},
+    {ids:['586','004'],color:Y,op:0.45},
+  ],
+  lines:[],
+  labels:[{at:[-40,25],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[6.14,46.2],label:'Genève (OMS)',color:B,r:5,dx:-8,dy:-8,anchor:'end'},
+    {at:[35.4,45.0],label:'Caffa 1347 (peste noire)',color:W,r:3.5,dx:8,dy:-6},
+    {at:[114.3,30.6],label:'Wuhan 2019 (Covid-19)',color:W,r:4,dx:8,dy:4},
+    {at:[114.2,22.3],label:'Hong Kong 2003 (SRAS)',color:W,r:3.5,dx:8,dy:12},
+    {at:[-99.1,19.4],label:'Mexico 2009 (H1N1)',color:W,r:3.5,dx:-8,dy:12,anchor:'end'},
+    {at:[-72.3,18.6],label:'Haïti 2010 (choléra)',color:W,r:3.5,dx:8,dy:-4},
+    {at:[-35,-8],label:'Brésil 2015 (Zika)',color:W,r:3.5,dx:-8,dy:6,anchor:'end'},
+    {at:[15.3,-4.3],label:'Kinshasa (origine du VIH)',color:W,r:3.5,dx:6,dy:16},
+    {at:[30.2,1.6],label:'Ituri 2026 (Ebola Bundibugyo)',color:R,r:4.5,dx:8,dy:-6},
+    {at:[44.1,1.7],label:'Somalie 1977 (dernier cas de variole)',color:G,r:4,dx:8,dy:18},
+    {at:[39.8,21.4],label:'Arabie 2012 (MERS)',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'États sortis de l\'OMS (États-Unis, Argentine)',color:R},{text:'Épidémie d\'Ebola 2014-2016',color:O},{text:'Derniers foyers de polio sauvage',color:Y},{text:'Grandes épidémies et origines',color:W},{text:'Éradication de la variole',color:G}]});
+}
 console.log('ok', set);
