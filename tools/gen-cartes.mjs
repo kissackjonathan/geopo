@@ -3376,4 +3376,29 @@ map({ name:'rd-kivu', res:'50m', w:900, h:1000, bbox:[26.4,-4.7,31.4,2.3], title
   ],
   lk:1.05, lpos:'tl', legend:[{text:'Zone FRN/M23 (approx.)',color:R},{text:'Fronts actifs fin 2026',color:O},{text:'Rwanda',color:O},{text:'Burundi (troupes en RDC)',color:B},{text:'Mines',color:Y}]});
 }
+if (set === 'caucase') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'cz-carte', res:'50m', w:1100, h:760, bbox:[38.5,37.8,51.5,45.0], title:'Le Caucase fin 2026 : conflits gelés, corridors et puissances', k:1.2,
+  fills:[{ids:['268'],color:B,op:0.4},{ids:['051'],color:O,op:0.45},{ids:['031'],color:G,op:0.4},{ids:['643'],color:R,op:0.18},{ids:['792'],color:'#888',op:0.25},{ids:['364'],color:'#888',op:0.25}],
+  polys:[{coords:[[44.819,39.651],[44.783,39.684],[44.768,39.703],[44.865,39.719],[45.031,39.766],[45.078,39.743],[45.125,39.696],[45.15,39.656],[45.153,39.583],[45.171,39.571],[45.254,39.595],[45.287,39.566],[45.351,39.529],[45.456,39.495],[45.611,39.55],[45.686,39.564],[45.751,39.562],[45.783,39.545],[45.798,39.488],[45.783,39.417],[45.765,39.378],[45.798,39.351],[45.924,39.281],[45.978,39.245],[45.953,39.179],[46.046,39.017],[46.079,38.955],[46.115,38.878],[45.92,38.908],[45.575,38.972],[45.481,39.007],[45.391,39.095],[45.337,39.139],[45.254,39.194],[45.189,39.215],[45.143,39.255],[45.114,39.312],[45.071,39.363],[44.999,39.424],[44.837,39.628],[44.819,39.651]],color:G,op:0.4},{coords:[[40.05,43.38],[40.8,43.3],[41.6,43.15],[42.1,43.0],[42.1,42.6],[41.6,42.6],[41.5,42.75],[41.0,42.95],[40.4,43.2],[40.05,43.38]],color:R,op:0.6},
+         {coords:[[43.5,42.6],[44.0,42.62],[44.4,42.55],[44.6,42.35],[44.3,42.05],[43.9,42.1],[43.55,42.25],[43.5,42.6]],color:R,op:0.6}],
+  lines:[{coords:[[49.87,40.41],[46.36,40.68],[44.8,41.7],[42.98,41.64],[41.27,39.9],[38.5,38.9]],color:Y,width:2.2,dash:'6 4'},
+         {coords:[[45.85,39.02],[46.0,38.97],[46.25,38.88],[46.55,38.87]],color:W,width:3.5}],
+  labels:[{at:[44.0,44.4],text:'RUSSIE',fs:14},{at:[40.8,39.0],text:'TURQUIE',fs:13},{at:[48.0,38.3],text:'IRAN',fs:13},{at:[39.6,42.4],text:'MER NOIRE',fs:12},{at:[50.6,42.4],text:'MER',fs:12},{at:[50.6,42.1],text:'CASPIENNE',fs:12},
+    {at:[43.2,42.0],text:'GÉORGIE',fs:12},{at:[44.9,40.55],text:'ARMÉNIE',fs:12},{at:[48.0,40.6],text:'AZERBAÏDJAN',fs:12},{at:[45.35,39.3],text:'NAKHITCHEVAN',fs:9},{at:[46.4,43.6],text:'DAGHESTAN',fs:10}],
+  markers:[
+    {at:[44.8,41.7],label:'Tbilissi',color:W,r:5,dx:8,dy:4},
+    {at:[44.51,40.18],label:'Erevan',color:W,r:5,dx:-8,dy:4,anchor:'end'},
+    {at:[49.87,40.41],label:'Bakou',color:W,r:5,dx:-8,dy:14,anchor:'end'},
+    {at:[46.75,39.82],label:'Khankendi / Stepanakert',color:G,r:4.5,dx:8,dy:4},
+    {at:[41.0,43.0],label:'Soukhoumi (Abkhazie)',color:R,r:4,dx:6,dy:-10},
+    {at:[43.97,42.23],label:'Tskhinvali (Ossétie du Sud)',color:R,r:4,dx:8,dy:-10},
+    {at:[45.7,43.32],label:'Grozny (Tchétchénie)',color:R,r:4,dx:8,dy:4},
+    {at:[44.53,43.19],label:'Beslan',color:R,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[41.56,42.4],label:'Anaklia (port en projet)',color:B,r:3.5,dx:-8,dy:14,anchor:'end'},
+    {at:[43.85,40.79],label:'Gyumri (base russe)',color:R,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[46.25,38.88],label:'Route Trump (TRIPP)',color:W,r:0.01,dx:8,dy:16},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Territoires géorgiens occupés par la Russie',color:R},{text:'Oléoduc BTC (Bakou-Tbilissi-Ceyhan)',color:Y},{text:'Route Trump (TRIPP) par le Syunik',color:W}]});
+}
 console.log('ok', set);
