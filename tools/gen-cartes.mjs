@@ -2729,4 +2729,41 @@ map({ name:'ng-afrique', res:'50m', w:1000, h:680, bbox:[-18,1,25,24], title:'Le
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Nigeria',color:G},{text:'États membres de la CEDEAO',color:B},{text:'Alliance des États du Sahel (sortis en 2025)',color:R},{text:'Cameroun et Tchad (lac Tchad)',color:Y}]});
 }
+if (set === 'afriquedusud') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'za-carte', res:'50m', w:1000, h:780, bbox:[15.5,-35.2,35.5,-21.8], title:'L\'Afrique du Sud : richesses minières et héritages de l\'apartheid', k:1.25,
+  fills:[{ids:['710'],color:G,op:0.4},{ids:['426','748'],color:PU,op:0.5},{ids:['516','072','716','508'],color:GR,op:0.3}],
+  markers:[
+    {at:[28.19,-25.75],label:'Pretoria (capitale administrative)',color:W,r:4.5,dx:7,dy:-6},
+    {at:[28.05,-26.2],label:'Johannesburg, Witwatersrand (or)',color:O,r:5,dx:-9,dy:14,anchor:'end'},
+    {at:[27.86,-26.27],label:'',color:R,r:0.01},
+    {at:[18.42,-33.92],label:'Le Cap (capitale parlementaire)',color:W,r:4.5,dx:7,dy:4},
+    {at:[18.37,-33.81],label:'Robben Island',color:R,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[31.02,-29.86],label:'Durban (1er port d\'Afrique australe)',color:B,r:4.5,dx:-7,dy:18,anchor:'end'},
+    {at:[32.04,-28.78],label:'Richards Bay (charbon)',color:B,r:3.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[27.5,-24.8],label:'Complexe du Bushveld (platine)',color:O,r:4.5,dx:-7,dy:-4,anchor:'end'},
+    {at:[29.5,-26.3],label:'Mpumalanga (charbon, Eskom)',color:O,r:4,dx:7,dy:16},
+    {at:[27.87,-26.67],label:'Sharpeville (1960)',color:R,r:3.5,dx:7,dy:12},
+    {at:[27.86,-26.26],label:'Soweto (1976)',color:R,r:3.5,dx:-7,dy:28,anchor:'end'},
+    {at:[24.76,-28.74],label:'Kimberley (diamants)',color:O,r:4,dx:7,dy:4},
+    {at:[27.45,-25.65],label:'Marikana (2012)',color:R,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[18.43,-33.68],label:'Koeberg (nucléaire)',color:Y,r:3.5,dx:7,dy:-6},
+    {at:[25.6,-33.96],label:'Port Elizabeth (Gqeberha)',color:W,r:3.5,dx:7,dy:12},
+    {at:[28.2,-29.6],label:'Lesotho',color:PU,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Afrique du Sud',color:G},{text:'Mines et énergie',color:O},{text:'Lieux de mémoire de l\'apartheid',color:R},{text:'Ports',color:B},{text:'Lesotho et Eswatini (enclavés)',color:PU}]});
+
+const SADC=['710','516','072','716','508','894','454','834','180','024','426','748','450','480','690','174'];
+map({ name:'za-afrique', res:'50m', w:1000, h:900, bbox:[10,-36,52,0], title:'L\'Afrique du Sud et l\'Afrique australe (2026)', k:1.3,
+  fills:[{ids:SADC,color:B,op:0.35},{ids:['710'],color:G,op:0.75},{ids:['180'],color:R,op:0.4},{ids:['508'],color:O,op:0.45},{ids:['716'],color:Y,op:0.4}],
+  markers:[
+    {at:[29.22,-1.68],label:'Goma (M23 ; soldats sud-africains tués, 2025)',color:R,r:4.5,dx:7,dy:12},
+    {at:[40.5,-12.3],label:'Cabo Delgado (djihadistes, GNL)',color:O,r:4.5,dx:7,dy:4},
+    {at:[31.05,-17.83],label:'Harare',color:Y,r:4,dx:7,dy:4},
+    {at:[25.9,-24.65],label:'Gaborone (siège de la SADC)',color:B,r:4,dx:-7,dy:4,anchor:'end'},
+    {at:[28.19,-25.75],label:'Pretoria',color:W,r:4.5,dx:7,dy:6},
+    {at:[28.5,-29.4],label:'Lesotho (eau pour Gauteng)',color:B,r:3.5,dx:7,dy:12},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Afrique du Sud',color:G},{text:'États membres de la SADC',color:B},{text:'RD Congo (guerre à l\'Est)',color:R},{text:'Mozambique (Cabo Delgado)',color:O},{text:'Zimbabwe (migrations)',color:Y}]});
+}
 console.log('ok', set);
