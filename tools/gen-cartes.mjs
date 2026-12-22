@@ -4091,4 +4091,33 @@ map({ name:'bx-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Membres fondateurs',color:R},{text:'Nouveaux membres (2024-2025)',color:O},{text:'Arabie saoudite (adhésion ambiguë)',color:Y},{text:'Pays partenaires (2025)',color:G},{text:'G7',color:B},{text:'Sommets et conférences',color:W}]});
 }
+if (set === 'kurdes') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'kd-carte', res:'50m', w:1000, h:760, bbox:[34.5,30.5,50,41], title:'Le Kurdistan : un peuple partagé entre quatre États', k:1.3,
+  fills:[],
+  polys:[{coords:[[37.0,37.0],[38.5,38.5],[40,39.6],[42.5,39.8],[44.3,39.4],[45.5,38.2],[46.3,36.5],[47.5,35.0],[46.5,34.0],[45.5,34.3],[44.5,35.2],[43.0,35.8],[41.5,36.3],[40.0,36.6],[38.5,36.6],[37.0,37.0]],color:Y,op:0.3}],
+  lines:[],
+  labels:[{at:[36.2,39.6],text:'TURQUIE',fs:13},{at:[38.6,34.6],text:'SYRIE',fs:13},{at:[42.6,32.6],text:'IRAK',fs:13},{at:[48.6,33.0],text:'IRAN',fs:13},{at:[43.3,37.9],text:'KURDISTAN',fs:12}],
+  markers:[
+    {at:[40.23,37.91],label:'Diyarbakır',color:R,r:5,dx:-9,dy:-6,anchor:'end'},
+    {at:[44.01,36.19],label:'Erbil',color:B,r:5,dx:9,dy:4},
+    {at:[45.43,35.56],label:'Souleimaniye',color:B,r:4.5,dx:9,dy:4},
+    {at:[45.99,35.18],label:'Halabja 1988',color:R,r:4.5,dx:9,dy:10},
+    {at:[44.39,35.47],label:'Kirkouk',color:Y,r:4.5,dx:-9,dy:10,anchor:'end'},
+    {at:[43.13,36.34],label:'Mossoul',color:W,r:4,dx:-9,dy:4,anchor:'end'},
+    {at:[41.87,36.32],label:'Sinjar (Yézidis)',color:R,r:4,dx:0,dy:17,anchor:'middle'},
+    {at:[38.36,36.89],label:'Kobané 2014-2015',color:G,r:4.5,dx:-9,dy:-8,anchor:'end'},
+    {at:[41.23,37.05],label:'Qamichli',color:G,r:4,dx:-2,dy:16,anchor:'middle'},
+    {at:[40.75,36.5],label:'Hassaké',color:G,r:4,dx:-9,dy:12,anchor:'end'},
+    {at:[39.0,35.95],label:'Raqqa',color:G,r:4,dx:-9,dy:4,anchor:'end'},
+    {at:[36.87,36.51],label:'Afrin',color:G,r:4,dx:-9,dy:4,anchor:'end'},
+    {at:[43.5,37.4],label:'Monts Qandil',color:Y,r:4,dx:9,dy:-8},
+    {at:[45.72,36.76],label:'Mahabad 1946',color:P,r:4.5,dx:9,dy:4},
+    {at:[47.0,35.31],label:'Sanandaj',color:P,r:4,dx:9,dy:4},
+    {at:[43.38,38.5],label:'Van',color:R,r:4,dx:9,dy:4},
+    {at:[44.36,33.31],label:'Bagdad',color:W,r:4.5,dx:9,dy:4},
+    {at:[36.29,33.51],label:'Damas',color:W,r:4.5,dx:9,dy:4},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Zone de peuplement kurde (approximative)',color:Y},{text:'Turquie : guerre du PKK, villes kurdes',color:R},{text:'Irak : région autonome du Kurdistan',color:B},{text:'Syrie : Nord-Est (ex-Rojava)',color:G},{text:'Iran : Kurdistan iranien',color:P}]});
+}
 console.log('ok', set);
