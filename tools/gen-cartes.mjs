@@ -3800,4 +3800,33 @@ map({ name:'ar-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'États-Unis, premier exportateur',color:B},{text:'Exportateurs européens',color:G},{text:'Russie, en net recul',color:R},{text:'Chine',color:O},{text:'Puissances montantes (Israël, Turquie, Corée du Sud)',color:P},{text:'Grands importateurs',color:Y}]});
 }
+if (set === 'mercenaires') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'mc-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Mercenaires et sociétés militaires privées : des condottieri à l\'Africa Corps', k:1.4,
+  fills:[
+    {ids:['466','140','434','854','562','729'],color:R,op:0.45},
+    {ids:['760','508','450'],color:R,op:0.22},
+    {ids:['368','004'],color:B,op:0.45},
+    {ids:['332','180','694','024','598'],color:O,op:0.4},
+  ],
+  lines:[],
+  labels:[{at:[-22,-32],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[11.2,43.8],label:'Italie : condottieri (XIVe-XVe s.)',color:W,r:3.5,dx:-8,dy:16,anchor:'end'},
+    {at:[8.2,46.8],label:'Suisse : mercenaires (XVe-XIXe s.)',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[9.5,51],label:'Hesse (1776)',color:W,r:3.5,dx:6,dy:-8},
+    {at:[39.7,47.2],label:'Rostov : mutinerie de Wagner (2023)',color:R,r:4.5,dx:8,dy:-4},
+    {at:[-12,20],label:'Mali : Wagner puis Africa Corps',color:R,r:0.01,dx:0,dy:0},
+    {at:[20.9,6.6],label:'Centrafrique',color:R,r:0.01,dx:0,dy:0},
+    {at:[17,27],label:'Libye',color:R,r:0.01,dx:0,dy:0},
+    {at:[30,15],label:'Soudan : Colombiens pour les FSR',color:R,r:0.01,dx:0,dy:0},
+    {at:[44.4,33.3],label:'Irak : Blackwater (2007)',color:B,r:4.5,dx:8,dy:8},
+    {at:[-72.3,18.6],label:'Haïti : Vectus Global (2025)',color:O,r:4.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[29.2,-1.7],label:'Goma : mercenaires roumains (2025)',color:O,r:4,dx:8,dy:6},
+    {at:[-11.8,8.5],label:'Sierra Leone : Executive Outcomes (1995)',color:O,r:0.01,dx:-6,dy:0,anchor:'end'},
+    {at:[43.3,-11.7],label:'Comores : Bob Denard',color:Y,r:4,dx:8,dy:8},
+    {at:[26,-11],label:'Katanga (1960-1963)',color:Y,r:4,dx:-8,dy:10,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Wagner puis Africa Corps (présence récente)',color:R},{text:'Grands marchés des SMP occidentales',color:B},{text:'Autres interventions de sociétés privées',color:O},{text:'Les « affreux » des années 1960-1990',color:Y},{text:'Mercenariat historique en Europe',color:W}]});
+}
 console.log('ok', set);
