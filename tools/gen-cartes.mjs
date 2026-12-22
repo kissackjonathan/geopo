@@ -3963,4 +3963,35 @@ map({ name:'mf-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Amériques : cartels, gangs et violence criminelle',color:R},{text:'Mékong : industrie des escroqueries en ligne',color:O},{text:'Mafias historiques (Italie, Japon)',color:P},{text:'Places de blanchiment',color:B},{text:'Ports d\'entrée de la cocaïne en Europe',color:Y}]});
 }
+if (set === 'sport') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'jo-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-10,0]), title:'Sport et géopolitique : grands événements, boycotts et puissances', k:1.4,
+  fills:[
+    {ids:['840','124','484'],color:G,op:0.4},
+    {ids:['682','634','784'],color:P,op:0.5},
+    {ids:['643','112'],color:R,op:0.4},
+    {ids:['504','724','620'],color:Y,op:0.45},
+  ],
+  lines:[],
+  labels:[{at:[-38,12],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-150,0],text:'PACIFIQUE',fs:11}],
+  markers:[
+    {at:[23.7,37.97],label:'Athènes 1896',color:W,r:3.5,dx:8,dy:6},
+    {at:[13.4,52.5],label:'Berlin 1936',color:W,r:3.5,dx:-6,dy:-10,anchor:'end'},
+    {at:[11.58,48.14],label:'Munich 1972',color:W,r:3.5,dx:8,dy:10},
+    {at:[2.35,48.86],label:'Paris 2024',color:B,r:3.5,dx:-8,dy:-4,anchor:'end'},
+    {at:[9.19,45.46],label:'Milan-Cortina 2026',color:B,r:3.5,dx:-8,dy:24,anchor:'end'},
+    {at:[37.6,55.75],label:'Moscou 1980',color:R,r:4,dx:8,dy:-4},
+    {at:[39.7,43.6],label:'Sotchi 2014',color:R,r:3.5,dx:8,dy:6},
+    {at:[116.4,39.9],label:'Pékin 2008 et 2022',color:O,r:4,dx:8,dy:4},
+    {at:[-118.24,34.05],label:'Los Angeles 1984 et 2028',color:B,r:4,dx:6,dy:16},
+    {at:[-99.1,19.4],label:'Mexico 1968',color:W,r:3.5,dx:-8,dy:4,anchor:'end'},
+    {at:[-74.07,40.8],label:'New York : finale 2026',color:G,r:4,dx:8,dy:-4},
+    {at:[-56.2,-34.9],label:'Montevideo 1930',color:W,r:3.5,dx:8,dy:4},
+    {at:[51.53,25.29],label:'Doha 2022',color:P,r:3.5,dx:8,dy:12},
+    {at:[46.7,24.7],label:'Riyad (Mondial 2034)',color:P,r:4,dx:-8,dy:6,anchor:'end'},
+    {at:[28.0,-26.2],label:'Johannesburg 2010',color:W,r:3.5,dx:8,dy:4},
+    {at:[153.0,-27.5],label:'Brisbane 2032',color:B,r:3.5,dx:-8,dy:4,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Hôtes de la Coupe du monde 2026',color:G},{text:'Monarchies du Golfe : stratégie sportive',color:P},{text:'Russie et Biélorussie suspendues',color:R},{text:'Hôtes de la Coupe du monde 2030',color:Y},{text:'Grands Jeux olympiques récents ou à venir',color:B}]});
+}
 console.log('ok', set);
