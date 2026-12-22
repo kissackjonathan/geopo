@@ -2810,4 +2810,48 @@ map({ name:'et-corne', res:'50m', w:1000, h:860, bbox:[22,-3,55,32], title:'La C
   ],
   lk:1.05, lpos:'tl', legend:[{text:'Éthiopie (sans accès à la mer depuis 1993)',color:G},{text:'Axe Égypte, Érythrée, Soudan, Somalie',color:R},{text:'Somaliland (reconnu par Israël, 2025)',color:Y},{text:'Émirats et Arabie saoudite',color:O},{text:'Djibouti, Kenya, Soudan du Sud',color:B}]});
 }
+if (set === 'maghreb') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', PU='#b48cf2', W='#fff', GR='#9aa7b8';
+map({ name:'mg-carte', res:'50m', w:1000, h:760, bbox:[-18,16.8,26,38.5], title:'Le Maghreb : cinq États, un désert et une rivalité', k:1.25,
+  fills:[{ids:['504'],color:R,op:0.4},{ids:['012'],color:G,op:0.4},{ids:['788'],color:Y,op:0.45},{ids:['434'],color:O,op:0.35},{ids:['478'],color:PU,op:0.35},{ids:['732'],color:GR,op:0.95}],
+  polys:[{coords:[[-17.05,21.33],[-20,21.33],[-20,27.67],[-13.17,27.67],[-8.67,27.67],[-8.67,26.0],[-12.0,26.0],[-12.0,23.45],[-13.1,22.8],[-13.0,21.33],[-17.05,21.33]],color:GR,op:0.95}],
+  lines:[
+    {coords:[[3.0,33.0],[-1.0,34.9],[-5.9,35.9],[-6.0,37.0]],color:B,width:2,dash:'5 4',label:'Gazoduc Maghreb-Europe (fermé en 2021)',labelAt:0.25,fs:12},
+    {coords:[[-1.3,35.3],[-1.9,36.9]],color:B,width:2.4,label:'',labelAt:0.5,fs:12},
+    {coords:[[6.0,31.5],[9.5,34.5],[11.0,37.0],[12.6,37.6]],color:B,width:2.4,label:'Transmed vers l\'Italie',labelAt:0.55,fs:12},
+  ],
+  markers:[
+    {at:[-6.84,34.02],label:'Rabat',color:W,r:4.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-5.5,35.88],label:'Tanger Med',color:W,r:4,dx:-7,dy:-6,anchor:'end'},
+    {at:[3.06,36.75],label:'Alger',color:W,r:4.5,dx:7,dy:-6},
+    {at:[10.18,36.8],label:'Tunis',color:W,r:4.5,dx:7,dy:-4},
+    {at:[13.19,32.89],label:'Tripoli (Dbeibah)',color:W,r:4.5,dx:7,dy:4},
+    {at:[20.07,32.12],label:'Benghazi (Haftar)',color:W,r:4.5,dx:7,dy:4},
+    {at:[22.64,32.77],label:'Derna (inondations 2023)',color:R,r:3.5,dx:-7,dy:-8,anchor:'end'},
+    {at:[-15.98,18.08],label:'Nouakchott',color:W,r:4.5,dx:7,dy:4},
+    {at:[-8.15,27.67],label:'Tindouf (camps sahraouis)',color:G,r:4,dx:7,dy:4},
+    {at:[6.07,31.68],label:'Hassi Messaoud',color:O,r:3.5,dx:7,dy:12},
+    {at:[3.27,32.93],label:'Hassi R\'Mel (gaz)',color:O,r:3.5,dx:7,dy:4},
+    {at:[-13.2,27.15],label:'Laâyoune',color:W,r:3.5,dx:-7,dy:4,anchor:'end'},
+    {at:[-1.2,32.4],label:'Frontière fermée depuis 1994',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Maroc',color:R},{text:'Algérie',color:G},{text:'Tunisie',color:Y},{text:'Libye',color:O},{text:'Mauritanie',color:PU},{text:'Sahara occidental (statut disputé)',color:GR},{text:'Gazoducs',color:B}]});
+
+map({ name:'mg-sahara', res:'50m', w:900, h:860, bbox:[-18.5,20.3,-4,30.5], title:'Le Sahara occidental : le mur, les camps et la mer', k:1.25,
+  polys:[{coords:[[-17.05,21.33],[-20,21.33],[-20,27.67],[-13.17,27.67],[-8.67,27.67],[-8.67,26.0],[-12.0,26.0],[-12.0,23.45],[-13.1,22.8],[-13.0,21.33],[-17.05,21.33]],color:R,op:0.3}],
+  fills:[{ids:['012'],color:G,op:0.3},{ids:['478'],color:PU,op:0.3}],
+  lines:[{coords:[[-8.67,27.9],[-9.6,27.3],[-10.5,26.6],[-11.3,26.0],[-11.9,25.3],[-12.5,24.3],[-13.0,23.1],[-13.6,22.1],[-15.5,21.4],[-16.95,21.35]],color:Y,width:3,dash:'7 4',label:'Mur des sables (tracé approximatif)',labelAt:0.45,fs:13}],
+  markers:[
+    {at:[-13.2,27.15],label:'Laâyoune (principale ville)',color:W,r:4.5,dx:-7,dy:-6,anchor:'end'},
+    {at:[-15.94,23.7],label:'Dakhla (port atlantique en construction)',color:W,r:4.5,dx:7,dy:4},
+    {at:[-12.97,26.13],label:'Boucraa (phosphates)',color:O,r:4,dx:7,dy:4},
+    {at:[-16.95,21.35],label:'Guerguerat (crise de 2020)',color:R,r:4.5,dx:7,dy:16},
+    {at:[-8.15,27.67],label:'Tindouf (camps de réfugiés, Polisario)',color:G,r:4.5,dx:-7,dy:-10,anchor:'end'},
+    {at:[-9.3,26.75],label:'Zone tenue par le Polisario',color:G,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-14.2,25.6],label:'Zone administrée par le Maroc',color:R,r:0.01,dx:0,dy:0,anchor:'middle'},
+    {at:[-17.04,20.93],label:'Nouadhibou',color:PU,r:3.5,dx:7,dy:10},
+    {at:[-7.5,30.2],label:'MAROC',color:W,r:0.01,dx:0,dy:0,anchor:'middle'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'Sahara occidental',color:R},{text:'Algérie',color:G},{text:'Mauritanie',color:PU},{text:'Mur de défense marocain',color:Y}]});
+}
 console.log('ok', set);
