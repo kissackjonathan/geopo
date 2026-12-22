@@ -3218,4 +3218,26 @@ map({ name:'pl-terrain', res:'10m', w:820, h:1000, bbox:[33.95,30.95,35.7,32.6],
   ],
   lk:1.1, lpos:'tl', legend:[{text:'Territoires palestiniens (Cisjordanie, Gaza)',color:G},{text:'Israël',color:B},{text:'Colonies et projet E1',color:R},{text:'Ligne de retrait à Gaza (approx. ; ~60 % sous contrôle israélien)',color:Y}]});
 }
+if (set === 'taiwan') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff';
+map({ name:'tw-chaines', res:'50m', w:1000, h:900, bbox:[114,17,134,34], title:'Taïwan au cœur de la première chaîne d\'îles', k:1.2,
+  fills:[{ids:['158'],color:G,op:0.6},{ids:['156'],color:R,op:0.25},{ids:['392'],color:B,op:0.3},{ids:['608'],color:B,op:0.2},{ids:['410'],color:B,op:0.2}],
+  lines:[{coords:[[129.8,33.2],[128.3,30.5],[127.7,26.3],[124.2,24.4],[122.9,24.4],[121.9,22.0],[121.9,20.2],[121.3,18.4]],color:Y,width:2.5,dash:'7 5',label:'Première chaîne d\'îles',labelAt:[126.4,25.0],fs:12}],
+  labels:[{at:[119.2,22.9],text:'Détroit de Taïwan',fs:12},{at:[121.0,20.9],text:'Canal de Bashi',fs:11},{at:[128.5,22.5],text:'MER DES PHILIPPINES',fs:12},{at:[124.5,30.5],text:'MER DE CHINE ORIENTALE',fs:12},{at:[117.6,21.3],text:'MER DE CHINE MÉRIDIONALE',fs:11}],
+  markers:[
+    {at:[121.56,25.04],label:'Taipei',color:W,r:5,dx:8,dy:-6},
+    {at:[120.97,24.8],label:'Hsinchu (TSMC)',color:G,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[120.3,22.62],label:'Kaohsiung',color:G,r:4,dx:8,dy:10},
+    {at:[118.32,24.44],label:'Kinmen',color:G,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[119.95,26.16],label:'Matsu',color:G,r:4,dx:8,dy:-6},
+    {at:[119.58,23.57],label:'Penghu',color:G,r:4,dx:-8,dy:4,anchor:'end'},
+    {at:[119.3,26.08],label:'Fuzhou',color:R,r:4,dx:-8,dy:-10,anchor:'end'},
+    {at:[118.09,24.48],label:'Xiamen',color:R,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[121.47,31.23],label:'Shanghai',color:R,r:4.5,dx:-8,dy:4,anchor:'end'},
+    {at:[122.99,24.47],label:'Yonaguni (110 km)',color:B,r:4,dx:8,dy:-8},
+    {at:[127.77,26.35],label:'Okinawa (bases US)',color:B,r:4.5,dx:8,dy:4},
+    {at:[121.97,20.45],label:'Batanes',color:B,r:4,dx:8,dy:4},
+  ],
+  lk:1.1, lpos:'bl', legend:[{text:'Taïwan (République de Chine)',color:G},{text:'République populaire de Chine',color:R},{text:'Alliés des États-Unis',color:B},{text:'Première chaîne d\'îles',color:Y}]});
+}
 console.log('ok', set);
