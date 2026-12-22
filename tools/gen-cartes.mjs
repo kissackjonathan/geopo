@@ -3283,4 +3283,32 @@ map({ name:'km-carte', res:'50m', w:1000, h:820, bbox:[71.5,31.0,81.0,37.3], tit
   ],
   lk:1.1, lpos:'bl', legend:[{text:'Administré par l\'Inde',color:O},{text:'Administré par le Pakistan',color:G},{text:'Administré par la Chine',color:R},{text:'Frontières de fait : tracés indicatifs',color:Y}]});
 }
+if (set === 'syrie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', V='#c39bff';
+map({ name:'sy-carte', res:'50m', w:1000, h:860, bbox:[34.5,32.2,42.6,37.4], title:'La Syrie fin 2026 : un État en reconstruction', k:1.2,
+  fills:[{ids:['760'],color:G,op:0.35},{ids:['792'],color:'#888',op:0.2},{ids:['368'],color:'#888',op:0.2},{ids:['400'],color:'#888',op:0.2},{ids:['422'],color:'#888',op:0.2},{ids:['376'],color:B,op:0.3}],
+  polys:[{coords:[[40.2,36.82],[42.0,37.06],[42.3,37.06],[41.4,36.3],[40.4,36.2],[40.2,36.82]],color:V,op:0.55},
+         {coords:[[35.62,33.32],[35.95,33.35],[35.95,32.72],[35.62,32.68],[35.62,33.32]],color:B,op:0.6},
+         {coords:[[35.95,33.35],[36.1,33.3],[36.05,32.75],[35.95,32.72],[35.95,33.35]],color:R,op:0.5}],
+  labels:[{at:[38.6,34.6],text:'DÉSERT DE SYRIE (BADIA)',fs:11},{at:[39.3,36.35],text:'Euphrate',fs:10},{at:[35.2,35.3],text:'MÉDITERRANÉE',fs:10}],
+  markers:[
+    {at:[36.29,33.51],label:'Damas',color:W,r:5.5,dx:8,dy:4},
+    {at:[37.16,36.2],label:'Alep',color:G,r:5,dx:8,dy:4},
+    {at:[36.63,35.93],label:'Idlib',color:G,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[36.72,34.73],label:'Homs',color:G,r:4,dx:8,dy:4},
+    {at:[36.75,35.13],label:'Hama',color:G,r:4,dx:8,dy:4},
+    {at:[35.78,35.52],label:'Lattaquié / Hmeimim',color:O,r:4,dx:8,dy:-6},
+    {at:[35.89,34.89],label:'Tartous',color:O,r:4,dx:8,dy:4},
+    {at:[39.0,35.95],label:'Raqqa',color:G,r:4,dx:8,dy:-6},
+    {at:[40.14,35.33],label:'Deir ez-Zor',color:G,r:4,dx:8,dy:4},
+    {at:[40.75,36.5],label:'Hassaké',color:V,r:4,dx:-8,dy:10,anchor:'end'},
+    {at:[41.23,37.05],label:'Qamichli',color:V,r:4,dx:8,dy:10},
+    {at:[38.4,36.89],label:'Kobané',color:V,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[41.05,36.38],label:'Camp d\'al-Hol',color:W,r:3.5,dx:8,dy:10},
+    {at:[36.57,32.71],label:'Soueïda (Druzes)',color:Y,r:4,dx:8,dy:4},
+    {at:[38.28,34.56],label:'Palmyre',color:G,r:4,dx:8,dy:4},
+    {at:[38.62,33.5],label:'Al-Tanf (base US)',color:B,r:3.5,dx:8,dy:4},
+  ],
+  lk:1.1, lpos:'tl', legend:[{text:'Gouvernement de Damas',color:G},{text:'Zone FDS en cours d\'intégration',color:V},{text:'Golan annexé par Israël (1981)',color:B},{text:'Zone tampon occupée par Israël depuis 2024',color:R},{text:'Ports et bases russes',color:O}]});
+}
 console.log('ok', set);
