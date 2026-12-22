@@ -3401,4 +3401,26 @@ map({ name:'cz-carte', res:'50m', w:1100, h:760, bbox:[38.5,37.8,51.5,45.0], tit
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Territoires géorgiens occupés par la Russie',color:R},{text:'Oléoduc BTC (Bakou-Tbilissi-Ceyhan)',color:Y},{text:'Route Trump (TRIPP) par le Syunik',color:W}]});
 }
+if (set === 'chypre') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'cy-ile', res:'50m', w:1100, h:720, bbox:[32.2,34.45,34.65,35.75], title:"Chypre, une île divisée depuis 1974", k:1.2,
+  fills:[{ids:['196'],color:B,op:0.45},{ids:['N. Cyprus'],color:R,op:0.45}],
+  polys:[{coords:[[32.83,34.66],[33.0,34.66],[33.0,34.56],[32.83,34.56],[32.83,34.66]],color:P,op:0.75},
+         {coords:[[33.68,35.05],[33.86,35.05],[33.86,34.98],[33.68,34.98],[33.68,35.05]],color:P,op:0.75}],
+  labels:[{at:[33.95,35.68],text:'RÉPUBLIQUE TURQUE DE CHYPRE DU NORD',fs:12},{at:[33.95,35.6],text:'(reconnue par la seule Turquie)',fs:10},{at:[32.75,34.98],text:'RÉPUBLIQUE DE CHYPRE',fs:13},{at:[32.9,34.86],text:'Troodos',fs:10},{at:[34.25,35.5],text:'Péninsule du Karpas',fs:10},{at:[33.6,34.55],text:'MER MÉDITERRANÉE',fs:12}],
+  markers:[
+    {at:[33.36,35.17],label:'Nicosie (capitale divisée)',color:W,r:5.5,dx:8,dy:-8},
+    {at:[33.32,35.34],label:'Kyrenia / Girne',color:R,r:4,dx:-8,dy:-6,anchor:'end'},
+    {at:[33.94,35.12],label:'Famagouste',color:R,r:4,dx:8,dy:-4},
+    {at:[33.97,35.09],label:'Varosha (ville fantôme)',color:R,r:3.5,dx:8,dy:12},
+    {at:[32.99,35.2],label:'Morphou / Güzelyurt',color:R,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[33.63,34.92],label:'Larnaca',color:B,r:4,dx:-8,dy:12,anchor:'end'},
+    {at:[33.04,34.68],label:'Limassol',color:B,r:4,dx:-8,dy:-8,anchor:'end'},
+    {at:[32.42,34.77],label:'Paphos',color:B,r:4,dx:8,dy:4},
+    {at:[32.92,34.6],label:'Akrotiri (base britannique)',color:P,r:0.01,dx:0,dy:26,anchor:'middle'},
+    {at:[33.78,35.0],label:'Dhekelia (base britannique)',color:P,r:0.01,dx:30,dy:18},
+    {at:[32.6,35.17],label:'Kokkina',color:R,r:3,dx:-6,dy:-8,anchor:'end'},
+  ],
+  lk:1.05, lpos:'tl', legend:[{text:'République de Chypre (membre de l\u2019UE)',color:B},{text:'Nord occupé par la Turquie depuis 1974',color:R},{text:'Bases souveraines britanniques',color:P}]});
+}
 console.log('ok', set);
