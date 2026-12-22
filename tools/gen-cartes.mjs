@@ -4146,4 +4146,34 @@ map({ name:'gn-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rot
   ],
   lk:1.05, lpos:'bl', legend:[{text:'Congrès européens (1648-1815)',color:Y},{text:'Conférences des guerres mondiales',color:O},{text:'Guerre froide',color:B},{text:'Après 1990',color:G},{text:'Médiations du Golfe et de l\'Égypte',color:P},{text:'Négociations de 2026',color:R},{text:'Capitales de la diplomatie multilatérale',color:W}]});
 }
+if (set === 'routessoie') {
+const R='#ff5a5f', O='#ffa24a', Y='#ffd84a', B='#5ec2ff', G='#7bd389', W='#fff', P='#c58cff';
+map({ name:'nr-monde', res:'110m', w:1100, h:600, proj:d3.geoNaturalEarth1().rotate([-30,0]), title:'Les nouvelles routes de la soie : corridors terrestres, route maritime et grands projets', k:1.4,
+  fills:[{ids:['156'],color:R,op:0.45},{ids:['380','591'],color:P,op:0.5}],
+  lines:[
+    {coords:[[108.9,34.3],[103.8,36.1],[87.6,43.8],[80.4,44.2],[76.9,43.2],[71.4,51.2],[61.4,55.2],[37.6,55.75],[27.6,53.9],[21.0,52.2],[13.4,52.5],[6.76,51.43]],color:O,width:2.6},
+    {coords:[[75.99,39.47],[74.5,36.3],[73.05,33.69],[67.0,30.2],[62.33,25.13]],color:O,width:2.2,dash:'6 4'},
+    {coords:[[121.5,31.2],[119.3,26.1],[114.2,22.3],[109,12],[104.0,1.3],[98,5.5],[81.12,6.12],[73,8],[62.33,25.13],[57,20],[50,13],[43.15,11.6],[43,12.8],[38,20],[32.5,29.9],[32.3,31.3],[28,34],[23.6,37.9],[18,40],[12.3,45.4]],color:B,width:2.6,dash:'8 4'},
+    {coords:[[43,12.8],[48,4],[39.67,-4.05]],color:B,width:2,dash:'8 4'},
+  ],
+  labels:[{at:[-25,28],text:'ATLANTIQUE',fs:11},{at:[75,-25],text:'OCÉAN INDIEN',fs:11},{at:[-115,-20],text:'PACIFIQUE',fs:11},{at:[60,47],text:'Ceinture terrestre',fs:10},{at:[68,-4],text:'Route maritime',fs:10}],
+  markers:[
+    {at:[108.9,34.3],label:'Xi\'an',color:W,r:4,dx:8,dy:10},
+    {at:[71.4,51.2],label:'Astana 2013',color:Y,r:4,dx:8,dy:-6},
+    {at:[80.4,44.2],label:'Khorgos',color:W,r:3.5,dx:8,dy:12},
+    {at:[6.76,51.43],label:'Duisbourg',color:W,r:3.5,dx:-8,dy:-6,anchor:'end'},
+    {at:[23.6,37.9],label:'Le Pirée',color:G,r:4,dx:8,dy:10},
+    {at:[43.15,11.6],label:'Djibouti',color:G,r:4,dx:8,dy:10},
+    {at:[62.33,25.13],label:'Gwadar (CPEC)',color:G,r:4,dx:-8,dy:14,anchor:'end'},
+    {at:[81.12,6.12],label:'Hambantota',color:R,r:4,dx:8,dy:12},
+    {at:[39.67,-4.05],label:'Mombasa',color:G,r:4,dx:8,dy:4},
+    {at:[102.6,17.97],label:'Vientiane',color:G,r:3.5,dx:8,dy:-4},
+    {at:[106.8,-6.2],label:'Jakarta-Bandung',color:G,r:3.5,dx:8,dy:10},
+    {at:[106.8,-6.2],label:'Jakarta 2013',color:Y,r:0,dx:8,dy:-4},
+    {at:[-77.27,-11.58],label:'Chancay',color:G,r:4,dx:8,dy:4},
+    {at:[-79.9,9.0],label:'Panama (sortie 2025)',color:P,r:4,dx:8,dy:-6},
+    {at:[12.5,41.9],label:'Italie (sortie 2023)',color:P,r:3.5,dx:-8,dy:12,anchor:'end'},
+  ],
+  lk:1.05, lpos:'bl', legend:[{text:'Chine',color:R},{text:'Ceinture économique terrestre',color:O},{text:'Route maritime de la soie',color:B},{text:'Grands ports et projets',color:G},{text:'Lancement en 2013',color:Y},{text:'Pays sortis de l\'initiative',color:P},{text:'Hambantota, symbole du « piège de la dette »',color:R}]});
+}
 console.log('ok', set);
