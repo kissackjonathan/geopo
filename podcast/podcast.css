@@ -1,0 +1,29 @@
+/* ---------- Podcast ---------- */
+.pod-lecteur h2 { margin: 6px 0 8px; font-size: 20px; line-height: 1.25; }
+.pod-lecteur > p { color: var(--muted); font-size: 15px; margin: 0 0 14px; }
+.pod-barre { width: 100%; height: 28px; margin: 0; accent-color: var(--accent); }
+.pod-durees { display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.pod-commandes { display: grid; grid-template-columns: 1fr 1fr auto 1fr 1fr; align-items: center; justify-items: center; margin: 10px 0 4px; }
+.pod-commandes button { min-width: 48px; min-height: 48px; border: 0; background: none; color: inherit; font: inherit; font-weight: 600; }
+.pod-commandes #pod-jouer { grid-column: 3; width: 68px; height: 68px; border-radius: 50%; background: var(--accent); color: #04111d; font-size: 24px; }
+.pod-commandes #pod-recul { grid-column: 2; }
+.pod-commandes #pod-avance { grid-column: 4; }
+.pod-commandes #pod-vitesse { grid-column: 5; color: var(--accent); }
+#podcast .pod-erreur { color: #ff9b8f; margin: 8px 0 0; }
+#podcast .pod-erreur:empty, #podcast-message:empty { display: none; }
+.pod-soustitre { font-size: 17px; margin: 22px 0 8px; }
+.pod-chapitres { border-top: 1px solid var(--line); margin-top: 14px; }
+.pod-chapitre { display: flex; gap: 12px; width: 100%; min-height: 44px; align-items: center; padding: 8px 0; border: 0; border-bottom: 1px solid var(--line); background: none; color: inherit; font: inherit; font-size: 16px; text-align: left; }
+.pod-chapitre:last-child { border-bottom: 0; }
+.pod-temps { flex: none; width: 48px; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.pod-chapitre.actif { color: var(--accent); font-weight: 600; }
+.pod-texte { margin-top: 14px; }
+.pod-texte summary { min-height: 32px; font-weight: 600; cursor: pointer; }
+.pod-texte h3 { margin: 22px 0 8px; font-size: 17px; }
+.pod-texte h4 { margin: 14px 0 4px; font-size: 14.5px; }
+.pod-texte ul { padding-left: 20px; margin: 0; }
+.pod-texte li { margin: 4px 0; overflow-wrap: anywhere; }
+.pod-texte a { color: var(--accent); }
+.pod-replique { margin: 0 -8px; padding: 6px 8px; border-radius: 8px; font-size: 16px; line-height: 1.5; cursor: pointer; }
+.pod-replique.actif { background: var(--line); }
+.pod-episode { display: flex; flex-direction: column; gap: 4px; width: 100%; margin-bottom: 12px; color: inherit; font: inherit; text-align: left; }

@@ -15,6 +15,7 @@ function show() {
   document.body.classList.toggle('sur-carte', target.id === 'carte');
   if (target.id === 'carte') GeopoCarte.afficher(route === 'carte' ? arg : null);
   if (target.id === 'marches') GeopoMarches.afficher();
+  if (target.id === 'podcast') GeopoPodcast.afficher();
   if (target.id === 'base') showBase(route === 'cours' ? arg : null);
   window.scrollTo(0, 0);
 }

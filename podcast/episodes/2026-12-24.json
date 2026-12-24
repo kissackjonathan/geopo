@@ -1,0 +1,1144 @@
+{
+ "sections": [
+  {
+   "t": 0.0,
+   "titre": "Opening",
+   "repliques": [
+    {
+     "t": 2.2,
+     "qui": "Ines",
+     "texte": "Good afternoon. It's Thursday the twenty-fourth of December, 2026, Christmas Eve, and this is Geopo. I'm Ines Bouchaour."
+    },
+    {
+     "t": 10.43,
+     "qui": "John",
+     "texte": "And I'm John, doctor in geopolitics. We should say straight away that we're two characters with synthetic voices, reading a script that's been researched from published sources. The arguments, though, are real enough."
+    },
+    {
+     "t": 24.18,
+     "qui": "Ines",
+     "texte": "We'll go theatre by theatre. Ukraine and Russia, the Middle East, China and the chip war, Africa, the Caribbean, then the economy and the state of democratic politics. And each time we'll ask the same three things. Where do matters stand? What's happened these last few days? And does it actually change anything?"
+    },
+    {
+     "t": 42.54,
+     "qui": "John",
+     "texte": "Which is the question the daily news never quite has time for."
+    },
+    {
+     "t": 45.81,
+     "qui": "Ines",
+     "texte": "And then we'll finish with an argument about a strait. Could China be strangled at Malacca? John thinks not."
+    },
+    {
+     "t": 51.94,
+     "qui": "John",
+     "texte": "John thinks it's more complicated than that."
+    },
+    {
+     "t": 54.35,
+     "qui": "Ines",
+     "texte": "John always does."
+    }
+   ]
+  },
+  {
+   "t": 55.94,
+   "titre": "Ukraine and Russia",
+   "repliques": [
+    {
+     "t": 58.14,
+     "qui": "Ines",
+     "texte": "So, Ukraine, because as we speak there's a truce. It began last night. Forty-eight hours, until the end of tomorrow, with two more pauses to follow, one over New Year and one for Orthodox Christmas in early January. How much weight should we put on it?"
+    },
+    {
+     "t": 72.38,
+     "qui": "John",
+     "texte": "Not a great deal, I'm afraid. And look at how it began. In the hours before it took effect, Russia fired at least seventy-six missiles and two hundred and forty drones. That's Volodymyr Zelensky's count. Ukrainian officials say at least twenty people were killed."
+    },
+    {
+     "t": 89.51,
+     "qui": "Ines",
+     "texte": "And he says he'd warned Donald Trump that it was coming."
+    },
+    {
+     "t": 92.17,
+     "qui": "John",
+     "texte": "He did, and Trump confirms it. He says he asked the Russians not to go ahead. They went ahead."
+    },
+    {
+     "t": 98.66,
+     "qui": "Ines",
+     "texte": "What about the truce itself? This morning Moscow was already claiming three hundred and forty-six Ukrainian violations."
+    },
+    {
+     "t": 105.86,
+     "qui": "John",
+     "texte": "Yes, and I'd be wary of that number, as I'd be of any figure that one side in a war publishes about the other before breakfast. The Ukrainian mappers at DeepState describe isolated drone strikes and some artillery, but no massed assaults. So it's quieter. It isn't quiet."
+    },
+    {
+     "t": 123.53,
+     "qui": "Ines",
+     "texte": "And here's what I find revealing. Kyiv has proposed joining the three pauses together, one unbroken ceasefire into January. Today the European Union, France, Germany, Italy, Poland and Britain all backed the idea. And the Kremlin's answer is that no extension has been discussed."
+    },
+    {
+     "t": 140.12,
+     "qui": "John",
+     "texte": "Because the two things are politically quite different. Two days lets soldiers sleep. But two weeks? After two weeks, somebody has to take responsibility for starting the war again. That's what Moscow is avoiding."
+    },
+    {
+     "t": 154.2,
+     "qui": "Ines",
+     "texte": "Let me turn to the ground, though, because the discrepancy there is extraordinary. General Gerasimov claims Russia has taken more than eight thousand three hundred square kilometres this year. The Institute for the Study of War puts it at about a hundred and six."
+    },
+    {
+     "t": 169.99,
+     "qui": "John",
+     "texte": "Careful with that one, Ines. The institute counts net change, and its method is conservative. Other independent mappers come out higher. The Black Bird Group, in Finland, had a net Russian gain of five hundred and sixty-two square kilometres up to November. DeepState had roughly a thousand."
+    },
+    {
+     "t": 189.71,
+     "qui": "Ines",
+     "texte": "Fine, take the thousand. Take the figure that's worst for Kyiv. Moscow's claim is still eight times bigger. And on the Finnish count, the same period last year was over four thousand two hundred. So whichever map you prefer, the Russian advance has very nearly stopped."
+    },
+    {
+     "t": 205.62,
+     "qui": "John",
+     "texte": "On land, yes, I'd agree with that. But the war has moved. It's gone into the depth of both countries, and above all it's gone to the bridges. Russia is hitting the big crossings over the Dnipro. Ukraine says it struck the Kerch bridge more than twenty times on Sunday alone."
+    },
+    {
+     "t": 222.73,
+     "qui": "Ines",
+     "texte": "And on Tuesday there was something new. Ukraine used its own ballistic missile, the FP-7, against a military target in occupied Kherson. Zelensky called it the first fully effective strike with a home-grown ballistic missile. Now, if they can repeat that, and it's a real if, it matters enormously. A weapon you build yourself doesn't need permission from Washington."
+    },
+    {
+     "t": 246.03,
+     "qui": "John",
+     "texte": "Well, that brings us to Washington. Because for me the most important event of the week was a sentence. Jared Kushner, who's leading the American mediation, told Politico that the United States can only assess a security guarantee for Ukraine once, and I quote, the full framework is understood. By which he means that Europe and Russia have to come to an understanding first."
+    },
+    {
+     "t": 269.91,
+     "qui": "Ines",
+     "texte": "But think about what that does. The guarantee is there to protect Ukraine from Russia. If it depends on Europe settling with Russia, then all Moscow has to do is not settle."
+    },
+    {
+     "t": 279.84,
+     "qui": "John",
+     "texte": "That's the critics' case, and it's a strong one. Can I put the other side, though? A guarantee with no wider order around it may be a guarantee that nobody honours. The settlement of 1815 lasted partly because France, which had lost, was let back into the concert within three years. The settlement of 1919 failed partly because Germany and Russia were both left outside."
+    },
+    {
+     "t": 304.43,
+     "qui": "Ines",
+     "texte": "France had been beaten, John! Paris was occupied. You'd be readmitting a power that hasn't been defeated and is still shooting."
+    },
+    {
+     "t": 312.6,
+     "qui": "John",
+     "texte": "I'm not recommending it. I'm saying the American argument isn't foolish. What's wrong with it is the timing, and that's exactly what Lithuania and Sweden are objecting to. Lithuania's ambassador in Brussels says, stop the war, and then we'll talk about architecture."
+    },
+    {
+     "t": 328.97,
+     "qui": "Ines",
+     "texte": "Meanwhile the Europeans have been getting on with things. Last Friday, Ukraine and Moldova opened the last two clusters of their membership talks. Hungary and Slovakia dropped their objections. So all six are now open."
+    },
+    {
+     "t": 342.76,
+     "qui": "John",
+     "texte": "Open, not closed. And Hungary, Slovakia and the Czech Republic still won't join the loan of forty-five billion euros for Ukraine next year. So the process is moving rather faster than the money."
+    },
+    {
+     "t": 355.71,
+     "qui": "Ines",
+     "texte": "One more thing, and it's not in Ukraine at all. Serbia. The death toll from the explosions on the twelfth of December, at an explosives plant outside Belgrade, has reached twenty. It was one of the very few places in Europe that still made TNT. And American intelligence believes Russian military intelligence was behind it."
+    },
+    {
+     "t": 375.7,
+     "qui": "John",
+     "texte": "Believes, yes, and the assessment is described as preliminary. The Kremlin says the accusation is empty, and the Serbian investigators haven't given a cause. We really mustn't get ahead of them. But suppose it were confirmed. Serbia isn't in NATO. It's refused to sanction Moscow. What it did do, in October, was vote out Aleksandar Vucic. You'd be looking at an attack on a friend who'd started to drift away."
+    },
+    {
+     "t": 403.4,
+     "qui": "Ines",
+     "texte": "And that would frighten people a good deal more than an attack on an enemy."
+    },
+    {
+     "t": 407.67,
+     "qui": "John",
+     "texte": "It would. So, does the week change the situation? The front, no. The truce, probably not, although I'd love to be wrong. What's changed is the order in which the diplomacy is meant to happen. So watch tomorrow night. Does anyone extend it?"
+    }
+   ]
+  },
+  {
+   "t": 423.75,
+   "titre": "The Middle East",
+   "repliques": [
+    {
+     "t": 425.95,
+     "qui": "Ines",
+     "texte": "The Middle East. The war with Iran is coming up to its tenth month, so let's just recall the sequence. The American and Israeli air campaign began on the twenty-eighth of February, and Iran closed the Strait of Hormuz. In June there was a memorandum, with Pakistan mediating. It collapsed on the eighth of July, and within a week the American blockade of Iranian ports was back."
+    },
+    {
+     "t": 448.56,
+     "qui": "John",
+     "texte": "And that's where we've been ever since. It isn't peace, and it isn't quite full-scale war. It's two blockades facing each other. Iran obstructs the strait, and the Americans obstruct Iran."
+    },
+    {
+     "t": 460.33,
+     "qui": "Ines",
+     "texte": "On Tuesday, at Mar-a-Lago, Trump met the new Israeli prime minister, Gadi Eisenkot, for the first time. And afterwards he said there was no immediate plan for new strikes. But he also said that Iran had about a week of oil left, and that he'd act if Tehran didn't, in his words, virtually surrender. He's promised a decision in January."
+    },
+    {
+     "t": 480.03,
+     "qui": "John",
+     "texte": "The week of oil is his claim, and I haven't seen anything public that supports it. What is reported is that Iran's oil exports by sea have fallen to nothing, and that's about a third of the state's budget. But running out of money and running out of oil aren't the same thing."
+    },
+    {
+     "t": 496.68,
+     "qui": "Ines",
+     "texte": "No. And the change in Jerusalem matters. Eisenkot's a former chief of staff, he took office on the tenth of December, and according to Axios he doesn't think there's an imminent threat that would justify another round. Meanwhile Benjamin Netanyahu is telling people that he'd ordered a strike on Iran just before he left, and that Eisenkot cancelled it. Which Eisenkot denies."
+    },
+    {
+     "t": 518.29,
+     "qui": "John",
+     "texte": "It's an astonishing thing for a former prime minister to say out loud. But I wouldn't take Eisenkot for a dove. On Monday he said there'd be no compromises on an Iranian bomb. He differs from Netanyahu about urgency, and about method. I don't think he differs much about the goal."
+    },
+    {
+     "t": 536.51,
+     "qui": "Ines",
+     "texte": "Now, Hormuz, because the figures flying around contradict one another. If you count ships, traffic is about a quarter of normal, perhaps less. But if you count barrels, it looks much better. Vortexa, the tracking firm, had crude flows early this month at about sixty per cent of the level before the war. Marco Rubio says eighty."
+    },
+    {
+     "t": 556.1,
+     "qui": "John",
+     "texte": "So how can both be true? A quarter of the ships and sixty per cent of the oil?"
+    },
+    {
+     "t": 561.18,
+     "qui": "Ines",
+     "texte": "Because the big tankers are getting through, some with American help, some with their transponders switched off, and ordinary shipping is staying away. So the oil partly flows, and the trade doesn't. And it's still dangerous. Two more tankers have just been attacked off Oman, and one of those strikes caused several casualties."
+    },
+    {
+     "t": 580.78,
+     "qui": "John",
+     "texte": "And yet the price has eased. Brent's at about ninety dollars today. It fell more than three per cent yesterday, once Trump had played down the idea of a strike."
+    },
+    {
+     "t": 590.97,
+     "qui": "Ines",
+     "texte": "Against about seventy-two before the war."
+    },
+    {
+     "t": 592.98,
+     "qui": "John",
+     "texte": "Right, so it's painful, but it isn't the catastrophe people were predicting in March. Part of the reason is China, and we'll come to that."
+    },
+    {
+     "t": 601.56,
+     "qui": "Ines",
+     "texte": "There's one hopeful sign. A senior United Nations official, Jorge Moreira da Silva, was in Tehran on Tuesday, and he spoke of clear progress on a mechanism for the strait. He did add that it would start once there's a political agreement."
+    },
+    {
+     "t": 615.81,
+     "qui": "John",
+     "texte": "So the caterers are ready and the couple aren't speaking."
+    },
+    {
+     "t": 619.26,
+     "qui": "Ines",
+     "texte": "That's unkind! And it isn't useless, you know. In 2022 the Black Sea grain deal showed that people who are at war can sometimes agree about ships, when they can't agree about anything else."
+    },
+    {
+     "t": 631.58,
+     "qui": "John",
+     "texte": "That's fair, I'll take that back. What about the Saudis, though? Because that's the new element this week, and I don't think it's had enough attention."
+    },
+    {
+     "t": 640.32,
+     "qui": "Ines",
+     "texte": "Yes. The Houthis, in Yemen, say they've attacked oil facilities in Saudi Arabia, including a refinery in Riyadh. That hasn't been independently verified. The Saudi side says it intercepted drones over the capital on Wednesday evening. If that front really opens up again, it matters for oil, because the pipeline that lets the Saudis avoid Hormuz comes out on the Red Sea, at Yanbu. And the Houthis say they've hit the refinery there too."
+    },
+    {
+     "t": 666.62,
+     "qui": "John",
+     "texte": "So the way round the first chokepoint runs straight into the second."
+    },
+    {
+     "t": 670.77,
+     "qui": "Ines",
+     "texte": "Exactly. Now, Gaza. The new Israeli defence minister, Avigdor Liberman, has given the Board of Peace, the body that oversees the American plan, ninety days to disarm Hamas. After that, he says, Israel will do it by all means at its disposal."
+    },
+    {
+     "t": 685.66,
+     "qui": "John",
+     "texte": "That takes us to late March. But he does look rather alone, doesn't he? The board hasn't endorsed the deadline. And the Jerusalem Post says Eisenkot himself had talked about eighteen months."
+    },
+    {
+     "t": 697.55,
+     "qui": "Ines",
+     "texte": "And there's a quarrel about what disarming even means. Hamas says the agreement in July requires it to put its weapons in storage. The board's envoy says they have to be permanently disabled."
+    },
+    {
+     "t": 708.93,
+     "qui": "John",
+     "texte": "You know, that's not a quibble. In Northern Ireland they argued for years about the word decommissioning. What got them through it, in the end, was an independent commission that both sides could live with. In Gaza, the force that might play that part hasn't deployed yet. They're hoping for a few hundred Moroccan soldiers in Rafah by early February."
+    },
+    {
+     "t": 730.39,
+     "qui": "Ines",
+     "texte": "And all the while people are dying. The health ministry in Gaza counts at least one thousand eight hundred and twenty Palestinians killed since the ceasefire began, in October of last year. Since the ceasefire."
+    },
+    {
+     "t": 743.3,
+     "qui": "John",
+     "texte": "Yes."
+    },
+    {
+     "t": 743.98,
+     "qui": "Ines",
+     "texte": "And Lebanon, briefly. The United Nations force in the south has been there since 1978, and its mandate ends next week, on the thirty-first. Emmanuel Macron was just there, visiting the French troops, and he wants a new multinational mission to follow it. For the moment there isn't one."
+    },
+    {
+     "t": 761.89,
+     "qui": "John",
+     "texte": "So does the week change the situation? I'd say the risk of an American strike before the new year has gone down. But nothing underneath has moved. There are still two blockades, there are no talks scheduled between Washington and Tehran, and there are two deadlines. January for Iran, March for Gaza."
+    }
+   ]
+  },
+  {
+   "t": 782.27,
+   "titre": "China, Taiwan and the chip war",
+   "repliques": [
+    {
+     "t": 784.47,
+     "qui": "John",
+     "texte": "China, then, and this has been moving by the hour. On Monday the House of Representatives passed a law on exporting advanced chips. Three hundred and thirty-one votes to none. The Senate had already passed it unanimously."
+    },
+    {
+     "t": 799.72,
+     "qui": "Ines",
+     "texte": "This is a Congress that can't agree on what day it is."
+    },
+    {
+     "t": 802.47,
+     "qui": "John",
+     "texte": "Quite. So it tells you something. The law would keep the most advanced processors for artificial intelligence, Nvidia's Blackwell for instance, out of China. The makers would have to be able to verify where their chips are, so they can't quietly travel on. And Congress would get to see the licence applications before they're approved."
+    },
+    {
+     "t": 823.91,
+     "qui": "Ines",
+     "texte": "And there's a scandal behind it. A firm in Singapore, called Megaspeed, is suspected of diverting billions of dollars' worth of Nvidia equipment to China. The Commerce Secretary, Howard Lutnick, spent last Thursday trying to explain to senators why it had never been put on the blacklist."
+    },
+    {
+     "t": 840.86,
+     "qui": "John",
+     "texte": "But here's the twist. The president may not want this law. According to the Wall Street Journal, he's warned that it could set off a large-scale trade war. And yesterday his own administration announced that the trade truce with Beijing would be extended by six months, to the tenth of July."
+    },
+    {
+     "t": 858.65,
+     "qui": "Ines",
+     "texte": "So on Monday Congress tightens the screw, and on Wednesday the White House signs up for six more months of calm."
+    },
+    {
+     "t": 865.24,
+     "qui": "John",
+     "texte": "And he's got until the first of January to sign the thing or veto it. Beijing said again today that if it becomes law, there'll be resolute countermeasures. Everyone understands what that means. It means rare earths. China dominates the refining, and it's shown that it's willing to use that."
+    },
+    {
+     "t": 883.32,
+     "qui": "Ines",
+     "texte": "Could he veto it, though? With a vote of three hundred and thirty-one to nil?"
+    },
+    {
+     "t": 887.32,
+     "qui": "John",
+     "texte": "He could, and he'd very probably be overridden. Congress has just done it to him, last week, on the Epstein papers. So he's rather trapped. If he signs, he puts the truce at risk. If he vetoes, he risks a humiliation."
+    },
+    {
+     "t": 902.03,
+     "qui": "Ines",
+     "texte": "What interests me is what it says about Washington. Trump's approach has been transactional. He let Nvidia sell a lesser chip, the H200, in return for a quarter of the proceeds. And Congress is saying, hang on, you don't sell national security on commission."
+    },
+    {
+     "t": 918.0,
+     "qui": "John",
+     "texte": "I like that as a description. I'm less sure it works as a policy. Controls buy you time. But they also teach the other side to make what it can't buy. The Europeans, the Japanese and the Chinese all objected to this law, and you don't often see those three in the same queue."
+    },
+    {
+     "t": 935.18,
+     "qui": "Ines",
+     "texte": "But time might be exactly what you want. If the race that matters gets decided in the next five years, a delay of three is worth a fortune."
+    },
+    {
+     "t": 942.83,
+     "qui": "John",
+     "texte": "If it's decided in the next five years. Your whole argument's resting on that."
+    },
+    {
+     "t": 947.35,
+     "qui": "Ines",
+     "texte": "It is. And I can't prove it. Nobody can. But let me give you something on Taiwan, because there's a number here I found surprising. From January to November, Taipei counted two thousand five hundred and fifty-eight Chinese military flights near the island. In the same months last year, it was nearly five thousand."
+    },
+    {
+     "t": 966.75,
+     "qui": "John",
+     "texte": "So it's halved. And you're about to tell me that's bad news."
+    },
+    {
+     "t": 970.26,
+     "qui": "Ines",
+     "texte": "I'm about to tell you it isn't good news. A Taiwanese defence institute has looked at what's actually flying. There are fewer aircraft, but the mix is more serious. Bombers and refuelling planes turned up in twenty-one of this year's thirty-six joint patrols. Last year bombers took part on just three days. And there's more activity to the east of the island, which is where help would come from."
+    },
+    {
+     "t": 992.37,
+     "qui": "John",
+     "texte": "So less noise and more rehearsal. That's plausible. I'd only say, we're reading intentions from flight patterns. It might equally be that Beijing wanted a calm year, with so many summits in it. The same evidence fits both."
+    },
+    {
+     "t": 1007.0,
+     "qui": "Ines",
+     "texte": "It does. I'd still rather plan for mine."
+    }
+   ]
+  },
+  {
+   "t": 1009.64,
+   "titre": "Africa",
+   "repliques": [
+    {
+     "t": 1011.84,
+     "qui": "Ines",
+     "texte": "Let's go to Africa, and to the war that gets the least attention for its size. In Sudan, the army and the Rapid Support Forces have been fighting since April 2023. The United Nations has documented more than two thousand two hundred civilian deaths just between January and October of this year. And about sixteen hundred of those were caused by drones."
+    },
+    {
+     "t": 1033.91,
+     "qui": "John",
+     "texte": "That's nearly three quarters. We were told, weren't we, that precise weapons would make war more discriminate?"
+    },
+    {
+     "t": 1040.61,
+     "qui": "Ines",
+     "texte": "We were. And last Saturday there were strikes on Nyala, in Darfur, that reportedly killed dozens of people. One hit a market in a displacement camp. Another hit young men who were playing football."
+    },
+    {
+     "t": 1052.91,
+     "qui": "John",
+     "texte": "And it's spreading."
+    },
+    {
+     "t": 1054.1,
+     "qui": "Ines",
+     "texte": "It is. The Rapid Support Forces and their allies are pushing into Blue Nile state, in the south-east, right up against Ethiopia. The United Nations now says nearly three hundred and eighty thousand people have been forced to flee there."
+    },
+    {
+     "t": 1067.93,
+     "qui": "John",
+     "texte": "And that border is what worries me most. Khartoum and Addis Ababa accuse each other of backing armed groups, and there are troops building up on both sides. A United Nations official told the Security Council on Monday that a single spark could ignite the tinderbox. If Ethiopia gets drawn in, and Eritrea with it, then you've got one war running from Darfur to the Red Sea."
+    },
+    {
+     "t": 1092.26,
+     "qui": "Ines",
+     "texte": "With fewer and fewer people trying to stop it. The Emirates walked out of the mediating group this month. They've long been accused of arming the Rapid Support Forces, and they deny it."
+    },
+    {
+     "t": 1103.13,
+     "qui": "John",
+     "texte": "Then there's eastern Congo. The Security Council has renewed the peacekeeping mission for a year, and it's allowed for a small base in South Kivu, which the mission had left in 2024. It's partly there to monitor a ceasefire. And the Russian delegate said, there is nothing to monitor."
+    },
+    {
+     "t": 1122.05,
+     "qui": "Ines",
+     "texte": "Which is cynical, and also not completely wrong. Kinshasa will only accept a humanitarian pause if Rwanda commits to it in public, and Rwanda won't. And there's an Ebola epidemic in the middle of all this. More than five thousand people had died of it by early November."
+    },
+    {
+     "t": 1138.08,
+     "qui": "John",
+     "texte": "Kenya, at least, has just declared its own outbreak over. So it can be done, where there's no war in the way."
+    }
+   ]
+  },
+  {
+   "t": 1145.75,
+   "titre": "The Caribbean",
+   "repliques": [
+    {
+     "t": 1147.95,
+     "qui": "Ines",
+     "texte": "Across the Atlantic now, to Cuba. American forces are exercising nearby, including around Guantanamo. And last Friday Trump said something very dramatic and positive was going to happen there within two years. Then he said it might go faster than that."
+    },
+    {
+     "t": 1162.88,
+     "qui": "John",
+     "texte": "And one has to take it seriously, because of January. American forces went into Venezuela and seized Nicolas Maduro. Since then Cuba's lost its Venezuelan oil, and it's been living under something close to a fuel blockade. President Diaz-Canel says he doesn't want a confrontation, and he's promised hell on earth to anyone who invades."
+    },
+    {
+     "t": 1184.54,
+     "qui": "Ines",
+     "texte": "The New York Times says the Cuban leaders are being pressed to go into exile. But the officials quoted in the American press also say that nothing's imminent."
+    },
+    {
+     "t": 1193.45,
+     "qui": "John",
+     "texte": "I think Caracas is a misleading precedent, actually. They took out one man and left his deputies in charge. In Cuba you'd be taking apart a party that's governed since 1959. That's a very different job. Senator Jack Reed calls it an invitation to disaster, and I think he's right. The first day would be easy. It's the thousandth day I'd worry about."
+    },
+    {
+     "t": 1216.99,
+     "qui": "Ines",
+     "texte": "So for now it's pressure, and not invasion. But do you notice the pattern? Iran, Venezuela, Cuba. Each time, the weapon is the same. You stop the fuel, at sea."
+    },
+    {
+     "t": 1227.21,
+     "qui": "John",
+     "texte": "Hold on to that. We'll need it for Malacca."
+    }
+   ]
+  },
+  {
+   "t": 1230.58,
+   "titre": "The economy",
+   "repliques": [
+    {
+     "t": 1232.78,
+     "qui": "John",
+     "texte": "The economy, fairly quickly. On the ninth of December the Federal Reserve raised rates by a quarter of a point, so they're now between four and four and a quarter per cent. And seventeen of its eighteen policymakers expect at least two more rises next year."
+    },
+    {
+     "t": 1249.39,
+     "qui": "Ines",
+     "texte": "And it's an awkward moment to do it. Underlying inflation is about three and a quarter per cent, and the target's two, so I understand the impulse. But the economy lost six thousand jobs in November."
+    },
+    {
+     "t": 1260.98,
+     "qui": "John",
+     "texte": "The textbook says you should look through an oil shock. It pushes prices up once, and then it's over. The trouble is that ordinary people don't look through it, they just see the bill. And after what happened in 2021, I suspect the Fed would rather be called harsh than be called asleep."
+    },
+    {
+     "t": 1279.6,
+     "qui": "Ines",
+     "texte": "And spare a thought for everybody else. If you're a country that imports oil and borrows in dollars, you're being squeezed from both sides."
+    },
+    {
+     "t": 1287.44,
+     "qui": "John",
+     "texte": "There's one bit of good news, and I think it'll matter for longer. On the sixteenth, India and the European Union signed their free trade agreement. It took nineteen years, on and off. India's going to cut or remove duties on more than ninety-six per cent of European goods, by value."
+    },
+    {
+     "t": 1305.26,
+     "qui": "Ines",
+     "texte": "And it's not really about wine and olive oil, is it? Those are two big powers who are nervous about American tariffs, and nervous about depending on China, and they're taking out insurance with each other."
+    },
+    {
+     "t": 1316.82,
+     "qui": "John",
+     "texte": "Yes. Although it hasn't come into force yet. Brussels is hoping for the first half of next year."
+    }
+   ]
+  },
+  {
+   "t": 1323.32,
+   "titre": "Democracy and politics",
+   "repliques": [
+    {
+     "t": 1325.52,
+     "qui": "Ines",
+     "texte": "Politics, and Germany first. Since the eighth of December, for the first time, a German state has had a premier from the far-right Alternative for Germany. It's Saxony-Anhalt, and his name is Ulrich Siegmund. Last Friday the upper house of parliament asked for a working group to look at whether the party could be banned. Twelve of the sixteen states were in favour. And Chancellor Merz has said no."
+    },
+    {
+     "t": 1350.24,
+     "qui": "John",
+     "texte": "His argument is that the states already have all the information, and they can go to the Constitutional Court themselves if they want to. And that a ban doesn't replace beating them politically. But he's not soft on them. He said that deporting people for their origin and the colour of their skin is nothing other than ethnic cleansing."
+    },
+    {
+     "t": 1371.23,
+     "qui": "Ines",
+     "texte": "Well, that's exactly my difficulty. If you really believe that's what they want, how do you refuse even to study the remedy that the constitution gives you?"
+    },
+    {
+     "t": 1379.84,
+     "qui": "John",
+     "texte": "Because you think it'd fail. And if it fails, you've handed them the greatest victory of their lives. The court hasn't banned a party since 1956. In 2017 it refused to ban a neo-Nazi party, because it was too small to be dangerous. And now you've got one that's so big that banning it would tell millions of people their vote doesn't count."
+    },
+    {
+     "t": 1402.5,
+     "qui": "Ines",
+     "texte": "So first it's too small to ban, and then it's too big."
+    },
+    {
+     "t": 1405.09,
+     "qui": "John",
+     "texte": "And there might have been about a fortnight in between. No, I don't have a good answer to that one."
+    },
+    {
+     "t": 1411.01,
+     "qui": "Ines",
+     "texte": "And one more institution in trouble. Yesterday Catherine Pollard, from Guyana, was sworn in as interim Secretary-General of the United Nations. Interim, because after eleven rounds of voting the Security Council couldn't agree on who should replace Antonio Guterres. She's only there until the end of February."
+    },
+    {
+     "t": 1429.93,
+     "qui": "John",
+     "texte": "The last time anyone held that office on an acting basis was 1961. Dag Hammarskjold had been killed in a plane crash. This time nobody's died. They just couldn't choose."
+    }
+   ]
+  },
+  {
+   "t": 1442.33,
+   "titre": "Debate: can China be strangled at Malacca?",
+   "repliques": [
+    {
+     "t": 1444.53,
+     "qui": "Ines",
+     "texte": "All right. Malacca. In November 2003, Hu Jintao is supposed to have warned his party that certain great powers wanted to control the strait. The Chinese press called it the Malacca dilemma, and the name stuck. So, could China be strangled there? I'm going to say the danger's real."
+    },
+    {
+     "t": 1461.74,
+     "qui": "John",
+     "texte": "And I'm going to say it's mostly a misunderstanding. But set the scene first."
+    },
+    {
+     "t": 1466.73,
+     "qui": "Ines",
+     "texte": "Think of a funnel. It's about nine hundred kilometres long, between Sumatra and the Malay peninsula, and at the narrow end, off Singapore, it's less than three kilometres across. In the first half of last year, twenty-three million barrels of oil went through it every day. That's more than went through Hormuz."
+    },
+    {
+     "t": 1484.29,
+     "qui": "John",
+     "texte": "And how much of that is China's?"
+    },
+    {
+     "t": 1485.95,
+     "qui": "Ines",
+     "texte": "About forty-eight per cent of the crude, so nearly eight million barrels a day. Now, you'll often read that eighty per cent of China's oil imports come through Malacca. But if you do the sum, eight million out of about eleven and a half, it's closer to two thirds. Which is still enormous. And it's a place where China has no base and no ally. The American navy's been using Singapore since 1990, and India's sitting at the northern entrance, on the Andaman Islands."
+    },
+    {
+     "t": 1513.3,
+     "qui": "John",
+     "texte": "I don't dispute any of that. But let me start with some history, because somebody has already tried this. In 1511, Afonso de Albuquerque took the city of Malacca for Portugal. And a few years later, an apothecary called Tome Pires wrote a marvellous line. Whoever is lord of Malacca has his hand on the throat of Venice."
+    },
+    {
+     "t": 1535.25,
+     "qui": "Ines",
+     "texte": "Thank you. That's my case, five hundred years early."
+    },
+    {
+     "t": 1538.01,
+     "qui": "John",
+     "texte": "But what happened next? The Muslim merchants just went somewhere else. They went to Aceh, they went to Johor, they went to Banten. And within a few decades, pepper was coming up the Red Sea to the Mediterranean again, and Venice was still in business. Albuquerque had captured a port. He hadn't captured the trade. So that's my first point. A chokepoint's only as tight as the alternatives let it be."
+    },
+    {
+     "t": 1563.68,
+     "qui": "Ines",
+     "texte": "It's a lovely story, but pepper could wait a year for the monsoon. A refinery can't. And think what the Portuguese didn't have. Today, one American destroyer can identify a tanker, follow it, and board it, anywhere in the Indian Ocean. We've watched them do it this year! In April they were stopping Iranian tankers off Sri Lanka and Malaysia, thousands of kilometres from the Gulf. And Iran's exports by sea are now reported at zero. You're asking whether an oil blockade can work. Well, there's one working."
+    },
+    {
+     "t": 1593.06,
+     "qui": "John",
+     "texte": "Against Iran. Iran's a middling power, with a handful of oil terminals, and it's at one end of the journey. China's the biggest trading nation on earth, and it's at the other end. To blockade Iran, you watch a few ports. To blockade China at Malacca, you've got to sort through a hundred thousand ships a year, and work out which cargoes are Chinese. And a cargo of oil can be sold three times before it lands."
+    },
+    {
+     "t": 1619.6,
+     "qui": "Ines",
+     "texte": "But that's been answered. Sean Mirski, in 2013, and I think it's still the most careful thing written on this. He imagined two rings. There's an outer ring, at the straits, where ships are inspected and given a sort of digital certificate. The British did something very like it in both world wars. And then there's an inner ring, close to the Chinese coast, with submarines and mines. It's laborious. It isn't impossible."
+    },
+    {
+     "t": 1644.74,
+     "qui": "John",
+     "texte": "No, but finish the argument, Ines. He says it only works in very narrow circumstances. It has to be a long war, over vital interests, and the region has to think that China started it. And you need a coalition. India, Japan, and Russia. He says no blockade of China has ever succeeded without Russia going along with it. So where, this Christmas, is the Russia that would go along with it?"
+    },
+    {
+     "t": 1670.45,
+     "qui": "Ines",
+     "texte": "Yes. All right. That's your best point, and I'll give it to you. Moscow would sell Beijing every barrel it could move."
+    },
+    {
+     "t": 1677.45,
+     "qui": "John",
+     "texte": "And then there's the map. You don't have to use Malacca. You can go further south, through Lombok and Makassar. The water's deeper, and it costs a big tanker two or three days. So now you've got to close those as well. And those run straight through Indonesia, which is a proud, non-aligned country of two hundred and eighty million people."
+    },
+    {
+     "t": 1698.63,
+     "qui": "Ines",
+     "texte": "But a detour doesn't get you away from the navy. A distant blockade follows the ship. The strait's just the convenient place to stand. And the routes over land don't save you either. The oil pipeline through Myanmar can carry about four hundred and forty thousand barrels a day, at most, and it runs through a civil war. The corridor through Pakistan is still mostly a plan. It's been twenty-three years since Hu Jintao, and there's still no substitute for the sea."
+    },
+    {
+     "t": 1725.64,
+     "qui": "John",
+     "texte": "No, there's no substitute. But there's a cushion. And this year we found out how thick it is. Honestly, I think 2026 has changed this debate more than any book has. When Hormuz closed, everybody expected China to be the great casualty. And its crude imports did fall. They went from about twelve million barrels a day, at the start of the year, to about seven in June. That's a drop of forty per cent. And China didn't fall over."
+    },
+    {
+     "t": 1754.79,
+     "qui": "Ines",
+     "texte": "Because it was emptying its reserves."
+    },
+    {
+     "t": 1756.74,
+     "qui": "John",
+     "texte": "But it wasn't! That's the remarkable part. The people who study this at Columbia reckon that much of the drop was China simply not adding to its stocks any more. The refineries slowed down. They stopped exporting petrol and diesel. Demand slipped, and electric cars helped with that. And the strategic reserve seems to have been left more or less alone. At the end of last year, they were thought to have about one point four billion barrels in storage."
+    },
+    {
+     "t": 1786.28,
+     "qui": "Ines",
+     "texte": "All right, let's do the sum, then. One point four billion, divided by eight million a day. That's just under six months, before you've rationed anything at all."
+    },
+    {
+     "t": 1795.58,
+     "qui": "John",
+     "texte": "Six months."
+    },
+    {
+     "t": 1796.64,
+     "qui": "Ines",
+     "texte": "Which is a very long time to hold your breath. I admit it."
+    },
+    {
+     "t": 1800.03,
+     "qui": "John",
+     "texte": "And it's a race, you see, between two clocks. On one of them, China's running out of oil. On the other, America's running out of friends. Gabriel Collins wrote a piece on this in 2018, and he called an oil blockade of China tactically tempting, but strategically flawed. His point was that the blockader's position might fall apart before the blockade had time to work. Because who else gets their oil through that strait? Japan does. South Korea does. You'd be hurting your own allies first."
+    },
+    {
+     "t": 1832.37,
+     "qui": "Ines",
+     "texte": "Now, let me use your own evidence against you. You say China absorbed a drop of forty per cent. But it did that in something like normal conditions. It still had Russian oil, and Brazilian oil, and African oil, arriving by sea. Its factories were still exporting. A war over Taiwan takes all of that away on the same day. And actually, I think everyone's looking at the wrong cargo. Everyone looks at the oil coming in. I'd look at the goods going out."
+    },
+    {
+     "t": 1860.48,
+     "qui": "John",
+     "texte": "Go on."
+    },
+    {
+     "t": 1861.25,
+     "qui": "Ines",
+     "texte": "There's an estimate from a think tank in Washington, the C S I S. In 2024, China had about nine hundred and sixty billion dollars of trade going through Malacca. You can store oil in a cavern. You can't store your exports in a cavern. If they don't leave, the factory closes."
+    },
+    {
+     "t": 1878.6,
+     "qui": "John",
+     "texte": "You know, that's a much better argument than the oil. I wish people made it more often. Because then it isn't the army that runs dry. It's jobs, in Guangdong and Zhejiang. It's people being sent home."
+    },
+    {
+     "t": 1891.44,
+     "qui": "Ines",
+     "texte": "And the Party's legitimacy rests, at least in part, on prosperity. It can't shrug that off."
+    },
+    {
+     "t": 1896.53,
+     "qui": "John",
+     "texte": "It can't. But then ask yourself what it would do instead. Because there's a precedent, and it's not a comforting one. In the summer of 1941, Washington froze Japan's assets, and in practice cut off its oil. The idea was to restrain Tokyo. But the Japanese navy worked out that it had perhaps two years of fuel, and that it got weaker every month it waited. Within five months it had attacked Pearl Harbor. By February it was in Singapore."
+    },
+    {
+     "t": 1925.22,
+     "qui": "Ines",
+     "texte": "So the embargo produced the war it was meant to prevent."
+    },
+    {
+     "t": 1928.29,
+     "qui": "John",
+     "texte": "Well, it didn't produce the ambition. Japan was already deep inside China by then. But I think it produced the timetable. If a great power really believes it's being strangled, it may not give in. It may lash out while it still can. That's my problem with the whole metaphor. It assumes that the throat just sits there."
+    },
+    {
+     "t": 1949.21,
+     "qui": "Ines",
+     "texte": "Then let me restate my case, because you've made me improve it. I'm not saying a blockade would defeat China. I'm saying the possibility of one makes China hesitate. And it explains so much! The pipelines, the stockpiles, the port at Gwadar, the base in Djibouti, the biggest navy in the world by number of ships. You don't spend that kind of money because of a myth."
+    },
+    {
+     "t": 1971.15,
+     "qui": "John",
+     "texte": "People spend that kind of money because of a fear. But yes, I accept that. It deters, as long as nobody ever has to use it. And there's a cost, too. Every time Washington shows that it can stop somebody's oil at sea, whether that's Iran's or Venezuela's or Cuba's, it's telling Beijing to build more ships. And it's telling everyone else that free passage is a favour, and not a right."
+    },
+    {
+     "t": 1994.89,
+     "qui": "Ines",
+     "texte": "Oh, there I agree with you completely. And it's already happening. In April, Indonesia's finance minister wondered aloud about charging a toll at Malacca, to be shared with Malaysia and Singapore. Just as Iran was doing at Hormuz."
+    },
+    {
+     "t": 2008.97,
+     "qui": "John",
+     "texte": "And his own foreign minister slapped him down."
+    },
+    {
+     "t": 2011.83,
+     "qui": "Ines",
+     "texte": "He did, and Singapore said absolutely not. Because Singapore knows what it lives on. The convention on the law of the sea guarantees passage through straits like that one. It was a bargain. The coastal states gave up some control, and in return they had their waters recognised. But if the great powers start treating that as optional, then sooner or later the small ones are going to send a bill."
+    },
+    {
+     "t": 2035.81,
+     "qui": "John",
+     "texte": "And then it stops being China's Malacca dilemma, and it becomes everybody's."
+    },
+    {
+     "t": 2040.53,
+     "qui": "Ines",
+     "texte": "So where have we got to? Can China be strangled at Malacca?"
+    },
+    {
+     "t": 2044.08,
+     "qui": "John",
+     "texte": "You first."
+    },
+    {
+     "t": 2044.86,
+     "qui": "Ines",
+     "texte": "It can be hurt, and hurt badly, but more through what it sells than through the oil it buys. And only in a long war, with a coalition that doesn't exist at the moment. Strangled? No. I've moved."
+    },
+    {
+     "t": 2056.43,
+     "qui": "John",
+     "texte": "And I've moved too. I came in calling it a misunderstanding, and I don't think that's quite right. The threat may never be carried out, but the fear of it has shaped Chinese strategy for twenty years, and that's real enough. If you want to know whether the balance is shifting, I'd watch three things. The size of China's stockpile, what Indonesia decides, and what India does on those islands."
+    }
+   ]
+  },
+  {
+   "t": 2081.18,
+   "titre": "Closing",
+   "repliques": [
+    {
+     "t": 2083.38,
+     "qui": "Ines",
+     "texte": "That's where we'll leave it. There are three dates to keep in mind. Tomorrow night, when the truce in Ukraine is due to run out. The first of January, which is Trump's deadline on the chip law. And then January itself, when he's promised a decision on Iran."
+    },
+    {
+     "t": 2097.62,
+     "qui": "John",
+     "texte": "Our sources are listed alongside the episode. And where we've given you an estimate, do please treat it as one."
+    },
+    {
+     "t": 2104.72,
+     "qui": "Ines",
+     "texte": "This has been Geopo. If you're celebrating tonight, happy Christmas."
+    },
+    {
+     "t": 2108.65,
+     "qui": "John",
+     "texte": "Happy Christmas, Ines. Until next time."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Ukraine and Russia",
+   "lignes": [
+    [
+     [
+      "ISW, 22 Dec. (Kyiv Post)",
+      "https://www.kyivpost.com/post/93714"
+     ],
+     " and ",
+     [
+      "ISW, 18 Dec. (Critical Threats)",
+      "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026"
+     ]
+    ],
+    [
+     [
+      "Territorial counts compared (Project Leaflet)",
+      "https://www.projectleaflet.com/post/ukraine-front-line-december-2026-mid-month-update-8-100-claimed-and-83-counted"
+     ]
+    ],
+    [
+     [
+      "Holiday truces (AP / PBS)",
+      "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+     ],
+     ", ",
+     [
+      "live report (Yahoo News UK)",
+      "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-041457436.html"
+     ]
+    ],
+    [
+     [
+      "Kushner statement (Euromaidan Press, after Politico)",
+      "https://euromaidanpress.com/2026/12/22/first-europes-understanding-with-russia-then-maybe-a-guarantee-for-ukraine-kushner-says/"
+     ]
+    ],
+    [
+     [
+      "EU accession clusters (IntelliNews)",
+      "https://www.intellinews.com/eu-clears-ukraine-moldova-to-open-final-accession-clusters-as-hungary-slovakia-relent/"
+     ]
+    ],
+    [
+     "Serbia: ",
+     [
+      "RFE/RL",
+      "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+     ],
+     ", ",
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement"
+     ]
+    ],
+    [
+     "Truce: ",
+     [
+      "Euromaidan Press, 24 Dec.",
+      "https://euromaidanpress.com/2026/12/24/christmas-truce-begins-after-russia-fires-at-least-76-missiles-at-ukraine-moscow-claims-346-ukrainian-violations-while-a-frontline-ukrainian-city-reports-a-first-day-blackout-after-a-russian-strike/"
+     ],
+     ", ",
+     [
+      "Al Jazeera, 24 Dec.",
+      "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Middle East",
+   "lignes": [
+    [
+     [
+      "AP, Mideast news, 24 Dec. (News4JAX)",
+      "https://www.news4jax.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
+     ],
+     ", ",
+     [
+      "Oil prices, 24 Dec. (Reuters via AOL)",
+      "https://www.aol.co.uk/articles/oil-prices-drop-supply-fears-014338000.html"
+     ]
+    ],
+    [
+     [
+      "Trump and Eisenkot (Axios)",
+      "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+     ],
+     ", ",
+     [
+      "ABC News",
+      "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403"
+     ],
+     ", ",
+     [
+      "Just Security, Early Edition 22 Dec.",
+      "https://www.justsecurity.org/180354/early-edition-december-22-2026/"
+     ]
+    ],
+    [
+     "Hormuz: ",
+     [
+      "situation report 21 Dec.",
+      "https://thehormuzstrait.com/strait-of-hormuz-sitrep-21-dec-2026/"
+     ],
+     ", ",
+     [
+      "straits.live",
+      "https://straits.live/"
+     ],
+     ", ",
+     [
+      "timeline",
+      "https://hormuz.now/timeline"
+     ],
+     ", ",
+     [
+      "UN mechanism (Middle East Eye)",
+      "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks"
+     ]
+    ],
+    [
+     "Gaza: ",
+     [
+      "Long War Journal",
+      "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
+     ],
+     ", ",
+     [
+      "The Defense Post",
+      "https://thedefensepost.com/2026/12/21/israel-hamas-three-months-disarm/"
+     ]
+    ],
+    [
+     "Lebanon: ",
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops"
+     ],
+     " (headline only)"
+    ]
+   ]
+  },
+  {
+   "titre": "China, Taiwan and chips",
+   "lignes": [
+    [
+     [
+      "Trade truce and chip law (The Next Web, 24 Dec.)",
+      "https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill"
+     ],
+     ", ",
+     [
+      "Trump's warning (Quartz, after the Wall Street Journal)",
+      "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326"
+     ]
+    ],
+    [
+     [
+      "Epstein veto override (Bloomberg Government)",
+      "https://news.bgov.com/bloomberg-government-news/congress-overrides-epstein-veto-in-major-gop-rebuff-to-trump"
+     ],
+     " (headline only)"
+    ],
+    [
+     [
+      "Manufacturing Dive",
+      "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+     ],
+     ", ",
+     [
+      "CBS News",
+      "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+     ],
+     ", ",
+     [
+      "Express Gazette",
+      "https://www.express-gazette.com/technology-ai/china-threatens-countermeasures-after-congress-passes-new-ai-chip-export-curbs-313352"
+     ]
+    ],
+    [
+     [
+      "Taiwan sorties (Zona Militar)",
+      "https://www.zona-militar.com/en/2026/12/21/taiwan-records-a-48-drop-in-chinese-military-aircraft-sorties-near-the-island-but-detects-more-complex-air-operations"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Africa",
+   "lignes": [
+    [
+     "Sudan: ",
+     [
+      "UN News",
+      "https://news.un.org/en/story/2026/12/1169038"
+     ],
+     ", ",
+     [
+      "The National",
+      "https://www.thenationalnews.com/news/2026/12/21/un-warns-of-sudan-war-drawing-in-neighbouring-countries-as-fighting-intensifies/"
+     ]
+    ],
+    [
+     "Congo: ",
+     [
+      "UN press release, resolution 2845",
+      "https://press.un.org/en/2026/sc16550.doc.htm"
+     ],
+     ", ",
+     [
+      "Security Council Report",
+      "https://www.securitycouncilreport.org/monthly-forecast/2026-12/democratic-republic-of-the-congo-36.php"
+     ],
+     ", ",
+     [
+      "Critical Threats",
+      "https://www.criticalthreats.org/briefs/congo-war-security-review"
+     ]
+    ],
+    [
+     "Libya: ",
+     [
+      "The National",
+      "https://thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief"
+     ],
+     " (headline only)"
+    ],
+    [
+     "Blue Nile displacement (UN News, 23 Dec.) and end of Kenya's Ebola outbreak (UN News, 23 Dec.): headlines only"
+    ]
+   ]
+  },
+  {
+   "titre": "Caribbean",
+   "lignes": [
+    [
+     [
+      "Arab News / AFP",
+      "https://www.arabnews.com/world/us-holds-military-drills-near-cuba-as-tensions-grow-3017444"
+     ],
+     ", ",
+     [
+      "2026 Cuban crisis (Wikipedia)",
+      "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Economy",
+   "lignes": [
+    [
+     [
+      "Fed decision (Facet)",
+      "https://facet.com/investing/fed-december-2026-rate-hike-2027-outlook/"
+     ],
+     ", ",
+     [
+      "EU-India agreement (Latin Times)",
+      "https://www.latintimes.com/eu-india-free-trade-agreement-signed-602990"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Democracy and politics",
+   "lignes": [
+    [
+     [
+      "AfD ban (Newsworm / AFP)",
+      "https://www.newsworm.de/news/merz-rejects-bundesrats-call-for-working-group-on-afd-ban"
+     ],
+     ", ",
+     [
+      "Siegmund (Latin Times)",
+      "https://www.latintimes.com/germany-afd-premier-excluded-regional-leaders-talks-602600"
+     ]
+    ],
+    [
+     "UN: ",
+     [
+      "The National",
+      "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+     ],
+     ", ",
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Malacca debate",
+   "lignes": [
+    [
+     "Geopo course \"Le détroit de Malacca\" (EIA figures, history, tolls, piracy, pipelines)"
+    ],
+    [
+     [
+      "Sean Mirski, \"Stranglehold\", 2013 (Carnegie)",
+      "https://carnegieendowment.org/posts/2013/02/stranglehold-the-context-conduct-and-consequences-of-an-american-naval-blockade-of-china?lang=en"
+     ]
+    ],
+    [
+     [
+      "Gabriel Collins, Naval War College Review, 2018",
+      "https://digital-commons.usnwc.edu/nwc-review/vol71/iss2/6/"
+     ],
+     " (abstract)"
+    ],
+    [
+     [
+      "China and the 2026 oil shock (Eurasia Review)",
+      "https://www.eurasiareview.com/31082026-the-quiet-stabilizer-how-china-managed-the-hormuz-oil-shock-and-what-it-means-for-everyone-else-analysis/"
+     ],
+     ", ",
+     [
+      "Global Finance, 17 Dec. (CSIS figures)",
+      "https://gfmag.com/economics-policy-regulation/hormuz-turmoil-raises-specter-of-malacca-transit-fees/"
+     ]
+    ],
+    [
+     "Historical comparisons (1815, 1919, 1941, Northern Ireland, German party bans) come from general knowledge, with no source checked for this episode."
+    ]
+   ]
+  }
+ ]
+}
