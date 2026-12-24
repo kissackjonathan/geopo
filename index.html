@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="carte/carte.css">
   <link rel="stylesheet" href="marches/marches.css">
+  <link rel="stylesheet" href="podcast/podcast.css">
 </head>
 <body>
   <header class="topbar">
@@ -55,13 +56,31 @@
     </section>
 
     <section id="podcast" class="page" data-title="Podcast" hidden>
-      <div class="card hero">
-        <div class="globe" aria-hidden="true">🎙️</div>
-        <h2>Podcast des dernières 24 h</h2>
-        <p>Un bouton pour générer un épisode audio à partir de l'actualité géopolitique : X, Reuters et la presse.</p>
-        <button class="primary" disabled>Générer l'épisode du jour</button>
-        <span class="badge">Arrive aux jours 4 et 5</span>
+      <p id="podcast-message">Chargement…</p>
+      <div id="pod-lecteur" class="card pod-lecteur" hidden>
+        <span id="pod-date" class="cours-card-fam"></span>
+        <h2 id="pod-titre"></h2>
+        <p id="pod-resume"></p>
+        <input id="pod-barre" class="pod-barre" type="range" min="0" max="1" step="1" value="0" aria-label="Position dans l'épisode">
+        <div class="pod-durees"><span id="pod-ecoule">0:00</span><span id="pod-reste"></span></div>
+        <div class="pod-commandes">
+          <button id="pod-recul" type="button" aria-label="Reculer de 15 secondes">−15 s</button>
+          <button id="pod-jouer" type="button" aria-label="Lire">▶</button>
+          <button id="pod-avance" type="button" aria-label="Avancer de 30 secondes">+30 s</button>
+          <button id="pod-vitesse" type="button" aria-label="Vitesse de lecture">1×</button>
+        </div>
+        <p id="pod-erreur" class="pod-erreur" role="alert"></p>
+        <div id="pod-chapitres" class="pod-chapitres"></div>
       </div>
+      <details id="pod-texte" class="card pod-texte">
+        <summary>Texte de l'épisode et sources</summary>
+        <div id="pod-texte-corps" lang="en"></div>
+      </details>
+      <div id="podcast-autres" hidden>
+        <h2 class="pod-soustitre">Épisodes précédents</h2>
+        <div id="podcast-liste"></div>
+      </div>
+      <p class="small">Ines et John sont des personnages aux voix de synthèse. Épisodes préparés par IA à partir de sources publiées. Voix : Supertonic 3.</p>
     </section>
   </main>
 
@@ -79,6 +98,7 @@
   <script src="carte/territoires.js"></script>
   <script src="carte/carte.js"></script>
   <script src="marches/marches.js"></script>
+  <script src="podcast/podcast.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

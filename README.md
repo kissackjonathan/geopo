@@ -31,4 +31,8 @@ Les cartes SVG sont générées par `tools/gen-cartes.mjs`.
 - Le robot lit Yahoo Finance (métaux, énergie, actions, indices, bitcoin) et FRED, avec la Fed de New York en secours (taux de la Fed) toutes les heures, dans la même tâche que la carte, et écrit `marches.json` dans la branche `data`. Yahoo Finance n'est pas une API officielle : en cas de panne, l'app garde la dernière valeur avec sa date.
 - `marches/marches.json` est la copie de secours.
 
-Crédits : Natural Earth (frontières, vue française), Banque mondiale (CC BY 4.0), FMI, SIPRI, Wikidata (CC0), [The GDELT Project](https://www.gdeltproject.org/), mledoze/countries (ODbL).
+## Podcast
+- `podcast/podcast.js` est le lecteur ; `podcast/episodes.json` la liste ; `podcast/episodes/` l'audio et le texte minuté de chaque épisode (les 24 derniers).
+- Fabriquer un épisode (Python, gratuit, sans clé) : `pip install -r tools/podcast/requirements.txt`, écrire `script.txt` (sections `## Titre`, répliques `I: …` pour Ines et `J: …` pour John), puis lancer `tools/podcast/audio.py`, `verifier.py` et `publier.py`. Le mode d'emploi est en tête de chaque fichier ; les noms mal prononcés se corrigent dans `commun.py`.
+
+Crédits : voix Supertonic 3 (Supertone, licence MIT jointe au modèle) via sherpa-onnx, Natural Earth (frontières, vue française), Banque mondiale (CC BY 4.0), FMI, SIPRI, Wikidata (CC0), [The GDELT Project](https://www.gdeltproject.org/), mledoze/countries (ODbL).

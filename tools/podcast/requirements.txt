@@ -1,0 +1,4 @@
+sherpa-onnx
+soundfile
+scipy
+numpy

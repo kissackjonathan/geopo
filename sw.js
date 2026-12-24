@@ -1,5 +1,5 @@
 // Bump this version each time the app files change, so phones pick up the update.
-const CACHE = 'geopo-v120';
+const CACHE = 'geopo-v121';
 const DATA = 'https://raw.githubusercontent.com/kissackjonathan/geopo/data/';
 const ASSETS = [
   './',
@@ -9,6 +9,7 @@ const ASSETS = [
   'carte/vendor.js', 'carte/reference.js', 'carte/controle.js', 'carte/zones.json', 'carte/territoires.js', 'carte/carte.js', 'carte/carte.css', 'carte/monde.json',
   'carte/data/actu.json', 'carte/data/pays.json',
   'marches/marches.js', 'marches/marches.css', 'marches/marches.json',
+  'podcast/podcast.js', 'podcast/podcast.css', 'podcast/episodes.json',
   'cours/catalogue.js',
   'cours/mers.html',
   'cours/petrole.html',
@@ -187,6 +188,8 @@ self.addEventListener('activate', e => {
 // Network first (so live data stays fresh), cache as fallback when offline.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
+  // Audio is large and read in pieces (range requests): let the browser handle it.
+  if (new URL(e.request.url).pathname.endsWith('.mp3')) return;
   e.respondWith(
     fetch(e.request)
       .then(res => {
