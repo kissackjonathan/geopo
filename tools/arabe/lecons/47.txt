@@ -1,0 +1,26 @@
+intro: Quatrième épisode de conjugaison. J'étais, j'avais, je serai. Avec ces formes, tu peux raconter ton enfance, et parler de tes projets.
+astuce: Une astuce avant les phrases. Au présent, le verbe être n'existe pas. On dit {أنا تَعْبان|ana ta3ben}, mot à mot, moi fatigué. Mais au passé, il faut {كِنِت|kenet}. {كِنِت تَعْبان|kenet ta3ben}, j'étais fatigué. Et au futur, {رَح كون|ra7 koun}. {رَح كون تَعْبان|ra7 koun ta3ben}, je serai fatigué.
+# phrases
+K > J'étais à la maison hier soir. > كِنِت بِالبَيْت|kenet bel bet|j'étais à la maison ; مْبارِح المَسا.|mbere7 el masa|hier soir
+L > Où étais-tu ? > وَيْن|wen|où ; كِنِت؟|kenet?|étais-tu, à un homme
+K > Tu étais contente ? > كِنْتي|kenti|tu étais, à une femme ; مَبْسوطَة؟|mabsouta?|contente
+L > Le film était beau. > الفيلْم كان|el film ken|le film était ; حِلو.|7elo|beau
+K > La nourriture était délicieuse. > الأكْلِة كانِت|el akleh kenet|le plat était ; طَيّْبِة.|taybeh|délicieux
+L > Nous étions ensemble. > كِنّا|kenna|nous étions ; سَوا.|sawa|ensemble
+K > Les voisins étaient ici. > الجيران كانوا|el jiran keno|les voisins étaient ; هَوْن.|hon|ici
+L > Avant, j'allais à la salle de sport. > قَبِل،|abel,|avant ; كِنِت روح|kenet rou7|j'allais ; عَ النّادي.|3al nede|à la salle de sport
+K > Il jouait au foot chaque jour. > كان يِلْعَب|ken yel3ab|il jouait ; فوتْبول كِلّ يوم.|football kell yom|au foot chaque jour
+L > J'avais un chat. > كان عِنْدي|ken 3endi|j'avais ; بْسَيْنِة.|bsayneh|un chat
+K > Je voulais te parler. > كان بَدّي|ken baddi|je voulais ; إحْكيكي.|e7kiki|te parler, à une femme
+L > Il y avait beaucoup de monde. > كان في|ken fi|il y avait ; ناس كْتير.|nes ktir|beaucoup de monde
+K > Je serai à Beyrouth demain. > رَح كون|ra7 koun|je serai ; بِبَيْروت بُكْرا.|b bayrout bokra|à Beyrouth demain
+L > Le magasin sera fermé. > المَحَلّ رَح يْكون|el ma7all ra7 ykoun|le magasin sera ; مْسَكَّر.|msakkar|fermé
+K > J'aurai du temps après. > رَح يْكون عِنْدي|ra7 ykoun 3endi|j'aurai ; وَقِت بَعْدَيْن.|wa2et ba3den|du temps après
+L > Quand j'étais petite, j'habitais au village. > لَمّا كِنِت زْغيرِة،|lamma kenet zghireh,|quand j'étais petite ; كِنِت عيش بِالضَّيْعَة.|kenet 3ish bel day3a|je vivais au village
+# dialogue
+L > Karim, où habitais-tu quand tu étais petit ? > كَريم،|Karim,| ; وَيْن كِنِت عايِش|wen kenet 3ayesh|où vivais-tu ; لَمّا كِنِت زْغير؟|lamma kenet zghir?|quand tu étais petit
+K > J'habitais au village. Nous avions une grande maison. > كِنِت عايِش بِالضَّيْعَة.|kenet 3ayesh bel day3a.|je vivais au village ; كان عِنّا|ken 3enna|nous avions ; بَيْت كْبير.|bet kbir|une grande maison
+L > Il y avait des animaux ? > كان في|ken fi|il y avait ; حَيَوانات؟|7ayawenet?|des animaux
+K > Oui, il y avait un âne ! J'allais à l'école avec lui. > إيه،|eh,|oui ; كان في حْمار!|ken fi 7mar!|il y avait un âne ; كِنِت روح مَعو|kenet rou7 ma3o|j'allais avec lui ; عَ المَدْرَسِة.|3al madraseh|à l'école
+L > Et maintenant, où est l'âne ? > وهَلّأ،|w halla2,|et maintenant ; وَيْنو الحْمار؟|weno el 7mar?|où est l'âne
+K > Maintenant, j'ai une voiture. Mais l'âne était mieux ! > هَلّأ عِنْدي سِيّارَة.|halla2 3endi siyyara.|maintenant j'ai une voiture ; بَسّ الحْمار|bas el 7mar|mais l'âne ; كان أحْسَن!|ken a7san!|était mieux

@@ -1,0 +1,26 @@
+intro: Troisième épisode de conjugaison, le passé. Manger, aller, voir. Au passé, c'est la fin du mot qui change, plus le début.
+astuce: Une astuce avant les phrases. Voici la musique du passé. Je et tu, à un homme, finissent par t. {أكَلِت|akalet}. Tu, à une femme, finit par ti. {أكَلْتي|akalti}. Nous, c'est na. {أكَلْنا|akalna}. Vous, c'est to. {أكَلْتوا|akalto}. Ils, c'est o. {أكَلوا|akalo}. Et il, c'est le verbe tout nu. {أكَل|akal}.
+# phrases
+K > J'ai mangé chez ma mère. > أكَلِت|akalet|j'ai mangé ; عِنْد إمّي.|3end emmi|chez ma mère
+L > Tu as mangé aujourd'hui ? > أكَلِت|akalet|tu as mangé, à un homme ; اليوم؟|el yom?|aujourd'hui
+K > Tu as mangé tout le fromage ! > أكَلْتي|akalti|tu as mangé, à une femme ; كِلّ الجِبْنِة!|kell el jebneh!|tout le fromage
+L > Elle a mangé une manouché. > أكْلِت|aklet|elle a mangé ; مَنْقوشِة.|man2ousheh|une manouché
+K > Nous avons mangé au restaurant. > أكَلْنا|akalna|nous avons mangé ; بِالمَطْعَم.|bel mat3am|au restaurant
+L > Les enfants ont mangé ? > الوْلاد|el wled|les enfants ; أكَلوا؟|akalo?|ils ont mangé
+K > Je suis allé à la banque. > رِحِت|re7et|je suis allé ; عَ البَنْك.|3al bank|à la banque
+L > Mon père est allé au village. > بَيّي راح|bayyi ra7|mon père est allé ; عَ الضَّيْعَة.|3al day3a|au village
+K > Ma sœur est allée en France. > إخْتي راحِت|ekhti ra7et|ma sœur est allée ; عَ فْرَنْسا.|3a fransa|en France
+L > Nous sommes allés à la mer hier. > رِحْنا عَ البَحِر|re7na 3al ba7er|nous sommes allés à la mer ; مْبارِح.|mbere7|hier
+K > Vous êtes allés au musée ? > رِحْتوا|re7to|vous êtes allés ; عَ المَتْحَف؟|3al mat7af?|au musée
+L > J'ai vu Karim hier. > شِفِت كَريم|shefet Karim|j'ai vu Karim ; مْبارِح.|mbere7|hier
+K > Tu as vu ce film ? > شِفْتي|shefti|tu as vu, à une femme ; هَيْدا الفيلْم؟|hayda el film?|ce film
+L > Ils ont vu la nouvelle maison. > شافوا|shefo|ils ont vu ; البَيْت الجْديد.|el bet el jdid|la nouvelle maison
+K > J'ai parlé avec le patron. > حْكيت|7kit|j'ai parlé ; مَعَ المُدير.|ma3 el moudir|avec le patron
+L > Nous avons parlé une heure. > حْكينا|7kina|nous avons parlé ; ساعَة.|se3a|une heure
+# dialogue
+K > Où êtes-vous allés hier ? > وَيْن رِحْتوا|wen re7to|où êtes-vous allés ; مْبارِح؟|mbere7?|hier
+L > Nous sommes allés à Byblos, et nous avons mangé du poisson. > رِحْنا عَ جْبَيْل،|re7na 3a jbeil,|nous sommes allés à Byblos ; وأكَلْنا سَمَك.|w akalna samak|et nous avons mangé du poisson
+K > Et tu as vu la mer ? > وشِفْتي|w shefti|et tu as vu ; البَحِر؟|el ba7er?|la mer
+L > Oui ! Et j'ai vu ton frère là-bas. > إيه!|eh!|oui ; وشِفِت خَيَّك|w shefet khayyak|et j'ai vu ton frère ; هونيك.|honik|là-bas
+K > Mon frère ? Il a dit qu'il était au travail ! > خَيّي؟|khayyi?|mon frère ; قال هُوِّ|el huwwe|il a dit qu'il était ; بِالشِّغِل!|bel sheghel!|au travail
+L > Non, il est allé à la plage, et il a mangé une glace ! > لأ،|la2,|non ; راح عَ البَحِر|ra7 3al ba7er|il est allé à la mer ; وأكَل بوظَة!|w akal bouza!|et il a mangé une glace

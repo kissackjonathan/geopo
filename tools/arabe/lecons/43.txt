@@ -1,4 +1,4 @@
-intro: Dernier épisode du cours. Donner ton avis, être d'accord, relancer la discussion. Avec ça, tu peux tenir une vraie conversation à Beyrouth.
+intro: Troisième épisode pour tenir une conversation. Donner ton avis, être d'accord, relancer la discussion. Avec ça, tu peux tenir une vraie conversation à Beyrouth.
 astuce: Une astuce avant les phrases. Quand tu cherches tes mots, fais comme les Libanais, remplis le silence avec {يَعْني|ya3ni}, c'est-à-dire. Et pour relancer l'autre, dis simplement {وبَعْدَيْن؟|w ba3den?}, et ensuite ?
 # phrases
 L > Qu'en penses-tu ? > شو|shu|quel est ; رَأْيَك؟|ra2yak?|ton avis

@@ -1,0 +1,26 @@
+intro: Deuxième épisode de conjugaison. Aller, voir, dormir, dire. Ce sont des verbes courts, et tu les utilises toute la journée.
+astuce: Une astuce avant les phrases. Pour ces verbes, le début change un peu, mais l'idée reste la même. Je, {بْروح|brou7}. Tu, {بِتْروح|betrou7}. Il, {بيروح|birou7}. Nous, {مِنْروح|menrou7}. Remplace la fin par un autre verbe, et ça marche. {بْشوف|bshouf}, {بِتْشوف|betshouf}, {بيشوف|bishouf}, {مِنْشوف|menshouf}.
+# phrases
+K > Je vais au travail à pied. > بْروح عَ الشِّغِل|brou7 3al sheghel|je vais au travail ; مَشي.|mashi|à pied
+L > Tu vas où ce soir ? > وَيْن بِتْروح|wen betrou7|où vas-tu ; اللَّيْلِة؟|el layleh?|ce soir
+K > Tu vas à la mer en été ? > بِتْروحي عَ البَحِر|betrou7i 3al ba7er|tu vas à la mer, à une femme ; بِالصَّيْف؟|bel sayf?|en été
+L > Mon fils va à l'école. > إبْني بيروح|ebni birou7|mon fils va ; عَ المَدْرَسِة.|3al madraseh|à l'école
+K > Nous allons au Liban chaque année. > مِنْروح عَ لِبْنان|menrou7 3a lebnen|nous allons au Liban ; كِلّ سِنِة.|kell seneh|chaque année
+L > Ils vont au restaurant. > بيروحوا|birou7o|ils vont ; عَ المَطْعَم.|3al mat3am|au restaurant
+K > Je vois la montagne d'ici. > بْشوف الجَبَل|bshouf el jabal|je vois la montagne ; مِن هَوْن.|men hon|d'ici
+L > Tu vois cette maison ? > بِتْشوف|betshouf|tu vois ; هَيْدا البَيْت؟|hayda el bet?|cette maison
+K > Nous voyons nos amis le samedi. > مِنْشوف رِفْقاتْنا|menshouf ref2atna|nous voyons nos amis ; السَّبِت.|el sabet|le samedi
+L > Je dors huit heures. > بْنام|bnem|je dors ; تْمَن ساعات.|tmen se3at|huit heures
+K > Le bébé dort beaucoup. > البَيْبي بينام|el baby binem|le bébé dort ; كْتير.|ktir|beaucoup
+L > Les enfants dorment tôt. > الوْلاد بيناموا|el wled binemo|les enfants dorment ; بَكّير.|bakkir|tôt
+K > Qu'est-ce qu'il dit ? > شو|shu|qu'est-ce que ; بيقول؟|bi2oul?|il dit
+L > Les gens disent qu'il va pleuvoir. > النّاس بيقولوا|el nes bi2oulo|les gens disent ; رَح تْشَتّي.|ra7 tshatti|qu'il va pleuvoir
+K > Nous venons demain. > مْنِجي|mneji|nous venons ; بُكْرا.|bokra|demain
+L > Mes parents viennent en voiture. > أهْلي بْيِجوا|ahli byejo|mes parents viennent ; بِالسِّيّارَة.|bel siyyara|en voiture
+# dialogue
+K > Où allez-vous le dimanche ? > وَيْن بِتْروحوا|wen betrou7o|où allez-vous ; الأحَد؟|el a7ad?|le dimanche
+L > Nous allons à la montagne. Mon frère vient avec nous. > مِنْروح عَ الجَبَل.|menrou7 3al jabal.|nous allons à la montagne ; خَيّي بْيِجي|khayyi byeji|mon frère vient ; مَعْنا.|ma3na|avec nous
+K > Et vous dormez là-bas ? > وبِتْناموا|w betnemo|et vous dormez ; هونيك؟|honik?|là-bas
+L > Non, nous voyons la famille et nous revenons. > لأ،|la2,|non ; مِنْشوف العَيْلِة|menshouf el 3ayleh|nous voyons la famille ; ومْنِرْجَع.|w mnerja3|et nous revenons
+K > Et ta mère, qu'est-ce qu'elle dit ? > وإمِّك،|w emmik,|et ta mère ; شو بِتْقول؟|shu bet2oul?|que dit-elle
+L > Elle dit : mangez encore ! > بِتْقول:|bet2oul:|elle dit ; كِلوا بَعْد!|kelo ba3d!|mangez encore

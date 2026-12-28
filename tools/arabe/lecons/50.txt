@@ -1,0 +1,25 @@
+intro: Septième épisode de conjugaison, l'impératif. Viens, mange, assieds-toi. C'est la forme que tu entends le plus dans une maison libanaise.
+astuce: Une astuce avant les phrases. À un homme, le verbe est court. {روح|rou7}. À une femme, on ajoute i. {روحي|rou7i}. À plusieurs, on ajoute o. {روحوا|rou7o}. Pour interdire, mets {ما|ma}, puis le verbe qui commence par t. {ما تْروح|ma trou7}, n'y va pas. Ce n'est pas impoli, mais ajoute {عْمول مَعْروف|3mol ma3rouf}, s'il te plaît.
+# phrases
+L > Va chez le médecin. > روح|rou7|va ; عِنْد الحَكيم.|3end el 7akim|chez le médecin
+K > Allez à la maison ! > روحوا|rou7o|allez ; عَ البَيْت!|3al bet!|à la maison
+L > Viens ici une minute. > تَعا لَهَوْن|ta3a la hon|viens ici ; دْقيقَة.|d2i2a|une minute
+K > Viens avec moi. > تَعي|ta3i|viens, à une femme ; مَعي.|ma3i|avec moi
+L > Venez manger ! > تَعوا|ta3o|venez ; كِلوا!|kelo!|mangez
+K > Mange un peu. > كِلي|keli|mange, à une femme ; شْوَيّ.|shway|un peu
+L > Bois de l'eau. > شْراب|shrab|bois ; مَيّ.|mayy|de l'eau
+K > Prends ton temps. > خِدي|khedi|prends, à une femme ; وَقْتِك.|wa2tik|ton temps
+L > Regarde la mer ! > شوف|shouf|regarde ; البَحِر!|el ba7er!|la mer
+K > Assieds-toi à côté de moi. > قْعِدي|2e3di|assieds-toi, à une femme ; حَدّي.|7addi|à côté de moi
+L > Écoute cette chanson. > سْماع|sma3|écoute ; هَيْدي الغِنِّيِّة.|haydi el ghenniyyeh|cette chanson
+K > N'y va pas maintenant. > ما تْروحي|ma trou7i|n'y va pas, à une femme ; هَلّأ.|halla2|maintenant
+L > N'oublie pas la clé. > ما تِنْسى|ma tensa|n'oublie pas ; المِفْتاح.|el mefte7|la clé
+L > Attention, n'oublie surtout pas ! > أوعا|ou3a|attention, surtout pas ; تِنْسى!|tensa!|que tu oublies
+L > Allons à la plage ! > خَلّينا نْروح|khallina nrou7|allons ; عَ البَحِر!|3al ba7er!|à la mer
+# dialogue
+L > Karim, viens, assieds-toi ! > كَريم،|Karim,| ; تَعا،|ta3a,|viens ; قْعود!|23oud!|assieds-toi
+K > Merci. Ne te fatigue pas, je t'en prie. > شُكْرا.|shoukran.|merci ; ما تِتْعَبي،|ma tet3abi,|ne te fatigue pas ; عْمِلي مَعْروف.|3meli ma3rouf|s'il te plaît
+L > Prends du café, et mange un gâteau. > خود قَهْوِة،|khod ahweh,|prends du café ; وكول كاتو.|w kol gato|et mange du gâteau
+K > Non merci, je n'ai plus faim. > لأ شُكْرا،|la2 shoukran,|non merci ; شْبِعِت.|shbe3et|je suis rassasié
+L > Écoute-moi. Mange ! > سْماع مِنّي.|sma3 menni.|écoute-moi ; كول!|kol!|mange
+K > D'accord, d'accord, mais ne dis rien à ma mère ! > طَيِّب، طَيِّب،|tayyeb, tayyeb,|d'accord, d'accord ; بَسّ ما تْقولي شي|bas ma t2ouli shi|mais ne dis rien ; لَإمّي!|la emmi!|à ma mère

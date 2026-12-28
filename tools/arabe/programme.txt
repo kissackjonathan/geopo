@@ -669,3 +669,136 @@
 فْهِمِت عْلَيّي؟ | fhemet 3layyi? | tu m'as compris ?
 ما تِعْتَل هَمّ | ma te3tal hamm | ne t'en fais pas
 المُهِمّ | el mohemm | bref, l'important c'est que
+
+## 🔁 Conjuguer et accorder
+# Le présent, personne par personne
+بِكْتُب | bektob | j'écris
+بْتِكْتُب | btektob | tu écris, à un homme, ou elle écrit
+بْتِكِتْبي | bteketbi | tu écris, à une femme
+بْيِكْتُب | byektob | il écrit
+مْنِكْتُب | mnektob | nous écrivons
+بْتِكِتْبوا | bteketbo | vous écrivez
+بْيِكِتْبوا | byeketbo | ils écrivent, elles écrivent
+بِدْرُس / بْتِدْرُس / بْيِدْرُس | bedros / btedros / byedros | j'étudie / tu étudies / il étudie
+مْنِدْرُس / بْيِدِرْسوا | mnedros / byederso | nous étudions / ils étudient
+باكُل / بْتاكُل / بْياكُل | bekol / btekol / byekol | je mange / tu manges / il mange
+مْناكُل / بْتاكْلوا / بْياكْلوا | mnekol / bteklo / byeklo | nous mangeons / vous mangez / ils mangent
+# Le présent des verbes courts
+بْروح / بِتْروح / بِتْروحي | brou7 / betrou7 / betrou7i | je vais / tu vas (m. / f.)
+بيروح / بِتْروح | birou7 / betrou7 | il va / elle va
+مِنْروح / بِتْروحوا / بيروحوا | menrou7 / betrou7o / birou7o | nous allons / vous allez / ils vont
+بْشوف / بِتْشوف / بِتْشوفي | bshouf / betshouf / betshoufi | je vois / tu vois (m. / f.)
+بيشوف / مِنْشوف / بيشوفوا | bishouf / menshouf / bishoufo | il voit / nous voyons / ils voient
+بْنام / بِتْنام / بينام | bnem / betnem / binem | je dors / tu dors / il dort
+مِنْنام / بيناموا | mennem / binemo | nous dormons / ils dorment
+بْقول / بِتْقول / بيقول | b2oul / bet2oul / bi2oul | je dis / tu dis / il dit
+مِنْقول / بيقولوا | men2oul / bi2oulo | nous disons / ils disent
+بِجي / مْنِجي / بْيِجوا | beji / mneji / byejo | je viens / nous venons / ils viennent
+# Le passé, personne par personne
+أكَلِت | akalet | j'ai mangé, ou tu as mangé, à un homme
+أكَلْتي | akalti | tu as mangé, à une femme
+أكَل / أكْلِت | akal / aklet | il a mangé / elle a mangé
+أكَلْنا / أكَلْتوا / أكَلوا | akalna / akalto / akalo | nous avons mangé / vous avez mangé / ils ont mangé
+رِحِت / رِحْتي | re7et / re7ti | je suis allé / tu es allée
+راح / راحِت | ra7 / ra7et | il est allé / elle est allée
+رِحْنا / رِحْتوا / راحوا | re7na / re7to / ra7o | nous sommes allés / vous êtes allés / ils sont allés
+شِفِت / شِفْتي | shefet / shefti | j'ai vu / tu as vu, à une femme
+شاف / شافِت | shef / shefet | il a vu / elle a vu
+شِفْنا / شِفْتوا / شافوا | shefna / shefto / shefo | nous avons vu / vous avez vu / ils ont vu
+حْكيت / حِكي / حْكينا | 7kit / 7eki / 7kina | j'ai parlé / il a parlé / nous avons parlé
+# Être, avoir et raconter avant
+كِنِت / كِنْتي | kenet / kenti | j'étais / tu étais, à une femme
+كان / كانِت | ken / kenet | il était / elle était
+كِنّا / كِنْتوا / كانوا | kenna / kento / keno | nous étions / vous étiez / ils étaient
+كِنِت روح | kenet rou7 | j'allais, avant
+كان يِلْعَب | ken yel3ab | il jouait, avant
+كان عِنْدي | ken 3endi | j'avais
+كان بَدّي | ken baddi | je voulais
+كان في | ken fi | il y avait
+رَح كون | ra7 koun | je serai
+رَح يْكون / رَح تْكون | ra7 ykoun / ra7 tkoun | il sera / elle sera
+رَح يْكون عِنْدي | ra7 ykoun 3endi | j'aurai
+لَمّا كِنِت زْغير | lamma kenet zghir | quand j'étais petit
+هَلّأ | halla2 | maintenant
+# Le futur et l'action en cours
+رَح روح / رَح تْروح / رَح تْروحي | ra7 rou7 / ra7 trou7 / ra7 trou7i | je vais aller / tu vas aller (m. / f.)
+رَح يْروح / رَح تْروح | ra7 yrou7 / ra7 trou7 | il va aller / elle va aller
+رَح نْروح / رَح تْروحوا / رَح يْروحوا | ra7 nrou7 / ra7 trou7o / ra7 yrou7o | nous allons aller / vous allez aller / ils vont aller
+رَح آكُل / رَح ناكُل | ra7 ekol / ra7 nekol | je vais manger / nous allons manger
+رَح إكْتُب / رَح يِكْتُب | ra7 ektob / ra7 yektob | je vais écrire / il va écrire
+عَم باكُل / عَم تاكُل | 3am bekol / 3am tekol | je suis en train de manger / tu es en train de manger
+عَم يِحْكي / عَم تِحْكي | 3am ye7ki / 3am te7ki | il est en train de parler / elle est en train de parler
+عَم نِحْكي / عَم يِحْكوا | 3am ne7ki / 3am ye7ko | nous sommes en train de parler / ils sont en train de parler
+كِنِت عَم باكُل | kenet 3am bekol | j'étais en train de manger
+بَعِد شْوَيّ | ba3ed shway | dans un petit moment
+# Vouloir, pouvoir, devoir
+بَدّو / بَدّا | baddo / badda | il veut / elle veut
+بَدْنا / بَدْكُن / بَدُّن | badna / badkon / baddon | nous voulons / vous voulez / ils veulent
+فِي / فِيّا | fi / fiya | il peut / elle peut
+فينا / فيكُن / فِيُّن | fina / fikon / fiyyon | nous pouvons / vous pouvez / ils peuvent
+بَدّي روح / بَدَّك تْروح | baddi rou7 / baddak trou7 | je veux aller / tu veux aller
+بَدّو يْروح / بَدْنا نْروح | baddo yrou7 / badna nrou7 | il veut aller / nous voulons aller
+فِيي إجي | fiyyi eji | je peux venir
+لازِم إشْتِغِل | lezem eshteghel | je dois travailler
+لازِم تِرْتاح | lezem terte7 | tu dois te reposer
+لازِم نْفِلّ | lezem nfell | nous devons partir
+كان لازِم | ken lezem | il fallait
+حابِب إتْعَلَّم | 7abeb et3allam | j'ai envie d'apprendre
+# Donner un ordre, un conseil
+روح / روحي / روحوا | rou7 / rou7i / rou7o | va (m. / f.) / allez
+تَعا / تَعي / تَعوا | ta3a / ta3i / ta3o | viens (m. / f.) / venez
+كول / كِلي / كِلوا | kol / keli / kelo | mange (m. / f.) / mangez
+شْراب / شْرَبي | shrab / shrabi | bois (m. / f.)
+خود / خِدي / خِدوا | khod / khedi / khedo | prends (m. / f.) / prenez
+شوف / شوفي | shouf / shoufi | regarde (m. / f.)
+قْعود / قْعِدي | 23oud / 2e3di | assieds-toi (m. / f.)
+سْماع / سْمَعي | sma3 / sma3i | écoute (m. / f.)
+ما تْروح / ما تْروحي | ma trou7 / ma trou7i | n'y va pas (m. / f.)
+ما تِنْسى / ما تِنْسي | ma tensa / ma tensi | n'oublie pas (m. / f.)
+أوعا | ou3a | attention, surtout pas
+خَلّينا نْروح | khallina nrou7 | allons-y
+# Dire non au présent, au passé, au futur
+ما بِفْهَم | ma befham | je ne comprends pas
+ما بَدّي | ma baddi | je ne veux pas
+ما فِيي | ma fiyyi | je ne peux pas
+ما عِنْدي | ma 3endi | je n'ai pas
+ما كان عِنْدي | ma ken 3endi | je n'avais pas
+ما أكَلِت | ma akalet | je n'ai pas mangé
+ما رِحْنا | ma re7na | nous ne sommes pas allés
+ما رَح روح | ma ra7 rou7 | je ne vais pas aller
+مِش جوعان / مِش جوعانِة | mesh jou3an / mesh jou3aneh | pas affamé / pas affamée
+مِش عَم إشْتِغِل | mesh 3am eshteghel | je ne suis pas en train de travailler
+ما عِدِت | ma 3edet | je ne fais plus
+بَعْدْني ما | ba3dni ma | je n'ai pas encore
+ما في شي | ma fi shi | il n'y a rien
+ما في حَدا | ma fi 7ada | il n'y a personne
+# Le, la, moi, lui avec un verbe
+بْحِبّو / بْحِبّا | b7ebbo / b7ebba | je l'aime (m. / f.)
+بْحِبَّك / بْحِبِّك | b7ebbak / b7ebbik | je t'aime (m. / f.)
+بْحِبُّن | b7ebbon | je les aime
+بِتْحِبّْني | bet7ebni | tu m'aimes, ou elle m'aime
+شِفْتو / شِفْتا / شِفْتُن | shefto / shefta / shefton | je l'ai vu / je l'ai vue / je les ai vus
+بَعِرْفو / بَعِرْفا | ba3erfo / ba3erfa | je le connais / je la connais
+قِلّي / قِليلي | elli / elili | dis-moi (m. / f.)
+قِلْتِلّو / قِلْتِلّا | eltello / eltella | je lui ai dit (m. / f.)
+عْطيني / عْطيه / عْطيا | 3tini / 3tih / 3tiya | donne-moi / donne-lui, à lui / donne-lui, à elle
+ساعِدْني / ساعْديني | se3edni / se3dini | aide-moi (m. / f.)
+بِحْكيك | be7kik | je te parle, je t'appelle
+جِبْتِلَّك | jebtellak | je t'ai apporté
+ناطِرْني / ناطِرْتَك | neterni / netertak | il m'attend / elle t'attend
+# Les adjectifs, masculin, féminin, pluriel
+كْبير / كْبيرِة / كْبار | kbir / kbireh / kbar | grand / grande / grands
+زْغير / زْغيرِة / زْغار | zghir / zghireh / zghar | petit / petite / petits
+طَويل / طَويلِة / طْوال | tawil / tawileh / twal | long / longue / longs
+جْديد / جْديدِة / جْداد | jdid / jdideh / jdad | nouveau / nouvelle / nouveaux
+مْنيح / مْنيحَة / مْناح | mni7 / mni7a / mna7 | bon / bonne / bons
+حِلو / حِلْوِة / حِلْوين | 7elo / 7elweh / 7elwin | beau / belle / beaux
+تَعْبان / تَعْبانِة / تَعْبانين | ta3ben / ta3beneh / ta3benin | fatigué / fatiguée / fatigués
+مَبْسوط / مَبْسوطَة / مَبْسوطين | mabsout / mabsouta / mabsoutin | content / contente / contents
+لِبْناني / لِبْنانِيِّة / لِبْنانِيّين | lebneni / lebneniyyeh / lebneniyyin | libanais / libanaise / libanais au pluriel
+غَني / غَنِيِّة | ghani / ghaniyyeh | riche
+فَقير / فَقيرِة | fa2ir / fa2ireh | pauvre
+مَشْهور / مَشْهورَة | mashhour / mashhoura | célèbre
+غَريب / غَريبِة | gharib / gharibeh | bizarre
+أحْلى بَيْت | a7la bet | la plus belle maison
+أحْسَن شي | a7san shi | la meilleure chose

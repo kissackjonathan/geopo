@@ -1,0 +1,26 @@
+intro: Cet épisode est sur les adjectifs. Tu en connais déjà beaucoup. Aujourd'hui, on apprend à les accorder, masculin, féminin, pluriel, et à dire le plus beau, le meilleur.
+astuce: Une astuce avant les phrases. Écoute bien la différence. {بَيْت كْبير|bet kbir}, une grande maison. {البَيْت الكْبير|el bet el kbir}, la grande maison. Avec deux fois {ال|el}. Et {البَيْت كْبير|el bet kbir}, la maison est grande. Un seul {ال|el}, et tu as fait une phrase, sans verbe être.
+# phrases
+L > Les enfants sont grands maintenant. > الوْلاد كْبار|el wled kbar|les enfants sont grands ; هَلّأ.|halla2|maintenant
+K > Nous étions petits. > كِنّا|kenna|nous étions ; زْغار.|zghar|petits
+L > La petite maison est belle. > البَيْت الزّْغير|el bet el zghir|la petite maison ; حِلو.|7elo|belle
+K > La route est longue. > الطَّريق|el tari2|la route ; طَويلِة.|tawileh|longue
+L > J'ai des amis nouveaux. > عِنْدي رِفْقات|3endi ref2at|j'ai des amis ; جْداد.|jdad|nouveaux
+K > Les voisins sont de bonnes personnes. > الجيران|el jiran|les voisins ; ناس مْناح.|nes mna7|de bonnes personnes
+L > Tes yeux sont beaux. > عْيونَك|3younak|tes yeux ; حِلْوين.|7elwin|beaux
+K > Nous sommes fatigués aujourd'hui. > نِحْنا تَعْبانين|ne7na ta3benin|nous sommes fatigués ; اليوم.|el yom|aujourd'hui
+L > Vous êtes contents ? > إنْتو|ento|vous ; مَبْسوطين؟|mabsoutin?|contents
+K > Mes grands-parents sont libanais. > جِدّي وسِتّي|jeddi w setti|mon grand-père et ma grand-mère ; لِبْنانِيّين.|lebneniyyin|libanais
+L > Il est riche, mais radin. > هُوِّ غَني،|huwwe ghani,|il est riche ; بَسّ بَخيل.|bas bakhil|mais radin
+K > Ce village est pauvre. > هَيْدي الضَّيْعَة|haydi el day3a|ce village ; فَقيرِة.|fa2ireh|pauvre
+L > Fairuz est très célèbre. > فَيْروز مَشْهورَة|fayrouz mashhoura|Fairuz est célèbre ; كْتير.|ktir|très
+K > C'est une histoire bizarre. > هَيْدي قِصَّة|haydi ossa|c'est une histoire ; غَريبِة.|gharibeh|bizarre
+L > C'est la plus belle maison du village. > هَيْدا أحْلى بَيْت|hayda a7la bet|c'est la plus belle maison ; بِالضَّيْعَة.|bel day3a|du village
+K > La meilleure chose au Liban, c'est la nourriture. > أحْسَن شي بِلِبْنان|a7san shi b lebnen|la meilleure chose au Liban ; الأكِل.|el akel|la nourriture
+# dialogue
+K > Regarde, c'est la photo de ma famille. > شوفي،|shoufi,|regarde ; هَيْدي صورِة عَيْلْتي.|haydi souret 3aylti|c'est la photo de ma famille
+L > Comme vous êtes beaux ! Qui est cette grande fille ? > شو حِلْوين!|shu 7elwin!|comme vous êtes beaux ; مين هَيْدي|min haydi|qui est ; البِنْت الطَّويلِة؟|el benet el tawileh?|cette grande fille
+K > C'est ma sœur. Et les petits, ce sont ses enfants. > هَيْدي إخْتي.|haydi ekhti.|c'est ma sœur ; والزّْغار|w el zghar|et les petits ; وْلادا.|wleda|ses enfants
+L > Et la vieille voiture ? > والسِّيّارَة|w el siyyara|et la voiture ; القَديمِة؟|el adimeh?|vieille
+K > C'est la voiture de mon grand-père. Elle est bizarre, mais célèbre au village ! > هَيْدي سِيّارِة جِدّي.|haydi siyyaret jeddi.|c'est la voiture de mon grand-père ; غَريبِة، بَسّ مَشْهورَة|gharibeh, bas mashhoura|bizarre, mais célèbre ; بِالضَّيْعَة!|bel day3a!|au village
+L > C'est la plus belle photo ! Vous avez l'air contents. > هَيْدي أحْلى صورَة!|haydi a7la soura!|c'est la plus belle photo ; مْبَيَّن إنْتو|mbayyan ento|on voit que vous êtes ; مَبْسوطين.|mabsoutin|contents
