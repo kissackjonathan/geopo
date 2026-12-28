@@ -1,0 +1,23 @@
+intro: Aujourd'hui, on parle des gens, avec gentillesse ou pas. Voici les mots pour décrire le caractère de quelqu'un.
+astuce: Une astuce avant les phrases. Il y a un mot que les Libanais adorent. {مَهْضوم|mahdoum}. Au sens propre, digéré. On le dit d'une personne drôle, mignonne, facile à aimer. Son contraire, c'est {دَمّو تْقيل|dammo t2il}, il a le sang lourd.
+# phrases
+L > Ton fils est très intelligent. > إبْنَك|ebnak|ton fils ; زَكي كْتير.|zaki ktir|très intelligent
+K > Je ne suis pas bête ! > أنا مِش|ana mesh|je ne suis pas ; غَبي!|ghabi!|bête
+L > Ton ami est drôle. > رْفيقَك|rfi2ak|ton ami ; مَهْضوم.|mahdoum|drôle
+K > Ta mère est généreuse. > إمِّك|emmik|ta mère, à une femme ; كَريمِة.|karimeh|généreuse
+L > Il est radin, il ne paie jamais. > هُوِّ بَخيل،|huwwe bakhil,|il est radin ; ما بْيِدْفَع|ma byedfa3|il ne paie pas ; أبَدا.|abadan|jamais
+K > La voisine est gentille. > الجارَة|el jara|la voisine ; لَطيفِة.|latifeh|gentille
+L > Ce sac est lourd. > هَيْدي الشَّنْطَة|haydi el shanta|ce sac ; تْقيلِة.|t2ileh|lourd
+K > Le bruit est agaçant. > الصَّوْت|el sot|le bruit ; مِزْعِج.|mez3ej|agaçant
+L > Tu es fort ! > إنْتَ|enta|toi ; قَوي!|awi!|fort
+K > Mon français est faible. > الفْرَنْساوي تَبَعي|el fransawi taba3i|mon français ; ضْعيف.|d3if|faible
+L > Mon frère est paresseux. > خَيّي|khayyi|mon frère ; كِسْلان.|keslen|paresseux
+K > Il a bon cœur. > قَلْبو|albo|son cœur ; طَيِّب.|tayyeb|bon
+L > Le film était ordinaire. > الفيلِم كان|el film ken|le film était ; عادي.|3adi|ordinaire
+# dialogue
+K > Comment est ton nouveau patron ? > كيف|kif|comment est ; مُديرِك الجْديد؟|moudirik el jdid?|ton nouveau patron
+L > Intelligent, mais très agaçant. > زَكي،|zaki,|intelligent ; بَسّ مِزْعِج|bas mez3ej|mais agaçant ; كْتير.|ktir|très
+K > Et radin ? > وبَخيل؟|w bakhil?|et radin
+L > Oui ! Mais tes amis disent qu'il est gentil. > إيه!|eh!|oui ; بَسّ رِفْقاتَك|bas ref2atak|mais tes amis ; بْيقولوا لَطيف.|by2oulo latif|disent qu'il est gentil
+K > Il a peut-être bon cœur. > يِمْكِن|yemken|peut-être ; قَلْبو طَيِّب.|albo tayyeb|il a bon cœur
+L > Peut-être. Mais toi, tu es plus drôle que lui ! > يِمْكِن.|yemken.|peut-être ; بَسّ إنْتَ|bas enta|mais toi ; مَهْضوم أكْتَر!|mahdoum aktar!|plus drôle

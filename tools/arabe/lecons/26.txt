@@ -1,0 +1,24 @@
+intro: Nouveau thème, en ville. Aujourd'hui, on demande son chemin. Au Liban, personne n'utilise les noms de rues, alors il vaut mieux savoir parler.
+astuce: Une astuce avant les phrases. {دِغْري|deghre} veut dire tout droit. Le mot vient du turc. Et pour attirer l'attention d'un passant, dis {لَوْ سَمَحِت|law sama7et}, s'il te plaît, à un homme, ou {لَوْ سَمَحْتي|law sama7ti}, à une femme.
+# phrases
+L > Tourne à gauche. > لِفّ|leff|tourne ; عَ الشّْمال.|3al shmel|à gauche
+K > Tourne à droite après la banque. > لِفّي عَ اليَمين|leffi 3al yamin|tourne à droite, à une femme ; بَعْد البَنْك.|ba3d el bank|après la banque
+L > Va tout droit. > روح|rou7|va ; دِغْري.|deghre|tout droit
+K > La mer est proche. > البَحِر|el ba7er|la mer ; قَريب.|arib|proche
+L > Est-ce que c'est loin ? > بْعيد|b3id|loin ; مِن هَوْن؟|men hon?|d'ici
+K > Quel est le nom de cette rue ? > شو إسِم|shu esem|quel est le nom ; هَيْدا الشّارِع؟|hayda el shere3?|de cette rue
+L > La route est belle. > الطَّريق|el tari2|la route ; حِلْوِة.|7elweh|belle
+K > Envoie-moi l'adresse. > بْعَتيلي|b3atili|envoie-moi, à une femme ; العِنْوان.|el 3enwen|l'adresse
+L > Ce quartier est cher. > هَيْدي المَنْطَقَة|haydi el manta2a|ce quartier ; غالْيِة.|ghalyeh|cher
+K > Beyrouth est une grande ville. > بَيْروت|bayrout|Beyrouth ; مَدينِة كْبيرِة.|madineh kbireh|une grande ville
+L > Mon village est à la montagne. > ضَيْعْتي|day3ti|mon village ; بِالجَبَل.|bel jabal|à la montagne
+K > De quel pays es-tu ? > مِن أيّا بَلَد|men ayya balad|de quel pays ; إنْتي؟|enti?|toi, à une femme
+L > Le Liban est plus petit que la France. > لِبْنان|lebnen|le Liban ; أزْغَر مِن|azghar men|plus petit que ; فْرَنْسا.|fransa|la France
+K > Sidon est dans le sud du Liban. > صَيْدا|sayda|Sidon ; بِجْنوب لِبْنان.|b jnoub lebnen|au sud du Liban
+# dialogue
+K > S'il te plaît, où est la rue Hamra ? > لَوْ سَمَحْتي،|law sama7ti,|s'il te plaît, à une femme ; وَيْن|wen|où est ; شارِع الحَمْرا؟|shere3 el 7amra?|la rue Hamra
+L > Va tout droit, puis tourne à gauche. > روح دِغْري،|rou7 deghre,|va tout droit ; وبَعْدَيْن|w ba3den|et ensuite ; لِفّ عَ الشّْمال.|leff 3al shmel|tourne à gauche
+K > C'est loin ? > بْعيد؟|b3id?|loin
+L > Non, c'est proche. Dix minutes à pied. > لأ،|la2,|non ; قَريب.|arib.|proche ; عَشِر دْقايِق|3asher d2aye2|dix minutes ; مَشي.|mashi|à pied
+K > Merci ! Je ne suis pas d'ici. > شُكْرا!|shoukran!|merci ; أنا مِش|ana mesh|je ne suis pas ; مِن هَوْن.|men hon|d'ici
+L > Bienvenue au Liban ! > أهْلا وسَهْلا|ahla w sahla|bienvenue ; فيك|fik|à toi ; بِلِبْنان!|b lebnen!|au Liban

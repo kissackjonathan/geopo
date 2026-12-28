@@ -1,0 +1,25 @@
+intro: Le travail. Le bureau, les réunions, les problèmes et, heureusement, la pause.
+astuce: Une astuce avant les phrases. Pour demander à quelqu'un ce qu'il fait dans la vie, dis {شو بْتِشْتِغِل؟|shu bteshteghel?} à un homme, ou {شو بْتِشْتِغْلي؟|shu bteshteghli?} à une femme. Mot à mot, quoi travailles-tu ?
+# phrases
+L > J'aime mon travail. > بْحِبّ|b7eb|j'aime ; شِغْلي.|sheghli|mon travail
+K > Je travaille à la maison. > بِشْتِغِل|beshteghel|je travaille ; بِالبَيْت.|bel bet|à la maison
+L > Le bureau est au premier étage. > المَكْتَب|el maktab|le bureau ; بِالطّابِق الأوَّل.|bel tabe2 el awwal|au premier étage
+K > Mon entreprise est à Paris. > شِرِكْتي|shereketi|mon entreprise ; بِباريس.|b baris|à Paris
+L > La réunion est à dix heures. > الإجْتِماع|el ejtime3|la réunion ; السّاعَة عَشْرَة.|el se3a 3ashra|à dix heures
+K > J'ai un entretien demain. > عِنْدي مُقابَلِة|3endi mou2abaleh|j'ai un entretien ; بُكْرا.|bokra|demain
+L > Je suis occupée maintenant. > أنا مَشْغولِة|ana mashghouleh|je suis occupée ; هَلّأ.|halla2|maintenant
+K > On prend une pause ? > مْناخُد|mnekhod|on prend ; فِرْصَة؟|forsa?|une pause
+L > Le projet est important. > المَشْروع|el mashrou3|le projet ; مُهِمّ.|mohemm|important
+K > Où sont les dossiers ? > وَيْن|wen|où sont ; المَلَفّات؟|el malaffet?|les dossiers
+L > J'ouvre un compte à la banque. > عَم بِفْتَح|3am befta7|j'ouvre ; حْساب بِالبَنْك.|7seb bel bank|un compte à la banque
+K > Il manque ta signature. > ناقِص|na2es|il manque ; إمْضاكي.|emdaki|ta signature, à une femme
+L > Il étudie le commerce. > عَم يِدْرُس|3am yedros|il étudie ; تِجارَة.|tijara|le commerce
+K > Il y a un petit problème. > في مِشِكْلِة|fi meshkleh|il y a un problème ; زْغيرِة.|zghireh|petit
+# dialogue
+K > Qu'est-ce que tu fais dans la vie ? > شو|shu|que ; بْتِشْتِغْلي؟|bteshteghli?|travailles-tu, à une femme
+L > Je travaille dans une grande entreprise. Et toi ? > بِشْتِغِل بِشِرْكِة|beshteghel b sherkeh|je travaille dans une entreprise ; كْبيرِة.|kbireh.|grande ; وإنْتَ؟|w enta?|et toi
+K > Je cherche du travail. J'ai un entretien demain. > عَم فَتِّش عَ شِغِل.|3am fattesh 3a sheghel.|je cherche du travail ; عِنْدي مُقابَلِة|3endi mou2abaleh|j'ai un entretien ; بُكْرا.|bokra|demain
+L > Super ! Où ça ? > عَظيم!|3azim!|super ; وَيْن؟|wen?|où
+K > Dans une entreprise à Beyrouth. Mais j'ai un problème. > بِشِرْكِة بِبَيْروت.|b sherkeh b bayrout.|dans une entreprise à Beyrouth ; بَسّ عِنْدي مِشِكْلِة.|bas 3endi meshkleh|mais j'ai un problème
+L > Quel problème ? > شو|shu|quel est ; المِشِكْلِة؟|el meshkleh?|le problème
+K > L'entretien est à huit heures, et moi je dors jusqu'à dix heures ! > المُقابَلِة السّاعَة تْمانِة،|el mou2abaleh el se3a tmeneh,|l'entretien est à huit heures ; وأنا بْنام|w ana bnem|et moi, je dors ; لَلْعَشْرَة!|lal 3ashra!|jusqu'à dix heures

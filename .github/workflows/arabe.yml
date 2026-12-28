@@ -85,13 +85,19 @@ jobs:
           path: /tmp/sortie
           merge-multiple: true
       - run: |
-          mkdir -p arabe/episodes
-          cp /tmp/sortie/*.mp3 /tmp/sortie/*.json arabe/episodes/
-          cat /tmp/sortie/*.bilan > tools/arabe/bilan.txt
           pip install -q numpy soundfile scipy
-          python tools/arabe/episode.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add arabe tools/arabe/bilan.txt sw.js
-          git commit -qm "Arabe : épisodes ${{ inputs.episodes }}"
-          git pull -q --rebase && git push -q
+          # Plusieurs lancements peuvent publier en même temps : on repart de la branche à jour à chaque essai.
+          for essai in 1 2 3 4 5 6; do
+            git fetch -q origin ${{ github.ref_name }}
+            git reset -q --hard FETCH_HEAD
+            cp /tmp/sortie/*.mp3 /tmp/sortie/*.json arabe/episodes/
+            cat /tmp/sortie/*.bilan >> tools/arabe/bilan.txt
+            python tools/arabe/episode.py
+            git add arabe tools/arabe/bilan.txt sw.js
+            git commit -qm "Arabe : épisodes ${{ inputs.episodes }}"
+            git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1

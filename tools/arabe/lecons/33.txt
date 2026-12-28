@@ -1,0 +1,25 @@
+intro: Téléphone, clés, sac, papiers. Les objets que tu cherches chaque matin avant de sortir. Au moins, tu sauras les chercher en arabe.
+astuce: Une astuce avant les phrases. Le mot {غْراض|ghrad} veut dire des affaires, des choses, des courses. {غْراضي|ghradi}, mes affaires. {بَدّي جيب غْراض|baddi jib ghrad}, je dois faire des courses. Très pratique quand tu ne connais pas le mot exact.
+# phrases
+L > Mon téléphone est neuf. > تَلَفوني|telefoni|mon téléphone ; جْديد.|jdid|neuf
+K > Je lis un livre. > عَم إقْرا|3am e2ra|je lis ; كْتاب.|kteb|un livre
+L > Il a beaucoup de livres. > عِنْدو|3endo|il a ; كِتُب كْتير.|kotob ktir|beaucoup de livres
+K > J'écris dans le cahier. > بِكْتُب|bektob|j'écris ; بِالدَّفْتَر.|bel daftar|dans le cahier
+L > Tu as un stylo ? > مَعَك|ma3ak|tu as sur toi ; قَلَم؟|alam?|un stylo
+K > Donne-moi une feuille. > عْطيني|3tini|donne-moi ; وَرْقَة.|war2a|une feuille
+L > Mon sac est lourd. > شَنْطْتي|shantti|mon sac ; تْقيلِة.|t2ileh|lourd
+K > Mon père lit le journal. > بَيّي بْيِقْرا|bayyi bye2ra|mon père lit ; الجَريدِة.|el jarideh|le journal
+L > Ta carte d'identité, s'il te plaît. > هَوِيّْتَك،|hawiytak,|ta carte d'identité ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > L'écran est cassé. > الشّاشِة|el sheshe|l'écran ; مَكْسورَة.|maksoura|cassé
+L > Où sont mes affaires ? > وَيْن|wen|où sont ; غْراضي؟|ghradi?|mes affaires
+K > Je veux une bouteille d'eau. > بَدّي|baddi|je veux ; قَنّينِة مَيّ.|anninet mayy|une bouteille d'eau
+L > Cette lanterne est belle. > هَيْدا الفانوس|hayda el fanous|cette lanterne ; حِلو.|7elo|belle
+K > Je ne connais pas ce mot. > ما بَعْرِف|ma ba3ref|je ne connais pas ; هَيْدي الكِلْمِة.|haydi el kelmeh|ce mot
+L > Écris une phrase courte. > كْتوب جِمْلِة|ktob jemleh|écris une phrase ; قَصيرِة.|asireh|courte
+# dialogue
+L > Karim, tu as vu mon téléphone ? > كَريم،|Karim,| ; شِفِت|shefet|tu as vu ; تَلَفوني؟|telefoni?|mon téléphone
+K > Regarde dans ton sac. > طَلّْعي|tall3i|regarde, à une femme ; بِشَنْطْتِك.|b shanttik|dans ton sac
+L > Dans mon sac, il y a un livre, un cahier et trois stylos ! > بِشَنْطْتي في|b shantti fi|dans mon sac, il y a ; كْتاب ودَفْتَر|kteb w daftar|un livre et un cahier ; وتْلات قْلام!|w tlet 2lem!|et trois stylos
+K > Et la clé ? > والمِفْتاح؟|w el mefte7?|et la clé
+L > La clé est avec moi. Mais où est le téléphone ? > المِفْتاح مَعي.|el mefte7 ma3i.|la clé est avec moi ; بَسّ وَيْن|bas wen|mais où est ; التَّلَفون؟|el telefon?|le téléphone
+K > Layla, il est dans ta main ! > لَيْلى،|Layla,| ; هُوِّ|huwwe|il est ; بِإيدِك!|b idik!|dans ta main

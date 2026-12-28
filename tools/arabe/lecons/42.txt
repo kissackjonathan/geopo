@@ -1,0 +1,24 @@
+intro: Après le passé, le présent et le futur. Deux petits mots suffisent, et ils ne changent jamais. C'est le meilleur cadeau du libanais.
+astuce: Une astuce avant les phrases. {عَم|3am}, c'est en train de. {رَح|ra7}, c'est le futur. Compare. {بِشْتِغِل|beshteghel}, je travaille. {عَم بِشْتِغِل|3am beshteghel}, je suis en train de travailler. {رَح إشْتِغِل|ra7 eshteghel}, je vais travailler. Après {رَح|ra7}, on enlève le b.
+# phrases
+L > Je suis en train de manger. > عَم|3am|en train de ; باكُل.|bekol|je mange
+K > Il va pleuvoir demain. > رَح تْشَتّي|ra7 tshatti|il va pleuvoir ; بُكْرا.|bokra|demain
+L > Je suis en train de travailler, je te parle après. > عَم بِشْتِغِل،|3am beshteghel,|je suis en train de travailler ; بِحْكيك بَعْدَيْن.|be7kik ba3den|je te parle après
+K > Je vais aller au Liban en été. > رَح روح عَ لِبْنان|ra7 rou7 3a lebnen|je vais aller au Liban ; بِالصَّيْف.|bel sayf|en été
+L > Restons à la maison ce soir. > خَلّينا بِالبَيْت|khallina bel bet|restons à la maison ; اللَّيْلِة.|el layleh|ce soir
+K > On se voit demain matin. > مْنِتْلاقى|mnetle2a|on se retrouve ; بُكْرا الصِّبِح.|bokra el sobe7|demain matin
+L > J'ai un examen la semaine prochaine. > عِنْدي فَحِص|3endi fa7es|j'ai un examen ; الجِمْعَة الجايِة.|el jem3a el jeyeh|la semaine prochaine
+K > Si Dieu veut, on viendra. > إذا الله راد،|eza alla rad,|si Dieu veut ; رَح نِجي.|ra7 neji|on viendra
+L > C'est possible que je sois en retard. > مُمْكِن|momken|il est possible ; إتْأخَّر.|et2akhkhar|que je sois en retard
+K > Demande-lui, peut-être qu'il sait. > سْأليه،|s2alih,|demande-lui ; بَرْكي بْيَعْرِف.|barki bya3ref|peut-être qu'il sait
+L > Cette heure te convient ? > هَيْدا الوَقِت|hayda el wa2et|cette heure ; مْناسِب؟|mneseb?|convient
+K > Je te souhaite une bonne journée. > بِتْمَنّالِك|betmannalik|je te souhaite ; نْهار حِلو.|nhar 7elo|une belle journée
+L > Bonne chance pour l'entretien ! > بِالتَّوْفيق|bel tawfi2|bonne chance ; بِالمُقابَلِة!|bel mou2abaleh!|pour l'entretien
+K > J'ai de la chance. > أنا|ana|moi ; عِنْدي حَظّ.|3endi 7azz|j'ai de la chance
+# dialogue
+K > Allô Layla ? Qu'est-ce que tu es en train de faire ? > ألو لَيْلى؟|allo Layla?| ; شو عَم|shu 3am|qu'est-ce que tu es en train ; تَعِمْلي؟|ta3emli?|de faire
+L > Je suis en train de travailler. J'ai une réunion demain matin. > عَم بِشْتِغِل.|3am beshteghel.|je suis en train de travailler ; عِنْدي إجْتِماع|3endi ejtime3|j'ai une réunion ; بُكْرا الصِّبِح.|bokra el sobe7|demain matin
+K > Et la semaine prochaine, tu vas être occupée ? > والجِمْعَة الجايِة،|w el jem3a el jeyeh,|et la semaine prochaine ; رَح تْكوني|ra7 tkouni|tu vas être ; مَشْغولِة؟|mashghouleh?|occupée
+L > Non. Pourquoi ? > لأ.|la2.|non ; لَيْش؟|lesh?|pourquoi
+K > Je vais aller à la montagne. Tu viens avec moi ? > رَح روح|ra7 rou7|je vais aller ; عَ الجَبَل.|3al jabal.|à la montagne ; بْتِجي مَعي؟|bteji ma3i?|tu viens avec moi
+L > C'est possible ! Si Dieu veut. > مُمْكِن!|momken!|c'est possible ; إذا الله راد.|eza alla rad|si Dieu veut

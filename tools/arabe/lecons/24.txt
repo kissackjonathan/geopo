@@ -1,0 +1,24 @@
+intro: Le petit-déjeuner libanais, c'est du pain, du fromage, du labné et une bonne manouché. Et bien sûr, du café.
+astuce: Une astuce avant les phrases. Pour commander ton café, précise le sucre. {سادَة|sada}, sans sucre. {وَسَط|wasat}, moyen. {حِلْوِة|7elweh}, sucré. Et quand quelqu'un finit son café, on lui dit {صَحْتَيْن|sa7ten}, deux santés, comme pour un repas.
+# phrases
+L > Je veux de l'eau, s'il te plaît. > بَدّي مَيّ،|baddi mayy,|je veux de l'eau ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > Tu bois un café ? > بْتِشْرَبي|bteshrabi|tu bois, à une femme ; قَهْوِة؟|ahweh?|du café
+L > Donne-moi une tasse de café. > عْطيني|3tini|donne-moi ; فِنْجان قَهْوِة.|fenjen ahweh|une tasse de café
+K > Je préfère le thé. > بْفَضِّل|bfaddel|je préfère ; الشّاي.|el shey|le thé
+L > Un jus d'orange, s'il te plaît. > عَصير لَيْمون،|3asir laymoun,|un jus d'orange ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > Je bois mon café avec du lait. > بِشْرَب القَهْوِة|beshrab el ahweh|je bois le café ; مَعَ حَليب.|ma3 7alib|avec du lait
+L > Tu veux du vin ou de la bière ? > بَدَّك|baddak|tu veux ; نْبيد أو بيرَة؟|nbid aw bira?|du vin ou de la bière
+K > Sans sucre. > بَلا|bala|sans ; سِكَّر.|sekkar|sucre
+L > Le pain est chaud. > الخِبِز|el khebez|le pain ; سِخِن.|sekhen|chaud
+K > J'aime le fromage libanais. > بْحِبّ|b7eb|j'aime ; الجِبْنِة اللِّبْنانِيِّة.|el jebneh el lebneniyyeh|le fromage libanais
+L > Je mange du labné chaque jour. > باكُل لَبْنِة|bekol labneh|je mange du labné ; كِلّ يوم.|kell yom|chaque jour
+K > Le yaourt est au frigo. > اللَّبَن|el laban|le yaourt ; بِالبَرّاد.|bel barrad|au frigo
+L > Je prépare des œufs. > عَم حَضِّر|3am 7adder|je prépare ; بَيْض.|bayd|des œufs
+K > Une manouché au zaatar ! > مَنْقوشِة|man2ousheh|une manouché ; زَعْتَر!|za3tar!|au zaatar
+# dialogue
+K > Bonjour ! Qu'est-ce que tu veux ce matin ? > صَباح الخَيْر!|saba7 el kher!|bonjour ; شو بَدِّك|shu baddik|que veux-tu ; اليوم؟|el yom?|aujourd'hui
+L > Une manouché au zaatar et un café. > مَنْقوشِة زَعْتَر|man2oushet za3tar|une manouché au zaatar ; وفِنْجان قَهْوِة.|w fenjen ahweh|et une tasse de café
+K > Avec du sucre ou sans sucre ? > مَعَ سِكَّر|ma3 sekkar|avec du sucre ; أو بَلا سِكَّر؟|aw bala sekkar?|ou sans sucre
+L > Sans sucre. Il y a du labné ? > بَلا سِكَّر.|bala sekkar.|sans sucre ; في لَبْنِة؟|fi labneh?|il y a du labné
+K > Bien sûr ! Et le pain est chaud. > أكيد!|akid!|bien sûr ; والخِبِز سِخِن.|w el khebez sekhen|et le pain est chaud
+L > Super, je veux tout ! > عَظيم،|3azim,|super ; بَدّي كِلّ شي!|baddi kell shi!|je veux tout

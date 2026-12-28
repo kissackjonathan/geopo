@@ -1,0 +1,23 @@
+intro: Nouveau thème, décrire. Grand, petit, beau, laid. Les adjectifs les plus utiles, et chacun avec son masculin et son féminin.
+astuce: Une astuce avant les phrases. L'adjectif vient après le nom, et s'accorde avec lui. {بَيْت كْبير|bet kbir}, une grande maison. {سِيّارَة كْبيرِة|siyyara kbireh}, une grande voiture. Pour le féminin, on ajoute presque toujours le son é, ou le son a.
+# phrases
+L > La maison est grande. > البَيْت|el bet|la maison ; كْبير.|kbir|grande
+K > La chambre est petite. > الأوضَة|el ouda|la chambre ; زْغيرِة.|zghireh|petite
+L > Tu es grand ! > إنْتَ|enta|toi ; طَويل!|tawil!|grand
+K > Mon frère est petit de taille. > خَيّي|khayyi|mon frère ; قَصير.|asir|petit de taille
+L > Ta chemise est belle. > قَميصَك|amisak|ta chemise ; حِلو.|7elo|belle
+K > Ce chien est laid ! > هَيْدا الكَلِب|hayda el kaleb|ce chien ; بِشِع!|beshe3!|laid
+L > J'ai une nouvelle voiture. > عِنْدي سِيّارَة|3endi siyyara|j'ai une voiture ; جْديدِة.|jdideh|nouvelle
+K > J'aime les vieilles maisons. > بْحِبّ|b7eb|j'aime ; البْيوت القَديمِة.|el byout el adimeh|les vieilles maisons
+L > La mer est propre. > البَحِر|el ba7er|la mer ; نْضيف.|ndif|propre
+K > Tes mains sont sales ! > إيدَيْكي|ideyki|tes mains, à une femme ; وِسْخين!|weskhin!|sales
+L > Le restaurant est plein. > المَطْعَم|el mat3am|le restaurant ; مَلْيان.|malyen|plein
+K > Il y a une table libre ? > في طاوْلِة|fi tawleh|il y a une table ; فاضْيِة؟|fadyeh?|libre
+L > Le café est chaud et l'eau est froide. > القَهْوِة سِخْنِة|el ahweh sekhneh|le café est chaud ; والمَيّ بارْدِة.|w el mayy berdeh|et l'eau est froide
+# dialogue
+L > Alors, comment est ta nouvelle maison ? > كيف|kif|comment est ; بَيْتَك الجْديد؟|baytak el jdid?|ta nouvelle maison
+K > Petite, mais belle. Et propre ! > زْغير،|zghir,|petite ; بَسّ حِلو.|bas 7elo.|mais belle ; ونْضيف!|w ndif!|et propre
+L > Et la rue ? > والشّارِع؟|w el shere3?|et la rue
+K > La rue est longue et pleine de voitures. > الشّارِع طَويل|el shere3 tawil|la rue est longue ; ومَلْيان|w malyen|et pleine ; سِيّارات.|siyyarat|de voitures
+L > Et l'immeuble, il est vieux ? > والبِنايِة،|w el beneyeh,|et l'immeuble ; قَديمِة؟|adimeh?|vieux
+K > Très vieux ! Et l'eau est toujours froide. > قَديمِة كْتير!|adimeh ktir!|très vieux ; والمَيّ|w el mayy|et l'eau ; دايْما بارْدِة.|deyman berdeh|toujours froide

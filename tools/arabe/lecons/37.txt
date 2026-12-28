@@ -1,0 +1,26 @@
+intro: L'école et les langues. Aujourd'hui, tu apprends les phrases qui servent à apprendre. Demander un sens, faire répéter, ralentir.
+astuce: Une astuce avant les phrases. Trois phrases de secours à savoir par cœur. {شو يَعْني؟|shu ya3ni?}, qu'est-ce que ça veut dire ? {عيدا، عْمول مَعْروف|3ida, 3mol ma3rouf}, répète, s'il te plaît. Et {عَ مَهْلَك|3a mahlak}, doucement. À une femme, {عَ مَهْلِك|3a mahlik}.
+# phrases
+L > L'école est près de la maison. > المَدْرَسِة|el madraseh|l'école ; قَريبِة مِن البَيْت.|aribeh men el bet|près de la maison
+K > J'ai étudié à l'université. > دْرَسِت|draset|j'ai étudié ; بِالجامْعَة.|bel jem3a|à l'université
+L > Il y a dix étudiants dans la classe. > في عَشِر طُلّاب|fi 3asher tollab|il y a dix étudiants ; بِالصَّفّ.|bel saff|dans la classe
+K > La leçon commence maintenant. > الدَّرِس بيبَلِّش|el dares biballesh|la leçon commence ; هَلّأ.|halla2|maintenant
+L > Tu as fait le devoir ? > عْمِلِت|3melet|tu as fait ; الفَرِض؟|el fared?|le devoir
+K > C'est une belle langue. > هَيْدي لُغَة|haydi lougha|c'est une langue ; حِلْوِة.|7elweh|belle
+L > Parle-moi en arabe. > حْكيني|7kini|parle-moi ; بِالعَرَبي.|bel 3arabi|en arabe
+K > Je parle français et anglais. > بِحْكي فْرَنْساوي|be7ki fransewi|je parle français ; وإنْكْليزي.|w engelizi|et anglais
+L > Ma mère est libanaise. > إمّي|emmi|ma mère ; لِبْنانِيِّة.|lebneniyyeh|libanaise
+K > Ce mot, qu'est-ce qu'il veut dire ? > هَيْدي الكِلْمِة|haydi el kelmeh|ce mot ; شو يَعْني؟|shu ya3ni?|que veut-il dire
+L > Je ne comprends pas le sens. > ما بِفْهَم|ma befham|je ne comprends pas ; المَعْنى.|el ma3na|le sens
+K > Répète, s'il te plaît. > عيدا،|3ida,|répète ; عْمِلي مَعْروف.|3meli ma3rouf|s'il te plaît, à une femme
+L > Parle doucement. > حْكي|7ki|parle ; عَ مَهْلَك.|3a mahlak|doucement
+K > Donne-moi un exemple. > عْطيني|3tini|donne-moi ; مِثال.|mesel|un exemple
+L > Je lis à la bibliothèque. > بِقْرا|be2ra|je lis ; بِالمَكْتَبِة.|bel maktabeh|à la bibliothèque
+K > Quel est le programme de demain ? > شو بَرْنامَج|shu bernemej|quel est le programme ; بُكْرا؟|bokra?|de demain
+# dialogue
+K > Bonjour, je veux apprendre l'arabe libanais. > مَرْحَبا،|mar7aba,|bonjour ; بَدّي إتْعَلَّم|baddi et3allam|je veux apprendre ; عَرَبي لِبْناني.|3arabi lebneni|l'arabe libanais
+L > Super ! Quelle langue parles-tu ? > عَظيم!|3azim!|super ; أيّا لُغَة|ayya lougha|quelle langue ; بْتِحْكي؟|bte7ki?|parles-tu
+K > Le français. Doucement, s'il te plaît ! > فْرَنْساوي.|fransewi.|le français ; عَ مَهْلِك،|3a mahlik,|doucement ; عْمِلي مَعْروف!|3meli ma3rouf!|s'il te plaît
+L > D'accord. Première leçon : « ahla ». > طَيِّب.|tayyeb.|d'accord ; أوَّل دَرِس:|awwal dares:|première leçon ; أهْلا.|ahla|bienvenue
+K > Qu'est-ce que ça veut dire, ahla ? > شو يَعْني|shu ya3ni|que veut dire ; أهْلا؟|ahla?|bienvenue
+L > Ça veut dire : bienvenue à toi ! > يَعْني:|ya3ni:|ça veut dire ; أهْلا وسَهْلا فيك!|ahla w sahla fik!|bienvenue à toi

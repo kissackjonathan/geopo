@@ -1,0 +1,27 @@
+intro: Dernier épisode du cours. Donner ton avis, être d'accord, relancer la discussion. Avec ça, tu peux tenir une vraie conversation à Beyrouth.
+astuce: Une astuce avant les phrases. Quand tu cherches tes mots, fais comme les Libanais, remplis le silence avec {يَعْني|ya3ni}, c'est-à-dire. Et pour relancer l'autre, dis simplement {وبَعْدَيْن؟|w ba3den?}, et ensuite ?
+# phrases
+L > Qu'en penses-tu ? > شو|shu|quel est ; رَأْيَك؟|ra2yak?|ton avis
+K > À mon avis, c'est mieux comme ça. > بِرَأْيي،|bra2yi,|à mon avis ; هَيْك أحْسَن.|hek a7san|c'est mieux comme ça
+L > Tu as raison. > مَعَك|ma3ak|tu as ; حَقّ.|7a22|raison
+K > Je suis d'accord avec toi. > أنا مْوافِق|ana mwefe2|je suis d'accord ; مَعِك.|ma3ik|avec toi, à une femme
+L > C'est incroyable ! > مِش|mesh|ce n'est pas ; مَعْقول!|ma32oul!|croyable
+K > Ce que tu dis est exact. > هَيْدا الحَكي|hayda el 7aki|ces paroles ; صَحيح.|sa7i7|exactes
+L > J'ai une idée ! > عِنْدي|3endi|j'ai ; فِكْرَة!|fekra!|une idée
+K > C'est un autre sujet. > هَيْدا مَوْضوع|hayda mawdou3|c'est un sujet ; تاني.|teni|autre
+L > La situation est difficile. > الوَضِع|el wade3|la situation ; صَعِب.|sa3eb|difficile
+K > C'est une longue histoire. > هَيْدي قِصَّة|haydi ossa|c'est une histoire ; طَويلِة.|tawileh|longue
+L > Par exemple, on peut manger dehors. > مَثَلا،|masalan,|par exemple ; فينا ناكُل بَرّا.|fina nekol barra|on peut manger dehors
+K > Franchement, je n'aime pas ça. > بْصَراحَة،|bsara7a,|franchement ; ما بْحِبّ هَيْدا الشّي.|ma b7eb hayda el shi|je n'aime pas ça
+L > Peut-être que oui, peut-être que non. > يِمْكِن إيه،|yemken eh,|peut-être que oui ; يِمْكِن لأ.|yemken la2|peut-être que non
+K > Raconte-moi, que s'est-il passé ? > خَبّْريني،|khabbrini,|raconte-moi ; شو صار؟|shu sar?|que s'est-il passé
+L > Tu m'as compris ? > فْهِمِت|fhemet|tu as compris ; عْلَيّي؟|3layyi?|ce que je dis
+K > Ne t'en fais pas ! > ما تِعْتَلي|ma te3tali|ne porte pas ; هَمّ!|hamm!|de souci
+L > L'important, c'est que tu ailles bien. > المُهِمّ|el mohemm|l'important ; تْكون مْنيح.|tkoun mni7|que tu ailles bien
+# dialogue
+L > Raconte-moi, comment va ton arabe ? > خَبِّرْني،|khabberni,|raconte-moi ; كيف العَرَبي|kif el 3arabi|comment est l'arabe ; تَبَعَك؟|taba3ak?|le tien
+K > Franchement, au début, c'était difficile. > بْصَراحَة،|bsara7a,|franchement ; بِالأوَّل|bel awwal|au début ; كان صَعِب.|ken sa3eb|c'était difficile
+L > Et maintenant ? Qu'en penses-tu ? > وهَلّأ؟|w halla2?|et maintenant ; شو رَأْيَك؟|shu ra2yak?|qu'en penses-tu
+K > À mon avis, l'arabe est une très belle langue. > بِرَأْيي،|bra2yi,|à mon avis ; العَرَبي لُغَة|el 3arabi lougha|l'arabe est une langue ; حِلْوِة كْتير.|7elweh ktir|très belle
+L > Tu as raison ! Et maintenant, tu parles comme un Libanais. > مَعَك حَقّ!|ma3ak 7a22!|tu as raison ; وهَلّأ بْتِحْكي|w halla2 bte7ki|et maintenant tu parles ; مِتْل اللِّبْنانِيّين.|metel el lebneniyyin|comme les Libanais
+K > Incroyable ! Allez, on continue ! > مِش مَعْقول!|mesh ma32oul!|incroyable ; يَلّا،|yalla,|allez ; مِنْكَمِّل!|menkammel!|on continue

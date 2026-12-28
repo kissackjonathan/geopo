@@ -1,0 +1,25 @@
+intro: Nouveau thème, la maison et les objets. On fait le tour de l'appartement, pièce par pièce, de la porte au lit.
+astuce: Une astuce avant les phrases. Pour demander à quelqu'un d'allumer ou d'éteindre, dis {ضَوّي الضَّوّ|dawwi el daww}, allume la lumière, et {طَفّي الضَّوّ|taffi el daww}, éteins la lumière. Au Liban, avec les coupures de courant, ça sert tous les jours.
+# phrases
+L > Ma maison est près de la mer. > بَيْتي|bayti|ma maison ; قَريب مِن البَحِر.|arib men el ba7er|près de la mer
+K > Je loue un appartement. > مِسْتَأجِر|mesta2jer|je loue ; شِقَّة.|sha22a|un appartement
+L > L'appartement a trois chambres. > بِالشِّقَّة في|bel sha22a fi|dans l'appartement, il y a ; تْلات غِرَف.|tlet ghoraf|trois chambres
+K > Ma mère est dans la cuisine. > إمّي|emmi|ma mère ; بِالمَطْبَخ.|bel matbakh|dans la cuisine
+L > Où est la salle de bain ? > وَيْن|wen|où est ; الحَمّام؟|el 7ammem?|la salle de bain
+K > Ferme la porte. > سَكّْري|sakkri|ferme, à une femme ; الباب.|el beb|la porte
+L > Ouvre la fenêtre. > فْتاح|fte7|ouvre ; الشِّبّاك.|el shebbek|la fenêtre
+K > Le lit est confortable. > التَّخِت|el takhet|le lit ; مُريح.|mouri7|confortable
+L > Il me manque une chaise. > ناقِصْني|na2esni|il me manque ; كِرْسي.|kersi|une chaise
+K > Allume la lumière. > ضَوّي|dawwi|allume ; الضَّوّ.|el daww|la lumière
+L > Il fait noir ici ! > عَتْمِة|3atmeh|il fait noir ; هَوْن!|hon!|ici
+K > J'ai oublié la clé. > نْسيت|nsit|j'ai oublié ; المِفْتاح.|el mefte7|la clé
+L > L'immeuble a dix étages. > البْنايِة فيا|el bneyeh fiya|l'immeuble a ; عَشِر طَوابِق.|3asher tawebe2|dix étages
+K > Je nettoie la maison. > بْنَضِّف|bnaddef|je nettoie ; البَيْت.|el bet|la maison
+L > Je cuisine chaque jour. > بُطْبُخ|botbokh|je cuisine ; كِلّ يوم.|kell yom|chaque jour
+# dialogue
+K > Bienvenue ! Entre, voici mon nouvel appartement. > أهْلا وسَهْلا!|ahla w sahla!|bienvenue ; فوتي،|fouti,|entre ; هَيْدي شِقّْتي|haydi sha22ti|voici mon appartement ; الجْديدِة.|el jdideh|nouveau
+L > Comme c'est beau ! Combien de chambres ? > شو حِلْوِة!|shu 7elweh!|comme il est beau ; كَم غِرْفِة؟|kam ghorfeh?|combien de chambres
+K > Deux chambres, une cuisine et une salle de bain. > غِرِفْتَيْن،|ghereften,|deux chambres ; مَطْبَخ وحَمّام.|matbakh w 7ammem|une cuisine et une salle de bain
+L > La fenêtre donne sur la mer ? > الشِّبّاك|el shebbek|la fenêtre ; عَ البَحِر؟|3al ba7er?|sur la mer
+K > Non, sur l'immeuble d'en face ! > لأ،|la2,|non ; عَ البْنايِة|3al bneyeh|sur l'immeuble ; قِدّامْنا!|eddemna!|devant nous
+L > Pas grave. Mais où sont les chaises ? > مِش مِشِكْلِة.|mesh meshkleh.|ce n'est pas un problème ; بَسّ وَيْن|bas wen|mais où sont ; الكَراسي؟|el karasi?|les chaises

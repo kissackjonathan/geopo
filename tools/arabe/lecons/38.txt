@@ -1,0 +1,25 @@
+intro: Nouveau thème, la santé et les émotions. On commence chez le médecin. J'espère que tu n'en auras jamais besoin.
+astuce: Une astuce avant les phrases. Quand quelqu'un est malade, on lui dit toujours {سَلامْتَك|salemtak}, ta santé. À une femme, {سَلامْتِك|salemtik}. La personne répond {الله يْسَلّْمَك|alla ysallmak}, que Dieu te garde.
+# phrases
+L > Je suis malade aujourd'hui. > أنا مَريضَة|ana marida|je suis malade ; اليوم.|el yom|aujourd'hui
+K > J'ai une douleur au dos. > عِنْدي وَجَع|3endi waja3|j'ai une douleur ; بِضَهْري.|b dahri|dans mon dos
+L > J'ai mal à la tête. > عَم يوجَعْني|3am youja3ni|me fait mal ; راسي.|rasi|ma tête
+K > Prends ce médicament. > خِدي|khedi|prends, à une femme ; هَيْدا الدَّوا.|hayda el dawa|ce médicament
+L > Le sirop est sucré. > الشّْراب|el shrab|le sirop ; حِلو.|7elo|sucré
+K > La toux est forte. > الكَحَّة|el ka77a|la toux ; قَوِيِّة.|awiyyeh|forte
+L > J'ai une allergie au lait. > عِنْدي حَساسِيِّة|3endi 7asesiyyeh|j'ai une allergie ; عَ الحَليب.|3al 7alib|au lait
+K > Le cabinet ouvre à neuf heures. > العِيادِة بْتِفْتَح|el 3iyedeh btefta7|le cabinet ouvre ; السّاعَة تِسْعَة.|el se3a tes3a|à neuf heures
+L > J'ai peur du dentiste ! > بْخاف|bkhaf|j'ai peur ; مِن حَكيم السّْنان!|men 7akim el snen!|du dentiste
+K > L'infirmière est gentille. > المُمَرّضَة|el moumarrda|l'infirmière ; لَطيفِة.|latifeh|gentille
+L > Appelle une ambulance ! > تْلِفِن|tlefen|téléphone ; لَلْإسْعاف!|lal es3af!|à l'ambulance
+K > Il y a du sang sur ta main. > في دَمّ|fi damm|il y a du sang ; عَ إيدِك.|3a idik|sur ta main
+L > La santé est plus importante que l'argent. > الصِّحَّة أهَمّ|el sa77a ahamm|la santé est plus importante ; مِن المَصاري.|men el masari|que l'argent
+K > Bon rétablissement ! > سَلامْتِك!|salemtik!|bon rétablissement, à une femme
+L > Je réserve un rendez-vous chez le médecin. > بِحْجُز مَوْعِد|be7joz maw3ed|je réserve un rendez-vous ; عِنْد الحَكيم.|3end el 7akim|chez le médecin
+# dialogue
+K > Bonjour. Qu'est-ce que tu as ? > مَرْحَبا.|mar7aba.|bonjour ; شو بِكي؟|shu beki?|qu'est-ce que tu as
+L > J'ai mal à la tête, docteur, et j'ai de la toux. > عَم يوجَعْني راسي|3am youja3ni rasi|j'ai mal à la tête ; يا حَكيم،|ya 7akim,|docteur ; وعِنْدي كَحَّة.|w 3endi ka77a|et j'ai de la toux
+K > Depuis quand ? > مِن|men|depuis ; إيمْتى؟|emta?|quand
+L > Depuis trois jours. > مِن|men|depuis ; تْلات إيّام.|tlet iyyem|trois jours
+K > Prends ce sirop, et repose-toi. Tu as une allergie ? > خِدي هَيْدا الشّْراب|khedi hayda el shrab|prends ce sirop ; ورْتاحي.|w rte7i.|et repose-toi ; عِنْدِك حَساسِيِّة؟|3endik 7asesiyyeh?|tu as une allergie
+L > Oui. Une allergie au travail ! > إيه.|eh.|oui ; حَساسِيِّة|7asesiyyeh|une allergie ; عَ الشِّغِل!|3al sheghel!|au travail
