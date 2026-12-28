@@ -1,5 +1,5 @@
 // Bump this version each time the app files change, so phones pick up the update.
-const CACHE = 'geopo-v144';
+const CACHE = 'geopo-v145';
 const DATA = 'https://raw.githubusercontent.com/kissackjonathan/geopo/data/';
 const ASSETS = [
   './',
