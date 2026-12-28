@@ -1,0 +1,25 @@
+intro: Ta journée, du réveil au coucher. Avec ces verbes, tu peux raconter ce que tu fais tous les jours, et ce que tu fais pour te détendre.
+astuce: Une astuce avant les phrases. Pour passer de je à tu, change le début du mot. {بْفيق|bfi2}, je me réveille. {بِتْفيق|betfi2}, tu te réveilles, à un homme. {بِتْفيقي|betfi2i}, à une femme. Et {بيفيق|bifi2}, il se réveille.
+# phrases
+L > Je me réveille à sept heures. > بْفيق|bfi2|je me réveille ; السّاعَة سَبْعَة.|el se3a sab3a|à sept heures
+K > Je dors tard. > بْنام|bnem|je dors ; مِتْأخِّر.|met2akhkher|tard
+L > Le bébé est endormi. > البَيْبي|el baby|le bébé ; نايِم.|neyem|endormi
+K > Je m'habille vite. > بِلْبُس|belbos|je m'habille ; بْسِرْعَة.|b ser3a|vite
+L > Je me douche chaque matin. > بِتْحَمَّم|bet7ammam|je me douche ; كِلّ يوم الصِّبِح.|kell yom el sobe7|chaque jour, le matin
+K > Je porte les sacs. > بْشيل|bshil|je porte ; الشِّنَط.|el shenat|les sacs
+L > Je vais à la salle de sport. > رايْحَة|ray7a|je vais ; عَ النّادي.|3al nede|à la salle de sport
+K > Le sport est bon pour la santé. > الرِّياضَة مْنيحَة|el riyada mni7a|le sport est bon ; لَلصِّحَّة.|lal sa77a|pour la santé
+L > J'écoute de la musique. > بِسْمَع|besma3|j'écoute ; موسيقى.|mousi2a|de la musique
+K > C'est un beau film. > هَيْدا فيلْم|hayda film|c'est un film ; حِلو.|7elo|beau
+L > Je joue avec les enfants. > بِلْعَب|bel3ab|je joue ; مَعَ الوْلاد.|ma3 el wled|avec les enfants
+K > Je regarde la télé le soir. > بِتْفَرَّج|betfarraj|je regarde ; عَ التِّلِفِزْيون|3al televizyon|la télé ; المَسا.|el masa|le soir
+L > Je me repose le dimanche. > بِرْتاح|berte7|je me repose ; الأحَد.|el a7ad|le dimanche
+K > Attends, j'arrive ! > سْتَنّي،|stanni,|attends, à une femme ; جايي!|jeyi!|j'arrive
+# dialogue
+L > À quelle heure tu te réveilles ? > أيّا ساعَة|ayya se3a|à quelle heure ; بِتْفيق؟|betfi2?|tu te réveilles
+K > À six heures. Je me douche, je m'habille, et je vais au travail. > السّاعَة سِتِّة.|el se3a setteh.|à six heures ; بِتْحَمَّم، بِلْبُس،|bet7ammam, belbos,|je me douche, je m'habille ; وبْروح عَ الشِّغِل.|w brou7 3al sheghel|et je vais au travail
+L > Et le soir, qu'est-ce que tu fais ? > والمَسا،|w el masa,|et le soir ; شو بْتَعْمِل؟|shu bta3mel?|que fais-tu
+K > Je fais du sport, ou je regarde un film. Et toi ? > بَعْمِل رِياضَة|ba3mel riyada|je fais du sport ; أو بِتْفَرَّج عَ فيلْم.|aw betfarraj 3a film.|ou je regarde un film ; وإنْتي؟|w enti?|et toi
+L > Moi, j'écoute de la musique et je me repose. > أنا بِسْمَع موسيقى|ana besma3 mousi2a|j'écoute de la musique ; وبِرْتاح.|w berte7|et je me repose
+K > Et tu dors à quelle heure ? > وأيّا ساعَة|w ayya se3a|et à quelle heure ; بِتْنامي؟|betnemi?|tu dors
+L > Quand le film est fini ! > لَمّا يِخْلَص|lamma yekhlas|quand finit ; الفيلْم!|el film!|le film

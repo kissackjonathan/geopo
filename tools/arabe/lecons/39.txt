@@ -1,0 +1,23 @@
+intro: Content, triste, énervé, fatigué. Pour avoir une vraie conversation, il faut pouvoir dire ce qu'on ressent. On y va.
+astuce: Une astuce avant les phrases. Pour dire tu me manques, les Libanais disent {شْتَقْتِلَّك|shta2tellak} à un homme, et {شْتَقْتِلِّك|shta2tellik} à une femme. Et pour calmer quelqu'un, {طَوِّل بالَك|tawwel belak}, mot à mot, allonge ton esprit.
+# phrases
+L > Je suis très contente ! > أنا مَبْسوطَة|ana mabsouta|je suis contente ; كْتير!|ktir!|très
+K > Pourquoi es-tu fâchée ? > لَيْش|lesh|pourquoi ; زَعْلانِة؟|za3leneh?|fâchée
+L > Je suis fatiguée après le travail. > أنا تَعْبانِة|ana ta3beneh|je suis fatiguée ; بَعْد الشِّغِل.|ba3d el sheghel|après le travail
+K > Je n'ai pas peur. > أنا مِش|ana mesh|je ne suis pas ; خايِف.|khayef|effrayé
+L > Il est toujours énervé. > دايْما|deyman|toujours ; مْعَصِّب.|m3asseb|énervé
+K > J'ai sommeil. > أنا|ana|je suis ; نِعْسان.|ne3sen|ensommeillé
+L > Je m'ennuie à la maison. > أنا زِهْقانِة|ana zeh2aneh|je m'ennuie ; بِالبَيْت.|bel bet|à la maison
+K > J'ai envie de manger une glace. > حابِب آكُل|7abeb ekol|j'ai envie de manger ; بوظَة.|bouza|une glace
+L > Ma famille me manque. > أنا مِشْتاقَة|ana meshte2a|il me manque ; لَعَيْلْتي.|la 3aylti|ma famille
+K > Je ris beaucoup avec toi. > بِضْحَك كْتير|bed7ak ktir|je ris beaucoup ; مَعِك.|ma3ik|avec toi, à une femme
+L > Je pleure quand je suis triste. > بِبْكي|bebki|je pleure ; لَمّا كون زَعْلانِة.|lamma koun za3leneh|quand je suis triste
+K > Je me sens mieux. > حاسِس حالي|7ases 7ali|je me sens ; أحْسَن.|a7san|mieux
+L > Calme-toi, il n'y a pas de problème. > طَوِّل بالَك،|tawwel belak,|calme-toi ; ما في مِشِكْلِة.|ma fi meshkleh|il n'y a pas de problème
+# dialogue
+K > Layla, qu'est-ce que tu as ? Tu es fâchée ? > لَيْلى،|Layla,| ; شو بِكي؟|shu beki?|qu'est-ce que tu as ; زَعْلانِة؟|za3leneh?|tu es fâchée
+L > Non, je suis fatiguée et j'ai sommeil. > لأ،|la2,|non ; أنا تَعْبانِة|ana ta3beneh|je suis fatiguée ; ونِعْسانِة.|w ne3seneh|et j'ai sommeil
+K > Tu n'es pas énervée contre moi ? > مِش مْعَصّبِة|mesh m3assbeh|pas énervée ; مِنّي؟|menni?|contre moi
+L > Un peu ! Tu es en retard d'une heure ! > شْوَيّ!|shway!|un peu ; إنْتَ مِتْأخِّر|enta met2akhkher|tu es en retard ; ساعَة!|se3a!|d'une heure
+K > Pardon ! Calme-toi. Tu as envie d'une glace ? > عَفْوا!|3afwan!|pardon ; طَوّْلي بالِك.|tawwli belik.|calme-toi ; حابّة بوظَة؟|7abbeh bouza?|tu as envie d'une glace
+L > Une glace ? D'accord, maintenant je suis contente ! > بوظَة؟|bouza?|une glace ; طَيِّب،|tayyeb,|d'accord ; هَلّأ أنا مَبْسوطَة!|halla2 ana mabsouta!|maintenant je suis contente

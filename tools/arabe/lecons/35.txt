@@ -7,7 +7,7 @@ L > C'est très cher ! > هَيْدا غالي|hayda ghali|c'est cher ; كْتي
 K > Les légumes sont bon marché ici. > الخُضْرَة رْخيصَة|el khodra rkhisa|les légumes sont bon marché ; هَوْن.|hon|ici
 L > Il y a une remise ? > في|fi|il y a ; خَصِم؟|khasem?|une remise
 K > J'achète un cadeau pour ma mère. > عَم بِشْتِري|3am beshteri|j'achète ; هْدِيِّة لَإمّي.|hdiyyeh la emmi|un cadeau pour ma mère
-L > Je vends ma voiture. > عَم بيع|3am bi3|je vends ; سِيّارْتي.|siyyarti|ma voiture
+L > Je vends ma voiture. > عَم بْبيع|3am bbi3|je vends ; سِيّارْتي.|siyyarti|ma voiture
 K > Je paie en espèces. > بِدْفَع|bedfa3|je paie ; كاش.|cash|en espèces
 L > Tu as de la monnaie ? > مَعَك|ma3ak|tu as sur toi ; صْرافِة؟|srafeh?|de la monnaie
 K > Garde le reste. > خَلّي|khalli|garde ; الباقي مَعِك.|el be2e ma3ik|le reste avec toi

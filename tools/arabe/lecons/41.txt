@@ -1,0 +1,27 @@
+intro: Dernier thème, tenir une conversation. Aujourd'hui, le passé. Avec dix-sept mots, tu vas pouvoir raconter ce qui t'est arrivé hier.
+astuce: Une astuce avant les phrases. Au passé, pour dire je, on ajoute un t à la fin. {أكَل|akal}, il a mangé. {أكَلِت|akalet}, j'ai mangé. Et la bonne nouvelle, c'est que tu, à un homme, se dit exactement pareil. {أكَلِت؟|akalet?}, tu as mangé ?
+# phrases
+L > Je suis allée au marché hier. > رِحِت|re7et|je suis allée ; عَ السّوق مْبارِح.|3al sou2 mbere7|au marché hier
+K > Mon ami est venu à la maison. > رْفيقي إجا|rfi2i eja|mon ami est venu ; عَ البَيْت.|3al bet|à la maison
+L > Qu'est-ce que tu as fait hier ? > شو عْمِلِت|shu 3melet|qu'as-tu fait ; مْبارِح؟|mbere7?|hier
+K > J'ai vu un beau film. > شِفِت|shefet|j'ai vu ; فيلْم حِلو.|film 7elo|un beau film
+L > J'ai mangé du poisson. > أكَلِت|akalet|j'ai mangé ; سَمَك.|samak|du poisson
+K > J'ai bu deux cafés. > شْرِبِت|shrebet|j'ai bu ; فِنْجانَيْن قَهْوِة.|fenjenen ahweh|deux tasses de café
+L > J'ai bien dormi. > نِمِت|nemet|j'ai dormi ; مْنيح.|mni7|bien
+K > Je suis rentré à la maison tard. > رْجِعِت عَ البَيْت|rje3et 3al bet|je suis rentré à la maison ; مِتْأخِّر.|met2akhkher|tard
+L > Il a dit oui ! > قال:|el:|il a dit ; إيه!|eh!|oui
+K > J'ai commencé un nouveau travail. > بَلَّشِت|ballashet|j'ai commencé ; شِغِل جْديد.|sheghel jdid|un nouveau travail
+L > J'ai fini le livre. > خَلَّصِت|khallaset|j'ai fini ; الكْتاب.|el kteb|le livre
+K > Pardon, je suis en retard. > عَفْوا،|3afwan,|pardon ; تْأخَّرِت.|t2akhkharet|je suis en retard
+L > Je suis entrée dans le magasin. > فِتِت|fetet|je suis entrée ; عَ المَحَلّ.|3al ma7all|dans le magasin
+K > Je suis tombé dans la rue. > وْقِعِت|w2e3et|je suis tombé ; بِالشّارِع.|bel shere3|dans la rue
+L > Soudain, il a plu. > فَجْأة|faj2a|soudain ; شَتِّت الدِّني.|shattet el deni|il a plu
+K > Que s'est-il passé ? > شو|shu|que ; صار؟|sar?|s'est-il passé
+L > J'étais à la maison. > كِنِت|kenet|j'étais ; بِالبَيْت.|bel bet|à la maison
+# dialogue
+L > Karim ! Où étais-tu hier ? > كَريم!|Karim!| ; وَيْن كِنِت|wen kenet|où étais-tu ; مْبارِح؟|mbere7?|hier
+K > Je suis allé à la mer avec mon frère. > رِحِت عَ البَحِر|re7et 3al ba7er|je suis allé à la mer ; مَعَ خَيّي.|ma3 khayyi|avec mon frère
+L > Et qu'est-ce que tu as fait là-bas ? > وشو عْمِلِت|w shu 3melet|et qu'as-tu fait ; هونيك؟|honik?|là-bas
+K > J'ai mangé du poisson, et j'ai dormi au soleil. > أكَلِت سَمَك،|akalet samak,|j'ai mangé du poisson ; ونِمِت بِالشَّمِس.|w nemet bel shames|et j'ai dormi au soleil
+L > Et après, que s'est-il passé ? Ton visage est rouge ! > وبَعْدَيْن|w ba3den|et ensuite ; شو صار؟|shu sar?|que s'est-il passé ; وِجَّك أحْمَر!|wejjak a7mar!|ton visage est rouge
+K > J'ai dormi quatre heures ! > نِمِت|nemet|j'ai dormi ; أرْبَع ساعات!|arba3 se3at!|quatre heures
