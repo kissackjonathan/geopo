@@ -62,6 +62,7 @@ window.GeopoArabe = (() => {
     const ar = el('span', 'ar', m.ar);
     ar.lang = 'apc';
     b.append(ar, el('span', 'pr', (qui ? qui + ' : ' : '') + m.pr), el('span', 'fr', m.fr));
+    if (m.mots) b.append(el('span', 'mam', m.mots.map(x => `${x.pr} = ${x.fr}`).join(' · ')));
     if (m.t != null) {
       b.type = 'button';
       b.dataset.t = m.t;

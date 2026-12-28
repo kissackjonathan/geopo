@@ -1,6 +1,6 @@
 """Assemble les épisodes d'arabe et met à jour la page. Usage : episode.py 1 2 3 (sans numéro : seulement la liste des épisodes)
 
-À lancer après voix_arabe.py. La narration en français est dite par Supertonic 3 (même modèle que le podcast).
+À lancer après voix_arabe.py. La narration en français est dite par Piper (voix SIWIS).
 Crée arabe/episodes/NN.mp3 et NN.json, puis arabe/cours.json et la version du cache dans sw.js.
 """
 import hashlib
@@ -18,17 +18,16 @@ from scipy.signal import resample_poly
 from commun import ICI, RACINE, lecon, morceaux_astuce, programme
 from voix_arabe import CACHE, fichier, variantes
 
-sys.path.insert(0, str(ICI.parent / 'podcast'))
 SR = 44100
-NARRATEUR = 9
-LENT = .82
-_tts = None
+NARRATRICE = 'fr_FR-siwis-medium'
+LENT = .75
+_voix = None
 
 
 def propre(x, sr):
     """44,1 kHz, sans silence au début ni à la fin, volume égal."""
     if sr != SR:
-        x = resample_poly(x, 147, 80) if sr == 24000 else x
+        x = resample_poly(x, *{24000: (147, 80), 22050: (2, 1)}[sr])
     pas = SR // 100
     forts = np.where([np.abs(x[i:i + pas]).max() > .012 for i in range(0, len(x), pas)])[0]
     x = x[max(0, forts[0] - 4) * pas:(forts[-1] + 10) * pas]
@@ -40,25 +39,17 @@ def propre(x, sr):
 
 
 def francais(texte):
-    global _tts
-    f = CACHE / f"fr-{hashlib.sha1(f'{NARRATEUR}{texte}'.encode()).hexdigest()[:16]}.wav"
+    """Narration par une voix enregistrée par une Française (corpus SIWIS), pour éviter l'accent anglais de Supertonic."""
+    global _voix
+    f = CACHE / f"fr-{hashlib.sha1(f'{NARRATRICE}{texte}'.encode()).hexdigest()[:16]}.wav"
     if not f.exists():
-        import sherpa_onnx as so
-        if _tts is None:
-            import importlib.util
-            spec = importlib.util.spec_from_file_location('commun_podcast', ICI.parent / 'podcast' / 'commun.py')
-            podcast = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(podcast)
-            d = str(podcast.modele(podcast.VOIX)) + '/'
-            _tts = so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(num_threads=4, supertonic=so.OfflineTtsSupertonicModelConfig(
-                duration_predictor=d + 'duration_predictor.int8.onnx', text_encoder=d + 'text_encoder.int8.onnx',
-                vector_estimator=d + 'vector_estimator.int8.onnx', vocoder=d + 'vocoder.int8.onnx',
-                tts_json=d + 'tts.json', unicode_indexer=d + 'unicode_indexer.bin', voice_style=d + 'voice.bin'))))
-        g = so.GenerationConfig()
-        g.sid, g.num_steps, g.speed = NARRATEUR, 16, 1.0
-        g.extra['lang'] = 'fr'
-        a = _tts.generate(texte, g)
-        sf.write(f, propre(np.array(a.samples, np.float32), a.sample_rate), SR)
+        from piper_tts import PiperVoice, SynthesisConfig
+        if _voix is None:
+            from huggingface_hub import hf_hub_download
+            chemins = [hf_hub_download('rhasspy/piper-voices', f'fr/fr_FR/siwis/medium/{NARRATRICE}.onnx{x}') for x in ('', '.json')]
+            _voix = PiperVoice.load(*chemins)
+        bouts = list(_voix.synthesize(texte, syn_config=SynthesisConfig(length_scale=1.12)))
+        sf.write(f, propre(np.concatenate([c.audio_float_array for c in bouts]), bouts[0].sample_rate), SR)
     return sf.read(f, dtype='float32')[0]
 
 
@@ -76,7 +67,7 @@ def note(qui, ar):
 def arabe(qui, ar, lent=False):
     source = fichier(qui, ar)
     if lent:
-        cible = source.with_name(source.stem + '-lent.wav')
+        cible = source.with_name(source.stem + f'-{LENT}.wav')
         if not cible.exists():
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', source, '-af', f'atempo={LENT}', cible], check=True)
         source = cible
@@ -121,6 +112,16 @@ class Piste:
             self.silence(.45)
         self.silence(max(0, apres - .45))
 
+    def mot_a_mot(self, f):
+        """La phrase lentement, chaque mot avec son sens, puis la traduction entière."""
+        self.ar(f['qui'], f['ar'], .7, lent=True)
+        if len(f['mots']) > 1:
+            for m in f['mots']:
+                self.ar('L', m['ar'], .45)
+                self.fr(dit_en_francais(m['fr']), .4)
+            self.silence(.2)
+        self.fr(dit_en_francais(f['fr']), .6)
+
 
 def assemble(ep):
     num, l, p = ep['num'], lecon(ep['num']), Piste()
@@ -137,11 +138,10 @@ def assemble(ep):
     for bout in morceaux_astuce(l['astuce']):
         p.fr(bout[1] + '.' if bout[1][-1] not in '.?!' else bout[1], .25) if bout[0] == 'fr' else p.ar('L', bout[1], .5)
     p.chapitre('Les phrases')
-    p.fr("Maintenant, les phrases. Tu entends d'abord l'arabe, lentement, puis le sens, puis l'arabe à vitesse normale. À toi de répéter.")
+    p.fr("Maintenant, les phrases. D'abord lentement, puis mot par mot, puis à vitesse normale. Ensuite, c'est à toi de répéter.")
     for f in phrases:
         f['t'] = p.t
-        p.ar(f['qui'], f['ar'], .5, lent=True)
-        p.fr(dit_en_francais(f['fr']), .4)
+        p.mot_a_mot(f)
         debut = p.n
         p.ar(f['qui'], f['ar'], .45)
         p.silence((p.n - debut) / SR + .4)
@@ -151,15 +151,16 @@ def assemble(ep):
         p.fr(dit_en_francais(m['fr']), 2.6)
         p.ar('L', m['ar'], .9)
     p.chapitre('Le dialogue')
-    p.fr("Pour finir, un dialogue entre Layla et Karim. Écoute d'abord sans traduction.")
+    p.fr("Pour finir, un dialogue entre Layla et Karim. On le prend phrase par phrase, lentement, puis mot par mot.")
+    for f in l['dialogue']:
+        f['t'] = p.t
+        p.mot_a_mot(f)
+        p.silence(.4)
+    p.chapitre('Le dialogue rapide')
+    p.fr("Et maintenant, tout le dialogue à vitesse normale.")
     for f in l['dialogue']:
         p.ar(f['qui'], f['ar'], .5)
     p.silence(.6)
-    p.fr("Encore une fois, avec la traduction.")
-    for f in l['dialogue']:
-        f['t'] = p.t
-        p.ar(f['qui'], f['ar'], .4)
-        p.fr(dit_en_francais(f['fr']), .6)
     p.fr("C'est fini pour aujourd'hui. Réécoute cet épisode demain, et essaie de placer trois de ces phrases dans ton prochain cours. À bientôt !")
     dossier = RACINE / 'arabe' / 'episodes'
     dossier.mkdir(parents=True, exist_ok=True)

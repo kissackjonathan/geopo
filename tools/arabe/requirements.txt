@@ -1,6 +1,6 @@
 omnivoice
+piper-tts
 faster-whisper
-sherpa-onnx
 soundfile
 scipy
 numpy

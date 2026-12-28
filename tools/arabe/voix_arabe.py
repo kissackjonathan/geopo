@@ -49,7 +49,9 @@ def sons(num):
     liste = [(q, v) for m in programme()[num - 1]['mots'] for v in variantes(m['ar']) for q in 'LK']
     l = lecon(num)
     liste += [('L', m[1]) for m in morceaux_astuce(l['astuce']) if m[0] == 'ar']
-    liste += [(p['qui'], p['ar']) for p in l['phrases'] + l['dialogue']]
+    for p in l['phrases'] + l['dialogue']:
+        # Le mot à mot est toujours dit par Layla.
+        liste += [(p['qui'], p['ar'])] + [('L', m['ar']) for m in p['mots']]
     return list(dict.fromkeys(liste))
 
 

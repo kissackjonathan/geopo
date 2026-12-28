@@ -26,3 +26,4 @@
 .ar-ligne.phrase .pr { grid-row: auto; }
 .ar-ligne.actif { background: var(--line); border-radius: 8px; }
 #ar-theme { display: block; }
+.ar-ligne .mam { grid-column: 1 / -1; font-size: 14px; line-height: 1.5; color: #c9d6e6; }
