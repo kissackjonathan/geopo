@@ -26,6 +26,11 @@ PRONONCIATION = {
     'Johor': 'Johore', 'Mirski': 'Meerskee', 'Makassar': 'Mackassar', 'Zhejiang': 'Juh-jyang',
     'Guangdong': 'Gwang-dong', 'Gwadar': 'Guadar', 'Djibouti': 'Jibooty', 'Addis Ababa': 'Addis Abbaba',
     'Nvidia': 'En-vidia', 'C S I S': 'C.S.I.S.', 'FP-7': 'F.P. seven', 'H200': 'H two hundred',
+    'Kh-101': 'K.H. one oh one', 'J D Vance': 'J.D. Vance', 'Saicic': 'Sah-ee-chich', 'Novi Sad': 'Novee Sahd',
+    'Mykolaiv': 'Mikolayiv', 'Bryansk': 'Bree-ansk', 'Abu Issa': 'Aboo Eessa', 'Bekaa': 'Bekah', 'Aoun': 'Ah-oon',
+    'Pezeshkian': 'Pezesh-kee-ahn', 'Khatami': 'Hahtamee', 'Taiz': 'Tah-eez', 'Gallabat': 'Gallah-baht', 'Deby': 'Debby',
+    'Bundibugyo': 'Boondee-boojo', 'Arbenz': 'Arbens', 'Noriega': 'Noree-ayga', 'Drago': 'Drahgo', 'Chancay': 'Chan-kye',
+    'Lula': 'Loola', 'Jair Bolsonaro': 'Zha-eer Bolsonahro', 'Guantanamo': 'Gwantanamo', 'Bessent': 'Bessant',
 }
 _NOMS = re.compile(r'\b(' + '|'.join(sorted(map(re.escape, PRONONCIATION), key=len, reverse=True)) + r')\b')
 _UNITES = ('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen '
