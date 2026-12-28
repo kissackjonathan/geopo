@@ -1,0 +1,1199 @@
+{
+ "sections": [
+  {
+   "t": 0.0,
+   "titre": "Opening",
+   "repliques": [
+    {
+     "t": 2.2,
+     "qui": "Ines",
+     "texte": "Good morning. It's Monday the twenty-eighth of December, 2026, and this is Geopo. I'm Ines Bouchaour."
+    },
+    {
+     "t": 8.94,
+     "qui": "John",
+     "texte": "And I'm John, doctor in geopolitics. A reminder, as always. We're two characters with synthetic voices, reading a script researched from published sources. Those sources are listed with the episode."
+    },
+    {
+     "t": 22.2,
+     "qui": "Ines",
+     "texte": "Four days since we last spoke, and they were not quiet days. The Christmas truce in Ukraine has ended, and it ended badly. Israel has killed Hezbollah's military commander. The war in Sudan has reached the Ethiopian border. And the president of the United States has written, in public, that Taiwan is part of China."
+    },
+    {
+     "t": 41.07,
+     "qui": "John",
+     "texte": "In brackets. With an exclamation mark."
+    },
+    {
+     "t": 43.81,
+     "qui": "Ines",
+     "texte": "In brackets, yes. And off the coast of Cuba there's an American warship that a cruise passenger happened to film on Christmas Eve. So that's given us our debate. Is the Monroe Doctrine back?"
+    },
+    {
+     "t": 55.14,
+     "qui": "John",
+     "texte": "I'm going to argue that something's back. I'm just not sure it's Monroe."
+    },
+    {
+     "t": 59.07,
+     "qui": "Ines",
+     "texte": "We'll get there. First, theatre by theatre, the same three questions. Where do things stand, what's happened, and does it change anything?"
+    }
+   ]
+  },
+  {
+   "t": 67.49,
+   "titre": "Ukraine and Russia",
+   "repliques": [
+    {
+     "t": 69.69,
+     "qui": "Ines",
+     "texte": "On Thursday I asked you whether anyone would extend the truce. We have our answer."
+    },
+    {
+     "t": 74.5,
+     "qui": "John",
+     "texte": "We do, and it took about an hour. The pause ran out at one minute past eleven on Friday night, Kyiv time. Zelensky says the ballistic missiles were in the air shortly afterwards. Eleven of them, some made in North Korea, along with dozens of jet-powered drones. They went for power, water and heating in the capital. At least three thousand apartment blocks lost their heat, with the temperature just above freezing."
+    },
+    {
+     "t": 101.93,
+     "qui": "Ines",
+     "texte": "And at least one person was killed there that night. Then it widened. By last night Ukrainian officials were counting twelve dead across the country. Four in the Donetsk region, four around Kharkiv, and in Mykolaiv, the mayor says, a pregnant woman."
+    },
+    {
+     "t": 116.67,
+     "qui": "John",
+     "texte": "So what did the forty-eight hours amount to? The two armies have published their complaints. Ukraine's general staff counts seven thousand three hundred and eighty-three Russian violations. Moscow counts five thousand nine hundred and twenty-four Ukrainian ones."
+    },
+    {
+     "t": 134.75,
+     "qui": "Ines",
+     "texte": "Which are wonderfully exact numbers, for something nobody independent was measuring."
+    },
+    {
+     "t": 139.5,
+     "qui": "John",
+     "texte": "Quite. But there's a real finding underneath. The long-range strikes did stop. For two days, neither side sent missiles at distant cities. And the front didn't stop. So the orders that come from the top were obeyed, and the war at the level of the trench just carried on."
+    },
+    {
+     "t": 156.98,
+     "qui": "Ines",
+     "texte": "Isn't that partly geography? The Institute for the Study of War makes the point that there isn't really a line any more. There's a contested grey zone, twenty to forty kilometres deep, with the two sides mixed up inside it. How do you hold fire along a line that doesn't exist?"
+    },
+    {
+     "t": 172.33,
+     "qui": "John",
+     "texte": "You can't, not without monitors. And that's a lesson for any larger ceasefire. In Korea, in 1953, the armies pulled back two kilometres each, and there was a line on a map that both of them had signed. Nobody has drawn that line in Ukraine. Until somebody does, every truce is going to produce seven thousand violations."
+    },
+    {
+     "t": 194.35,
+     "qui": "Ines",
+     "texte": "And Vladimir Putin has closed the door on something longer. Zelensky wanted to join the three pauses together, right through to the eighth of January. The Kremlin rejected that on Thursday. So the next one is New Year, from the thirty-first to the second. And Zelensky says his intelligence services expect a massive strike before it starts."
+    },
+    {
+     "t": 214.92,
+     "qui": "John",
+     "texte": "Which would be the same pattern as last week. You hit hard, you pause, you hit hard again. I'm afraid it rather confirms what the sceptics said. For Moscow the truce is a punctuation mark. It isn't a change of subject."
+    },
+    {
+     "t": 229.54,
+     "qui": "Ines",
+     "texte": "Let me give you the other side of the ledger, though, because something did change this weekend. Ukraine struck a factory in the Bryansk region, inside Russia, that makes electronic components. And Zelensky says that for the first time, a target on Russian territory was hit using only ballistic missiles that Ukraine builds itself."
+    },
+    {
+     "t": 248.96,
+     "qui": "John",
+     "texte": "You were waiting for that. On Thursday you said, if they can repeat it."
+    },
+    {
+     "t": 253.66,
+     "qui": "Ines",
+     "texte": "I did say if. And they've repeated it, and further away. I'd still like to see independent confirmation of the damage. But think about what it means. All year long, the question in every capital has been what we'll permit Ukraine to fire, and at what. A weapon that's made in Ukraine takes that question off the table."
+    },
+    {
+     "t": 271.64,
+     "qui": "John",
+     "texte": "It takes away the veto. I'm not sure it gives them the quantity. Russia, in one week, a week with a truce in it, launched more than seventeen hundred drones and nearly a thousand glide bombs. That's Zelensky's own count. A handful of ballistic missiles is a message. It isn't yet an arsenal."
+    },
+    {
+     "t": 290.39,
+     "qui": "Ines",
+     "texte": "Agreed. But messages are what you negotiate with."
+    },
+    {
+     "t": 293.36,
+     "qui": "John",
+     "texte": "Now, Finland. Because I think this may turn out to be the most serious item of the week, and it's been rather lost behind the turkey. On Wednesday, shortly before noon, Finnish fighters shot down an object over the centre of the country. President Stubb now says it was very probably a Russian cruise missile, a Kh-101, and that it was carrying explosives."
+    },
+    {
+     "t": 317.59,
+     "qui": "Ines",
+     "texte": "If that's confirmed, it's the first Russian cruise missile shot down over the Nordic and Baltic region since this war began. And two days later the Finns reported that a Russian military aircraft had probably crossed into their airspace as well. Poland had a drone come down near some houses. Moldova had three of them overhead."
+    },
+    {
+     "t": 336.64,
+     "qui": "John",
+     "texte": "And here the experts disagree, which is interesting. Stubb is being very careful. He says there's no reason to assume it was a deliberate act against Finland. He says the risk is unintended escalation. The Institute for the Study of War is much blunter. It says the evidence makes an accident implausible."
+    },
+    {
+     "t": 357.33,
+     "qui": "Ines",
+     "texte": "Which do you believe?"
+    },
+    {
+     "t": 358.36,
+     "qui": "John",
+     "texte": "I believe Stubb has a border of thirteen hundred kilometres with Russia, and the institute doesn't. He may well have his suspicions. But if a head of state says deliberate, then the next question is, what are you going to do about it? So you leave yourself some room. That isn't weakness, it's grammar."
+    },
+    {
+     "t": 377.23,
+     "qui": "Ines",
+     "texte": "And yet there's a cost, John. If every incident is an accident, then incidents become free. NATO says it'll strengthen its eastern defences. That's the phrase it uses every single time."
+    },
+    {
+     "t": 388.26,
+     "qui": "John",
+     "texte": "I know. And one day it won't be an empty forest underneath."
+    },
+    {
+     "t": 392.32,
+     "qui": "Ines",
+     "texte": "So, does it change the situation? The front is where it was. The institute sees no advance by either side on the twenty-fifth or the twenty-sixth. Two Russian army commanders have reportedly been dismissed, in the sectors where Ukraine has been pushing back. For me, two things have moved. The truce has shown that Moscow can stop the missiles whenever it likes, and so it's choosing not to. And the edge of the war is now being drawn over Finland."
+    }
+   ]
+  },
+  {
+   "t": 419.23,
+   "titre": "The Middle East",
+   "repliques": [
+    {
+     "t": 421.43,
+     "qui": "Ines",
+     "texte": "The Middle East, and Lebanon first. On Saturday an Israeli strike south of Beirut killed Bilal Abu Issa, Hezbollah's chief of staff. He was fifty-five. He'd joined in the nineteen eighties, he'd commanded the elite Radwan force, and since last year he'd been rebuilding the whole military apparatus. Israel had already killed the two men who had the job before him."
+    },
+    {
+     "t": 443.06,
+     "qui": "John",
+     "texte": "And there was a ceasefire. We should say that. There's been an American-brokered ceasefire between Israel and Lebanon since June. This is the closest strike to Beirut since it was signed. And on Sunday Israel went on to bomb the Bekaa valley, in the east."
+    },
+    {
+     "t": 460.0,
+     "qui": "Ines",
+     "texte": "Israel's argument is that Hezbollah was rearming under cover of the ceasefire, and that this man was the driving force. The Lebanese president, Joseph Aoun, calls it unacceptable. But what strikes me is the moment they chose."
+    },
+    {
+     "t": 473.52,
+     "qui": "John",
+     "texte": "Go on."
+    },
+    {
+     "t": 474.29,
+     "qui": "Ines",
+     "texte": "Well, look at what was happening in Beirut the day before. The Lebanese government was in the middle of its own showdown with Hezbollah. It had banned the group's military activities in March. It's just sent a case about half a tonne of explosives to the country's highest security court. Hezbollah's supporters have been in the streets for four weeks, and they'd blocked the road to the airport. For the first time in a generation, the Lebanese state was saying, we are in charge here. And then an Israeli missile arrives and changes the subject."
+    },
+    {
+     "t": 505.55,
+     "qui": "John",
+     "texte": "You think it's rescued Hezbollah?"
+    },
+    {
+     "t": 507.3,
+     "qui": "Ines",
+     "texte": "I think it's handed them their best line. A political analyst in Beirut, Joe Macaron, put it like this. Now they can ask, why should we disarm, if they're still killing us?"
+    },
+    {
+     "t": 517.56,
+     "qui": "John",
+     "texte": "That's true. But he also says the opposite, in the same interview. He says the strike indirectly helps the government, because it adds to the pressure. And a militia that's lost three military chiefs in a row, and has just had to call off its sit-in at the airport to go and bury the latest one, isn't obviously winning."
+    },
+    {
+     "t": 537.53,
+     "qui": "Ines",
+     "texte": "No. It's weaker, and it's angrier. Lebanon has some experience of that combination."
+    },
+    {
+     "t": 542.57,
+     "qui": "John",
+     "texte": "And on Thursday the United Nations force loses its mandate, after forty-eight years. The peacekeepers have twelve months to pack up and leave. From the first of January, they're allowed to help clear mines, and to organise their own departure, and not much else. Macron wants a new multinational force. There still isn't one."
+    },
+    {
+     "t": 563.82,
+     "qui": "Ines",
+     "texte": "So the referee goes home in the week the match starts again."
+    },
+    {
+     "t": 566.6,
+     "qui": "John",
+     "texte": "What about the politics in Israel? Because Gadi Eisenkot has been in office for eighteen days, and he has a minority government."
+    },
+    {
+     "t": 575.22,
+     "qui": "Ines",
+     "texte": "And a street against him. On Saturday, for the third week running, a big right-wing rally in Tel Aviv turned violent. The highway was blocked for about seven hours. The police say about a hundred people were arrested, and more than seventy were hurt, thirty-one of them officers. And Benjamin Netanyahu spoke to the crowd by video, and accused the government of wanting a dictatorship like Iran's."
+    },
+    {
+     "t": 598.46,
+     "qui": "John",
+     "texte": "In fairness, he also told them not to raise a hand against the police."
+    },
+    {
+     "t": 602.86,
+     "qui": "Ines",
+     "texte": "He did. And the Times of Israel notes that he didn't condemn the racist chants at the earlier rallies. So was this strike a security decision, or was it a political one? I'd say it was both, and that's the problem. A new prime minister who's a former general, with no majority and a mob outside, has every reason to show that nothing's gone soft."
+    },
+    {
+     "t": 623.56,
+     "qui": "John",
+     "texte": "I'd put more weight on the security case than you do. If they'd had him in their sights in October, Netanyahu would've done the same. But I agree about the effect. It tells the region that the change of government in Jerusalem isn't a change of method."
+    },
+    {
+     "t": 638.73,
+     "qui": "Ines",
+     "texte": "The same goes for Gaza. Israeli strikes killed nine people there on Saturday, one of them a child, according to the Palestinian civil defence. Hamas says one of the dead was a member of its West Bank leadership. Since Eisenkot took office, on the tenth of December, Palestinian health officials have counted at least fifty-seven people killed."
+    },
+    {
+     "t": 659.22,
+     "qui": "John",
+     "texte": "Now, Iran. And there's a detail here that I find almost comic. Axios has revealed that J D Vance and Scott Bessent wrote a letter to Tehran at the beginning of the month. It said, more or less, we're not going to talk through intermediaries any more, call us directly. And according to an Iranian agency close to the Revolutionary Guards, it came with a WhatsApp number."
+    },
+    {
+     "t": 684.29,
+     "qui": "Ines",
+     "texte": "So forty-six years without diplomatic relations, and it comes down to a phone number."
+    },
+    {
+     "t": 689.35,
+     "qui": "John",
+     "texte": "And nobody's rung! Tehran says it got the message and hasn't replied. The head of its security council says that Washington must first accept seven conditions, in writing, including the end of the blockade and the end of sanctions. And Washington has ruled out lifting the blockade in advance."
+    },
+    {
+     "t": 708.32,
+     "qui": "Ines",
+     "texte": "So each side is asking the other to give up its best card before the game begins. But yesterday we learned something about how good Iran's hand really is. President Pezeshkian presented his budget. He said the country is entering its fifth month without any oil exports. None. And then the budget assumes sales of nearly one point eight million barrels a day."
+    },
+    {
+     "t": 730.14,
+     "qui": "John",
+     "texte": "So the budget is a work of fiction."
+    },
+    {
+     "t": 731.98,
+     "qui": "Ines",
+     "texte": "It's a work of hope. And look at what it funds. Nearly thirteen per cent of public spending goes to the military. Missile and drone production around the clock. That isn't the budget of a government that's about to sign."
+    },
+    {
+     "t": 745.51,
+     "qui": "John",
+     "texte": "Unless it's the budget of a government that wants us to think so. I'd keep both readings open. Because at the same time the former president, Mohammad Khatami, is calling publicly for an end to the war. And a member of parliament wants him prosecuted for it. So there's an argument going on inside, and we're hearing the loud half of it."
+    },
+    {
+     "t": 766.14,
+     "qui": "Ines",
+     "texte": "At sea, meanwhile, it's getting worse. The joint maritime centre recorded six attacks in seventy-nine hours over the weekend. Sixteen ships have been struck in the Strait of Hormuz since the first of December. And yet the price of Brent this morning is just under ninety dollars. It's hardly moved."
+    },
+    {
+     "t": 783.65,
+     "qui": "John",
+     "texte": "Because the oil's still coming out. The Americans say they helped more than a hundred ships through between Thursday and Saturday. And the market's looking at next year and expecting a surplus. I must say, I find that calm a little unnerving. It's priced for a crisis that's managed. It isn't priced for one that isn't."
+    },
+    {
+     "t": 804.1,
+     "qui": "Ines",
+     "texte": "And that brings me to Saudi Arabia, because there the war is spreading. On Saturday the Saudis shot down a Houthi cruise missile over Riyadh, and the debris killed two women, an Egyptian and a Syrian, and injured twenty-four other people. On Sunday the Houthis claimed an attack on an electricity installation in Jeddah, on the Red Sea, and the Saudi-led coalition confirmed that a transformer had been hit."
+    },
+    {
+     "t": 828.36,
+     "qui": "John",
+     "texte": "And in Taiz, in Yemen, a drone struck a school that was sheltering displaced families. Seven dead. The Yemeni government blames the Houthis. Reuters couldn't verify who launched it."
+    },
+    {
+     "t": 840.46,
+     "qui": "Ines",
+     "texte": "So the truce of 2022 in Yemen is finished, to all intents and purposes. Nobody has announced it. It's just gone."
+    },
+    {
+     "t": 847.88,
+     "qui": "John",
+     "texte": "So, my verdict. Last Thursday I said nothing underneath had moved. This week I'd say it has, and at the edges. The centre is still frozen, Washington and Tehran glaring at each other over a phone number. But Lebanon and Yemen, the two fronts that were supposed to be cooling down, are both heating up."
+    }
+   ]
+  },
+  {
+   "t": 867.97,
+   "titre": "China, Taiwan and the chip war",
+   "repliques": [
+    {
+     "t": 870.17,
+     "qui": "John",
+     "texte": "Now we owe the listeners a small correction. On Thursday we said that Trump was trapped. He could sign the chip law, or he could veto it. And we missed the third door."
+    },
+    {
+     "t": 881.77,
+     "qui": "Ines",
+     "texte": "He's found the third door."
+    },
+    {
+     "t": 882.88,
+     "qui": "John",
+     "texte": "He has. On Christmas Eve he said he'd sign it. Yesterday he said he won't sign it, and he won't veto it either. Under the constitution, if the president does nothing for ten days, not counting Sundays, while Congress is in session, the bill becomes law without him. So it'll take effect on the first of January, and his name won't be on it."
+    },
+    {
+     "t": 904.39,
+     "qui": "Ines",
+     "texte": "It's a way of losing without having been beaten. But the manner of it is extraordinary. He called the law misguided. He said it does serious damage to relations with China. He said that Beijing had been about to double its purchases of American farm goods, and I quote, now, all of that is dead."
+    },
+    {
+     "t": 922.1,
+     "qui": "John",
+     "texte": "For which there's no evidence so far. As of this morning, China hasn't confirmed that it's cancelled anything."
+    },
+    {
+     "t": 928.78,
+     "qui": "Ines",
+     "texte": "And then there's Taiwan. Axios obtained a message that was sent to Republican members of Congress on his behalf. It says the law makes a Chinese attack on Taiwan inevitable. It talks about World War Three. And it says that Taiwan is part of China. His public post says that almost all chips are made in China, and then, in brackets, Taiwan."
+    },
+    {
+     "t": 948.97,
+     "qui": "John",
+     "texte": "Let's be precise about why that matters, because it's a matter of one verb. Since the nineteen seventies, Washington has acknowledged Beijing's position that Taiwan is part of China. It has never endorsed it. Fifty years of peace in the strait have been balanced on the difference between acknowledge and accept."
+    },
+    {
+     "t": 968.63,
+     "qui": "Ines",
+     "texte": "And he's walked straight through it. When he said something similar ten days ago, out loud, the analysts were kind. William Yang, at the International Crisis Group, thought he'd probably muddled the two up. But you don't muddle it twice, in writing."
+    },
+    {
+     "t": 982.47,
+     "qui": "John",
+     "texte": "Perhaps not. But I'd still separate the man from the state. No new communique has been signed. The State Department hasn't changed a line. The arms sales law is still on the books. American officials keep saying that the policy hasn't moved."
+    },
+    {
+     "t": 997.35,
+     "qui": "Ines",
+     "texte": "But who are they trying to convince? If you're sitting in Beijing, you don't care about the filing cabinet at the State Department. You want to know whether one man would send the Seventh Fleet. And he's just told you that the island is yours, and that it's all rather far away."
+    },
+    {
+     "t": 1011.78,
+     "qui": "John",
+     "texte": "Yes. Deterrence is in the eye of the person being deterred. I do accept that. Though there's another reading. Perhaps he's trying to frighten his own senators, and Taiwan is simply the biggest thing to hand."
+    },
+    {
+     "t": 1025.17,
+     "qui": "Ines",
+     "texte": "Then he's using a democracy of twenty-three million people as a stage prop."
+    },
+    {
+     "t": 1029.16,
+     "qui": "John",
+     "texte": "I didn't say it was a defence."
+    },
+    {
+     "t": 1030.81,
+     "qui": "Ines",
+     "texte": "And there's the irony underneath it all. The House voted for that law by three hundred and thirty-one votes to nil. On China, Congress is now more hawkish than the president, and it's more united than it's been on almost anything. In the American system, foreign policy is supposed to work the other way round."
+    },
+    {
+     "t": 1048.91,
+     "qui": "John",
+     "texte": "So what does Beijing do? It's promised resolute countermeasures. Reuters reports that it's considering wider restrictions on rare earths, perhaps even an outright ban. But nothing's been announced, and the trade truce, on paper, runs to July. If I were advising Beijing, and nobody's asked me, I'd wait. The president of the United States is making their argument for them. Why interrupt?"
+    },
+    {
+     "t": 1074.43,
+     "qui": "Ines",
+     "texte": "That's cynical, and I think it's probably right. So this week does change something. The law was coming anyway. What's new is that the ambiguity over Taiwan, which was built with such care, is being spent like small change."
+    }
+   ]
+  },
+  {
+   "t": 1087.91,
+   "titre": "Africa",
+   "repliques": [
+    {
+     "t": 1090.11,
+     "qui": "Ines",
+     "texte": "Africa, and Sudan first, because what we were afraid of on Thursday has begun to happen. On Christmas Day the Rapid Support Forces attacked around Gallabat, a border town in the east, right on the frontier with Ethiopia. They say they took it. The army says it drove them back. The International Organization for Migration says nearly five thousand people fled in a single day."
+    },
+    {
+     "t": 1113.06,
+     "qui": "John",
+     "texte": "And the question is where they came from. Khartoum says that they crossed over from Ethiopia. The American State Department says, and it's a careful phrase, that they attacked from across international borders. It doesn't name the country."
+    },
+    {
+     "t": 1128.21,
+     "qui": "Ines",
+     "texte": "There's only one country on the other side of that town, John."
+    },
+    {
+     "t": 1131.49,
+     "qui": "John",
+     "texte": "Yes. But they left a blank, and they left it on purpose. Ethiopia denies it. It says it won't let its territory be used, and it accuses the Sudanese army of arming Ethiopian rebels. Sudan's foreign minister calls it a declaration of war."
+    },
+    {
+     "t": 1147.38,
+     "qui": "Ines",
+     "texte": "And the two governments had promised to calm the border down on the twenty-fourth. The attack came on the twenty-fifth. The Security Council meets on it today, in emergency session."
+    },
+    {
+     "t": 1158.04,
+     "qui": "John",
+     "texte": "Now, one shouldn't exaggerate. Reuters hasn't been able to verify either side's account of the fighting. And the Sudanese army has a strong interest in calling this a foreign invasion, because that rallies people. But there is something solid behind the accusation. In February Reuters reported, on the word of eight sources, that Ethiopia was hosting a training camp for the Rapid Support Forces, and that it was paid for by the Emirates. The Emirates deny any role."
+    },
+    {
+     "t": 1188.43,
+     "qui": "Ines",
+     "texte": "And look who's lining up. An Egyptian source, speaking through the state news agency, has accused Ethiopia of aggression. And Egypt has its own quarrel with Addis Ababa, over the great dam on the Nile. Eritrea's nervous, because Ethiopia wants access to the Red Sea. So you've got a civil war, a river, and a coastline, and they're all being tied into one knot."
+    },
+    {
+     "t": 1209.71,
+     "qui": "John",
+     "texte": "That's what makes it different from last week. Until now, outsiders fed this war from a distance. A border crossing is something else. It has a flag on each side of it."
+    },
+    {
+     "t": 1220.55,
+     "qui": "Ines",
+     "texte": "Meanwhile in Chad, on Thursday, Boko Haram attacked an army patrol near the lake. Fifty-six soldiers killed, and a hundred and forty-five wounded. The army says it killed more than two hundred of the attackers. And President Deby says they came from Niger, and went back there."
+    },
+    {
+     "t": 1237.39,
+     "qui": "John",
+     "texte": "That's one of the heaviest losses Chad has had in years. In 2024 an attack on one of its bases killed about forty. And it's worth remembering that Chad also shares a long border with Darfur. That's one modest army, watching two wars."
+    },
+    {
+     "t": 1252.67,
+     "qui": "Ines",
+     "texte": "And the Ebola epidemic in Congo has now killed more than seven thousand people. Seven thousand and twenty-one, with nearly fourteen thousand confirmed cases. It's the second deadliest on record, after West Africa ten years ago. It's a rare strain, called Bundibugyo, and there's no approved vaccine for it."
+    },
+    {
+     "t": 1270.6,
+     "qui": "John",
+     "texte": "But there is something hopeful in those figures too. Four of the eight provinces affected have gone forty-two days without a new case. And the other four are the ones where there's fighting. More than a hundred and thirty attacks on health facilities since May. You could hardly ask for a clearer experiment. The virus can be beaten. It's the war that can't."
+    },
+    {
+     "t": 1293.07,
+     "qui": "Ines",
+     "texte": "That's why the head of the World Health Organization, who was there last week, didn't only ask for medicines. He asked for a ceasefire."
+    }
+   ]
+  },
+  {
+   "t": 1301.25,
+   "titre": "The Caribbean",
+   "repliques": [
+    {
+     "t": 1303.45,
+     "qui": "Ines",
+     "texte": "Now Cuba, and we'll keep this short, because it's where the debate is going to start. What's new since Thursday?"
+    },
+    {
+     "t": 1309.22,
+     "qui": "John",
+     "texte": "Aircraft, mostly. At least twenty-two American refuelling tankers have flown into Florida. A retired Marine colonel, Mark Cancian, says that's enough to support a large air operation. And on Christmas Eve, a passenger on a cruise ship filmed a warship with helicopters on its deck, a few miles from the Cuban shore. The Pentagon says it's all routine."
+    },
+    {
+     "t": 1332.33,
+     "qui": "Ines",
+     "texte": "And Trump says he'll decide in the next couple of weeks. Yesterday he told Fox News that Cuba is building drones and missiles, and that, his words, we have a chance to free Cuba."
+    },
+    {
+     "t": 1343.08,
+     "qui": "John",
+     "texte": "American intelligence did say, in the spring, that Cuba had bought about three hundred Russian and Iranian drones since 2023. So there's something there. But a Republican senator, Bill Cassidy, says there's been zero effort to show that Cuba is a significant risk to national security. He wants Congress to vote first. And so does Hakeem Jeffries, who becomes Speaker of the House on Sunday."
+    },
+    {
+     "t": 1369.26,
+     "qui": "Ines",
+     "texte": "And the other analysts think that all this is meant to be seen. If you really wanted to surprise somebody, you wouldn't sail past a cruise ship."
+    },
+    {
+     "t": 1377.35,
+     "qui": "John",
+     "texte": "No. Though the trouble with a threat that's meant to be seen is that sooner or later somebody asks you to carry it out. The Caribbean countries offered to mediate yesterday. I hope somebody takes the call."
+    }
+   ]
+  },
+  {
+   "t": 1391.44,
+   "titre": "The economy and technology",
+   "repliques": [
+    {
+     "t": 1393.64,
+     "qui": "John",
+     "texte": "The economy. It's the last week of the year, so let's look at currencies, because they tell you who's had a good one. The dollar is up nearly eight per cent against the other big currencies, its best year since 2022. The euro's having its worst since 2015. And this morning the yen is at about a hundred and sixty-two to the dollar, which is roughly where the Japanese authorities stepped in earlier this year."
+    },
+    {
+     "t": 1420.53,
+     "qui": "Ines",
+     "texte": "And isn't that a paradox? A year of war, and tariffs, and quarrels with everybody, and the dollar comes out stronger."
+    },
+    {
+     "t": 1427.37,
+     "qui": "John",
+     "texte": "It's less of a paradox than it looks. The Federal Reserve is raising rates, and the European Central Bank has paused. Traders put the odds of another American rise in January at about eighty-five per cent. Money goes where it's paid. And America produces its own oil, while Europe and Japan have to buy theirs, in dollars."
+    },
+    {
+     "t": 1449.41,
+     "qui": "Ines",
+     "texte": "So the war raises the price of oil, and then the strong dollar raises it again."
+    },
+    {
+     "t": 1453.87,
+     "qui": "John",
+     "texte": "For everybody else, yes. And here's a curious thing. Gold is down more than sixteen per cent this year. In a year like this one! Because gold pays no interest, and just now the dollar does. So the famous flight from the dollar, the one we're always being promised, hasn't happened yet."
+    },
+    {
+     "t": 1472.94,
+     "qui": "Ines",
+     "texte": "I want to move on to technology, because there's a pattern this week, and it isn't about chips. In China, more than fifty payment companies were reportedly hit, over Christmas, by cyberattacks that were assisted by artificial intelligence. In Japan, a breach at the government's own digital agency may have exposed the data of three hundred thousand people. In Singapore it was a health group, and more than a million patients. South Korea had several."
+    },
+    {
+     "t": 1499.54,
+     "qui": "John",
+     "texte": "And do we know who did it?"
+    },
+    {
+     "t": 1500.93,
+     "qui": "Ines",
+     "texte": "Mostly not. And it isn't always clear what the artificial intelligence actually did, either. That's worth saying, because it's become a convenient excuse. But there's one case where somebody has been named. On Christmas Eve, Emmanuel Macron rang the Iranian president to condemn what he called hostile actions against France. In October, hackers got into the refrigeration systems of hundreds of French supermarkets. They turned up the temperature, and the food had to be thrown away. Paris blames the Revolutionary Guards. Tehran calls that baseless."
+    },
+    {
+     "t": 1534.19,
+     "qui": "John",
+     "texte": "Supermarket freezers. You know, there's something almost medieval about it. You can't reach the king, so you spoil the grain."
+    },
+    {
+     "t": 1541.89,
+     "qui": "Ines",
+     "texte": "That's just what it is. And it's clever, because where's the threshold? Nobody goes to war over yoghurt. But the European Union did sanction three people this month. I think that's the future of a lot of conflict. It's cheap, it's deniable, and it's aimed at the weekly shop."
+    }
+   ]
+  },
+  {
+   "t": 1557.47,
+   "titre": "Democracy and politics",
+   "repliques": [
+    {
+     "t": 1559.67,
+     "qui": "Ines",
+     "texte": "Politics, and we go to Serbia, where people voted yesterday for a new president. And the students have won again. Radomir Saicic, a professor of chemistry, sixty-five years old, backed by the student movement, had about eighty-three per cent of the vote, with most of the ballots counted. There won't be a second round."
+    },
+    {
+     "t": 1578.72,
+     "qui": "John",
+     "texte": "It's a landslide. But on what turnout?"
+    },
+    {
+     "t": 1581.19,
+     "qui": "Ines",
+     "texte": "Thirty-three per cent. That's the lowest in any Serbian election, ever. The party of Aleksandar Vucic, who dominated the country for over a decade, boycotted it. And in October, for the parliament, twice as many people had voted."
+    },
+    {
+     "t": 1595.43,
+     "qui": "John",
+     "texte": "So he has the legitimacy of the ballot box, and there weren't many ballots in it. I'd worry about that a little. It isn't his fault. But movements that begin in the street need the street to keep on turning up."
+    },
+    {
+     "t": 1608.44,
+     "qui": "Ines",
+     "texte": "Remember where it began, though. A canopy collapsed at the railway station in Novi Sad, in November 2024, and killed sixteen people. Students asked who was responsible. And two years later they've got the parliament, and the presidency, and soon the government. I can't think of many protest movements in Europe that have done that at the ballot box."
+    },
+    {
+     "t": 1629.47,
+     "qui": "John",
+     "texte": "Solidarity, perhaps, in Poland, in 1989. And the comparison's instructive, because Solidarity broke up within about two years of winning. There are already tensions in Belgrade about who controls whom, the student assemblies or the members of parliament."
+    },
+    {
+     "t": 1647.05,
+     "qui": "Ines",
+     "texte": "And don't assume that he's simply a man of the West. After the explosion at the munitions plant, which killed twenty people, he said it was too soon to blame Moscow, and that doing so was irresponsible, and even immoral."
+    },
+    {
+     "t": 1659.62,
+     "qui": "John",
+     "texte": "Which may be quite right, on the evidence we have. Brussels has sent its congratulations. Of the chapters in Serbia's membership talks, only two have been provisionally closed, in twelve years. So he inherits a very long corridor, and most of the doors are still shut."
+    },
+    {
+     "t": 1677.28,
+     "qui": "Ines",
+     "texte": "Still, it's a peaceful change of power, in a region that hasn't had too many. I'll take that, for the end of the year."
+    }
+   ]
+  },
+  {
+   "t": 1684.36,
+   "titre": "Debate: is the Monroe Doctrine back?",
+   "repliques": [
+    {
+     "t": 1686.56,
+     "qui": "Ines",
+     "texte": "So. The Monroe Doctrine. In its National Security Strategy, at the end of last year, the Trump administration announced that it would assert and enforce a Trump Corollary to the Monroe Doctrine. A month later, American forces took Nicolas Maduro out of Caracas. Now there are tankers in Florida, and a ship off Cuba. My case is very simple. It's back, it's announced, and it's being applied."
+    },
+    {
+     "t": 1711.03,
+     "qui": "John",
+     "texte": "And my case is that they've put an old label on a different bottle. Let's start with what Monroe actually said, because almost nobody reads him. It's the second of December, 1823, and it's his annual message to Congress. And there are two halves to it. The first half says to Europe, you may not found any new colonies in the Americas. And the second half says, in return, we'll stay out of your affairs in Europe."
+    },
+    {
+     "t": 1737.98,
+     "qui": "Ines",
+     "texte": "It was a bargain."
+    },
+    {
+     "t": 1738.95,
+     "qui": "John",
+     "texte": "It was a bargain, and it was a bluff! In 1823 the United States had a tiny navy. What really kept the Spanish and the French from coming back was the Royal Navy, because Britain wanted to trade with the new republics. John Quincy Adams, who largely wrote the thing, knew that perfectly well. London had suggested a joint declaration. And he said he didn't want to come in as a little boat in the wake of the British man-of-war."
+    },
+    {
+     "t": 1768.65,
+     "qui": "Ines",
+     "texte": "So it begins as a weak country's doctrine. It's about keeping people out. I grant you that. But it doesn't stay like that for long. By 1848 they've taken half of Mexico."
+    },
+    {
+     "t": 1779.34,
+     "qui": "John",
+     "texte": "They have, although nobody needed Monroe for that. And when the French put an emperor on the throne of Mexico, in the eighteen sixties, Washington was busy with its own civil war, and it could only protest. It's only once that war is over that the French are pushed out. So for most of the century the doctrine is a piece of paper. It turns into something else in 1904."
+    },
+    {
+     "t": 1804.06,
+     "qui": "Ines",
+     "texte": "Theodore Roosevelt."
+    },
+    {
+     "t": 1805.13,
+     "qui": "John",
+     "texte": "Theodore Roosevelt. And it's Venezuela, of course. It's always Venezuela. In the winter of 1902, Britain, Germany and Italy send warships and blockade the coast, because Venezuela hasn't paid its debts. Roosevelt sees the danger. If Europeans can come and collect by force, one day they won't leave. So he says, if there's any policing to be done in this hemisphere, we'll do it. And the phrase he uses is an international police power."
+    },
+    {
+     "t": 1834.39,
+     "qui": "Ines",
+     "texte": "And there's the hinge. Monroe says, Europe must not intervene. Roosevelt says, therefore we shall."
+    },
+    {
+     "t": 1840.12,
+     "qui": "John",
+     "texte": "That's it exactly. It's the same doctrine with the sign reversed. A shield becomes a warrant. So when people say that Monroe's back, I want to say no, it's Roosevelt who's back. And he's a much less respectable ancestor."
+    },
+    {
+     "t": 1853.97,
+     "qui": "Ines",
+     "texte": "Then I think you've made my argument for me, because that's what it was in practice, for the people who lived under it. Ask in Havana. In 1901, Washington made Cuba write into its own constitution a right for the Americans to intervene. That's the Platt Amendment. They used it to occupy the island from 1906. And that's also where Guantanamo comes from. The naval exercises this week are being held around a base that Cuba had to concede as the price of ending a military occupation."
+    },
+    {
+     "t": 1883.59,
+     "qui": "John",
+     "texte": "Yes. And it's quite a list. Between 1898 and 1934 the Marines landed about thirty times in the Caribbean and Central America. They stayed in Haiti for nineteen years. There was a general, Smedley Butler, twice decorated with the Medal of Honor, and he wrote afterwards that he'd been a racketeer, a gangster for capitalism."
+    },
+    {
+     "t": 1906.38,
+     "qui": "Ines",
+     "texte": "So why isn't this simply a return to that?"
+    },
+    {
+     "t": 1908.41,
+     "qui": "John",
+     "texte": "Because of what happened next. In 1933 the other Roosevelt, Franklin, gives it up. He calls it the Good Neighbour policy. The troops come home, the Platt Amendment is repealed, except for Guantanamo. And it isn't because he was sentimental. It's because intervention didn't work. It cost money, it produced dictators, and it made the whole continent hate you. And then the war came, and nearly all of Latin America lined up with Washington. That was the dividend."
+    },
+    {
+     "t": 1939.73,
+     "qui": "Ines",
+     "texte": "For about twenty years. And then it's Guatemala. In 1954 the CIA overthrows an elected president, Jacobo Arbenz, whose land reform upset the United Fruit Company. Then the Bay of Pigs, in 1961. The Dominican Republic, in 1965. Chile. Grenada. And in 1989 they invade Panama, in order to seize one man, Manuel Noriega, and put him on trial for drug trafficking. Does that sound familiar?"
+    },
+    {
+     "t": 1968.09,
+     "qui": "John",
+     "texte": "It's the dress rehearsal for Caracas. I can't deny it."
+    },
+    {
+     "t": 1971.66,
+     "qui": "Ines",
+     "texte": "So here's my point. It's never been away. In 2013 John Kerry stood up in front of the Organization of American States, and he announced that the era of the Monroe Doctrine was over. And I think that was the exception. It was a holiday. What we've got now is the normal state of affairs, only without the polite language."
+    },
+    {
+     "t": 1991.68,
+     "qui": "John",
+     "texte": "But don't you think the polite language did some work? In the Cold War they said it was against communism. In 1989 they said it was for democracy. It was often hypocritical. But hypocrisy is a sort of promise. You can hold somebody to it. Now look at Venezuela, one year on. No date has been set for a presidential election. The interim president was Maduro's own deputy. And since January, Venezuela's oil revenue has been going through an account under American supervision."
+    },
+    {
+     "t": 2024.1,
+     "qui": "Ines",
+     "texte": "And the strategy itself, as Leslie Bethell points out in a very good article, says nothing there about democracy or human rights."
+    },
+    {
+     "t": 2031.63,
+     "qui": "John",
+     "texte": "So that's my difference. That's what's new. The old interventions at least pretended to be about how Venezuelans should be governed. This one's about who gets to decide. One analyst called it control without governance. You don't occupy the country. You don't rebuild it. You take the man at the top, you keep his system, and you supervise the cash register."
+    },
+    {
+     "t": 2054.36,
+     "qui": "Ines",
+     "texte": "That's a very good description of an empire, John."
+    },
+    {
+     "t": 2056.96,
+     "qui": "John",
+     "texte": "It's a description of a protectorate. An empire has to pay for the roads."
+    },
+    {
+     "t": 2062.02,
+     "qui": "Ines",
+     "texte": "All right. But let me push you on whether it works, because I think you're about to tell me that it doesn't. And there's evidence that it does. Panama left China's Belt and Road in February of last year, after a visit from Marco Rubio. This January, its supreme court cancelled the contract of the Hong Kong company that ran the ports at either end of the canal. In Venezuela, the government does more or less what it's told. That isn't nothing. That's leverage nobody in Washington has had for forty years."
+    },
+    {
+     "t": 2090.23,
+     "qui": "John",
+     "texte": "In the small countries, close by. I agree. Now look at a map of trade. In 2000, China's trade with Latin America was about twelve billion dollars. By 2024 it was more than five hundred billion. China is the biggest trading partner of South America. In Peru it's built a port, at Chancay, for about three and a half billion dollars, and the traffic there grew by seventy per cent in the first half of this year. You can send a warship to the Caribbean. You can't send a warship to a soya bean contract."
+    },
+    {
+     "t": 2124.45,
+     "qui": "Ines",
+     "texte": "No, but you can send a tariff."
+    },
+    {
+     "t": 2125.91,
+     "qui": "John",
+     "texte": "They tried! They put fifty per cent on Brazil, last year, to punish it for putting Jair Bolsonaro on trial. And he was tried anyway. And this October, Brazil re-elected Lula, who'd told Trump that Brazil wouldn't be anyone's backyard. If anything, the quarrel helped him. That's the trouble with a sphere of influence in the twenty-first century. The neighbours can shop elsewhere. In 1904, who else was going to buy Cuba's sugar?"
+    },
+    {
+     "t": 2154.89,
+     "qui": "Ines",
+     "texte": "But that's exactly why they've reached for force! It's because the economic hold is slipping. If you can't match the Chinese as a customer, you remind people that you're the one with the helicopters. That's what I find worrying. I don't think it's a sign of confidence at all."
+    },
+    {
+     "t": 2169.76,
+     "qui": "John",
+     "texte": "So we agree that it's a doctrine of decline."
+    },
+    {
+     "t": 2172.15,
+     "qui": "Ines",
+     "texte": "Of relative decline, yes. I hadn't put it to myself like that. In 1823 it was a doctrine for a power that was rising, and too weak to enforce it. Now it's for a power that can enforce it anywhere, and is losing the argument."
+    },
+    {
+     "t": 2185.74,
+     "qui": "John",
+     "texte": "That's rather good. May I steal it?"
+    },
+    {
+     "t": 2187.91,
+     "qui": "Ines",
+     "texte": "You may cite it. But there's something we've left out, and it's the most important thing. We keep talking about what Washington wants. Latin Americans weren't just the victims in this story. They answered. In 1902, when those European ships were off Venezuela, the Argentine foreign minister, Luis Maria Drago, wrote to Washington. He said that a debt can never justify armed intervention. And a version of that was adopted at The Hague five years later. It's a piece of international law, and it was invented in Buenos Aires."
+    },
+    {
+     "t": 2219.1,
+     "qui": "John",
+     "texte": "And the principle of non-intervention, which is now in the Charter of the United Nations, owes an enormous amount to Latin American lawyers. They wrote the rule because they'd been on the wrong end of the exception."
+    },
+    {
+     "t": 2232.78,
+     "qui": "Ines",
+     "texte": "So when people shrug, and they say, well, great powers have always behaved like this, I want to say yes. And small powers have always objected, and sometimes the objection has become the law."
+    },
+    {
+     "t": 2244.39,
+     "qui": "John",
+     "texte": "That's fair. Now, can I go back to the half of Monroe that everybody forgets? The second half. You keep out of our hemisphere, and we'll keep out of yours."
+    },
+    {
+     "t": 2254.15,
+     "qui": "Ines",
+     "texte": "You're going to bring in Taiwan."
+    },
+    {
+     "t": 2255.48,
+     "qui": "John",
+     "texte": "I'm going to bring in Taiwan. And Ukraine. Because think about this week. The president says, in effect, that Taiwan belongs to China. His envoy says that Europe has to come to terms with Russia. And there are twenty-two tankers in Florida. If you put those side by side, you do begin to see an old picture. Three great powers, and each with its own neighbourhood."
+    },
+    {
+     "t": 2279.21,
+     "qui": "Ines",
+     "texte": "So you've changed sides! That's the original bargain. That is Monroe."
+    },
+    {
+     "t": 2283.81,
+     "qui": "John",
+     "texte": "I've been outflanked by my own history. Yes, all right. If that's really the design, then it's closer to 1823 than I'd allowed. But is it a design? If you believed in spheres of influence, you wouldn't be fighting a war in the Persian Gulf. It's ten months now. That isn't minding your own hemisphere."
+    },
+    {
+     "t": 2303.22,
+     "qui": "Ines",
+     "texte": "No. It isn't. That's the hole in my argument, and it's a big one. A real Monroe doctrine would mean giving something up. And I don't see him giving anything up. He wants the Americas, and he wants Hormuz as well."
+    },
+    {
+     "t": 2316.07,
+     "qui": "John",
+     "texte": "Then maybe that's our answer. It's Roosevelt's method, with Monroe's name on it, and without Monroe's restraint."
+    },
+    {
+     "t": 2322.44,
+     "qui": "Ines",
+     "texte": "And what about Cuba? Because in a fortnight this may not be a seminar. Suppose he does it. What does history say?"
+    },
+    {
+     "t": 2329.32,
+     "qui": "John",
+     "texte": "History says the first week would go well. It says that in 1898 they went in to free Cuba, and people cheered, and by 1901 there was the Platt Amendment, and by 1959 there was Fidel Castro. I'm not saying that one led to the other in a straight line. But every generation of Cuban nationalists was brought up on that story. If you want to give an exhausted regime one last breath of life, land the Marines."
+    },
+    {
+     "t": 2358.37,
+     "qui": "Ines",
+     "texte": "And in fairness to the other side, there are Cubans who've waited sixty-seven years. More than a million people left the island between 2022 and 2024. That's about one in ten. The regime isn't a victim of history. It locks up its critics, and it can't keep the lights on."
+    },
+    {
+     "t": 2375.64,
+     "qui": "John",
+     "texte": "It can't. Although the oil blockade has something to do with the lights."
+    },
+    {
+     "t": 2379.93,
+     "qui": "Ines",
+     "texte": "It has a great deal to do with the lights. Both things are true. So, is the Monroe Doctrine back? You first, this time."
+    },
+    {
+     "t": 2386.94,
+     "qui": "John",
+     "texte": "The name is back. The substance is the corollary of 1904, updated, with better helicopters and fewer excuses. It'll work on small countries for a while. It won't work on Brazil, or on trade, and I think it'll cost more in the end than it brings in."
+    },
+    {
+     "t": 2404.11,
+     "qui": "Ines",
+     "texte": "And I'd say it never really went away, but that it's changed its purpose. It was written to keep the Europeans out. Now it's meant to keep the Chinese out. And it's arrived about twenty years late. What should people watch?"
+    },
+    {
+     "t": 2417.16,
+     "qui": "John",
+     "texte": "Three things. Whether Congress insists on a vote about Cuba. Whether Venezuela gets a date for an election. And who wins the new contract for those two ports in Panama."
+    },
+    {
+     "t": 2428.34,
+     "qui": "Ines",
+     "texte": "Mine's simpler. I'd watch whether anyone in Latin America writes the next Drago letter, and whether anyone answers it."
+    }
+   ]
+  },
+  {
+   "t": 2435.67,
+   "titre": "Closing",
+   "repliques": [
+    {
+     "t": 2437.87,
+     "qui": "Ines",
+     "texte": "That's where we'll leave it. A few dates for the week. Today, the Security Council on Sudan. Thursday, the thirty-first, the New Year truce in Ukraine is due to begin, and the United Nations mandate in Lebanon ends. And on Friday, the first of January, the chip law comes into force, unsigned."
+    },
+    {
+     "t": 2455.4,
+     "qui": "John",
+     "texte": "And somewhere in those same days, perhaps, a decision about Cuba. We'll be back on Thursday. As ever, where we've given you a claim, treat it as a claim, and the sources are there if you'd like to check us."
+    },
+    {
+     "t": 2468.21,
+     "qui": "Ines",
+     "texte": "This has been Geopo. Thank you for listening."
+    },
+    {
+     "t": 2470.92,
+     "qui": "John",
+     "texte": "Goodbye, Ines. Goodbye, everyone."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Ukraine and Russia",
+   "lignes": [
+    [
+     "Truce: ",
+     [
+      "Reuters (TimesLIVE), 27 Dec.",
+      "https://www.timeslive.co.za/news/world/2026-12-27-russia-pounds-kyiv-with-missiles-shortly-after-first-christmas-ceasefire-ends/"
+     ],
+     ", ",
+     [
+      "ISW, 26 Dec. (Kyiv Post)",
+      "https://www.kyivpost.com/post/93992"
+     ]
+    ],
+    [
+     "Weekend strikes, Bryansk, Moldova, Poland: ",
+     [
+      "AAP (The New Daily), 28 Dec.",
+      "https://www.thenewdaily.com.au/news/world/europe-news/2026/12/28/russia-ukraine-ceasefire-ends"
+     ]
+    ],
+    [
+     "Finland: ",
+     [
+      "The Irish Times / The Guardian, 26 Dec.",
+      "https://www.irishtimes.com/world/europe/2026/12/26/nato-to-bolster-defences-after-suspected-russian-missile-shot-down-over-finland/"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Middle East",
+   "lignes": [
+    [
+     "Lebanon: ",
+     [
+      "Al Jazeera, 27 Dec.",
+      "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+     ],
+     ", ",
+     [
+      "The New Daily, 28 Dec.",
+      "https://www.thenewdaily.com.au/news/world/middle-east-news/2026/12/28/israel-hezbollah-funeral"
+     ],
+     ", ",
+     [
+      "Bekaa strikes, Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+     ],
+     ", ",
+     [
+      "end of UNIFIL, The Jerusalem Post",
+      "https://www.jpost.com/middle-east/article-918665"
+     ]
+    ],
+    [
+     "Tel Aviv protests: ",
+     [
+      "The Times of Israel",
+      "https://timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship"
+     ]
+    ],
+    [
+     "Gaza: ",
+     [
+      "Reuters (WMBD), 26 Dec.",
+      "https://wmbdradio.com/2026/12/26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say/"
+     ]
+    ],
+    [
+     "Iran, the letter, Hormuz and the budget: ",
+     [
+      "Iran International, 27 Dec.",
+      "https://www.iranintl.com/en/202612274947"
+     ],
+     ", ",
+     [
+      "oil prices, Investing.com",
+      "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+     ]
+    ],
+    [
+     "Saudi Arabia and Yemen: ",
+     [
+      "Greek Reporter",
+      "https://greekreporter.com/2026/12/28/houthi-attack-jeddah-power-station/"
+     ],
+     ", ",
+     [
+      "The Nation (Pakistan)",
+      "https://www.nation.com.pk/27-Dec-2026/houthi-missile-debris-kills-2-women-injures-24-riyadh"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "China, Taiwan and chips",
+   "lignes": [
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+     ],
+     ", ",
+     [
+      "Axios: the message to Congress",
+      "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+     ],
+     ", ",
+     [
+      "Storm Media, 28 Dec.",
+      "https://world.storm.mg/articles/1194894"
+     ]
+    ],
+    [
+     "US policy on Taiwan: ",
+     [
+      "AP / PBS",
+      "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Africa",
+   "lignes": [
+    [
+     "Sudan and Ethiopia: ",
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+     ],
+     ", ",
+     [
+      "regional analysis, Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict"
+     ],
+     ", ",
+     [
+      "US statement, The Defense Post",
+      "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/"
+     ],
+     ", ",
+     [
+      "Security Council, Sudan Tribune",
+      "https://sudantribune.com/article/322825"
+     ]
+    ],
+    [
+     "Chad: ",
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded"
+     ]
+    ],
+    [
+     "Ebola: ",
+     [
+      "Africanews / AP",
+      "https://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Cuba",
+   "lignes": [
+    [
+     [
+      "Yahoo News",
+      "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html"
+     ],
+     ", ",
+     [
+      "Al Jazeera: tracking the warship",
+      "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba"
+     ],
+     ", ",
+     [
+      "LBC",
+      "https://www.lbc.co.uk/article/cuban-president-says-us-attack-unjustifiable-5Hjdpxd_2/"
+     ],
+     ", ",
+     [
+      "Caribbean mediation, Pollar",
+      "https://pollar.news/en/event/trump-us-can-free-cuba"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Economy and technology",
+   "lignes": [
+    [
+     [
+      "Currencies, Reuters (FMT), 28 Dec.",
+      "https://www.freemalaysiatoday.com/category/business/2026/12/28/euro-set-for-worst-year-since-2015-yen-on-intervention-watch"
+     ],
+     ", ",
+     [
+      "gold, FXStreet",
+      "https://www.fxstreet.com/news/wti-climbs-to-near-8100-amid-strait-of-hormuz-attacks-port-blockade-202612280245"
+     ]
+    ],
+    [
+     [
+      "Cyberattacks in Asia, TechCrunch",
+      "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+     ],
+     ", ",
+     [
+      "France and Iran, Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Democracy and politics",
+   "lignes": [
+    [
+     "Serbia: ",
+     [
+      "The New Union Post",
+      "https://newunionpost.eu/2026/12/27/serbia-presidential-election-saicic/"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Debate: the Monroe Doctrine",
+   "lignes": [
+    [
+     "Leslie Bethell, ",
+     [
+      "The Monroe Doctrine in US-Latin American Relations",
+      "https://cebri.org/revista/en/artigo/241/the-monroe-doctrine-in-us-latin-american-relations"
+     ],
+     " (CEBRI)"
+    ],
+    [
+     [
+      "Experts react to the National Security Strategy",
+      "https://www.csis.org/analysis/experts-react-nss-and-washingtons-new-approach-western-hemisphere"
+     ],
+     " (CSIS); Arthur Michelino, ",
+     [
+      "The Trump Corollary",
+      "https://www.geopoliticalmonitor.com/the-trump-corollary-how-gunboat-diplomacy-returned-to-the-americas/"
+     ],
+     " (Geopolitical Monitor)"
+    ],
+    [
+     [
+      "Roosevelt Corollary",
+      "https://www.archives.gov/milestone-documents/roosevelt-corollary"
+     ],
+     " (US National Archives), ",
+     [
+      "Platt Amendment",
+      "https://en.wikipedia.org/wiki/Platt_Amendment"
+     ],
+     ", ",
+     [
+      "Drago Doctrine",
+      "https://en.wikipedia.org/wiki/Drago_Doctrine"
+     ]
+    ],
+    [
+     "Venezuela today: ",
+     [
+      "Atlantic Council",
+      "https://www.atlanticcouncil.org/commentary/trackers-and-data-visualizations/venezuela-reform-tracker/"
+     ],
+     ", ",
+     [
+      "Center for American Progress",
+      "https://www.americanprogress.org/article/nearly-one-year-after-maduros-capture-trump-administration-allies-are-cashing-in-on-venezuelan-oil/"
+     ]
+    ],
+    [
+     "China in Latin America: ",
+     [
+      "Latin Times",
+      "https://www.latintimes.com/china-latin-america-trade-ports-minerals-expansion-601682"
+     ],
+     ". Brazil: ",
+     [
+      "OPB / NPR",
+      "https://www.opb.org/article/2026/10/26/in-stunning-victory-brazils-lula-wins-fourth-presidential-term/"
+     ]
+    ],
+    [
+     "The app's courses: États-Unis, Amérique latine, Panama, Venezuela"
+    ]
+   ]
+  }
+ ]
+}
