@@ -27,3 +27,21 @@
 .ar-ligne.actif { background: var(--line); border-radius: 8px; }
 #ar-theme { display: block; }
 .ar-ligne .mam { grid-column: 1 / -1; font-size: 14px; line-height: 1.5; color: #c9d6e6; }
+
+/* Lexique */
+.ar-onglets { display: flex; gap: 6px; margin-bottom: 16px; padding: 4px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.ar-onglets[hidden] { display: none; }
+.ar-onglets a { flex: 1; padding: 10px; border-radius: 9px; color: var(--muted); font-weight: 600; text-align: center; text-decoration: none; }
+.ar-onglets a[aria-current] { background: var(--line); color: var(--accent); }
+.ar-cherche { display: block; width: 100%; box-sizing: border-box; min-height: 44px; margin-bottom: 14px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: inherit; font: inherit; font-size: 16px; }
+.lex-theme { scroll-margin-top: calc(env(safe-area-inset-top) + 58px); }
+.lex { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.lex th { padding: 6px 4px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; font-weight: 600; text-align: left; }
+.lex th:nth-child(1) { width: 36%; }
+.lex th:nth-child(2) { text-align: right; }
+.lex td { padding: 8px 4px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; vertical-align: top; }
+.lex td span { display: block; line-height: 34px; }
+.lex th:nth-child(3), .lex td.pr { padding-left: 14px; }
+.lex td.fr { padding-top: 13px; font-size: 15px; line-height: 1.4; }
+.lex td.ar { direction: rtl; font-size: 22px; text-align: right; }
+.lex td.pr { color: var(--accent); font-size: 15px; font-weight: 600; }

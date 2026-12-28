@@ -36,7 +36,7 @@ Les cartes SVG sont générées par `tools/gen-cartes.mjs`.
 - Fabriquer un épisode (Python, gratuit, sans clé) : `pip install -r tools/podcast/requirements.txt`, écrire `script.txt` (sections `## Titre`, répliques `I: …` pour Ines et `J: …` pour John), puis lancer `tools/podcast/audio.py`, `verifier.py` et `publier.py`. Le mode d'emploi est en tête de chaque fichier ; les noms mal prononcés se corrigent dans `commun.py`.
 
 ## Arabe
-- `arabe/arabe.js` est la page ; `arabe/cours.json` le programme (mots de tous les épisodes) ; `arabe/episodes/` l'audio et le texte minuté.
+- `arabe/arabe.js` est la page ; `arabe/cours.json` le programme (mots de tous les épisodes, repris par thème dans le lexique `#arabe/lexique`) ; `arabe/episodes/` l'audio et le texte minuté.
 - `tools/arabe/programme.txt` contient tous les mots, `tools/arabe/lecons/NN.txt` les phrases et le dialogue d'un épisode.
 - Ajouter un épisode (gratuit, sans clé) : écrire sa leçon sur le modèle de `lecons/01.txt`, puis lancer `voix_arabe.py NN` (sons libanais, avec vérification automatique) et `episode.py NN` (montage et mise à jour de l'app).
 

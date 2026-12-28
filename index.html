@@ -86,7 +86,18 @@
 
     <section id="arabe" class="page" data-title="Arabe libanais" hidden>
       <p id="ar-message">Chargement…</p>
+      <nav id="ar-onglets" class="ar-onglets" aria-label="Cours d'arabe">
+        <a href="#arabe">🎧 Épisodes</a>
+        <a href="#arabe/lexique">📖 Lexique</a>
+      </nav>
       <div id="ar-programme"></div>
+      <div id="ar-lexique" hidden>
+        <p class="ar-intro">Tous les mots du cours, par thème.</p>
+        <input id="ar-cherche" class="ar-cherche" type="search" placeholder="Chercher un mot" aria-label="Chercher un mot" autocomplete="off">
+        <div id="ar-themes" class="ar-chapitres"></div>
+        <p id="ar-rien" class="ar-intro" hidden>Aucun mot trouvé.</p>
+        <div id="ar-mots"></div>
+      </div>
       <div id="ar-episode" hidden>
         <a class="back" href="#arabe">‹ Tous les épisodes</a>
         <span id="ar-theme" class="cours-card-fam"></span>
@@ -105,7 +116,7 @@
         <div id="ar-chapitres" class="ar-chapitres"></div>
         <div id="ar-liste" class="ar-liste"></div>
       </div>
-      <p class="small">Layla, Karim et la narratrice sont des voix de synthèse. Cours préparé par IA. Prononciation : 3 = ع, 7 = ح, 2 = coup de glotte, kh = خ, gh = غ. Voix : Lahgtna OmniVoice (CC BY-NC) et Piper SIWIS (CC BY).</p>
+      <p class="small">Layla, Karim et la narratrice sont des voix de synthèse. Cours préparé par IA. Prononciation : 3 = ع, 7 = ح, 2 = coup de glotte, kh = خ (le 5), gh = غ (le 8). Voix : Lahgtna OmniVoice (CC BY-NC) et Piper SIWIS (CC BY).</p>
     </section>
   </main>
 
