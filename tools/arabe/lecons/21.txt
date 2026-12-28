@@ -1,0 +1,23 @@
+intro: Le matin, le soir, les saisons. Avec ces mots, tu peux dire quand tu fais les choses, et parler de ta saison préférée.
+astuce: Une astuce avant les phrases. En libanais, {الشِّتي|el sheti} veut dire à la fois la pluie et l'hiver. Logique, puisqu'au Liban il pleut surtout en hiver. Et {بِالصَّيْف|bel sayf} veut dire, en été.
+# phrases
+L > On se voit l'après-midi. > مْنِتْلاقى|mnetle2a|on se retrouve ; العَصِر.|el 3aser|l'après-midi
+K > Je mange avec ma famille le soir. > باكُل مَعَ عَيْلْتي|bekol ma3 3aylti|je mange avec ma famille ; المَسا.|el masa|le soir
+L > Que fais-tu ce soir ? > شو عَم تَعْمِل|shu 3am ta3mel|que fais-tu ; اللَّيْلِة؟|el layleh?|ce soir
+K > Beyrouth est belle la nuit. > بَيْروت حِلْوِة|bayrout 7elweh|Beyrouth est belle ; بِاللَّيْل.|bel lel|la nuit
+L > Bonne journée ! > نْهارَك|nharak|ta journée ; سَعيد!|sa3id!|heureuse
+K > Je reste un mois au Liban. > باقي شَهِر|be2e shaher|je reste un mois ; بِلِبْنان.|b lebnen|au Liban
+L > J'habite ici depuis trois ans. > ساكْنِة هَوْن|sekneh hon|j'habite ici ; مِن تْلات سْنين.|men tlet snin|depuis trois ans
+K > Quelle est ta saison préférée ? > شو الفَصِل|shu el fasel|quelle est la saison ; المْفَضَّل عِنْدِك؟|el mfaddal 3endik?|préférée chez toi
+L > En été, il fait très chaud. > بِالصَّيْف|bel sayf|en été ; شَوْب كْتير.|shob ktir|il fait très chaud
+K > En hiver, je vais à la montagne. > بِالشِّتي|bel sheti|en hiver ; بْروح عَ الجَبَل.|brou7 3al jabal|je vais à la montagne
+L > Le printemps est plein de fleurs. > الرَّبيع|el rabi3|le printemps ; مَلْيان وَرْد.|malyen ward|plein de fleurs
+K > J'aime l'automne. > بْحِبّ|b7eb|j'aime ; الخَريف.|el kharif|l'automne
+L > Demain, c'est la fête. > بُكْرا|bokra|demain ; العيد.|el 3id|la fête
+K > Je suis en vacances. > أنا|ana|moi ; بِعُطْلِة.|b 3otleh|en vacances
+# dialogue
+L > Quand est-ce que tu viens au Liban ? > إيمْتى|emta|quand ; بْتِجي|bteji|tu viens ; عَ لِبْنان؟|3a lebnen?|au Liban
+K > En été, si Dieu veut. J'ai un mois de vacances. > بِالصَّيْف،|bel sayf,|en été ; إن شا الله.|inshalla.|si Dieu veut ; عِنْدي شَهِر|3endi shaher|j'ai un mois ; عُطْلِة.|3otleh|de vacances
+L > L'été est chaud, mais la mer est belle. > الصَّيْف شَوْب،|el sayf shob,|l'été est chaud ; بَسّ البَحِر|bas el ba7er|mais la mer ; حِلو.|7elo|est belle
+K > Et le soir, on sort ? > والمَسا،|w el masa,|et le soir ; مْنِضْهَر؟|mned-har?|on sort
+L > Tous les soirs ! C'est ça, Beyrouth ! > كِلّ لَيْلِة!|kell layleh!|chaque soir ; هَيْدي بَيْروت!|haydi bayrout!|c'est ça, Beyrouth

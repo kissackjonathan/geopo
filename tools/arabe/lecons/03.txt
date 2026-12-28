@@ -1,48 +1,26 @@
 intro: Troisième épisode, les nombres de treize à cent. Avec eux, tu peux donner ton âge, lire un prix et parler de durées. Voici les mots.
 astuce: Une astuce avant les phrases. En arabe, on dit les unités avant les dizaines. Vingt-cinq se dit cinq et vingt. {خَمْسِة وعِشْرين|khamseh w 3eshrin}. Et devant un nom, les nombres de onze à dix-neuf prennent un petit r à la fin. {خَمِسْتَعِش|khamesta3esh}, quinze. {خَمِسْتَعْشَر دْقيقَة|khamesta3shar d2i2a}, quinze minutes.
 # phrases
-L | إبْني عُمْرو تْلَتَّعْشَر سِنِة. | ebni 3omro tletta3shar seneh | Mon fils a treize ans.
-  = إبْني|ebni|mon fils ; عُمْرو|3omro|son âge ; تْلَتَّعْشَر سِنِة|tletta3shar seneh|treize ans
-K | راجِع بَعِد أرْبَعْتَعْشَر يوم. | reje3 ba3ed arba3ta3shar yom | Je reviens dans quatorze jours.
-  = راجِع|reje3|je reviens ; بَعِد|ba3ed|après ; أرْبَعْتَعْشَر يوم|arba3ta3shar yom|quatorze jours
-L | رَح إتْأخَّر خَمِسْتَعْشَر دْقيقَة. | ra7 et2akhkhar khamesta3shar d2i2a | Je vais avoir quinze minutes de retard.
-  = رَح إتْأخَّر|ra7 et2akhkhar|je vais être en retard ; خَمِسْتَعْشَر دْقيقَة|khamesta3shar d2i2a|quinze minutes
-K | هَيْدا الباص رَقِم سِتَّعِش. | hayda el bas ra2em setta3esh | C'est le bus numéro seize.
-  = هَيْدا|hayda|ceci ; الباص|el bas|le bus ; رَقِم|ra2em|numéro ; سِتَّعِش|setta3esh|seize
-L | بِالصَّفّ في سَبَعْتَعْشَر طالِب. | bel saff fi saba3ta3shar taleb | Dans la classe, il y a dix-sept étudiants.
-  = بِالصَّفّ|bel saff|dans la classe ; في|fi|il y a ; سَبَعْتَعْشَر طالِب|saba3ta3shar taleb|dix-sept étudiants
-K | بِنْتي عُمْرا تْمَنْتَعْشَر سِنِة. | benti 3omra tmanta3shar seneh | Ma fille a dix-huit ans.
-  = بِنْتي|benti|ma fille ; عُمْرا|3omra|son âge à elle ; تْمَنْتَعْشَر سِنِة|tmanta3shar seneh|dix-huit ans
-L | الدَّرِس بِالصَّفْحَة تِسَعْتَعِش. | el dares bel saf7a tesa3ta3esh | La leçon est à la page dix-neuf.
-  = الدَّرِس|el dares|la leçon ; بِالصَّفْحَة|bel saf7a|à la page ; تِسَعْتَعِش|tesa3ta3esh|dix-neuf
-K | اليوم الحَرارَة عِشْرين دَرَجِة. | el yom el 7arara 3eshrin daraje | Aujourd'hui, il fait vingt degrés.
-  = اليوم|el yom|aujourd'hui ; الحَرارَة|el 7arara|la température ; عِشْرين دَرَجِة|3eshrin daraje|vingt degrés
-K | أنا عُمْري خَمْسِة وعِشْرين سِنِة. | ana 3omri khamseh w 3eshrin seneh | Moi, j'ai vingt-cinq ans.
-  = أنا|ana|moi ; عُمْري|3omri|mon âge ; خَمْسِة وعِشْرين|khamseh w 3eshrin|vingt-cinq ; سِنِة|seneh|ans
-L | الشَّهِر فيه تْلاتين يوم. | el shaher fi tletin yom | Le mois compte trente jours.
-  = الشَّهِر|el shaher|le mois ; فيه|fi|il y a dedans ; تْلاتين يوم|tletin yom|trente jours
-K | الطَّريق أرْبْعين دْقيقَة بِالسِّيّارَة. | el tari2 arb3in d2i2a bel siyyara | La route prend quarante minutes en voiture.
-  = الطَّريق|el tari2|la route ; أرْبْعين دْقيقَة|arb3in d2i2a|quarante minutes ; بِالسِّيّارَة|bel siyyara|en voiture
-L | مَعي خَمْسين دولار بَسّ. | ma3i khamsin dolar bas | J'ai seulement cinquante dollars sur moi.
-  = مَعي|ma3i|j'ai sur moi ; خَمْسين دولار|khamsin dolar|cinquante dollars ; بَسّ|bas|seulement
-K | السّاعَة فيها سِتّين دْقيقَة. | el se3a fiya settin d2i2a | Une heure compte soixante minutes.
-  = السّاعَة|el se3a|l'heure ; فيها|fiya|il y a dedans ; سِتّين دْقيقَة|settin d2i2a|soixante minutes
-L | جِدّي عُمْرو سَبْعين سِنِة. | jeddi 3omro sab3in seneh | Mon grand-père a soixante-dix ans.
-  = جِدّي|jeddi|mon grand-père ; عُمْرو|3omro|son âge ; سَبْعين سِنِة|sab3in seneh|soixante-dix ans
-K | عَم سوق عَ تْمانين. | 3am sou2 3a tmenin | Je roule à quatre-vingts.
-  = عَم سوق|3am sou2|je suis en train de conduire ; عَ تْمانين|3a tmenin|à quatre-vingts
-L | الفيلْم تِسْعين دْقيقَة. | el film tes3in d2i2a | Le film dure quatre-vingt-dix minutes.
-  = الفيلْم|el film|le film ; تِسْعين دْقيقَة|tes3in d2i2a|quatre-vingt-dix minutes
-L | بْراڤو! مِيِّة بِالمِيِّة! | bravo! miyyeh bel miyyeh! | Bravo ! Cent pour cent !
-  = بْراڤو|bravo|bravo ; مِيِّة بِالمِيِّة|miyyeh bel miyyeh|cent pour cent
+L > Mon fils a treize ans. > إبْني|ebni|mon fils ; عُمْرو|3omro|son âge ; تْلَتَّعْشَر سِنِة.|tletta3shar seneh|treize ans
+K > Je reviens dans quatorze jours. > راجِع|reje3|je reviens ; بَعِد|ba3ed|après ; أرْبَعْتَعْشَر يوم.|arba3ta3shar yom|quatorze jours
+L > Je vais avoir quinze minutes de retard. > رَح إتْأخَّر|ra7 et2akhkhar|je vais être en retard ; خَمِسْتَعْشَر دْقيقَة.|khamesta3shar d2i2a|quinze minutes
+K > C'est le bus numéro seize. > هَيْدا|hayda|ceci ; الباص|el bas|le bus ; رَقِم|ra2em|numéro ; سِتَّعِش.|setta3esh|seize
+L > Dans la classe, il y a dix-sept étudiants. > بِالصَّفّ|bel saff|dans la classe ; في|fi|il y a ; سَبَعْتَعْشَر طالِب.|saba3ta3shar taleb|dix-sept étudiants
+K > Ma fille a dix-huit ans. > بِنْتي|benti|ma fille ; عُمْرا|3omra|son âge à elle ; تْمَنْتَعْشَر سِنِة.|tmanta3shar seneh|dix-huit ans
+L > La leçon est à la page dix-neuf. > الدَّرِس|el dares|la leçon ; بِالصَّفْحَة|bel saf7a|à la page ; تِسَعْتَعِش.|tesa3ta3esh|dix-neuf
+K > Aujourd'hui, il fait vingt degrés. > اليوم|el yom|aujourd'hui ; الحَرارَة|el 7arara|la température ; عِشْرين دَرَجِة.|3eshrin daraje|vingt degrés
+K > Moi, j'ai vingt-cinq ans. > أنا|ana|moi ; عُمْري|3omri|mon âge ; خَمْسِة وعِشْرين|khamseh w 3eshrin|vingt-cinq ; سِنِة.|seneh|ans
+L > Le mois compte trente jours. > الشَّهِر|el shaher|le mois ; فيه|fi|il y a dedans ; تْلاتين يوم.|tletin yom|trente jours
+K > La route prend quarante minutes en voiture. > الطَّريق|el tari2|la route ; أرْبْعين دْقيقَة|arb3in d2i2a|quarante minutes ; بِالسِّيّارَة.|bel siyyara|en voiture
+L > J'ai seulement cinquante dollars sur moi. > مَعي|ma3i|j'ai sur moi ; خَمْسين دولار|khamsin dolar|cinquante dollars ; بَسّ.|bas|seulement
+K > Une heure compte soixante minutes. > السّاعَة|el se3a|l'heure ; فيها|fiya|il y a dedans ; سِتّين دْقيقَة.|settin d2i2a|soixante minutes
+L > Mon grand-père a soixante-dix ans. > جِدّي|jeddi|mon grand-père ; عُمْرو|3omro|son âge ; سَبْعين سِنِة.|sab3in seneh|soixante-dix ans
+K > Je roule à quatre-vingts. > عَم سوق|3am sou2|je suis en train de conduire ; عَ تْمانين.|3a tmenin|à quatre-vingts
+L > Le film dure quatre-vingt-dix minutes. > الفيلْم|el film|le film ; تِسْعين دْقيقَة.|tes3in d2i2a|quatre-vingt-dix minutes
+L > Bravo ! Cent pour cent ! > بْراڤو!|bravo!|bravo ; مِيِّة بِالمِيِّة!|miyyeh bel miyyeh!|cent pour cent
 # dialogue
-L | كَريم، قَدَّيْش عُمْرَك؟ | Karim, addesh 3omrak? | Karim, quel âge as-tu ?
-  = قَدَّيْش|addesh|combien ; عُمْرَك|3omrak|ton âge
-K | عُمْري تْلاتين سِنِة. وإنْتِ؟ | 3omri tletin seneh. w ente? | J'ai trente ans. Et toi ?
-  = عُمْري|3omri|mon âge ; تْلاتين سِنِة|tletin seneh|trente ans ; وإنْتِ|w ente|et toi, à une femme
-L | أنا عُمْري تِسْعَة وعِشْرين. | ana 3omri tes3a w 3eshrin | Moi, j'ai vingt-neuf ans.
-  = أنا|ana|moi ; عُمْري|3omri|mon âge ; تِسْعَة وعِشْرين|tes3a w 3eshrin|vingt-neuf
-K | وخَيِّك؟ | w khayyik? | Et ton frère ?
-  = وخَيِّك|w khayyik|et ton frère, à une femme
-L | خَيّي زْغير، عُمْرو سِتَّعْشَر سِنِة. | khayyi zghir, 3omro setta3shar seneh | Mon frère est petit, il a seize ans.
-  = خَيّي|khayyi|mon frère ; زْغير|zghir|petit ; عُمْرو|3omro|son âge ; سِتَّعْشَر سِنِة|setta3shar seneh|seize ans
+L > Karim, quel âge as-tu ? > كَريم،|Karim,| ; قَدَّيْش|addesh|combien ; عُمْرَك؟|3omrak?|ton âge
+K > J'ai trente ans. Et toi ? > عُمْري|3omri|mon âge ; تْلاتين سِنِة.|tletin seneh.|trente ans ; وإنْتِ؟|w ente?|et toi, à une femme
+L > Moi, j'ai vingt-neuf ans. > أنا|ana|moi ; عُمْري|3omri|mon âge ; تِسْعَة وعِشْرين.|tes3a w 3eshrin|vingt-neuf
+K > Et ton frère ? > وخَيِّك؟|w khayyik?|et ton frère, à une femme
+L > Mon frère est petit, il a seize ans. > خَيّي|khayyi|mon frère ; زْغير،|zghir,|petit ; عُمْرو|3omro|son âge ; سِتَّعْشَر سِنِة.|setta3shar seneh|seize ans

@@ -1,0 +1,23 @@
+intro: Voici les mots qui font libanais. Tu les entendras dans chaque conversation. Place-les au bon moment, et on croira que tu habites à Beyrouth.
+astuce: Une astuce avant les phrases. {يَعْني|ya3ni} est ton meilleur ami. Il veut dire, c'est-à-dire, mais aussi, bof, ou, comment dire. Quand tu cherches tes mots, dis {يَعْني|ya3ni}, puis respire. Tout le monde fait ça.
+# phrases
+L > Allez, on y va ! > يَلّا،|yalla,|allez ; مِنْروح!|menrou7!|on y va
+K > C'est fini, j'ai compris. > خَلَص،|khalas,|c'est fini ; فْهِمِت.|fhemet|j'ai compris
+L > D'accord, à demain. > طَيِّب،|tayyeb,|d'accord ; بْشوفَك بُكْرا.|bshoufak bokra|je te vois demain
+K > Le film est, comment dire, normal. > الفيلْم|el film|le film ; يَعْني،|ya3ni,|comment dire ; عادي.|3adi|normal
+L > Vraiment ? Je ne savais pas. > عَنْجَد؟|3anjad?|vraiment ; ما كِنِت|ma kenet|je n'étais pas ; عارْفِة.|3arfeh|au courant
+K > Je te vois demain, si Dieu veut. > بْشوفِك بُكْرا،|bshoufik bokra,|je te vois demain ; إن شا الله.|inshalla|si Dieu veut
+L > Merci, mon cher. > يِسْلَمو،|yeslamo,|merci ; حَبيبي.|7abibi|mon cher
+K > Ce n'est pas grave, ma chère. > مَعْليش،|ma3lesh,|ce n'est pas grave ; حَبيبْتي.|7abibti|ma chère
+L > Mais voyons, avec plaisir ! > وَلَوْ!|walaw!|mais voyons ; تِكْرَم!|tekram!|avec plaisir
+K > Le pauvre, il est malade. > حَرام،|7aram,|le pauvre ; هُوِّ مَريض.|huwwe marid|il est malade
+L > Au fait, où est Sami ? > عَ فِكْرَة،|3a fekra,|au fait ; وَيْن سامي؟|wen Sami?|où est Sami
+K > Bien sûr, je viens avec toi. > أكيد،|akid,|bien sûr ; بِجي مَعِك.|beji ma3ik|je viens avec toi
+L > Félicitations pour la nouvelle maison ! > مَبْروك|mabrouk|félicitations ; البَيْت الجْديد!|el bet el jdid!|la nouvelle maison
+K > À propos, demain c'est mon anniversaire. > بِالمُناسَبِة،|bel mounesabeh,|à propos ; بُكْرا|bokra|demain ; عيدي.|3idi|c'est mon anniversaire
+# dialogue
+L > Au fait, j'ai trouvé un travail ! > عَ فِكْرَة،|3a fekra,|au fait ; لْقيت شِغِل!|l2it sheghel!|j'ai trouvé un travail
+K > Vraiment ? Félicitations ! > عَنْجَد؟|3anjad?|vraiment ; مَبْروك!|mabrouk!|félicitations
+L > Merci, mon cher. Allez, on sort ce soir ! > يِسْلَمو، حَبيبي.|yeslamo, 7abibi.|merci, mon cher ; يَلّا،|yalla,|allez ; مْنِضْهَر اللَّيْلِة!|mned-har el layleh!|on sort ce soir
+K > Ce soir, c'est difficile. Demain ? > اللَّيْلِة|el layleh|ce soir ; يَعْني، صَعْبِة.|ya3ni, sa3beh.|disons, difficile ; بُكْرا؟|bokra?|demain
+L > Ce n'est pas grave. Demain, si Dieu veut ! > مَعْليش.|ma3lesh.|ce n'est pas grave ; بُكْرا،|bokra,|demain ; إن شا الله!|inshalla!|si Dieu veut

@@ -1,0 +1,22 @@
+intro: Nouveau thème, saluer et sonner libanais. Au Liban, on se demande trois fois comment ça va avant de commencer à parler. Voici tout ce qu'il te faut.
+astuce: Une astuce avant les phrases. Les salutations marchent par deux. On te dit {صَباح الخَيْر|saba7 el kher}, matin de bien. Tu réponds {صَباح النّور|saba7 el nour}, matin de lumière. Et à {مَرْحَبا|mar7aba}, tu peux répondre {مَرْحَبْتَيْن|mar7abten}, deux bonjours.
+# phrases
+L > Bonjour, comment vas-tu ? > مَرْحَبا،|mar7aba,|bonjour ; كيفَك؟|kifak?|comment vas-tu, à un homme
+K > Bonjour à toi ! Et toi, comment vas-tu ? > مَرْحَبْتَيْن!|mar7abten!|deux bonjours ; كيفِك إنْتِ؟|kifik ente?|comment vas-tu, toi, à une femme
+L > Bienvenue chez nous. > أهْلا وسَهْلا|ahla w sahla|bienvenue ; فيك عِنّا.|fik 3enna|à toi, chez nous
+K > Bonjour, professeur. > صَباح الخَيْر،|saba7 el kher,|bonjour ; إسْتاذ.|estez|professeur
+L > Bonsoir, tout le monde ! > مَسا الخَيْر|masa el kher|bonsoir ; لَلكِلّ!|lal kell!|à tous
+K > Je vais bien, Dieu merci. > أنا مْنيح،|ana mni7,|je vais bien ; الحَمْدِلله.|el 7amdella|Dieu merci
+L > Quoi de neuf ? > شو في ما في؟|shu fi ma fi?|quoi de neuf
+K > Tout va bien, rien de nouveau. > كِلّ شي تَمام،|kell shi tamem,|tout va bien ; ما في|ma fi|il n'y a pas ; شي جْديد.|shi jdid|de nouveau
+L > Et la famille, quelles nouvelles ? > شو أخْبار|shu akhbar|quelles nouvelles ; العَيْلِة؟|el 3ayleh?|la famille
+K > Le travail, ça va. > الشِّغِل|el sheghel|le travail ; ماشي الحال.|meshi el 7al|ça va
+L > Comment t'appelles-tu ? > شو|shu|quoi ; إسْمَك؟|esmak?|ton nom, à un homme
+K > Je m'appelle Karim, et je viens de Tripoli. > إسْمي|esmi|mon nom ; كَريم،|Karim,| ; وأنا مِن|w ana men|et je suis de ; طْرابْلُس.|trablos|Tripoli
+L > Enchantée ! Moi, c'est Layla. > تْشَرَّفْنا!|tsharrafna!|enchantée ; أنا لَيْلى.|ana Layla|moi, c'est Layla
+# dialogue
+K > Bonjour ! Comment vas-tu ? > صَباح الخَيْر!|saba7 el kher!|bonjour ; كيفِك؟|kifik?|comment vas-tu, à une femme
+L > Bonjour ! Je vais bien, Dieu merci. Et toi ? > صَباح النّور!|saba7 el nour!|bonjour, en réponse ; مْنيحَة،|mni7a,|je vais bien ; الحَمْدِلله.|el 7amdella.|Dieu merci ; وإنْتَ؟|w enta?|et toi
+K > Tout va bien. Quoi de neuf ? > كِلّ شي تَمام.|kell shi tamem.|tout va bien ; شو في ما في؟|shu fi ma fi?|quoi de neuf
+L > Rien de nouveau. Comment t'appelles-tu ? > ما في|ma fi|il n'y a pas ; شي جْديد.|shi jdid.|de nouveau ; شو إسْمَك؟|shu esmak?|quel est ton nom
+K > Je m'appelle Karim. Enchanté ! > إسْمي كَريم.|esmi Karim.|je m'appelle Karim ; تْشَرَّفْنا!|tsharrafna!|enchanté

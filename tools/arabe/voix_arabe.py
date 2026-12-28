@@ -82,7 +82,9 @@ def main(nums):
         if not (base / 'audio_tokenizer').exists():
             decodeur = snapshot_download('k2-fsa/OmniVoice', allow_patterns='audio_tokenizer/*')
             (base / 'audio_tokenizer').symlink_to(Path(decodeur) / 'audio_tokenizer')
-        modele = OmniVoice.from_pretrained(str(base), device_map='cpu', dtype=torch.bfloat16)
+        drapeaux = Path('/proc/cpuinfo').read_text()
+        rapide = torch.bfloat16 if 'avx512_bf16' in drapeaux or 'amx_bf16' in drapeaux else torch.float32
+        modele = OmniVoice.from_pretrained(str(base), device_map='cpu', dtype=rapide)
         oreille = WhisperModel(os.environ.get('MODELE_ECOUTE', 'medium'), device='cpu', compute_type='int8', cpu_threads=os.cpu_count())
         repere = {}
         for q, (nom, prenom) in VOIX.items():

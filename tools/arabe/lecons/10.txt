@@ -1,0 +1,24 @@
+intro: Troisième épisode sur les verbes. Parler, voir, prendre. Ce sont les verbes de tes cours, ceux que ton professeur utilise à chaque leçon.
+astuce: Une astuce avant les phrases. Pour demander quelque chose, trois verbes suffisent. {عْطيني|3tini}, donne-moi. {قِلّي|elli}, dis-moi. {فَرْجيني|farjini}, montre-moi. Ajoute s'il te plaît, et tout le monde t'aidera.
+# phrases
+L > Je parle un peu arabe. > بِحْكي|be7ki|je parle ; عَرَبي|3arabi|arabe ; شْوَيّ.|shway|un peu
+K > Qu'est-ce que je dis ? > شو|shu|quoi ; بْقول؟|b2oul?|je dis
+L > Je demande au professeur. > بِسْأل|bes2al|je demande ; الإسْتاذ.|el estez|au professeur
+K > Je te vois jeudi. > بْشوفِك|bshoufik|je te vois, à une femme ; الخَميس.|el khamis|jeudi
+L > J'écoute de la musique. > بِسْمَع|besma3|j'écoute ; موسيقى.|mousi2a|de la musique
+K > Ta voix est belle. > صَوْتِك|sotik|ta voix, à une femme ; حِلو.|7elo|belle
+L > Je lis un livre. > بِقْرا|be2ra|je lis ; كْتاب.|kteb|un livre
+K > J'écris mon nom en arabe. > بِكْتُب|bektob|j'écris ; إسْمي|esmi|mon nom ; بِالعَرَبي.|bel 3arabi|en arabe
+L > J'apprends l'arabe libanais. > بِتْعَلَّم|bet3allam|j'apprends ; عَرَبي لِبْناني.|3arabi lebneni|l'arabe libanais
+K > Je prends le bus. > باخُد|bekhod|je prends ; الباص.|el bas|le bus
+L > Donne-moi une minute. > عْطيني|3tini|donne-moi ; دْقيقَة.|d2i2a|une minute
+K > J'apporte le pain. > بْجيب|bjib|j'apporte ; الخِبِز.|el khebez|le pain
+L > Je pense à toi. > بْفَكِّر|bfakker|je pense ; فيك.|fik|à toi
+K > Je commence à neuf heures. > بِبَلِّش|bballesh|je commence ; السّاعَة تِسْعَة.|el se3a tes3a|à neuf heures
+L > Je termine le travail tard. > بْخَلِّص|bkhalles|je termine ; الشِّغِل|el sheghel|le travail ; مْأخَّر.|m2akhkhar|tard
+# dialogue
+L > Tu parles arabe ? > بْتِحْكي|bte7ki|tu parles ; عَرَبي؟|3arabi?|arabe
+K > Un peu. J'apprends avec un professeur. > شْوَيّ.|shway|un peu ; عَم بِتْعَلَّم|3am bet3allam|je suis en train d'apprendre ; مَعَ إسْتاذ.|ma3 estez|avec un professeur
+L > Bravo ! Et tu écris aussi ? > بْراڤو!|bravo!|bravo ; وبْتِكْتُب|w btektob|et tu écris ; كَمان؟|kamen?|aussi
+K > Oui, je lis et j'écris tous les jours. > إيه،|eh,|oui ; بِقْرا وبِكْتُب|be2ra w bektob|je lis et j'écris ; كِلّ يوم.|kell yom|tous les jours
+L > Dis-moi quelque chose en arabe ! > قِلّي|elli|dis-moi ; شي|shi|quelque chose ; بِالعَرَبي!|bel 3arabi!|en arabe

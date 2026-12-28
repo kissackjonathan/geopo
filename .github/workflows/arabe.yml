@@ -1,0 +1,97 @@
+name: Enregistrer les épisodes d'arabe
+
+# Fabrique l'audio de plusieurs épisodes en parallèle, gratuitement. À lancer à la main (Actions > Run workflow) sur la branche
+# qui contient les leçons : les épisodes montés y sont ajoutés, avec le bilan d'écoute dans tools/arabe/bilan.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: 'Numéros, en JSON : [5, 6, 7]'
+        required: true
+
+permissions:
+  contents: write
+
+env:
+  HF_HUB_DISABLE_XET: '1'
+
+jobs:
+  modeles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ~/.cache/huggingface
+          key: voix-arabe-1
+          lookup-only: true
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          pip install -q huggingface_hub
+          python - <<'FIN'
+          from huggingface_hub import hf_hub_download, snapshot_download
+          snapshot_download('oddadmix/lahgtna-omnivoice-v2', allow_patterns=['*.json', '*.jinja', 'model.safetensors'])
+          snapshot_download('k2-fsa/OmniVoice', allow_patterns='audio_tokenizer/*')
+          snapshot_download('Systran/faster-whisper-medium')
+          for x in ('', '.json'):
+              hf_hub_download('rhasspy/piper-voices', f'fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx{x}')
+          FIN
+
+  episode:
+    needs: modeles
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        numero: ${{ fromJSON(inputs.episodes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/huggingface
+          key: voix-arabe-1
+      - run: |
+          sudo apt-get install -yq ffmpeg > /dev/null
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r tools/arabe/requirements.txt
+      - run: python -u tools/arabe/voix_arabe.py ${{ matrix.numero }}
+      - run: |
+          python tools/arabe/episode.py ${{ matrix.numero }}
+          mkdir sortie
+          n=$(printf '%02d' ${{ matrix.numero }})
+          cp arabe/episodes/$n.mp3 arabe/episodes/$n.json sortie/
+          python tools/arabe/voix_arabe.py ${{ matrix.numero }} | grep '^  épisode' > sortie/$n.bilan || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ matrix.numero }}
+          path: sortie
+
+  publier:
+    needs: episode
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: episode-*
+          path: /tmp/sortie
+          merge-multiple: true
+      - run: |
+          mkdir -p arabe/episodes
+          cp /tmp/sortie/*.mp3 /tmp/sortie/*.json arabe/episodes/
+          cat /tmp/sortie/*.bilan > tools/arabe/bilan.txt
+          pip install -q numpy soundfile scipy
+          python tools/arabe/episode.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add arabe tools/arabe/bilan.txt sw.js
+          git commit -qm "Arabe : épisodes ${{ inputs.episodes }}"
+          git pull -q --rebase && git push -q

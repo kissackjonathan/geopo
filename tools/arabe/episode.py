@@ -166,7 +166,7 @@ def assemble(ep):
     dossier.mkdir(parents=True, exist_ok=True)
     wav = CACHE / f'episode-{num:02d}.wav'
     sf.write(wav, np.concatenate(p.sons), SR)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '1', '-b:a', '64k',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '1', '-b:a', '48k',
                     '-metadata', f"title={ep['titre']}", '-metadata', 'artist=Geopo', dossier / f'{num:02d}.mp3'], check=True)
     astuce = re.sub(r'\{([^|}]+)\|([^}]+)\}', r'\2 (\1)', l['astuce']).replace('Une astuce avant les phrases. ', '')
     ecrit(dossier / f'{num:02d}.json', {'duree': round(p.n / SR), 'chapitres': p.chapitres, 'mots': mots, 'astuce': astuce,

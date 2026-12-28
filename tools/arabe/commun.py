@@ -23,7 +23,8 @@ def programme():
 def lecon(num):
     """Intro, astuce, phrases et dialogue d'un épisode.
 
-    Sous chaque phrase, la ligne « = » la découpe : « arabe|prononciation|sens ; … ».
+    Une phrase : « voix > traduction > arabe|prononciation|sens ; arabe|prononciation|sens ; … ».
+    Un morceau sans sens (un prénom, par exemple) n'est pas repris dans le mot à mot.
     """
     l = {'phrases': [], 'dialogue': []}
     partie = None
@@ -33,11 +34,13 @@ def lecon(num):
         elif partie is None and ':' in ligne:
             cle, texte = ligne.split(': ', 1)
             l[cle] = texte
-        elif ligne.startswith('  = '):
-            partie[-1]['mots'] = [dict(zip(('ar', 'pr', 'fr'), m.split('|'))) for m in ligne[4:].split(' ; ')]
         elif ligne:
-            qui, ar, pr, fr = ligne.split(' | ')
-            partie.append({'qui': qui, 'ar': ar, 'pr': pr, 'fr': fr})
+            qui, fr, bouts = ligne.split(' > ')
+            bouts = [b.split('|') for b in bouts.split(' ; ')]
+            partie.append({
+                'qui': qui, 'ar': ' '.join(b[0] for b in bouts), 'pr': ' '.join(b[1] for b in bouts), 'fr': fr,
+                'mots': [{'ar': b[0].strip('.،؟!: '), 'pr': b[1].strip('.,?!: '), 'fr': b[2]} for b in bouts if b[2]],
+            })
     return l
 
 

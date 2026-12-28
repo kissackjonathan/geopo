@@ -1,0 +1,21 @@
+intro: Deuxième épisode sur les animaux. Cette fois, les animaux sauvages et les petites bêtes qui dérangent. Tu vas surtout apprendre à dire que tu as peur.
+astuce: Une astuce avant les phrases. Pour dire que quelque chose fait peur, retiens {بيخَوِّف|bikhawwef}. Au féminin, c'est {بِتْخَوِّف|betkhawwef}. Et pour dire, j'ai peur, on dit {بْخاف|bkhaf}.
+# phrases
+L > Le lion est fort. > الأسَد|el asad|le lion ; قَوي.|awi|fort
+K > L'éléphant est très grand. > الفيل|el fil|l'éléphant ; كْبير|kbir|grand ; كْتير.|ktir|très
+L > Le singe mange une banane. > القِرْد|el 2ered|le singe ; بْياكُل|byekol|il mange ; مَوْزِة.|mozeh|une banane
+K > Le chameau boit peu. > الجَمَل|el jamal|le chameau ; بْيِشْرَب|byeshrab|il boit ; شْوَيّ.|shway|un peu
+L > J'entends un loup la nuit. > بِسْمَع|besma3|j'entends ; ديب|dib|un loup ; بِاللَّيْل.|bel lel|la nuit
+K > L'ours dort en hiver. > الدِّبّ|el debb|l'ours ; بينام|binem|il dort ; بِالشِّتي.|bel sheti|en hiver
+L > J'ai peur des serpents. > بْخاف|bkhaf|j'ai peur ; مِن|men|de ; الحَيِّة.|el 7ayyeh|le serpent
+K > Attention, il y a une abeille ! > إنْتِبْهي،|entebhi,|fais attention, à une femme ; في|fi|il y a ; نَحْلِة!|na7leh!|une abeille
+L > Il y a une mouche dans le verre. > في|fi|il y a ; دِبّانِة|debbeneh|une mouche ; بِالكِبّايِة.|bel kebbeyeh|dans le verre
+K > Le moustique ne me laisse pas dormir. > البَرْغَشِة|el barghasheh|le moustique ; ما بِتْخَلّيني|ma betkhallini|elle ne me laisse pas ; نام.|nem|dormir
+L > Beurk, un cafard ! > يِي،|yi,|oh là là ; صَرْصور!|sarsour!|un cafard
+K > Ce film fait peur. > هَيْدا الفيلْم|hayda el film|ce film ; بيخَوِّف.|bikhawwef|il fait peur
+# dialogue
+L > Karim ! Il y a quelque chose dans la chambre ! > كَريم!|Karim!| ; في شي|fi shi|il y a quelque chose ; بِالغِرْفِة!|bel ghorfeh!|dans la chambre
+K > Quoi ? Un lion ? > شو؟|shu?|quoi ; أسَد؟|asad?|un lion
+L > Non ! Un gros cafard ! > لأ!|la2!|non ; صَرْصور|sarsour|un cafard ; كْبير!|kbir!|gros
+K > Tu as peur d'un cafard ? > بِتْخافي|betkhafi|tu as peur, à une femme ; مِن صَرْصور؟|men sarsour?|d'un cafard
+L > Oui ! Viens tout de suite, s'il te plaît ! > إيه!|eh!|oui ; تَعا|ta3a|viens ; هَلّأ،|halla2,|maintenant ; عْمول مَعْروف!|3mol ma3rouf!|s'il te plaît

@@ -1,42 +1,23 @@
 intro: Bonjour et bienvenue au cours d'arabe libanais. Aujourd'hui, on compte de zéro à douze. D'abord les mots, ensuite des phrases, puis un petit test. Répète à voix haute pendant les silences.
 astuce: Une astuce avant les phrases. Devant un nom, le chiffre perd sa dernière voyelle. {تْلاتِة|tleteh} devient {تْلات وْلاد|tlet wled}, trois enfants. Et {خَمْسِة|khamseh} devient {خَمِس دْقايِق|khames d2aye2}, cinq minutes. Pour dire deux, on change simplement la fin du mot. {إخِت|ekhet}, une sœur. {إخْتَيْن|ekhten}, deux sœurs.
 # phrases
-K | رَقْمي بيبَلِّش بِصِفِر تْلاتِة. | ra2mi biballesh b sefer tleteh | Mon numéro commence par zéro trois.
-  = رَقْمي|ra2mi|mon numéro ; بيبَلِّش|biballesh|il commence ; بِصِفِر|b sefer|par zéro ; تْلاتِة|tleteh|trois
-K | بَدّي واحَد قَهْوِة، إذا بِتْريدي. | baddi wa7ad ahweh, eza betridi | Je voudrais un café, s'il te plaît.
-  = بَدّي|baddi|je veux ; واحَد قَهْوِة|wa7ad ahweh|un café ; إذا بِتْريدي|eza betridi|s'il te plaît, à une femme
-L | عِنْدي إخْتَيْن وخَيّ واحَد. | 3endi ekhten w khayy wa7ad | J'ai deux sœurs et un frère.
-  = عِنْدي|3endi|j'ai ; إخْتَيْن|ekhten|deux sœurs ; وخَيّ واحَد|w khayy wa7ad|et un frère
-L | عِنْدي تْلات وْلاد. | 3endi tlet wled | J'ai trois enfants.
-  = عِنْدي|3endi|j'ai ; تْلات وْلاد|tlet wled|trois enfants
-K | نِحْنا أرْبَع أشْخاص. | ne7na arba3 ashkhas | Nous sommes quatre personnes.
-  = نِحْنا|ne7na|nous ; أرْبَع أشْخاص|arba3 ashkhas|quatre personnes
-L | نْطُرْني خَمِس دْقايِق. | ntorni khames d2aye2 | Attends-moi cinq minutes.
-  = نْطُرْني|ntorni|attends-moi ; خَمِس دْقايِق|khames d2aye2|cinq minutes
-K | هَلّأ السّاعَة سِتِّة. | halla2 el se3a setteh | Maintenant, il est six heures.
-  = هَلّأ|halla2|maintenant ; السّاعَة|el se3a|l'heure ; سِتِّة|setteh|six
-L | إبْني عُمْرو سَبِع سْنين. | ebni 3omro sabe3 snin | Mon fils a sept ans.
-  = إبْني|ebni|mon fils ; عُمْرو|3omro|son âge ; سَبِع سْنين|sabe3 snin|sept ans
-K | بْفيق السّاعَة تْماني الصِّبِح. | bfi2 el se3a tmeneh el sobe7 | Je me réveille à huit heures du matin.
-  = بْفيق|bfi2|je me réveille ; السّاعَة|el se3a|l'heure ; تْماني|tmeneh|huit ; الصِّبِح|el sobe7|le matin
-L | الدَّرِس السّاعَة تِسْعَة. | el dares el se3a tes3a | Le cours est à neuf heures.
-  = الدَّرِس|el dares|le cours ; السّاعَة|el se3a|l'heure ; تِسْعَة|tes3a|neuf
-K | هَيْدا بِعَشْرَة دولار. | hayda b 3ashra dolar | Ça coûte dix dollars.
-  = هَيْدا|hayda|ceci ; بِعَشْرَة|b 3ashra|à dix ; دولار|dolar|dollars
-L | بْنام السّاعَة حْدَعِش. | bnem el se3a 7da3esh | Je dors à onze heures.
-  = بْنام|bnem|je dors ; السّاعَة|el se3a|l'heure ; حْدَعِش|7da3esh|onze
-K | السِّنِة فيها تْنَعْشَر شَهِر. | el seneh fiya tna3shar shaher | L'année compte douze mois.
-  = السِّنِة|el seneh|l'année ; فيها|fiya|il y a dedans ; تْنَعْشَر شَهِر|tna3shar shaher|douze mois
-L | شو رَقْمَك؟ | shu ra2mak? | C'est quoi, ton numéro ?
-  = شو|shu|quoi ; رَقْمَك|ra2mak|ton numéro
+K > Mon numéro commence par zéro trois. > رَقْمي|ra2mi|mon numéro ; بيبَلِّش|biballesh|il commence ; بِصِفِر|b sefer|par zéro ; تْلاتِة.|tleteh|trois
+K > Je voudrais un café, s'il te plaît. > بَدّي|baddi|je veux ; واحَد قَهْوِة،|wa7ad ahweh,|un café ; إذا بِتْريدي.|eza betridi|s'il te plaît, à une femme
+L > J'ai deux sœurs et un frère. > عِنْدي|3endi|j'ai ; إخْتَيْن|ekhten|deux sœurs ; وخَيّ واحَد.|w khayy wa7ad|et un frère
+L > J'ai trois enfants. > عِنْدي|3endi|j'ai ; تْلات وْلاد.|tlet wled|trois enfants
+K > Nous sommes quatre personnes. > نِحْنا|ne7na|nous ; أرْبَع أشْخاص.|arba3 ashkhas|quatre personnes
+L > Attends-moi cinq minutes. > نْطُرْني|ntorni|attends-moi ; خَمِس دْقايِق.|khames d2aye2|cinq minutes
+K > Maintenant, il est six heures. > هَلّأ|halla2|maintenant ; السّاعَة|el se3a|l'heure ; سِتِّة.|setteh|six
+L > Mon fils a sept ans. > إبْني|ebni|mon fils ; عُمْرو|3omro|son âge ; سَبِع سْنين.|sabe3 snin|sept ans
+K > Je me réveille à huit heures du matin. > بْفيق|bfi2|je me réveille ; السّاعَة|el se3a|l'heure ; تْماني|tmeneh|huit ; الصِّبِح.|el sobe7|le matin
+L > Le cours est à neuf heures. > الدَّرِس|el dares|le cours ; السّاعَة|el se3a|l'heure ; تِسْعَة.|tes3a|neuf
+K > Ça coûte dix dollars. > هَيْدا|hayda|ceci ; بِعَشْرَة|b 3ashra|à dix ; دولار.|dolar|dollars
+L > Je dors à onze heures. > بْنام|bnem|je dors ; السّاعَة|el se3a|l'heure ; حْدَعِش.|7da3esh|onze
+K > L'année compte douze mois. > السِّنِة|el seneh|l'année ; فيها|fiya|il y a dedans ; تْنَعْشَر شَهِر.|tna3shar shaher|douze mois
+L > C'est quoi, ton numéro ? > شو|shu|quoi ; رَقْمَك؟|ra2mak?|ton numéro
 # dialogue
-L | مَرْحَبا كَريم! أيّا ساعَة الدَّرِس؟ | mar7aba Karim! ayya se3a el dares? | Bonjour Karim ! À quelle heure est le cours ?
-  = مَرْحَبا|mar7aba|bonjour ; أيّا ساعَة|ayya se3a|à quelle heure ; الدَّرِس|el dares|le cours
-K | الدَّرِس السّاعَة عَشْرَة. | el dares el se3a 3ashra | Le cours est à dix heures.
-  = الدَّرِس|el dares|le cours ; السّاعَة|el se3a|l'heure ; عَشْرَة|3ashra|dix
-L | كَم شَخِص في بِالصَّفّ؟ | kam shakhes fi bel saff? | Il y a combien de personnes dans la classe ?
-  = كَم شَخِص|kam shakhes|combien de personnes ; في|fi|il y a ; بِالصَّفّ|bel saff|dans la classe
-K | في خَمْسِة: تْلات شَباب وبِنْتَيْن. | fi khamseh: tlet shabeb w benten | Il y en a cinq : trois garçons et deux filles.
-  = في خَمْسِة|fi khamseh|il y en a cinq ; تْلات شَباب|tlet shabeb|trois garçons ; وبِنْتَيْن|w benten|et deux filles
-L | تَمام! بْشوفَك السّاعَة عَشْرَة. | tamem! bshoufak el se3a 3ashra | Parfait ! On se voit à dix heures.
-  = تَمام|tamem|parfait ; بْشوفَك|bshoufak|je te vois ; السّاعَة|el se3a|l'heure ; عَشْرَة|3ashra|dix
+L > Bonjour Karim ! À quelle heure est le cours ? > مَرْحَبا|mar7aba|bonjour ; كَريم!|Karim!| ; أيّا ساعَة|ayya se3a|à quelle heure ; الدَّرِس؟|el dares?|le cours
+K > Le cours est à dix heures. > الدَّرِس|el dares|le cours ; السّاعَة|el se3a|l'heure ; عَشْرَة.|3ashra|dix
+L > Il y a combien de personnes dans la classe ? > كَم شَخِص|kam shakhes|combien de personnes ; في|fi|il y a ; بِالصَّفّ؟|bel saff?|dans la classe
+K > Il y en a cinq : trois garçons et deux filles. > في خَمْسِة:|fi khamseh:|il y en a cinq ; تْلات شَباب|tlet shabeb|trois garçons ; وبِنْتَيْن.|w benten|et deux filles
+L > Parfait ! On se voit à dix heures. > تَمام!|tamem!|parfait ; بْشوفَك|bshoufak|je te vois ; السّاعَة|el se3a|l'heure ; عَشْرَة.|3ashra|dix

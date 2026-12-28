@@ -1,0 +1,21 @@
+intro: Nouveau thème, les animaux et la nature. On commence par les animaux que tu croises tous les jours, à la maison ou au village.
+astuce: Une astuce avant les phrases. Pour parler d'une femelle ou d'un seul animal, le mot finit souvent par le son, é. {بَقَرَة|ba2ara}, une vache. {سَمَكِة|samakeh}, un poisson. Et pour dire mon chien, on ajoute un i à la fin. {كَلْبي|kalbi}.
+# phrases
+L > J'aime beaucoup les animaux. > بْحِبّ|b7eb|j'aime ; الحَيَوانات|el 7ayawenet|les animaux ; كْتير.|ktir|beaucoup
+K > J'ai un chien à la maison. > عِنْدي|3endi|j'ai ; كَلِب|kaleb|un chien ; بِالبَيْت.|bel bet|à la maison
+L > Le chat dort sur la chaise. > البْسَيْنِة|el bsayneh|le chat ; نايْمِة|neymeh|endormie ; عَلى الكِرْسي.|3al kersi|sur la chaise
+K > Il y a un oiseau sur l'arbre. > في|fi|il y a ; عَصْفور|3asfour|un oiseau ; عَلى الشَّجْرَة.|3al shajra|sur l'arbre
+L > Le poisson est dans l'eau. > السَّمَكِة|el samakeh|le poisson ; بِالمَيّ.|bel mayy|dans l'eau
+K > Ce cheval est rapide. > هَيْدا الحْصان|hayda el 7san|ce cheval ; سَريع.|sari3|rapide
+L > L'âne marche lentement. > الحْمار|el 7mar|l'âne ; بْيِمْشي|byemshi|il marche ; شْوَيّ شْوَيّ.|shway shway|doucement
+K > Mon grand-père a une vache. > جِدّي|jeddi|mon grand-père ; عِنْدو|3endo|il a ; بَقَرَة.|ba2ara|une vache
+L > Le mouton est petit. > الخَروف|el kharouf|le mouton ; زْغير.|zghir|petit
+K > La poule fait des œufs. > الدْجاجِة|el djejeh|la poule ; بْتَعْمِل|bta3mel|elle fait ; بَيْض.|bayd|des œufs
+L > Il y a une souris dans la cuisine ! > في|fi|il y a ; فار|far|une souris ; بِالمَطْبَخ!|bel matbakh|dans la cuisine
+K > Le lapin a de longues oreilles. > الأرْنَب|el arnab|le lapin ; عِنْدو|3endo|il a ; دَيْنات|daynet|des oreilles ; طْوال.|twel|longues
+# dialogue
+K > Tu as des animaux à la maison ? > عِنْدِك|3endik|tu as, à une femme ; حَيَوانات|7ayawenet|des animaux ; بِالبَيْت؟|bel bet?|à la maison
+L > Oui, j'ai un chat et un oiseau. > إيه،|eh,|oui ; عِنْدي|3endi|j'ai ; بْسَيْنِة|bsayneh|un chat ; وعَصْفور.|w 3asfour|et un oiseau
+K > Le chat n'aime pas l'oiseau ? > البْسَيْنِة|el bsayneh|le chat ; ما بِتْحِبّ|ma bet7eb|elle n'aime pas ; العَصْفور؟|el 3asfour?|l'oiseau
+L > Elle l'aime trop ! > بِتْحِبّو|bet7ebbo|elle l'aime ; كْتير!|ktir!|beaucoup
+K > Le pauvre oiseau ! > حَرام|7aram|le pauvre ; العَصْفور!|el 3asfour!|l'oiseau

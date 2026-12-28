@@ -1,0 +1,23 @@
+intro: Aujourd'hui, la politesse et les au revoir. Les Libanais ont dix façons de dire merci, et une belle réponse pour chacune.
+astuce: Une astuce avant les phrases. Quelqu'un travaille devant toi ? Un serveur, un chauffeur, un collègue ? Dis-lui {يَعْطيك العافْيِة|ya3tik el 3afyeh}, que Dieu te donne la santé. On te répondra {الله يْعافيك|alla y3afik}. C'est la phrase qui ouvre toutes les portes.
+# phrases
+L > Merci beaucoup. > شُكْرا|shukran|merci ; كْتير.|ktir|beaucoup
+K > Merci pour le café. > يِسْلَمو|yeslamo|merci ; عَ القَهْوِة.|3al ahweh|pour le café
+L > Avec plaisir, mon frère. > تِكْرَم،|tekram,|avec plaisir ; خَيّي.|khayyi|mon frère
+K > Je voudrais l'addition, s'il te plaît. > بَدّي|baddi|je veux ; الفاتورَة،|el fatoura,|l'addition ; إذا بِتْريدي.|eza betridi|s'il te plaît, à une femme
+L > Pardon, où est la station ? > لَوْ سَمَحِت،|law sama7et,|pardon ; وَيْن|wen|où ; المْحَطَّة؟|el m7atta?|la station
+K > Rends-moi service, ferme la porte. > عْمِلي مَعْروف،|3meli ma3rouf,|rends-moi service, à une femme ; سَكْري الباب.|sakri el beb|ferme la porte
+L > Je t'en prie, assieds-toi. > تْفَضَّل،|tfaddal,|je t'en prie ; قْعُد.|23od|assieds-toi
+K > Pardon, je n'ai pas compris. > عَفْوا،|3afwan,|pardon ; ما فْهِمِت.|ma fhemet|je n'ai pas compris
+L > Je m'excuse, je suis en retard. > بِعْتِذِر،|be3tezer,|je m'excuse ; أنا مِتْأخّرَة.|ana met2akhkhra|je suis en retard
+K > Tu es très aimable. > كِلِّك ذَوْق.|kellik zo2|tu es très aimable, à une femme
+L > Avec ta permission, je dois partir. > بِالإذِن،|bel ezen,|avec ta permission ; لازِم روح.|lezem rou7|je dois partir
+K > Au revoir ! > مَعَ السَّلامِة!|ma3 el salemeh!|au revoir
+L > Bon courage, tout le monde ! > يَعْطيكُن العافْيِة|ya3tikon el 3afyeh|bon courage, à plusieurs ; كِلّكُن!|kellkon!|vous tous
+# dialogue
+L > Bon courage, mon frère ! > يَعْطيك العافْيِة،|ya3tik el 3afyeh,|bon courage ; خَيّي!|khayyi!|mon frère
+K > À toi aussi. Je t'en prie, qu'est-ce que tu veux ? > الله يْعافيكي.|alla y3afiki.|à toi aussi, à une femme ; تْفَضَّلي،|tfaddali,|je t'en prie ; شو بَدِّك؟|shu baddik?|que veux-tu
+L > Un café, s'il te plaît. > واحَد قَهْوِة،|wa7ad ahweh,|un café ; إذا بِتْريد.|eza betrid|s'il te plaît
+K > Avec plaisir. Voilà ! > تِكْرَمي.|tekrami.|avec plaisir ; تْفَضَّلي!|tfaddali!|voilà
+L > Merci ! Avec ta permission. > يِسْلَمو!|yeslamo!|merci ; بِالإذِن.|bel ezen|avec ta permission
+K > Au revoir ! > مَعَ السَّلامِة!|ma3 el salemeh!|au revoir
