@@ -2,8 +2,10 @@ const pages = document.querySelectorAll('.page');
 const tabs = document.querySelectorAll('.tabbar a');
 const title = document.getElementById('page-title');
 const COURS = window.GEOPO_COURS || [];
+const FAMILLES = window.GEOPO_FAMILLES || [];
+const familleDe = cours => FAMILLES.find(f => f.famille === cours.famille);
 
-// Routes: #carte, #carte/<pays>, #marches, #base, #podcast, #arabe, #arabe/<épisode>, #arabe/lexique, #cours/<id>
+// Routes: #carte, #carte/<pays>, #marches, #base, #base/<catégorie>, #podcast, #arabe, #arabe/<épisode>, #arabe/lexique, #cours/<id>
 function show() {
   const hash = (location.hash || '#carte').slice(1);
   const [route, arg] = hash.split('/');
@@ -12,13 +14,15 @@ function show() {
   pages.forEach(p => { p.hidden = p !== target; });
   tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === target.id));
   title.textContent = target.dataset.title;
+  document.body.dataset.page = target.id;
   document.body.classList.toggle('sur-carte', target.id === 'carte');
   if (target.id === 'carte') GeopoCarte.afficher(route === 'carte' ? arg : null);
   if (target.id === 'marches') GeopoMarches.afficher();
   if (target.id === 'podcast') GeopoPodcast.afficher();
   if (target.id === 'arabe') GeopoArabe.afficher(arg);
-  if (target.id === 'base') showBase(route === 'cours' ? arg : null);
-  window.scrollTo(0, 0);
+  if (target.id === 'base') showBase(route === 'cours' ? arg : null, route === 'base' ? arg : null);
+  // Retour à une liste de cours : on retrouve l'endroit où on l'avait laissée.
+  window.scrollTo(0, route === 'base' ? defilements[hash] || 0 : 0);
 }
 
 function el(tag, cls, text) {
@@ -28,25 +32,95 @@ function el(tag, cls, text) {
   return e;
 }
 
-function renderCards() {
-  const box = document.getElementById('base-cards');
+function dessin(famille) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '20 0 180 150');
+  svg.setAttribute('class', 'dessin');
+  svg.setAttribute('aria-hidden', 'true');
+  // Dessins écrits dans cours/familles.js, contenu statique de ce dépôt.
+  svg.innerHTML = famille.dessin;
+  return svg;
+}
+
+const nombre = n => n + ' cours';
+const coursDe = famille => COURS.filter(c => c.famille === famille.famille);
+
+function renderTuiles() {
+  const box = document.getElementById('base-tuiles');
   if (box.childElementCount) return;
-  COURS.forEach(c => {
-    const a = el('a', 'card cours-card');
-    a.href = '#cours/' + c.id;
-    a.append(el('span', 'cours-card-fam', c.famille), el('h2', null, c.titre), el('p', null, c.resume), el('span', 'badge', 'Mis à jour le ' + c.maj));
+  FAMILLES.forEach(f => {
+    const a = el('a', 'tuile');
+    a.href = '#base/' + f.id;
+    a.style.setProperty('--c', f.couleur);
+    const texte = el('span', 'tuile-texte');
+    texte.append(el('strong', null, f.nom), el('span', null, nombre(coursDe(f).length)));
+    a.append(dessin(f), texte);
     box.append(a);
   });
 }
 
+function rangCours(c) {
+  const a = el('a', 'rang');
+  a.href = '#cours/' + c.id;
+  a.style.setProperty('--c', familleDe(c)?.couleur || '');
+  const texte = el('span', 'rang-texte');
+  texte.append(el('strong', null, c.titre.split(' : ')[0]), el('span', null, c.resume));
+  a.append(texte);
+  return a;
+}
+
+function renderFamille(f) {
+  const box = document.getElementById('base-famille');
+  if (box.dataset.famille === f.id) return;
+  box.dataset.famille = f.id;
+  const cours = coursDe(f);
+  const tete = el('header', 'famille-tete');
+  const retour = el('a', 'back', '‹ Toutes les catégories');
+  retour.href = '#base';
+  tete.append(retour, el('h2', null, f.nom), el('p', null, nombre(cours.length)), dessin(f));
+  const liste = el('div', 'rangs');
+  liste.append(...cours.map(rangCours));
+  box.replaceChildren(tete, liste);
+}
+
+// Recherche dans tous les cours, sans tenir compte des accents ni des majuscules.
+const simplifier = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/’/g, "'").toLowerCase();
+const champ = document.getElementById('base-q');
+champ.addEventListener('input', () => {
+  const mots = simplifier(champ.value).split(/\s+/).filter(Boolean);
+  const box = document.getElementById('base-trouves');
+  document.getElementById('base-tuiles').hidden = mots.length > 0;
+  box.hidden = !mots.length;
+  window.scrollTo(0, 0);
+  if (!mots.length) return;
+  const note = c => mots.every(m => simplifier(c.titre.split(' : ')[0]).includes(m)) ? 3 : mots.every(m => simplifier(c.titre).includes(m)) ? 2 : mots.every(m => simplifier(`${c.titre} ${c.resume} ${c.famille}`).includes(m)) ? 1 : 0;
+  const trouves = COURS.map(c => [note(c), c]).filter(([n]) => n).sort((a, b) => b[0] - a[0]);
+  box.replaceChildren(...(trouves.length ? trouves.map(([, c]) => rangCours(c)) : [el('p', 'base-intro', 'Aucun cours trouvé.')]));
+});
+
+// Position de chaque liste au moment où on ouvre un de ses éléments.
+const defilements = {};
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+document.getElementById('base').addEventListener('click', e => {
+  if (e.target.closest('.rang, .tuile')) defilements[(location.hash || '#carte').slice(1)] = window.scrollY;
+  else if (e.target.closest('.famille-tete .back')) defilements[location.hash.slice(1)] = 0;
+});
+
 const loaded = {};
-async function showBase(id) {
+async function showBase(id, idFamille) {
   const list = document.getElementById('base-list');
+  const vueFamille = document.getElementById('base-famille');
   const view = document.getElementById('base-cours');
   const cours = COURS.find(c => c.id === id);
-  if (!cours) { renderCards(); list.hidden = false; view.hidden = true; return; }
-  list.hidden = true; view.hidden = false;
-  title.textContent = 'Cours';
+  const famille = cours ? familleDe(cours) : FAMILLES.find(f => f.id === idFamille);
+  document.getElementById('base').style.setProperty('--c', famille ? famille.couleur : '');
+  list.hidden = Boolean(cours || famille);
+  vueFamille.hidden = Boolean(cours) || !famille;
+  view.hidden = !cours;
+  if (!cours) { if (famille) renderFamille(famille); else renderTuiles(); return; }
+  const retour = document.getElementById('base-retour');
+  retour.textContent = '‹ ' + (famille ? famille.nom : 'Tous les cours');
+  retour.href = famille ? '#base/' + famille.id : '#base';
   const body = document.getElementById('base-cours-body');
   if (body.dataset.cours === id) return;
   body.dataset.cours = id;
@@ -59,6 +133,8 @@ async function showBase(id) {
     }
     // Course files are our own static content from this repo.
     body.innerHTML = loaded[id];
+    const tete = body.querySelector('.cours-head');
+    if (tete && famille) tete.append(dessin(famille));
     if (cours.quiz) buildQuiz(cours);
   } catch (err) {
     body.textContent = "Impossible de charger le cours. Vérifie ta connexion puis réessaie.";

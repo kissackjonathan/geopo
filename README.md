@@ -12,11 +12,13 @@ Aucune étape de build : ce sont des fichiers statiques servis par GitHub Pages.
 ## Mettre à jour
 Après chaque modification, incrémenter `CACHE` dans `sw.js` (`geopo-v2`, `geopo-v3`…) pour que les téléphones récupèrent la nouvelle version.
 
-## Ajouter un cours (onglet Base)
+## Ajouter un cours (onglet Cours)
 1. Créer `cours/<id>.html` (fragment HTML, voir `cours/mers.html`).
 2. Ajouter l'entrée et le quiz dans `cours/catalogue.js`.
 3. Ajouter les fichiers dans `ASSETS` de `sw.js` et incrémenter `CACHE`.
 Les cartes SVG sont générées par `tools/gen-cartes.mjs`.
+
+Les catégories (nom, couleur, dessin, ordre) sont dans `cours/familles.js` ; le champ `famille` d'un cours doit correspondre à l'une d'elles.
 
 ## Carte live
 - `carte/carte.js` dessine la carte ; `carte/reference.js` contient les couches tenues à la main (alliances, sanctions, conflits, détroits, ressources, liens vers les cours).
