@@ -1,0 +1,23 @@
+intro: Aujourd'hui, on remplit le frigo. La viande, les légumes, les fruits, et tout ce qu'il te faut pour faire tes courses.
+astuce: Une astuce avant les phrases. Attention au faux ami. Au Liban, {لَيْمون|laymoun}, c'est l'orange, pas le citron. Le citron se dit {حامُض|7amod}, ce qui veut dire acide.
+# phrases
+L > Je ne mange pas de viande. > ما باكُل|ma bekol|je ne mange pas ; لَحْمِة.|la7meh|de la viande
+K > Du poulet avec du riz. > دْجاج|djej|du poulet ; مَعَ رِزّ.|ma3 rezz|avec du riz
+L > Le poisson est frais. > السَّمَك|el samak|le poisson ; طازَة.|taza|frais
+K > Je veux des pommes de terre. > بَدّي|baddi|je veux ; بَطاطا.|batata|des pommes de terre
+L > Je prépare la salade. > عَم حَضِّر|3am 7adder|je prépare ; السَّلَطَة.|el salata|la salade
+K > La soupe est chaude. > الشَّوْرَبا|el shorba|la soupe ; سِخْنِة.|sekhneh|chaude
+L > Mange tes légumes ! > كول|kol|mange ; الخُضْرَة!|el khodra!|les légumes
+K > Un kilo de tomates et de concombres. > كيلو بَنَدورَة|kilo banadoura|un kilo de tomates ; وخْيار.|w khyar|et de concombres
+L > Sans oignon et sans ail, s'il te plaît. > بَلا بَصَل|bala basal|sans oignon ; وبَلا توم،|w bala toum,|et sans ail ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > Il manque du sel. > ناقِص|na2es|il manque ; مِلِح.|mele7|du sel
+L > J'adore les fruits en été. > بْحِبّ الفْواكِه|b7eb el fweke|j'aime les fruits ; كْتير|ktir|beaucoup ; بِالصَّيْف.|bel sayf|en été
+K > Les pommes et les bananes sont bon marché. > التِّفّاح والمَوْز|el teffe7 w el moz|les pommes et les bananes ; رْخاص.|rkhas|bon marché
+L > Tu as des oranges ? > عِنْدَك|3endak|tu as ; لَيْمون؟|laymoun?|des oranges
+# dialogue
+K > Bienvenue ! De quoi as-tu besoin ? > أهْلا وسَهْلا!|ahla w sahla!|bienvenue ; شو لازْمِك؟|shu lezmik?|de quoi as-tu besoin
+L > Un kilo de tomates et un kilo de concombres. > كيلو بَنَدورَة|kilo banadoura|un kilo de tomates ; وكيلو خْيار.|w kilo khyar|et un kilo de concombres
+K > Tu fais une salade ? > عَم تَعِمْلي|3am ta3emli|tu fais ; سَلَطَة؟|salata?|une salade
+L > Oui, avec du poulet et du riz. > إيه،|eh,|oui ; مَعَ دْجاج ورِزّ.|ma3 djej w rezz|avec du poulet et du riz
+K > Prends aussi des fruits, ils sont délicieux. > خِدي فْواكِه|khedi fweke|prends des fruits ; كَمان،|kamen,|aussi ; طَيّْبين.|tayybin|ils sont bons
+L > D'accord, des pommes et des bananes. Combien ça fait ? > طَيِّب،|tayyeb,|d'accord ; تِفّاح ومَوْز.|teffe7 w moz.|des pommes et des bananes ; قَدَّيْش الحْساب؟|addesh el 7seb?|combien ça fait

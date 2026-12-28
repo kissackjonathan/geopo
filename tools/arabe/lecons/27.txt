@@ -1,0 +1,23 @@
+intro: Voiture, taxi, avion. Avec cet épisode, tu peux te déplacer partout au Liban, si les embouteillages le permettent.
+astuce: Une astuce avant les phrases. Au Liban, il y a le taxi, et il y a le {سِرْفيس|service}, un taxi partagé, beaucoup moins cher. Tu montes, tu dis où tu vas, et quand tu arrives, tu dis {نَزِّلْني هَوْن|nazzelni hon}, dépose-moi ici.
+# phrases
+L > Ma voiture est vieille. > سِيّارْتي|siyyarti|ma voiture ; قَديمِة.|adimeh|vieille
+K > Je prends un taxi. > باخُد|bekhod|je prends ; تاكْسي.|taxi|un taxi
+L > Le bus est en retard. > الباص|el bas|le bus ; مِتْأخِّر.|met2akhkher|en retard
+K > Où est la station ? > وَيْن|wen|où est ; المْحَطَّة؟|el m7atta?|la station
+L > L'avion est à cinq heures. > الطِّيّارَة|el tiyyara|l'avion ; السّاعَة خَمْسِة.|el se3a khamseh|à cinq heures
+K > Je suis à l'aéroport. > أنا|ana|je suis ; بِالمَطار.|bel matar|à l'aéroport
+L > J'y vais à vélo. > بْروح|brou7|je vais ; عَ البِسْكْلات.|3al besklet|à vélo
+K > Il y a beaucoup d'embouteillages aujourd'hui. > في عَجْقَة كْتير|fi 3aj2a ktir|il y a beaucoup d'embouteillages ; اليوم.|el yom|aujourd'hui
+L > Je conduis tous les jours. > بْسوق|bsou2|je conduis ; كِلّ يوم.|kell yom|chaque jour
+K > Dépose-moi ici, s'il te plaît. > نَزِّلْني هَوْن،|nazzelni hon,|dépose-moi ici ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+L > Il n'y a pas de parking ici. > ما في مَوْقَف|ma fi maw2af|il n'y a pas de parking ; هَوْن.|hon|ici
+K > Le voyage est long. > السَّفَر|el safar|le voyage ; طَويل.|tawil|long
+L > Je voyage chaque été. > بْسافِر|bsefer|je voyage ; كِلّ صَيْف.|kell sayf|chaque été
+# dialogue
+L > Bonjour ! À l'aéroport, s'il te plaît. > مَرْحَبا!|mar7aba!|bonjour ; عَ المَطار،|3al matar,|à l'aéroport ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > Monte ! À quelle heure est ton avion ? > طْلَعي!|tla3i!|monte ; أيّا ساعَة|ayya se3a|à quelle heure ; طِيّارْتِك؟|tiyyartik?|ton avion
+L > À six heures. Il y a des embouteillages ? > السّاعَة سِتِّة.|el se3a setteh.|à six heures ; في عَجْقَة؟|fi 3aj2a?|il y a des embouteillages
+K > Il y a toujours des embouteillages ! Mais je conduis bien. > دايْما في عَجْقَة!|deyman fi 3aj2a!|toujours des embouteillages ; بَسّ بْسوق|bas bsou2|mais je conduis ; مْنيح.|mni7|bien
+L > Combien ça coûte ? > قَدَّيْش|addesh|combien ; بِتْكَلِّف؟|betkallef?|ça coûte
+K > Vingt dollars, pour toi seulement ! > عِشْرين دولار،|3eshrin dolar,|vingt dollars ; إلِك بَسّ!|elik bas!|pour toi seulement

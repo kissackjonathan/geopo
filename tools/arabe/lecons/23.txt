@@ -1,0 +1,23 @@
+intro: Nouveau thème, manger et boire. Au Liban, c'est presque une religion. On commence au restaurant.
+astuce: Une astuce avant les phrases. Quand tu n'as plus faim, dis {شْبِعِت|shbe3et}. Et pour remercier la personne qui a cuisiné, dis {يِسْلَمو إيدَيْكي|yeslamo ideyki}, que tes mains soient bénies. À un homme, {يِسْلَمو إيدَيْك|yeslamo idek}.
+# phrases
+L > Il y a un restaurant libanais près d'ici ? > في مَطْعَم|fi mat3am|il y a un restaurant ; لِبْناني|lebneni|libanais ; قَريب مِن هَوْن؟|arib men hon?|près d'ici
+K > Qu'est-ce que tu manges ? > شو|shu|qu'est-ce que ; بْتاكْلي؟|btekli?|tu manges, à une femme
+L > Je bois seulement de l'eau. > بِشْرَب|beshrab|je bois ; بَسّ مَيّ.|bas mayy|seulement de l'eau
+K > J'ai très faim. > أنا جوعان|ana jou3an|j'ai faim ; كْتير.|ktir|très
+L > J'ai soif, je veux un verre d'eau. > أنا عَطْشانِة،|ana 3atshaneh,|j'ai soif ; بَدّي|baddi|je veux ; كِبّايِة مَيّ.|kebbeyet mayy|un verre d'eau
+K > Merci, je n'ai plus faim. > شُكْرا،|shoukran,|merci ; شْبِعِت.|shbe3et|je suis rassasié
+L > La nourriture est très bonne. > الأكِل|el akel|la nourriture ; طَيِّب كْتير.|tayyeb ktir|très bonne
+K > C'est mon plat préféré. > هَيْدي|haydi|ceci ; أكْلْتي المْفَضَّلِة.|akelti el mfaddaleh|mon plat préféré
+L > Une table pour deux, s'il te plaît. > طاوْلِة|tawleh|une table ; لَشَخْصَيْن،|la shakhsen,|pour deux personnes ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > Je veux une assiette et une cuillère. > بَدّي صَحِن|baddi sa7en|je veux une assiette ; ومَلْعَقَة.|w mal3a2a|et une cuillère
+L > Il n'y a ni couteau ni fourchette. > ما في|ma fi|il n'y a pas ; لا سِكّين|la sekkin|ni couteau ; ولا شَوْكِة.|wala shawkeh|ni fourchette
+K > L'addition, s'il te plaît. > الفاتورَة،|el fatoura,|l'addition ; عْمِلي مَعْروف.|3meli ma3rouf|s'il te plaît, à une femme
+L > Le pourboire est pour toi. > البَقْشيش|el ba2shish|le pourboire ; إلَك.|elak|pour toi
+# dialogue
+K > Bonsoir ! Une table pour deux ? > مَسا الخَيْر!|masa el kher!|bonsoir ; طاوْلِة|tawleh|une table ; لَشَخْصَيْن؟|la shakhsen?|pour deux personnes
+L > Oui, s'il te plaît. J'ai très faim ! > إيه،|eh,|oui ; عْمول مَعْروف.|3mol ma3rouf.|s'il te plaît ; أنا جوعانِة|ana jou3aneh|j'ai faim ; كْتير!|ktir!|très
+K > Que veux-tu manger ? > شو بَدِّك|shu baddik|que veux-tu ; تاكْلي؟|tekli?|manger
+L > Mon plat préféré : du taboulé et du houmous. > أكْلْتي المْفَضَّلِة:|akelti el mfaddaleh:|mon plat préféré ; تَبّولِة وحُمُّص.|tabbouleh w hommos|du taboulé et du houmous
+K > Et qu'est-ce que tu bois ? > وشو|w shu|et qu'est-ce que ; بْتِشْرَبي؟|bteshrabi?|tu bois
+L > Un verre d'eau. Et après, l'addition ! > كِبّايِة مَيّ.|kebbeyet mayy.|un verre d'eau ; وبَعْدَيْن|w ba3den|et ensuite ; الفاتورَة!|el fatoura!|l'addition

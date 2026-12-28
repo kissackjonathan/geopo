@@ -1,0 +1,25 @@
+intro: Plus grand, moins cher, trop difficile. On apprend à comparer et à donner son avis. C'est la moitié d'une conversation libanaise.
+astuce: Une astuce avant les phrases. Pour comparer, on change la forme de l'adjectif, et elle ne change plus au féminin. {كْبير|kbir}, grand. {أكْبَر|akbar}, plus grand. {أكْبَر مِن|akbar men}, plus grand que. C'est comme ça pour presque tous les adjectifs courts.
+# phrases
+L > Je t'aime beaucoup. > بْحِبَّك|b7ebbak|je t'aime ; كْتير.|ktir|beaucoup
+K > Je parle un peu arabe. > بِحْكي عَرَبي|be7ki 3arabi|je parle arabe ; شْوَيّ.|shway|un peu
+L > Ma maison est plus grande que ta maison. > بَيْتي أكْبَر|bayti akbar|ma maison est plus grande ; مِن بَيْتَك.|men baytak|que ta maison
+K > Je suis plus petit que mon frère. > أنا أزْغَر|ana azghar|je suis plus petit ; مِن خَيّي.|men khayyi|que mon frère
+L > Aujourd'hui, je vais mieux. > اليوم|el yom|aujourd'hui ; أنا أحْسَن.|ana a7san|je vais mieux
+K > La montagne est plus belle en hiver. > الجَبَل أحْلى|el jabal a7la|la montagne est plus belle ; بِالشِّتي.|bel sheti|en hiver
+L > Je veux plus de sucre et moins de lait. > بَدّي سِكَّر أكْتَر|baddi sekkar aktar|je veux plus de sucre ; وحَليب أقَلّ.|w 7alib a2all|et moins de lait
+K > C'est la même chose. > هَيْدا|hayda|c'est ; نَفْس الشّي.|nafs el shi|la même chose
+L > La leçon est facile. > الدَّرِس|el dares|la leçon ; سَهِل.|sahel|facile
+K > L'arabe n'est pas difficile. > العَرَبي مِش|el 3arabi mesh|l'arabe n'est pas ; صَعِب.|sa3eb|difficile
+L > C'est très important. > هَيْدا مُهِمّ|hayda mohemm|c'est important ; كْتير.|ktir|très
+K > Le train est rapide, le bus est lent. > التّْران سَريع،|el tren sari3,|le train est rapide ; الباص بَطيء.|el bas bati2|le bus est lent
+L > C'est juste ou c'est faux ? > صَحّ|sa7|juste ; أو غَلَط؟|aw ghalat?|ou faux
+K > Ton travail est excellent. > شِغْلِك|sheghlik|ton travail, à une femme ; مُمْتاز.|momtez|excellent
+L > Internet est mauvais ici. > الإنْتِرْنِت سَيِّء|el internet sayye2|internet est mauvais ; هَوْن.|hon|ici
+# dialogue
+K > Quel est le plus beau, Beyrouth ou Paris ? > شو أحْلى،|shu a7la,|qu'est-ce qui est plus beau ; بَيْروت أو باريس؟|bayrout aw baris?|Beyrouth ou Paris
+L > Paris est plus grande, mais Beyrouth est plus belle. > باريس أكْبَر،|baris akbar,|Paris est plus grande ; بَسّ بَيْروت أحْلى.|bas bayrout a7la|mais Beyrouth est plus belle
+K > Et la nourriture ? > والأكِل؟|w el akel?|et la nourriture
+L > La nourriture libanaise est meilleure, c'est sûr ! > الأكِل اللِّبْناني|el akel el lebneni|la nourriture libanaise ; أحْسَن، أكيد!|a7san, akid!|est meilleure, c'est sûr
+K > C'est vrai. Et la vie, elle est plus facile où ? > صَحّ.|sa7.|c'est juste ; والحَياة|w el 7ayet|et la vie ; وَيْن أسْهَل؟|wen as-hal?|où est-elle plus facile
+L > Ça, c'est une question difficile ! > هَيْدا سُؤال|hayda sou2al|c'est une question ; صَعِب!|sa3eb!|difficile

@@ -1,0 +1,24 @@
+intro: Nouveau thème, l'argent, le travail et les études. On commence par les achats. Au souk, on discute toujours le prix, c'est la règle du jeu.
+astuce: Une astuce avant les phrases. Pour négocier, dis {غالي كْتير|ghali ktir}, c'est très cher. Puis {آخِر سِعِر؟|ekher se3er?}, dernier prix ? Et avec un sourire, {كِرْمالي|kermeli}, pour me faire plaisir.
+# phrases
+L > Je n'ai pas d'argent. > ما مَعي|ma ma3i|je n'ai pas sur moi ; مَصاري.|masari|d'argent
+K > Combien coûte ce sac ? > قَدَّيْش حَقّا|addesh 7a22a|combien coûte ; هَيْدي الشَّنْطَة؟|haydi el shanta?|ce sac
+L > C'est très cher ! > هَيْدا غالي|hayda ghali|c'est cher ; كْتير!|ktir!|très
+K > Les légumes sont bon marché ici. > الخُضْرَة رْخيصَة|el khodra rkhisa|les légumes sont bon marché ; هَوْن.|hon|ici
+L > Il y a une remise ? > في|fi|il y a ; خَصِم؟|khasem?|une remise
+K > J'achète un cadeau pour ma mère. > عَم بِشْتِري|3am beshteri|j'achète ; هْدِيِّة لَإمّي.|hdiyyeh la emmi|un cadeau pour ma mère
+L > Je vends ma voiture. > عَم بيع|3am bi3|je vends ; سِيّارْتي.|siyyarti|ma voiture
+K > Je paie en espèces. > بِدْفَع|bedfa3|je paie ; كاش.|cash|en espèces
+L > Tu as de la monnaie ? > مَعَك|ma3ak|tu as sur toi ; صْرافِة؟|srafeh?|de la monnaie
+K > Garde le reste. > خَلّي|khalli|garde ; الباقي مَعِك.|el be2e ma3ik|le reste avec toi
+L > C'est fait main. > هَيْدا|hayda|c'est ; شِغِل يَدَوي.|sheghel yadawi|fait main
+K > Je veux quelque chose de spécial. > بَدّي شي|baddi shi|je veux quelque chose ; مْمَيَّز.|mmayyaz|de spécial
+L > La voiture est d'occasion. > السِّيّارَة|el siyyara|la voiture ; مِسْتَعْمَلِة.|mesta3maleh|d'occasion
+K > Il y a beaucoup de clients aujourd'hui. > في زَباين كْتير|fi zabeyin ktir|il y a beaucoup de clients ; اليوم.|el yom|aujourd'hui
+# dialogue
+L > Bonjour, combien coûte cette lanterne ? > مَرْحَبا،|mar7aba,|bonjour ; قَدَّيْش حَقّو|addesh 7a22o|combien coûte ; هَيْدا الفانوس؟|hayda el fanous?|cette lanterne
+K > Quarante dollars. C'est fait main. > أرْبْعين دولار.|arb3in dolar.|quarante dollars ; شِغِل يَدَوي.|sheghel yadawi|fait main
+L > C'est trop cher ! Il n'y a pas de remise ? > غالي كْتير!|ghali ktir!|très cher ; ما في خَصِم؟|ma fi khasem?|il n'y a pas de remise
+K > Pour toi, trente-cinq. > كِرْمالِك،|kermelik,|pour toi ; خَمْسِة وتْلاتين.|khamseh w tletin|trente-cinq
+L > Trente, et je paie maintenant. > تْلاتين،|tletin,|trente ; وبِدْفَع هَلّأ.|w bedfa3 halla2|et je paie maintenant
+K > D'accord, tu es une bonne cliente ! > ماشي،|meshi,|d'accord ; إنْتي زْبونِة|enti zbouneh|tu es une cliente ; مْنيحَة!|mni7a!|bonne

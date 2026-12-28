@@ -1,0 +1,24 @@
+intro: Le supermarché, la pharmacie, la mosquée, l'église. Aujourd'hui, les lieux de la ville, et les petits mots pour dire où ils se trouvent.
+astuce: Une astuce avant les phrases. Le mot {بَرّا|barra} veut dire dehors, mais aussi à l'étranger. {عايِش بَرّا|3ayesh barra}, il vit à l'étranger. Tu vas l'entendre souvent, parce que beaucoup de Libanais vivent hors du pays.
+# phrases
+L > Le magasin est fermé. > المَحَلّ|el ma7all|le magasin ; مْسَكَّر.|msakkar|fermé
+K > Je vais au supermarché. > رايِح|raye7|je vais ; عَ السّوبِرْمارْكِت.|3al supermarket|au supermarché
+L > La banque ouvre à huit heures. > البَنْك بْيِفْتَح|el bank byefta7|la banque ouvre ; السّاعَة تْمانِة.|el se3a tmeneh|à huit heures
+K > Il y a une pharmacie près d'ici ? > في صَيْدَلِيِّة|fi saydaliyyeh|il y a une pharmacie ; قَريبِة مِن هَوْن؟|aribeh men hon?|près d'ici
+L > Il est à l'hôpital. > هُوِّ|huwwe|il est ; بِالمِسْتَشْفى.|bel mestashfa|à l'hôpital
+K > L'hôtel est en face de la mer. > الأوتيل|el otel|l'hôtel ; قِدّام البَحِر.|eddem el ba7er|devant la mer
+L > J'ai visité le musée. > زِرْت|zeret|j'ai visité ; المَتْحَف.|el mat7af|le musée
+K > La mosquée est à côté de l'église. > الجامِع|el jeme3|la mosquée ; حَدّ الكْنيسِة.|7add el kniseh|à côté de l'église
+L > Le livre est sur la table. > الكْتاب|el kteb|le livre ; عَ الطّاوْلِة.|3al tawleh|sur la table
+K > J'habite au-dessus du restaurant. > ساكِن|seken|j'habite ; فَوْق المَطْعَم.|fo2 el mat3am|au-dessus du restaurant
+L > Le chat est sous la voiture. > البْسَيْنِة|el bsayneh|le chat ; تَحْت السِّيّارَة.|ta7t el siyyara|sous la voiture
+K > Le parking est derrière la maison. > المَوْقَف|el maw2af|le parking ; وَرا البَيْت.|wara el bet|derrière la maison
+L > Tu es dedans ou dehors ? > إنْتَ|enta|toi ; جُوّا أو بَرّا؟|juwwa aw barra?|dedans ou dehors
+K > La banque est entre la pharmacie et l'hôtel. > البَنْك|el bank|la banque ; بَيْن الصَّيْدَلِيِّة|ben el saydaliyyeh|entre la pharmacie ; والأوتيل.|w el otel|et l'hôtel
+# dialogue
+L > Allô Karim ? Je suis devant l'hôtel. Où es-tu ? > ألو كَريم؟|allo Karim?| ; أنا قِدّام الأوتيل.|ana eddem el otel.|je suis devant l'hôtel ; وَيْنَك؟|wenak?|où es-tu
+K > Je suis dedans ! Et toi, tu es dehors ? > أنا جُوّا!|ana juwwa!|je suis dedans ; وإنْتي بَرّا؟|w enti barra?|et toi, dehors
+L > Oui, à côté de la pharmacie. > إيه،|eh,|oui ; حَدّ الصَّيْدَلِيِّة.|7add el saydaliyyeh|à côté de la pharmacie
+K > Quelle pharmacie ? Il n'y a pas de pharmacie ici ! > أيّا صَيْدَلِيِّة؟|ayya saydaliyyeh?|quelle pharmacie ; ما في صَيْدَلِيِّة|ma fi saydaliyyeh|il n'y a pas de pharmacie ; هَوْن!|hon!|ici
+L > L'hôtel derrière le musée, non ? > الأوتيل|el otel|l'hôtel ; وَرا المَتْحَف،|wara el mat7af,|derrière le musée ; مِش هَيْك؟|mesh hek?|n'est-ce pas
+K > Non ! L'hôtel devant la mer ! Attends-moi, j'arrive. > لأ!|la2!|non ; الأوتيل قِدّام البَحِر!|el otel eddem el ba7er!|l'hôtel devant la mer ; نِطْريني،|netrini,|attends-moi ; جايي.|jeyi|j'arrive

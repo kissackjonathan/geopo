@@ -1,0 +1,24 @@
+intro: Les couleurs et les vêtements. À la fin de cet épisode, tu pourras acheter une chemise sans montrer du doigt.
+astuce: Une astuce avant les phrases. Les couleurs changent au féminin. {أحْمَر|a7mar}, rouge, devient {حَمْرا|7amra}. {أسْوَد|aswad}, noir, devient {سَوْدا|sawda}. Donc {قَميص أحْمَر|amis a7mar}, une chemise rouge, mais {سِيّارَة حَمْرا|siyyara 7amra}, une voiture rouge.
+# phrases
+L > Quelle couleur aimes-tu ? > أيّا لَوْن|ayya lon|quelle couleur ; بِتْحِبّ؟|bet7eb?|tu aimes
+K > Je mets une chemise blanche. > بِلْبُس|belbos|je mets ; قَميص أبْيَض.|amis abyad|une chemise blanche
+L > J'ai un chat noir. > عِنْدي بْسَيْنِة|3endi bsayneh|j'ai un chat ; سَوْدا.|sawda|noir
+K > Je veux la voiture rouge. > بَدّي|baddi|je veux ; السِّيّارَة الحَمْرا.|el siyyara el 7amra|la voiture rouge
+L > La mer est bleue. > البَحِر|el ba7er|la mer ; أزْرَق.|azra2|bleue
+K > L'arbre est vert. > الشَّجْرَة|el shajra|l'arbre ; خَضْرا.|khadra|vert
+L > Le taxi est jaune. > التّاكْسي|el taxi|le taxi ; أصْفَر.|asfar|jaune
+K > Elle aime le rose. > بِتْحِبّ|bet7eb|elle aime ; الزَّهْر.|el zaher|le rose
+L > Je lave mes vêtements. > عَم غَسِّل|3am ghassel|je lave ; تْيابي.|tyebi|mes vêtements
+K > Le pantalon est trop long. > البَنْطَلون طَويل|el bantalon tawil|le pantalon est long ; كْتير.|ktir|très
+L > J'ai acheté une robe. > شْتَرَيْت|shtaret|j'ai acheté ; فِسْتان.|festen|une robe
+K > Mes chaussures sont neuves. > صُبّاطي|sobbati|mes chaussures ; جْديد.|jdid|neuves
+L > Prends ta veste, il fait froid. > خود جاكيتَك،|khod jaketak,|prends ta veste ; بَرْد.|bared|il fait froid
+K > Quelle est ta taille ? > شو|shu|quelle est ; قْياسِك؟|2yesik?|ta taille
+# dialogue
+L > Bonjour, je cherche une robe. > مَرْحَبا،|mar7aba,|bonjour ; عَم فَتِّش عَ|3am fattesh 3a|je cherche ; فِسْتان.|festen|une robe
+K > Bienvenue ! De quelle couleur ? > أهْلا!|ahla!|bienvenue ; أيّا لَوْن؟|ayya lon?|quelle couleur
+L > Noire ou bleue. > أسْوَد|aswad|noire ; أو أزْرَق.|aw azra2|ou bleue
+K > J'ai une belle robe noire. Quelle est ta taille ? > عِنْدي فِسْتان أسْوَد|3endi festen aswad|j'ai une robe noire ; حِلو.|7elo.|belle ; شو قْياسِك؟|shu 2yesik?|quelle est ta taille
+L > Petite. Et je veux aussi des chaussures rouges. > زْغير.|zghir.|petite ; وبَدّي كَمان|w baddi kamen|et je veux aussi ; صُبّاط أحْمَر.|sobbat a7mar|des chaussures rouges
+K > Noir et rouge, bravo ! > أسْوَد وأحْمَر،|aswad w a7mar,|noir et rouge ; بْرافو!|bravo!|bravo
