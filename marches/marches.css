@@ -1,5 +1,5 @@
-.m-groupe h2 { margin: 22px 4px 8px; font-size: 14px; font-weight: 700; color: var(--muted); }
-.m-carte { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.m-groupe h2 { margin: 28px 2px 10px; font: 800 22px/1.2 var(--titre); letter-spacing: -.01em; }
+.m-carte { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
 .m-item + .m-item { border-top: 1px solid var(--line); }
 .m-rang { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; padding: 12px 16px; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
 .m-rang:focus-visible, .m-periodes button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
@@ -7,15 +7,15 @@
 .m-d { align-items: flex-end; flex-shrink: 0; font-variant-numeric: tabular-nums; }
 .m-nom { font-weight: 700; font-size: 17px; }
 .m-sous, .m-date { color: var(--muted); font-size: 13px; line-height: 1.35; }
-.m-prix { font-weight: 700; font-size: 17px; }
+.m-prix { font: 700 19px/1.3 var(--titre); }
 .m-prix small { font-size: 13px; font-weight: 500; color: var(--muted); }
-.m-var { font-size: 14px; font-weight: 600; }
-.m-var.hausse { color: #4ade80; }
-.m-var.baisse { color: #f87171; }
+.m-var { margin: 2px 0; padding: 1px 8px; border-radius: 7px; background: var(--line); font-size: 14px; font-weight: 700; }
+.m-var.hausse { background: #7fe0a0; color: var(--encre); }
+.m-var.baisse { background: #ff8a7a; color: var(--encre); }
 .m-detail { padding: 4px 16px 16px; }
 .m-periodes { display: flex; gap: 6px; }
 .m-periodes button { flex: 1; min-height: 40px; border: 1px solid var(--line); border-radius: 10px; background: none; color: var(--muted); font: inherit; font-size: 14px; font-weight: 600; }
-.m-periodes button[aria-pressed="true"] { background: rgba(56, 189, 248, .14); border-color: var(--accent); color: var(--text); }
+.m-periodes button[aria-pressed="true"] { background: var(--line); border-color: var(--accent); color: var(--text); }
 .m-graph svg { display: block; width: 100%; height: auto; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .m-lecture { margin: 12px 0 4px; font-size: 14px; font-variant-numeric: tabular-nums; }
 .m-ligne { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }

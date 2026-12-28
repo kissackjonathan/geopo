@@ -110,7 +110,7 @@ window.GeopoCarte = (() => {
   function remplissage(id) {
     if (actives.has('alliances')) return alliance.membres.includes(id) ? alliance.couleur : alliance.associes?.includes(id) ? alliance.couleur + '66' : '#2b3a4f';
     if (actives.has('sanctions')) return R.sanctions.niveaux.find(n => n.pays[id])?.couleur || '#2b3a4f';
-    return infos[id].souv ? '#33455f' : '#2b3a4f';
+    return infos[id].souv ? '#3f5779' : '#2b3a4f';
   }
 
   let prevu = false;
@@ -125,15 +125,15 @@ window.GeopoCarte = (() => {
     if (!formes.length || !W) return;
     const d = devicePixelRatio || 1, { k, x, y } = vue;
     ctx.setTransform(d, 0, 0, d, 0, 0);
-    ctx.fillStyle = '#0b1c33';
+    ctx.fillStyle = '#0a2342';
     ctx.fillRect(0, 0, W, H);
     ctx.setTransform(d * k, 0, 0, d * k, d * x, d * y);
     ctx.lineJoin = 'round';
     ctx.lineWidth = 0.7 / k;
-    ctx.strokeStyle = '#0b1c33';
+    ctx.strokeStyle = '#0a2342';
     const visibles = formes.filter(({ b }) => b[1][0] * k + x > 0 && b[0][0] * k + x < W && b[1][1] * k + y > 0 && b[0][1] * k + y < H);
     const lies = new Set((T[choisi] || []).map(t => t.id).filter(Boolean));
-    for (const s of visibles) { ctx.fillStyle = lies.has(s.id) || (s.id === choisi && T[choisi]) ? '#3b78d8' : s.id === choisi && !actives.has('alliances') && !actives.has('sanctions') ? '#4b6488' : remplissage(s.id); ctx.fill(s.p); ctx.stroke(s.p); }
+    for (const s of visibles) { ctx.fillStyle = lies.has(s.id) || (s.id === choisi && T[choisi]) ? '#3b78d8' : s.id === choisi && !actives.has('alliances') && !actives.has('sanctions') ? '#7391bf' : remplissage(s.id); ctx.fill(s.p); ctx.stroke(s.p); }
     if (actives.has('divises') && !zones[choisi]) for (const s of visibles) if (zones[s.id]) peindreZones(s);
     if (zones[choisi]) peindreZones(parId[choisi]);
     if (choisi && parId[choisi]) { ctx.lineWidth = 2 / k; ctx.strokeStyle = '#fff'; ctx.stroke(parId[choisi].p); }
@@ -169,7 +169,7 @@ window.GeopoCarte = (() => {
       ctx.globalAlpha = i ? Math.min(1, ton(g) + 0.15) : ton(g);
       ctx.fillStyle = i ? hachures(C.groupes[g].c, k) : C.groupes[g].c;
       ctx.fill(p, 'evenodd');
-      ctx.globalAlpha = 1; ctx.lineWidth = (actif && g === groupe ? 2.5 : 0.8) / k; ctx.strokeStyle = actif && g === groupe ? '#fff' : '#0b1c33';
+      ctx.globalAlpha = 1; ctx.lineWidth = (actif && g === groupe ? 2.5 : 0.8) / k; ctx.strokeStyle = actif && g === groupe ? '#fff' : '#0a2342';
       ctx.stroke(p);
     }
     ctx.restore();

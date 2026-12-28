@@ -1,14 +1,14 @@
 /* ---------- Arabe ---------- */
 .ar-intro { color: var(--muted); margin: 0 0 16px; }
-.ar-theme { margin: 26px 0 10px; font-size: 18px; }
+.ar-theme { margin: 30px 0 12px; font: 800 22px/1.2 var(--titre); letter-spacing: -.01em; }
 .ar-episode { display: block; width: 100%; margin-bottom: 10px; padding: 14px 16px; color: inherit; font: inherit; text-align: left; text-decoration: none; }
-.ar-episode strong { display: block; }
+.ar-episode strong { display: block; font: 700 18px/1.25 var(--titre); }
 .ar-episode .small { color: var(--muted); }
 .ar-episode .pret { color: var(--accent); font-weight: 600; }
 .ar-lecteur { position: sticky; top: calc(env(safe-area-inset-top) + 58px); z-index: 5; padding: 12px 14px; margin-bottom: 16px; }
 .ar-lecteur .pod-commandes { margin: 0; }
 .ar-lecteur .pod-commandes #ar-recul { grid-column: 2; }
-.ar-lecteur .pod-commandes #ar-jouer { grid-column: 3; width: 56px; height: 56px; min-width: 56px; border-radius: 50%; background: var(--accent); color: #04111d; font-size: 20px; }
+.ar-lecteur .pod-commandes #ar-jouer { grid-column: 3; width: 56px; height: 56px; min-width: 56px; border-radius: 50%; background: var(--accent); color: var(--encre); font-size: 20px; }
 .ar-lecteur .pod-commandes #ar-avance { grid-column: 4; }
 .ar-lecteur .pod-commandes #ar-vitesse { grid-column: 5; color: var(--accent); }
 .ar-erreur { color: #ff9b8f; margin: 8px 0 0; }

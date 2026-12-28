@@ -77,7 +77,10 @@ window.GeopoArabe = (() => {
   function dessinerProgramme() {
     const boite = $('ar-programme'), prets = cours.filter(e => e.duree).length;
     const mots = cours.reduce((n, e) => n + e.mots.length, 0);
-    boite.replaceChildren(el('p', 'ar-intro', `${cours.length} épisodes et ${mots} mots, verbes et expressions du libanais de tous les jours. D'abord les mots, puis les phrases. ${prets} épisodes à écouter, les autres listes sont déjà à lire.`));
+    const bandeau = el('div', 'bandeau'), salut = el('p', 'bandeau-mot', 'مرحبا');
+    salut.lang = 'ar';
+    bandeau.append(salut, el('p', null, `${cours.length} épisodes et ${mots} mots, verbes et expressions du libanais de tous les jours. D'abord les mots, puis les phrases. ${prets} épisodes à écouter, les autres listes sont déjà à lire.`));
+    boite.replaceChildren(bandeau);
     let theme = null;
     cours.forEach(ep => {
       if (ep.theme !== theme) boite.append(el('h2', 'ar-theme', theme = ep.theme));
