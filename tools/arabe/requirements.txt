@@ -1,0 +1,6 @@
+omnivoice
+faster-whisper
+sherpa-onnx
+soundfile
+scipy
+numpy

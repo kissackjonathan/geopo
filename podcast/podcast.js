@@ -103,6 +103,15 @@ window.GeopoPodcast = (() => {
     }
   }
 
+  // Repris à chaque lecture : l'onglet Arabe utilise aussi les commandes de l'écran verrouillé.
+  function commandes() {
+    if (!('mediaSession' in navigator)) return;
+    const m = navigator.mediaSession;
+    [['play', jouer], ['pause', () => audio.pause()], ['seekbackward', () => aller(position - 15)],
+      ['seekforward', () => aller(position + 30)], ['seekto', d => aller(d.seekTime)]]
+      .forEach(([nom, f]) => { try { m.setActionHandler(nom, f); } catch { /* action non gérée */ } });
+  }
+
   function dernier(liste, t) {
     let i = -1;
     while (i + 1 < liste.length && Number(liste[i + 1].dataset.t) <= t + 0.05) i++;
@@ -187,16 +196,10 @@ window.GeopoPodcast = (() => {
     if (Math.abs(position - sauve) > 5) { sauve = position; memoire.ecrire('position-' + courant.id, Math.floor(position)); }
     peindre();
   });
-  audio.addEventListener('play', peindre);
+  audio.addEventListener('play', () => { document.dispatchEvent(new CustomEvent('geopo-lecture', { detail: audio })); commandes(); peindre(); });
+  document.addEventListener('geopo-lecture', e => { if (e.detail !== audio) audio.pause(); });
   audio.addEventListener('pause', () => { if (position) memoire.ecrire('position-' + courant.id, Math.floor(position)); peindre(); });
   audio.addEventListener('ended', () => { memoire.ecrire('position-' + courant.id, 0); position = 0; peindre(); });
   audio.addEventListener('error', () => { if (courant) { $('pod-erreur').textContent = "L'audio n'a pas pu être chargé. Vérifie ta connexion puis réessaie."; peindre(); } });
-  if ('mediaSession' in navigator) {
-    const m = navigator.mediaSession;
-    [['play', jouer], ['pause', () => audio.pause()], ['seekbackward', () => aller(position - 15)],
-      ['seekforward', () => aller(position + 30)], ['seekto', d => aller(d.seekTime)]]
-      .forEach(([nom, f]) => { try { m.setActionHandler(nom, f); } catch { /* action non gérée */ } });
-  }
-
   return { afficher };
 })();

@@ -1,0 +1,23 @@
+intro: Bonjour et bienvenue au cours d'arabe libanais. Aujourd'hui, on compte de zéro à douze. D'abord les mots, ensuite des phrases, puis un petit test. Répète à voix haute pendant les silences.
+astuce: Une astuce avant les phrases. Devant un nom, le chiffre perd sa dernière voyelle. {تْلاتِة|tleteh} devient {تْلات وْلاد|tlet wled}, trois enfants. Et {خَمْسِة|khamseh} devient {خَمِس دْقايِق|khames d2aye2}, cinq minutes. Pour dire deux, on change simplement la fin du mot. {إخِت|ekhet}, une sœur. {إخْتَيْن|ekhten}, deux sœurs.
+# phrases
+K | رَقْمي بيبَلِّش بِصِفِر تْلاتِة. | ra2mi biballesh b sefer tleteh | Mon numéro commence par zéro trois.
+K | بَدّي واحَد قَهْوِة، إذا بِتْريدي. | baddi wa7ad ahweh, eza betridi | Je voudrais un café, s'il te plaît.
+L | عِنْدي إخْتَيْن وخَيّ واحَد. | 3endi ekhten w khayy wa7ad | J'ai deux sœurs et un frère.
+L | عِنْدي تْلات وْلاد. | 3endi tlet wled | J'ai trois enfants.
+K | نِحْنا أرْبَع أشْخاص. | ne7na arba3 ashkhas | Nous sommes quatre personnes.
+L | نْطُرْني خَمِس دْقايِق. | ntorni khames d2aye2 | Attends-moi cinq minutes.
+K | هَلّأ السّاعَة سِتِّة. | halla2 el se3a setteh | Maintenant, il est six heures.
+L | إبْني عُمْرو سَبِع سْنين. | ebni 3omro sabe3 snin | Mon fils a sept ans.
+K | بْفيق السّاعَة تْماني الصِّبِح. | bfi2 el se3a tmeneh el sobe7 | Je me réveille à huit heures du matin.
+L | الدَّرِس السّاعَة تِسْعَة. | el dares el se3a tes3a | Le cours est à neuf heures.
+K | هَيْدا بِعَشْرَة دولار. | hayda b 3ashra dolar | Ça coûte dix dollars.
+L | بْنام السّاعَة حْدَعِش. | bnem el se3a 7da3esh | Je dors à onze heures.
+K | السِّنِة فيها تْنَعْشَر شَهِر. | el seneh fiya tna3shar shaher | L'année compte douze mois.
+L | شو رَقْمَك؟ | shu ra2mak? | C'est quoi, ton numéro ?
+# dialogue
+L | مَرْحَبا كَريم! أيّا ساعَة الدَّرِس؟ | mar7aba Karim! ayya se3a el dares? | Bonjour Karim ! À quelle heure est le cours ?
+K | الدَّرِس السّاعَة عَشْرَة. | el dares el se3a 3ashra | Le cours est à dix heures.
+L | كَم شَخِص في بِالصَّفّ؟ | kam shakhes fi bel saff? | Il y a combien de personnes dans la classe ?
+K | في خَمْسِة: تْلات شَباب وبِنْتَيْن. | fi khamseh: tlet shabeb w benten | Il y en a cinq : trois garçons et deux filles.
+L | تَمام! بْشوفَك السّاعَة عَشْرَة. | tamem! bshoufak el se3a 3ashra | Parfait ! On se voit à dix heures.

@@ -1,0 +1,26 @@
+intro: Troisième épisode, les nombres de treize à cent. Avec eux, tu peux donner ton âge, lire un prix et parler de durées. Voici les mots.
+astuce: Une astuce avant les phrases. En arabe, on dit les unités avant les dizaines. Vingt-cinq se dit cinq et vingt. {خَمْسِة وعِشْرين|khamseh w 3eshrin}. Et devant un nom, les nombres de onze à dix-neuf prennent un petit r à la fin. {خَمِسْتَعِش|khamesta3esh}, quinze. {خَمِسْتَعْشَر دْقيقَة|khamesta3shar d2i2a}, quinze minutes.
+# phrases
+L | إبْني عُمْرو تْلَتَّعْشَر سِنِة. | ebni 3omro tletta3shar seneh | Mon fils a treize ans.
+K | راجِع بَعِد أرْبَعْتَعْشَر يوم. | reje3 ba3ed arba3ta3shar yom | Je reviens dans quatorze jours.
+L | رَح إتْأخَّر خَمِسْتَعْشَر دْقيقَة. | ra7 et2akhkhar khamesta3shar d2i2a | Je vais avoir quinze minutes de retard.
+K | هَيْدا الباص رَقِم سِتَّعِش. | hayda el bas ra2em setta3esh | C'est le bus numéro seize.
+L | بِالصَّفّ في سَبَعْتَعْشَر طالِب. | bel saff fi saba3ta3shar taleb | Dans la classe, il y a dix-sept étudiants.
+K | بِنْتي عُمْرا تْمَنْتَعْشَر سِنِة. | benti 3omra tmanta3shar seneh | Ma fille a dix-huit ans.
+L | الدَّرِس بِالصَّفْحَة تِسَعْتَعِش. | el dares bel saf7a tesa3ta3esh | La leçon est à la page dix-neuf.
+K | اليوم الحَرارَة عِشْرين دَرَجِة. | el yom el 7arara 3eshrin daraje | Aujourd'hui, il fait vingt degrés.
+K | أنا عُمْري خَمْسِة وعِشْرين سِنِة. | ana 3omri khamseh w 3eshrin seneh | Moi, j'ai vingt-cinq ans.
+L | الشَّهِر فيه تْلاتين يوم. | el shaher fi tletin yom | Le mois compte trente jours.
+K | الطَّريق أرْبْعين دْقيقَة بِالسِّيّارَة. | el tari2 arb3in d2i2a bel siyyara | La route prend quarante minutes en voiture.
+L | مَعي خَمْسين دولار بَسّ. | ma3i khamsin dolar bas | J'ai seulement cinquante dollars sur moi.
+K | السّاعَة فيها سِتّين دْقيقَة. | el se3a fiya settin d2i2a | Une heure compte soixante minutes.
+L | جِدّي عُمْرو سَبْعين سِنِة. | jeddi 3omro sab3in seneh | Mon grand-père a soixante-dix ans.
+K | عَم سوق عَ تْمانين. | 3am sou2 3a tmenin | Je roule à quatre-vingts.
+L | الفيلْم تِسْعين دْقيقَة. | el film tes3in d2i2a | Le film dure quatre-vingt-dix minutes.
+L | بْراڤو! مِيِّة بِالمِيِّة! | bravo! miyyeh bel miyyeh! | Bravo ! Cent pour cent !
+# dialogue
+L | كَريم، قَدَّيْش عُمْرَك؟ | Karim, addesh 3omrak? | Karim, quel âge as-tu ?
+K | عُمْري تْلاتين سِنِة. وإنْتِ؟ | 3omri tletin seneh. w ente? | J'ai trente ans. Et toi ?
+L | أنا عُمْري تِسْعَة وعِشْرين. | ana 3omri tes3a w 3eshrin | Moi, j'ai vingt-neuf ans.
+K | وخَيِّك؟ | w khayyik? | Et ton frère ?
+L | خَيّي زْغير، عُمْرو سِتَّعْشَر سِنِة. | khayyi zghir, 3omro setta3shar seneh | Mon frère est petit, il a seize ans.

@@ -1,0 +1,23 @@
+intro: Deuxième épisode, les jours de la semaine. Avec eux, tu pourras fixer un rendez-vous et raconter ta semaine. On commence par les mots.
+astuce: Une astuce avant les phrases. Écoute bien les jours, tu y retrouves les chiffres. {تْلاتِة|tleteh}, trois, donne {التَّلاتا|el taleta}, mardi. {خَمْسِة|khamseh}, cinq, donne {الخَميس|el khamis}, jeudi. C'est logique, car la semaine arabe commence le dimanche.
+# phrases
+L | الجِمْعَة فيها سَبِع تِيّام. | el jem3a fiya sabe3 tiyyem | La semaine compte sept jours.
+K | بِشْتِغِل يوم التَّنَيْن. | beshteghel yom el tanen | Je travaille le lundi.
+L | عِنْدي دَرِس عَرَبي يوم التَّلاتا. | 3endi dares 3arabi yom el taleta | J'ai un cours d'arabe le mardi.
+K | الأرْبَعا ما فِيي، أنا مَشْغول. | el orb3a ma fiyyi, ana mashghoul | Mercredi je ne peux pas, je suis occupé.
+L | مَوْعِدي يوم الخَميس السّاعَة تْلاتِة. | maw3edi yom el khamis el se3a tleteh | Mon rendez-vous est jeudi à trois heures.
+K | شو عَم تَعِمْلي الجِمْعَة المَسا؟ | shu 3am ta3emli el jem3a el masa? | Qu'est-ce que tu fais vendredi soir ?
+L | السَّبِت رَح روح عَ البَحِر. | el sabet ra7 rou7 3al ba7er | Samedi, je vais aller à la mer.
+K | يوم الأحَد مْناكُل مَعَ العَيْلِة. | yom el a7ad mnekol ma3 el 3ayleh | Le dimanche, on mange avec la famille.
+L | اليوم الطَّقِس حِلو. | el yom el ta2es 7elo | Aujourd'hui, il fait beau.
+K | بْشوفِك بُكْرا! | bshoufik bokra! | On se voit demain !
+K | مْبارِح كِنِت تَعْبان. | mbere7 kenet ta3ben | Hier, j'étais fatigué.
+L | رَح إرْجَع بَعِد جِمْعَة. | ra7 erja3 ba3ed jem3a | Je vais revenir dans une semaine.
+L | شو رَح تَعْمِل بِالويك إند؟ | shu ra7 ta3mel bel weekend? | Qu'est-ce que tu vas faire ce week-end ?
+# dialogue
+K | لَيْلى، فيكي تِجي يوم التَّنَيْن؟ | Layla, fiki teji yom el tanen? | Layla, tu peux venir lundi ?
+L | لأ، التَّنَيْن بِشْتِغِل. شو رَأْيَك بِالأرْبَعا؟ | la2, el tanen beshteghel. shu ra2yak bel orb3a? | Non, le lundi je travaille. Que dis-tu de mercredi ?
+K | الأرْبَعا عِنْدي دَرِس. والخَميس؟ | el orb3a 3endi dares. w el khamis? | Mercredi, j'ai un cours. Et jeudi ?
+L | إيه، الخَميس مْنيح. أيّا ساعَة؟ | eh, el khamis mni7. ayya se3a? | Oui, jeudi c'est bien. À quelle heure ?
+K | السّاعَة سَبْعَة المَسا. | el se3a sab3a el masa | À sept heures du soir.
+L | تَمام! بْشوفَك الخَميس. | tamem! bshoufak el khamis | Parfait ! On se voit jeudi.

@@ -1,0 +1,24 @@
+intro: Quatrième épisode, le calcul et les prix. À la fin, tu sauras demander combien ça coûte et négocier un peu. On commence par les mots.
+astuce: Une astuce avant les phrases. Pour demander un prix, retiens un seul mot. {قَدَّيْش؟|addesh?} Il sert aussi pour l'heure. {قَدَّيْش السّاعَة؟|addesh el se3a?} Quelle heure est-il ? Et pour l'âge. {قَدَّيْش عُمْرَك؟|addesh 3omrak?} Quel âge as-tu ?
+# phrases
+L | قَدَّيْش هَيْدا؟ | addesh hayda? | C'est combien, ça ?
+K | المَحَلّ بَعِد ميتَيْن مِتِر. | el ma7all ba3ed miten meter | Le magasin est après deux cents mètres.
+L | بِألْف دولار؟ غالي كْتير! | b alef dolar? ghali ktir! | À mille dollars ? C'est très cher !
+K | شُكْرا مِلْيون مَرَّة! | shukran malyoun marra! | Merci un million de fois !
+L | فِيي إدْفَع بِالدّولار؟ | fiyyi edfa3 bel dolar? | Je peux payer en dollars ?
+K | ما مَعي ولا ليرَة. | ma ma3i wala lira | Je n'ai pas une seule livre sur moi.
+L | تْلاتِة زائِد أرْبْعَة بيساوي سَبْعَة. | tleteh zeyed arb3a biseweh sab3a | Trois plus quatre égale sept.
+K | عَشْرَة ناقِص تْنَيْن بيساوي تْماني. | 3ashra ne2es tnen biseweh tmeneh | Dix moins deux égale huit.
+L | خَمْسِة ضَرِب تْلاتِة بيساوي خَمِسْتَعِش. | khamseh dareb tleteh biseweh khamesta3esh | Cinq fois trois égale quinze.
+K | قَدَّيْش بيساوي تِسْعَة زائِد تِسْعَة؟ | addesh biseweh tes3a zeyed tes3a? | Combien font neuf plus neuf ?
+L | السّاعَة تِنْتَيْن ونُصّ. | el se3a tenten w noss | Il est deux heures et demie.
+K | أنا بْعِدّ بِالعَرَبي كِلّ يوم. | ana b3edd bel 3arabi kell yom | Je compte en arabe tous les jours.
+L | في حَوالي عِشْرين شَخِص. | fi 7aweli 3eshrin shakhes | Il y a environ vingt personnes.
+K | خَلَّصِت تَقْريبا. | khallaset ta2riban | J'ai presque fini.
+# dialogue
+L | مَرْحَبا! قَدَّيْش حَقّو هَيْدا القَميص؟ | mar7aba! addesh 7a22o hayda el amis? | Bonjour ! Combien coûte cette chemise ?
+K | أهْلا وسَهْلا! تْلاتين دولار. | ahla w sahla! tletin dolar | Bienvenue ! Trente dollars.
+L | غالي كْتير! فيك تَعْمِلّي خَصِم؟ | ghali ktir! fik ta3melli khasem? | C'est très cher ! Tu peux me faire une remise ?
+K | طَيِّب، كَرْمالِك، خَمْسِة وعِشْرين. | tayyeb, kermelik, khamseh w 3eshrin | D'accord, pour toi, vingt-cinq.
+L | عِشْرين، وماشي الحال؟ | 3eshrin, w meshi el 7al? | Vingt, et c'est d'accord ?
+K | ماشي الحال! مَبْروك! | meshi el 7al! mabrouk! | C'est d'accord ! Félicitations !
