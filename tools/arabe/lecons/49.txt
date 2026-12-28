@@ -1,0 +1,26 @@
+intro: Sixième épisode de conjugaison. Je veux aller, tu peux venir, il faut partir. Deux verbes qui se suivent, et c'est là que tes phrases deviennent longues.
+astuce: Une astuce avant les phrases. Il n'y a pas d'infinitif en arabe. On conjugue aussi le deuxième verbe, sans le b. {بَدّي روح|baddi rou7}, je veux, je vais. {بَدَّك تْروح|baddak trou7}, tu veux, tu vas. {بَدّو يْروح|baddo yrou7}, il veut, il va. C'est pareil après {فِيي|fiyyi}, je peux, et après {لازِم|lezem}, il faut.
+# phrases
+L > Il veut dormir. > بَدّو|baddo|il veut ; ينام.|ynem|dormir
+K > Elle veut un café. > بَدّا|badda|elle veut ; قَهْوِة.|ahweh|un café
+L > Nous voulons l'addition. > بَدْنا|badna|nous voulons ; الفاتورَة.|el fatoura|l'addition
+K > Vous voulez manger ? > بَدْكُن|badkon|vous voulez ; تاكْلوا؟|teklo?|manger
+L > Ils veulent acheter une maison. > بَدُّن|baddon|ils veulent ; يِشْتِروا بَيْت.|yeshtero bet|acheter une maison
+K > Nous pouvons payer demain. > فينا|fina|nous pouvons ; نِدْفَع بُكْرا.|nedfa3 bokra|payer demain
+L > Vous pouvez attendre ici ? > فيكُن|fikon|vous pouvez ; تِنِطْروا هَوْن؟|tenetro hon?|attendre ici
+K > Elle peut conduire. > فِيّا|fiya|elle peut ; تْسوق.|tsou2|conduire
+L > Je veux aller à la mer. > بَدّي روح|baddi rou7|je veux aller ; عَ البَحِر.|3al ba7er|à la mer
+K > Nous voulons aller au marché. > بَدْنا نْروح|badna nrou7|nous voulons aller ; عَ السّوق.|3al sou2|au marché
+L > Je peux venir avec toi ? > فِيي إجي|fiyyi eji|je peux venir ; مَعَك؟|ma3ak?|avec toi
+K > Je dois travailler demain. > لازِم إشْتِغِل|lezem eshteghel|je dois travailler ; بُكْرا.|bokra|demain
+L > Tu es fatigué, tu dois te reposer. > إنْتَ تَعْبان،|enta ta3ben,|tu es fatigué ; لازِم تِرْتاح.|lezem terte7|tu dois te reposer
+K > Il est tard, nous devons partir. > صار الوَقِت مِتْأخِّر،|sar el wa2et met2akhkher,|il est tard ; لازِم نْفِلّ.|lezem nfell|nous devons partir
+L > Il fallait me le dire ! > كان لازِم|ken lezem|il fallait ; تْقِلّي!|t2elli!|me dire
+K > J'ai envie d'apprendre l'arabe. > حابِب إتْعَلَّم|7abeb et3allam|j'ai envie d'apprendre ; عَرَبي.|3arabi|l'arabe
+# dialogue
+K > Qu'est-ce que vous voulez faire ce soir ? > شو بَدْكُن|shu badkon|que voulez-vous ; تَعِمْلوا اللَّيْلِة؟|ta3emlo el layleh?|faire ce soir
+L > Moi, je veux sortir. Ma sœur veut rester à la maison. > أنا بَدّي إضْهَر.|ana baddi ed-har.|moi, je veux sortir ; إخْتي بَدّا تِبْقى|ekhti badda teb2a|ma sœur veut rester ; بِالبَيْت.|bel bet|à la maison
+K > Vous pouvez venir chez moi. > فيكُن تِجوا|fikon tejo|vous pouvez venir ; لَعِنْدي.|la 3endi|chez moi
+L > Bonne idée ! Qu'est-ce que nous devons apporter ? > فِكْرَة حِلْوِة!|fekra 7elweh!|bonne idée ; شو لازِم|shu lezem|que faut-il ; نْجيب؟|njib?|apporter
+K > Rien ! Mais je dois cuisiner maintenant. > وَلا شي!|wala shi!|rien ; بَسّ لازِم إطْبُخ|bas lezem etbokh|mais je dois cuisiner ; هَلّأ.|halla2|maintenant
+L > Toi, tu peux cuisiner ? Alors nous devons manger avant ! > إنْتَ فيك تِطْبُخ؟|enta fik tetbokh?|toi, tu peux cuisiner ; لَكان لازِم ناكُل|laken lezem nekol|alors nous devons manger ; قَبِل!|abel!|avant

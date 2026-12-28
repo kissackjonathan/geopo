@@ -1,0 +1,25 @@
+intro: Dernier épisode de conjugaison. Je t'aime, je l'ai vu, dis-moi, aide-moi. En arabe, ces petits mots se collent à la fin du verbe.
+astuce: Une astuce avant les phrases. Écoute la fin. Me, c'est ni. {ساعِدْني|se3edni}, aide-moi. Te, c'est ak à un homme, {بْحِبَّك|b7ebbak}, et ik à une femme, {بْحِبِّك|b7ebbik}. Le, c'est o. {بْحِبّو|b7ebbo}, je l'aime, lui. La, c'est a. {بْحِبّا|b7ebba}, je l'aime, elle. Et les, c'est on. {بْحِبُّن|b7ebbon}, je les aime.
+# phrases
+L > Ce chat, je l'aime beaucoup. > هَيْدا البْسَيْن،|hayda el bsen,|ce chat ; بْحِبّو كْتير.|b7ebbo ktir|je l'aime beaucoup
+K > Ma sœur, je l'aime beaucoup. > إخْتي،|ekhti,|ma sœur ; بْحِبّا كْتير.|b7ebba ktir|je l'aime beaucoup, elle
+L > Je t'aime ! > بْحِبَّك!|b7ebbak!|je t'aime, à un homme
+K > Mes amis, je les aime. > رِفْقاتي،|ref2ati,|mes amis ; بْحِبُّن.|b7ebbon|je les aime
+L > Tu m'aimes ? > بِتْحِبّْني؟|bet7ebni?|tu m'aimes
+K > Je l'ai vu au marché. > شِفْتو|shefto|je l'ai vu ; بِالسّوق.|bel sou2|au marché
+L > Je les ai vus hier. > شِفْتُن|shefton|je les ai vus ; مْبارِح.|mbere7|hier
+K > Je la connais depuis longtemps. > بَعِرْفا|ba3erfa|je la connais ; مِن زَمان.|men zamen|depuis longtemps
+L > Dis-moi la vérité. > قِلّي|elli|dis-moi ; الحَقيقَة.|el 7a2i2a|la vérité
+K > Je lui ai dit de venir. > قِلْتِلّو|eltello|je lui ai dit ; يِجي.|yeji|qu'il vienne
+L > Donne-lui le livre, à elle. > عْطيا|3tiya|donne-lui, à elle ; الكْتاب.|el kteb|le livre
+K > Aide-moi, s'il te plaît. > ساعْديني،|se3dini,|aide-moi, à une femme ; عْمِلي مَعْروف.|3meli ma3rouf|s'il te plaît
+L > Je t'appelle ce soir. > بِحْكيك|be7kik|je te parle ; المَسا.|el masa|le soir
+K > Je t'ai apporté un cadeau, papa. > جِبْتِلَّك|jebtellak|je t'ai apporté ; هْدِيِّة، بابا.|hdiyyeh, baba|un cadeau, papa
+L > Mon mari m'attend dehors. > جَوْزي ناطِرْني|jozi neterni|mon mari m'attend ; بَرّا.|barra|dehors
+# dialogue
+K > Tu as vu ma sœur ? > شِفْتي|shefti|tu as vu ; إخْتي؟|ekhti?|ma sœur
+L > Oui, je l'ai vue au restaurant. Elle t'attend. > إيه،|eh,|oui ; شِفْتا بِالمَطْعَم.|shefta bel mat3am.|je l'ai vue au restaurant ; ناطِرْتَك.|netertak|elle t'attend
+K > Elle t'a dit quelque chose ? > قالِتْلِك|aletlik|elle t'a dit ; شي؟|shi?|quelque chose
+L > Elle m'a dit : Karim est toujours en retard ! > قالِتْلي:|aletli:|elle m'a dit ; كَريم دايْما|Karim deyman|Karim est toujours ; مِتْأخِّر!|met2akhkher!|en retard
+K > Aide-moi ! Appelle-la, et dis-lui que j'arrive. > ساعْديني!|se3dini!|aide-moi ; حْكيا،|7kiya,|appelle-la ; وقِليلا إنّي جايي.|w elila enni jeyi|et dis-lui que j'arrive
+L > Je lui ai dit. Elle t'aime, mais elle a commencé à manger ! > قِلْتِلّا.|eltella.|je lui ai dit ; هِيِّ بِتْحِبَّك،|hiyye bet7ebbak,|elle t'aime ; بَسّ بَلَّشِت تاكُل!|bas ballashet tekol!|mais elle a commencé à manger

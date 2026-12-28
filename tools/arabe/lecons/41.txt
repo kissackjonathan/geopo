@@ -1,4 +1,4 @@
-intro: Dernier thème, tenir une conversation. Aujourd'hui, le passé. Avec dix-sept mots, tu vas pouvoir raconter ce qui t'est arrivé hier.
+intro: Nouveau thème, tenir une conversation. Aujourd'hui, le passé. Avec dix-sept mots, tu vas pouvoir raconter ce qui t'est arrivé hier.
 astuce: Une astuce avant les phrases. Au passé, pour dire je, on ajoute un t à la fin. {أكَل|akal}, il a mangé. {أكَلِت|akalet}, j'ai mangé. Et la bonne nouvelle, c'est que tu, à un homme, se dit exactement pareil. {أكَلِت؟|akalet?}, tu as mangé ?
 # phrases
 L > Je suis allée au marché hier. > رِحِت|re7et|je suis allée ; عَ السّوق مْبارِح.|3al sou2 mbere7|au marché hier

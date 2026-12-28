@@ -1,0 +1,25 @@
+intro: Cinquième épisode de conjugaison. Ce que tu vas faire, et ce que tu es en train de faire, avec toutes les personnes.
+astuce: Une astuce avant les phrases. Pour le futur, mets {رَح|ra7} et enlève le b du présent. {بيروح|birou7}, il va. {رَح يْروح|ra7 yrou7}, il va aller. {مِنْروح|menrou7}, nous allons. {رَح نْروح|ra7 nrou7}, nous allons aller. Après {عَم|3am}, on garde le b seulement pour je.
+# phrases
+K > Je vais aller chez le médecin. > رَح روح|ra7 rou7|je vais aller ; عِنْد الحَكيم.|3end el 7akim|chez le médecin
+L > Tu vas aller au travail demain ? > رَح تْروح|ra7 trou7|tu vas aller ; عَ الشِّغِل بُكْرا؟|3al sheghel bokra?|au travail demain
+K > Tu vas aller avec lui ? > رَح تْروحي|ra7 trou7i|tu vas aller, à une femme ; مَعو؟|ma3o?|avec lui
+L > Il va aller à l'aéroport. > رَح يْروح|ra7 yrou7|il va aller ; عَ المَطار.|3al matar|à l'aéroport
+K > Nous allons aller à Tripoli. > رَح نْروح|ra7 nrou7|nous allons aller ; عَ طْرابْلُس.|3a trablos|à Tripoli
+L > Ils vont aller au mariage. > رَح يْروحوا|ra7 yrou7o|ils vont aller ; عَ العِرِس.|3al 3eres|au mariage
+K > Je vais manger après. > رَح آكُل|ra7 ekol|je vais manger ; بَعْدَيْن.|ba3den|après
+L > Nous allons manger ensemble. > رَح ناكُل|ra7 nekol|nous allons manger ; سَوا.|sawa|ensemble
+K > Je vais écrire à mon professeur. > رَح إكْتُب|ra7 ektob|je vais écrire ; لَإسْتاذي.|la estezi|à mon professeur
+L > Je suis en train de manger, je te parle après. > عَم باكُل،|3am bekol,|je suis en train de manger ; بِحْكيك بَعْدَيْن.|be7kik ba3den|je te parle après
+K > Il est en train de parler au téléphone. > عَم يِحْكي|3am ye7ki|il est en train de parler ; عَ التَّلَفون.|3al telefon|au téléphone
+L > Elle est en train de parler avec sa mère. > عَم تِحْكي|3am te7ki|elle est en train de parler ; مَعَ إمّا.|ma3 emma|avec sa mère
+K > Nous sommes en train de parler de toi. > عَم نِحْكي|3am ne7ki|nous sommes en train de parler ; عَنِّك.|3annik|de toi, à une femme
+L > J'étais en train de manger. > كِنِت|kenet|j'étais ; عَم باكُل.|3am bekol|en train de manger
+K > J'arrive dans un petit moment. > جايي|jeyi|j'arrive ; بَعِد شْوَيّ.|ba3ed shway|dans un petit moment
+# dialogue
+K > Layla, qu'est-ce que vous êtes en train de faire ? > لَيْلى،|Layla,| ; شو عَم تَعِمْلوا؟|shu 3am ta3emlo?|qu'êtes-vous en train de faire
+L > Nous sommes en train de manger. Et toi ? > عَم ناكُل.|3am nekol.|nous sommes en train de manger ; وإنْتَ؟|w enta?|et toi
+K > Je suis en train de travailler, mais je vais finir dans un petit moment. > عَم بِشْتِغِل،|3am beshteghel,|je suis en train de travailler ; بَسّ رَح خَلِّص|bas ra7 khalles|mais je vais finir ; بَعِد شْوَيّ.|ba3ed shway|dans un petit moment
+L > Après, nous allons aller au cinéma. Tu vas venir ? > بَعْدَيْن رَح نْروح|ba3den ra7 nrou7|après, nous allons aller ; عَ السّينَما.|3al sinama.|au cinéma ; رَح تِجي؟|ra7 teji?|tu vas venir
+K > Bien sûr ! Et mon frère va venir aussi. > أكيد!|akid!|bien sûr ; وخَيّي|w khayyi|et mon frère ; رَح يِجي كَمان.|ra7 yeji kamen|va venir aussi
+L > Super, on va rire ! > عَظيم،|3azim,|super ; رَح نِضْحَك!|ra7 ned7ak!|on va rire

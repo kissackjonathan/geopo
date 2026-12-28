@@ -1,0 +1,25 @@
+intro: Nouveau thème, la conjugaison. On prend un verbe, écrire, et on fait toutes les personnes au présent. Une fois que tu entends la musique, tu peux conjuguer presque tous les verbes.
+astuce: Une astuce avant les phrases. Au présent, tout se joue au début du mot. Le son b tout seul, c'est je. {بِكْتُب|bektob}. Bt, c'est tu ou elle. {بْتِكْتُب|btektob}. By, c'est il. {بْيِكْتُب|byektob}. Mn, c'est nous. {مْنِكْتُب|mnektob}. Et à la fin, on ajoute i pour une femme, {بْتِكِتْبي|bteketbi}, et o pour plusieurs personnes, {بْيِكِتْبوا|byeketbo}.
+# phrases
+K > J'écris un message. > بِكْتُب|bektob|j'écris ; رِسالِة.|reseleh|un message
+L > Tu écris bien en arabe. > بْتِكْتُب مْنيح|btektob mni7|tu écris bien ; بِالعَرَبي.|bel 3arabi|en arabe
+K > Tu écris à ta mère ? > بْتِكِتْبي|bteketbi|tu écris, à une femme ; لَإمِّك؟|la emmik?|à ta mère
+L > Il écrit un livre. > بْيِكْتُب|byektob|il écrit ; كْتاب.|kteb|un livre
+K > Ma sœur écrit chaque jour. > إخْتي بْتِكْتُب|ekhti btektob|ma sœur écrit ; كِلّ يوم.|kell yom|chaque jour
+L > Nous écrivons dans le cahier. > مْنِكْتُب|mnektob|nous écrivons ; بِالدَّفْتَر.|bel daftar|dans le cahier
+K > Qu'est-ce que vous écrivez ? > شو|shu|qu'est-ce que ; بْتِكِتْبوا؟|bteketbo?|vous écrivez
+L > Les étudiants écrivent la leçon. > الطُّلّاب بْيِكِتْبوا|el tollab byeketbo|les étudiants écrivent ; الدَّرِس.|el dares|la leçon
+K > J'étudie le soir. > بِدْرُس|bedros|j'étudie ; المَسا.|el masa|le soir
+L > Tu étudies à l'université ? > بْتِدْرُس|btedros|tu étudies ; بِالجامْعَة؟|bel jem3a?|à l'université
+K > Nous étudions ensemble. > مْنِدْرُس|mnedros|nous étudions ; سَوا.|sawa|ensemble
+L > Mes frères étudient en France. > إخْوِتي بْيِدِرْسوا|ekhweti byederso|mes frères étudient ; بِفْرَنْسا.|b fransa|en France
+K > Il mange beaucoup. > بْياكُل|byekol|il mange ; كْتير.|ktir|beaucoup
+L > Nous mangeons à la maison. > مْناكُل|mnekol|nous mangeons ; بِالبَيْت.|bel bet|à la maison
+K > Vous mangez de la viande ? > بْتاكْلوا|bteklo|vous mangez ; لَحْمِة؟|la7meh?|de la viande
+L > Les enfants mangent des fruits. > الوْلاد بْياكْلوا|el wled byeklo|les enfants mangent ; فْواكِه.|fweke|des fruits
+# dialogue
+L > Karim, tu étudies chaque jour ? > كَريم،|Karim,| ; بْتِدْرُس|btedros|tu étudies ; كِلّ يوم؟|kell yom?|chaque jour
+K > Oui, j'étudie et j'écris dans mon cahier. > إيه،|eh,|oui ; بِدْرُس وبِكْتُب|bedros w bektob|j'étudie et j'écris ; بِدَفْتَري.|b daftari|dans mon cahier
+L > Et ta sœur, elle écrit en arabe ? > وإخْتَك،|w ekhtak,|et ta sœur ; بْتِكْتُب بِالعَرَبي؟|btektob bel 3arabi?|elle écrit en arabe
+K > Non, elle mange et moi j'étudie ! > لأ،|la2,|non ; هِيِّ بْتاكُل|hiyye btekol|elle mange ; وأنا بِدْرُس!|w ana bedros!|et moi, j'étudie
+L > Alors vous étudiez et vous mangez ensemble ! > يَعْني|ya3ni|donc ; بْتِدِرْسوا وبْتاكْلوا|btederso w bteklo|vous étudiez et vous mangez ; سَوا!|sawa!|ensemble

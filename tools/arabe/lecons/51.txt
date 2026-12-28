@@ -1,0 +1,24 @@
+intro: Huitième épisode de conjugaison. Dire non. Je ne veux pas, je n'ai pas mangé, je ne vais pas y aller, il n'y a personne.
+astuce: Une astuce avant les phrases. Deux petits mots pour dire non. {ما|ma} va devant un verbe. {ما بِفْهَم|ma befham}, je ne comprends pas. {مِش|mesh} va devant tout le reste, un adjectif, un nom, un lieu. {مِش جوعان|mesh jou3an}, pas affamé. {مِش هَوْن|mesh hon}, pas ici.
+# phrases
+L > Je ne comprends pas ce mot. > ما بِفْهَم|ma befham|je ne comprends pas ; هَيْدي الكِلْمِة.|haydi el kelmeh|ce mot
+K > Je ne veux pas de sucre. > ما بَدّي|ma baddi|je ne veux pas ; سِكَّر.|sekkar|de sucre
+L > Je ne peux pas venir ce soir. > ما فِيي إجي|ma fiyyi eji|je ne peux pas venir ; اللَّيْلِة.|el layleh|ce soir
+K > Je n'ai pas de voiture. > ما عِنْدي|ma 3endi|je n'ai pas ; سِيّارَة.|siyyara|de voiture
+L > Je n'avais pas le temps. > ما كان عِنْدي|ma ken 3endi|je n'avais pas ; وَقِت.|wa2et|le temps
+K > Je n'ai pas mangé aujourd'hui. > ما أكَلِت|ma akalet|je n'ai pas mangé ; اليوم.|el yom|aujourd'hui
+L > Nous ne sommes pas allés à la mer. > ما رِحْنا|ma re7na|nous ne sommes pas allés ; عَ البَحِر.|3al ba7er|à la mer
+K > Je ne vais pas aller au travail demain. > ما رَح روح|ma ra7 rou7|je ne vais pas aller ; عَ الشِّغِل بُكْرا.|3al sheghel bokra|au travail demain
+L > Je n'ai pas faim. > أنا|ana|je suis ; مِش جوعانِة.|mesh jou3aneh|pas affamée
+K > Je ne suis pas en train de travailler. > أنا|ana|moi ; مِش عَم إشْتِغِل.|mesh 3am eshteghel|je ne suis pas en train de travailler
+L > Je ne fume plus. > ما عِدِت|ma 3edet|je ne fais plus ; دَخِّن.|dakhkhen|fumer
+K > Je n'ai pas encore mangé. > بَعْدْني|ba3dni|je suis encore ; ما أكَلِت.|ma akalet|sans avoir mangé
+L > Il n'y a rien dans le frigo. > ما في شي|ma fi shi|il n'y a rien ; بِالبَرّاد.|bel barrad|dans le frigo
+K > Il n'y a personne à la maison. > ما في حَدا|ma fi 7ada|il n'y a personne ; بِالبَيْت.|bel bet|à la maison
+# dialogue
+L > Karim, tu as mangé ? > كَريم،|Karim,| ; أكَلِت؟|akalet?|tu as mangé
+K > Non, je n'ai pas encore mangé. Il n'y a rien à la maison. > لأ،|la2,|non ; بَعْدْني ما أكَلِت.|ba3dni ma akalet.|je n'ai pas encore mangé ; ما في شي بِالبَيْت.|ma fi shi bel bet|il n'y a rien à la maison
+L > Tu n'es pas allé au supermarché ? > ما رِحِت|ma re7et|tu n'es pas allé ; عَ السّوبِرْمارْكِت؟|3al supermarket?|au supermarché
+K > Je n'avais pas le temps, et je n'ai pas de voiture. > ما كان عِنْدي وَقِت،|ma ken 3endi wa2et,|je n'avais pas le temps ; وما عِنْدي سِيّارَة.|w ma 3endi siyyara|et je n'ai pas de voiture
+L > Tu veux manger chez nous ? > بَدَّك|baddak|tu veux ; تاكُل عِنّا؟|tekol 3enna?|manger chez nous
+K > Là, je ne vais pas dire non ! > هَلّأ|halla2|maintenant ; ما رَح قول لأ!|ma ra7 2oul la2!|je ne vais pas dire non
