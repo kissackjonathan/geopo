@@ -670,7 +670,7 @@
 ما تِعْتَل هَمّ | ma te3tal hamm | ne t'en fais pas
 المُهِمّ | el mohemm | bref, l'important c'est que
 
-## 🔁 Conjuguer et accorder
+## 🔁 Construire ses phrases
 # Le présent, personne par personne
 بِكْتُب | bektob | j'écris
 بْتِكْتُب | btektob | tu écris, à un homme, ou elle écrit
@@ -802,3 +802,21 @@
 غَريب / غَريبِة | gharib / gharibeh | bizarre
 أحْلى بَيْت | a7la bet | la plus belle maison
 أحْسَن شي | a7san shi | la meilleure chose
+# Les petits mots qui remplissent les phrases
+بِبَيْروت / بِالسِّيّارَة | b bayrout / bel siyyara | à Beyrouth / dans la voiture
+عَ البَيْت / عَ الشِّغِل | 3al bet / 3al sheghel | vers la maison / vers le travail
+عِنْد / عِنْدْنا | 3end / 3endna | chez / chez nous
+بَسّ | bas | mais, ou seulement
+لَيْش / لأنّو | lesh / la2anno | pourquoi / parce que
+مِشان / مِشان هَيْك | meshen / meshen hek | pour, à cause de / c'est pour ça
+إنّو | enno | que, comme dans : il a dit que
+مَعَ إنّو | ma3 enno | même si, bien que
+لَكان | laken | alors, dans ce cas
+حَتّى | 7atta | même, ou pour que
+لَحَدّ | la7add | jusqu'à
+إلّا | ella | sauf
+كِلّ ما | kell ma | chaque fois que
+كَأنّو | ka2anno | on dirait que
+أصْلا | aslan | de toute façon, à la base
+بِالعَكْس | bel 3akes | au contraire
+بِالآخِر | bel ekher | finalement

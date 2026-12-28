@@ -1,0 +1,29 @@
+intro: Dans, mais, pourquoi, parce que, alors. Aujourd'hui, les petits mots qui remplissent et relient tes phrases. C'est eux qui font la différence entre des mots alignés et une vraie conversation.
+astuce: Une astuce avant les phrases. Deux petits mots se collent au mot suivant. {بِ|b} veut dire dans, quand tu es déjà dans le lieu. {أنا بِالبَيْت|ana bel bet}, je suis à la maison. {عَ|3a} veut dire vers, quand tu y vas. {رايِح عَ البَيْت|raye7 3al bet}, je vais à la maison.
+# phrases
+L > J'habite à Beyrouth. > أنا ساكْنِة|ana sekneh|j'habite ; بِبَيْروت.|b bayrout|à Beyrouth
+K > J'ai oublié mon téléphone dans la voiture. > نْسيت تَلَفوني|nsit telefoni|j'ai oublié mon téléphone ; بِالسِّيّارَة.|bel siyyara|dans la voiture
+L > Je rentre à la maison. > راجْعَة|raj3a|je rentre ; عَ البَيْت.|3al bet|à la maison
+K > Viens manger chez nous. > تَعي كِلي|ta3i keli|viens manger, à une femme ; عِنْدْنا.|3endna|chez nous
+L > Je veux venir, mais je n'ai pas le temps. > بَدّي إجي،|baddi eji,|je veux venir ; بَسّ|bas|mais ; ما عِنْدي وَقِت.|ma 3endi wa2et|je n'ai pas le temps
+K > Pourquoi tu ris ? > لَيْش|lesh|pourquoi ; عَم تِضْحَكي؟|3am ted7aki?|tu ris, à une femme
+L > Parce que tu es drôle ! > لأنّو|la2anno|parce que ; إنْتَ مَهْضوم!|enta mahdoum!|tu es drôle
+K > J'ai beaucoup de travail, c'est pour ça que je suis en retard. > عِنْدي شِغِل كْتير،|3endi sheghel ktir,|j'ai beaucoup de travail ; مِشان هَيْك|meshen hek|c'est pour ça ; تْأخَّرِت.|t2akhkharet|je suis en retard
+L > Il a dit qu'il vient demain. > قال|el|il a dit ; إنّو|enno|que ; جايي بُكْرا.|jeyi bokra|il vient demain
+K > Je suis sorti, même s'il pleut. > ضْهَرِت|d-haret|je suis sorti ; مَعَ إنّو|ma3 enno|même si ; عَم تْشَتّي.|3am tshatti|il pleut
+L > Tu as faim ? Alors on mange. > جوعان؟|jou3an?|tu as faim ; لَكان|laken|alors ; خَلّينا ناكُل.|khallina nekol|mangeons
+K > Même mon père aime cette chanson. > حَتّى بَيّي|7atta bayyi|même mon père ; بيحِبّ|bi7eb|aime ; هَيْدي الغِنِّيِّة.|haydi el ghenniyyeh|cette chanson
+L > Je travaille jusqu'à cinq heures. > بِشْتِغِل|beshteghel|je travaille ; لَحَدّ السّاعَة خَمْسِة.|la7add el se3a khamseh|jusqu'à cinq heures
+K > J'aime tout, sauf le poisson. > بْحِبّ كِلّ شي|b7eb kell shi|j'aime tout ; إلّا السَّمَك.|ella el samak|sauf le poisson
+L > Chaque fois que je te vois, tu es en train de manger ! > كِلّ ما شوفَك،|kell ma shoufak,|chaque fois que je te vois ; عَم تاكُل!|3am tekol!|tu es en train de manger
+K > On dirait qu'il va pleuvoir. > كَأنّو|ka2anno|on dirait que ; رَح تْشَتّي.|ra7 tshatti|il va pleuvoir
+L > De toute façon, je n'aime pas le café. > أصْلا|aslan|de toute façon ; ما بْحِبّ القَهْوِة.|ma b7eb el ahweh|je n'aime pas le café
+K > Non, au contraire, c'est très beau ! > لأ، بِالعَكْس،|la2, bel 3akes,|non, au contraire ; حِلو كْتير!|7elo ktir!|c'est très beau
+L > Finalement, nous sommes restés à la maison. > بِالآخِر|bel ekher|finalement ; بْقينا بِالبَيْت.|b2ina bel bet|nous sommes restés à la maison
+# dialogue
+L > Pourquoi tu n'es pas venu hier ? > لَيْش|lesh|pourquoi ; ما جيت مْبارِح؟|ma jit mbere7?|tu n'es pas venu hier
+K > Parce que j'étais au travail jusqu'à neuf heures. > لأنّو كِنِت بِالشِّغِل|la2anno kenet bel sheghel|parce que j'étais au travail ; لَحَدّ السّاعَة تِسْعَة.|la7add el se3a tes3a|jusqu'à neuf heures
+L > Mais ton frère a dit que tu étais chez lui ! > بَسّ خَيَّك قال|bas khayyak el|mais ton frère a dit ; إنّو كِنِت عِنْدو!|enno kenet 3endo!|que tu étais chez lui
+K > Oui, finalement je suis allé chez lui, même si j'étais fatigué. > إيه، بِالآخِر|eh, bel ekher|oui, finalement ; رِحِت لَعِنْدو،|re7et la 3endo,|je suis allé chez lui ; مَعَ إنّو كِنِت تَعْبان.|ma3 enno kenet ta3ben|même si j'étais fatigué
+L > Alors tu ne veux pas me voir ? > لَكان|laken|alors ; ما بَدَّك تْشوفْني؟|ma baddak tshoufni?|tu ne veux pas me voir
+K > Au contraire ! C'est pour ça que je suis chez toi maintenant ! > بِالعَكْس!|bel 3akes!|au contraire ; مِشان هَيْك|meshen hek|c'est pour ça ; أنا عِنْدِك هَلّأ!|ana 3endik halla2!|que je suis chez toi maintenant
