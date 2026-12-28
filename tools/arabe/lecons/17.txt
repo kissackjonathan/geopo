@@ -1,0 +1,23 @@
+intro: Nouveau thème, les gens. On commence par la famille, le sujet préféré des Libanais. Prépare-toi, on va te demander des nouvelles de tout le monde.
+astuce: Une astuce avant les phrases. Pour dire à qui est la personne, change la fin du mot. {إخْتي|ekhti}, ma sœur. {إخْتَك|ekhtak}, ta sœur, à un homme. {إخْتِك|ekhtik}, ta sœur, à une femme. {إخْتو|ekhto}, sa sœur à lui. {إخْتا|ekhta}, sa sœur à elle.
+# phrases
+L > Ma famille est grande. > عَيْلْتي|3aylti|ma famille ; كْبيرِة.|kbireh|grande
+K > Mes parents habitent à Beyrouth. > أهْلي|ahli|mes parents ; ساكْنين|seknin|ils habitent ; بِبَيْروت.|b bayrout|à Beyrouth
+L > Mon père est professeur. > بَيّي|bayyi|mon père ; إسْتاذ.|estez|professeur
+K > Ma mère cuisine très bien. > إمّي|emmi|ma mère ; بْتُطْبُخ|btotbokh|elle cuisine ; كْتير طَيِّب.|ktir tayyeb|très bien
+L > Mon frère est plus grand que moi. > خَيّي|khayyi|mon frère ; أكْبَر مِنّي.|akbar menni|plus grand que moi
+K > Ma sœur est mariée. > إخْتي|ekhti|ma sœur ; مْجَوَّزِة.|mjawwazeh|mariée
+L > Tu as des frères et sœurs ? > عِنْدَك|3endak|tu as ; إخْوِة؟|ekhweh?|des frères et sœurs
+K > J'ai un fils et une fille. > عِنْدي|3endi|j'ai ; إبِن وبِنْت.|eben w benet|un fils et une fille
+L > Mon mari est au travail. > جَوْزي|jozi|mon mari ; بِالشِّغِل.|bel sheghel|au travail
+K > Ma femme est du Liban. > مَرْتي|marti|ma femme ; مِن لِبْنان.|men lebnen|du Liban
+L > Papi et mamie viennent demain. > جِدّو وتَيْتا|jeddo w teta|papi et mamie ; جايين بُكْرا.|jeyin bokra|ils viennent demain
+K > Les enfants jouent dehors. > الوْلاد|el wled|les enfants ; عَم يِلْعَبوا|3am yel3abo|ils jouent ; بَرّا.|barra|dehors
+L > Quel âge a ton fils ? > قَدَّيْش عُمْرو|addesh 3omro|quel est l'âge ; لَإبْنَك؟|la ebnak?|de ton fils
+K > C'est une photo de ma famille. > هَيْدي صورِة|haydi souret|c'est une photo ; عَيْلْتي.|3aylti|de ma famille
+# dialogue
+L > Qui est sur la photo ? > مين|min|qui ; بِالصّورَة؟|bel soura?|sur la photo
+K > C'est ma mère, et ça, c'est mon père. > هَيْدي إمّي،|haydi emmi,|c'est ma mère ; وهَيْدا بَيّي.|w hayda bayyi|et c'est mon père
+L > Et elle ? C'est ta sœur ? > وهَيْدي؟|w haydi?|et celle-ci ; إخْتَك؟|ekhtak?|ta sœur
+K > Oui, ma petite sœur. Elle a vingt ans. > إيه،|eh,|oui ; إخْتي الزّْغيرِة.|ekhti el zghireh.|ma petite sœur ; عُمْرا|3omra|son âge ; عِشْرين سِنِة.|3eshrin seneh|vingt ans
+L > Ta famille est belle ! > عَيْلْتَك|3ayltak|ta famille ; حِلْوِة!|7elweh!|belle

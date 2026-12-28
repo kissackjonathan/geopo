@@ -1,0 +1,23 @@
+intro: Nouveau thème, le temps. On commence par l'heure. Tu connais déjà les chiffres, il te manque juste le quart, le tiers et la demie.
+astuce: Une astuce avant les phrases. En arabe, vingt minutes, c'est un tiers d'heure. {ساعَة وتِلْت|se3a w telet}, une heure vingt. Et pour moins le quart, on dit {إلّا رِبِع|ella rebe3}. {خَمْسِة إلّا رِبِع|khamseh ella rebe3}, cinq heures moins le quart.
+# phrases
+L > Quelle heure est-il ? > قَدَّيْش|addesh|combien ; السّاعَة؟|el se3a?|l'heure
+K > Il est trois heures et quart. > السّاعَة|el se3a|l'heure ; تْلاتِة ورِبِع.|tleteh w rebe3|trois et quart
+L > Il est une heure vingt. > السّاعَة|el se3a|l'heure ; وِحْدِة وتِلْت.|we7di w telet|une et un tiers
+K > Il est cinq heures moins le quart. > السّاعَة|el se3a|l'heure ; خَمْسِة إلّا رِبِع.|khamseh ella rebe3|cinq moins le quart
+L > Une minute, j'arrive ! > دْقيقَة،|d2i2a,|une minute ; جايِة!|jeyeh!|j'arrive
+K > Dix minutes et je finis. > عَشِر دْقايِق|3asher d2aye2|dix minutes ; وبْخَلِّص.|w bkhalles|et je finis
+L > Un instant, s'il te plaît. > لَحْظَة،|la7za,|un instant ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > Je suis au travail maintenant. > أنا بِالشِّغِل|ana bel sheghel|je suis au travail ; هَلّأ.|halla2|maintenant
+L > Je n'ai pas le temps. > ما عِنْدي|ma 3endi|je n'ai pas ; وَقِت.|wa2et|le temps
+K > Tu te réveilles tôt ? > بِتْفيقي|betfi2i|tu te réveilles, à une femme ; بَكّير؟|bakkir?|tôt
+L > Pourquoi es-tu en retard ? > لَيْش|lesh|pourquoi ; مِتْأخِّر؟|met2akhkher?|en retard
+K > J'ai un rendez-vous important. > عِنْدي مَوْعِد|3endi maw3ed|j'ai un rendez-vous ; مُهِمّ.|mohemm|important
+L > Je bois du café le matin. > بِشْرَب قَهْوِة|beshrab ahweh|je bois du café ; الصِّبِح.|el sobe7|le matin
+K > On mange à midi. > مْناكُل|mnekol|nous mangeons ; الضُّهُر.|el doher|à midi
+# dialogue
+K > Layla, où es-tu ? Il est neuf heures et quart ! > لَيْلى،|Layla,| ; وَيْنِك؟|wenik?|où es-tu ; السّاعَة|el se3a|l'heure ; تِسْعَة ورِبِع!|tes3a w rebe3!|neuf et quart
+L > Pardon ! Cinq minutes et j'arrive. > عَفْوا!|3afwan!|pardon ; خَمِس دْقايِق|khames d2aye2|cinq minutes ; وبوصَل.|w bousal|et j'arrive
+K > Le rendez-vous est à neuf heures et demie. > المَوْعِد|el maw3ed|le rendez-vous ; السّاعَة|el se3a|l'heure ; تِسْعَة ونُصّ.|tes3a w noss|neuf et demie
+L > Je sais ! On a encore le temps. > بَعْرِف!|ba3ref!|je sais ; بَعْد في|ba3d fi|il y a encore ; وَقِت.|wa2et|du temps
+K > Un quart d'heure seulement ! Allez ! > رِبِع ساعَة|rebe3 se3a|un quart d'heure ; بَسّ!|bas!|seulement ; يَلّا!|yalla!|allez

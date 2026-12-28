@@ -1,0 +1,24 @@
+intro: Aujourd'hui, la nature et la météo. C'est le sujet parfait pour lancer une conversation avec n'importe qui.
+astuce: Une astuce avant les phrases. Pour la pluie et la neige, on utilise le petit mot, aam, qui veut dire en train de. {عَم تْشَتّي|3am tshatti}, il pleut. {عَم تْتَلِّج|3am ttallej}, il neige. Et pour demander le temps, on dit {كيف الطَّقِس؟|kif el ta2es?}.
+# phrases
+L > Comment est la météo aujourd'hui ? > كيف|kif|comment ; الطَّقِس|el ta2es|la météo ; اليوم؟|el yom?|aujourd'hui
+K > Le soleil est fort. > الشَّمِس|el shames|le soleil ; قَوِيِّة.|awiyyeh|forte
+L > La lune est belle ce soir. > القَمَر|el 2amar|la lune ; حِلو|7elo|beau ; اللَّيْلِة.|el layleh|ce soir
+K > J'aime la pluie. > بْحِبّ|b7eb|j'aime ; الشِّتي.|el sheti|la pluie
+L > Il y a de la neige à la montagne. > في|fi|il y a ; تَلْج|talej|de la neige ; بِالجَبَل.|bel jabal|à la montagne
+K > Il y a beaucoup de vent. > في|fi|il y a ; هَوا|hawa|du vent ; كْتير.|ktir|beaucoup
+L > Le ciel est plein de nuages. > السَّما|el sama|le ciel ; مَلْيانِة|malyeneh|pleine ; غَيْم.|ghaym|de nuages
+K > Il fait très chaud aujourd'hui. > شَوْب|shob|il fait chaud ; كْتير|ktir|très ; اليوم.|el yom|aujourd'hui
+L > Il fait froid dehors. > بَرْد|bared|il fait froid ; بَرّا.|barra|dehors
+K > Quelle est la température ? > قَدَّيْش|addesh|combien ; الحَرارَة؟|el 7arara?|la température
+L > Il fait deux degrés. > الحَرارَة|el 7arara|la température ; دَرَجْتَيْن.|darajten|deux degrés
+K > On va à la mer ? > مِنْروح|menrou7|nous allons ; عَ البَحِر؟|3al ba7er?|à la mer
+L > Ma maison est à la montagne. > بَيْتي|bayti|ma maison ; بِالجَبَل.|bel jabal|à la montagne
+K > Je m'assois sous l'arbre. > بِقْعُد|be23od|je m'assois ; تَحِت|ta7et|sous ; الشَّجْرَة.|el shajra|l'arbre
+K > Cette fleur est pour toi. > هَيْدي الوَرْدِة|haydi el wardeh|cette fleur ; إلِك.|elik|à toi, à une femme
+# dialogue
+L > Bonjour ! Quel temps fait-il à la montagne ? > صَباح الخَيْر!|saba7 el kher!|bonjour ; كيف الطَّقِس|kif el ta2es|comment est la météo ; بِالجَبَل؟|bel jabal?|à la montagne
+K > Il neige, et il fait très froid. > عَم تْتَلِّج،|3am ttallej,|il neige ; وبَرْد|w bared|et il fait froid ; كْتير.|ktir|très
+L > Ici, il y a du soleil. Viens à la mer ! > هَوْن|hon|ici ; في شَمِس.|fi shames|il y a du soleil ; تَعا|ta3a|viens ; عَ البَحِر!|3al ba7er!|à la mer
+K > À la mer en hiver ? > عَ البَحِر|3al ba7er|à la mer ; بِالشِّتي؟|bel sheti?|en hiver
+L > Bien sûr ! C'est ça, le Liban ! > أكيد!|akid!|bien sûr ; هَيْدا|hayda|ceci ; لِبْنان!|lebnen!|le Liban

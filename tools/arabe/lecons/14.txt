@@ -1,0 +1,25 @@
+intro: Nouveau thème, les petits mots. Moi, toi, ceci, cela. Ils sont courts, mais on les entend dans toutes les phrases.
+astuce: Une astuce avant les phrases. En arabe, le verbe être disparaît au présent. {أنا تَعْبان|ana ta3ben}, moi fatigué, veut dire je suis fatigué. {هُوِّ هَوْن|huwwe hon}, lui ici, veut dire il est ici. C'est plus simple que le français.
+# phrases
+K > Moi, je suis de France. > أنا|ana|moi ; مِن فْرَنْسا.|men fransa|de France
+L > Et toi, d'où es-tu ? > وإنْتَ،|w enta,|et toi ; مِن وَيْن؟|men wen?|d'où
+L > Lui, c'est mon frère. > هُوِّ|huwwe|lui ; خَيّي.|khayyi|mon frère
+K > Elle est très gentille. > هِيِّ|hiyye|elle ; لَطيفِة|latifeh|gentille ; كْتير.|ktir|très
+L > Nous sommes au restaurant. > نِحْنا|ne7na|nous ; بِالمَطْعَم.|bel mat3am|au restaurant
+K > Vous venez avec nous ? > إنْتو|ento|vous ; جايين مَعْنا؟|jeyin ma3na?|vous venez avec nous
+L > Eux, ils habitent là-bas. > هِنّي|henne|eux ; ساكْنين|seknin|ils habitent ; هَوْنيك.|honik|là-bas
+K > Ceci est mon livre, et ceci est ma voiture. > هَيْدا كْتابي،|hayda ktebi,|ceci est mon livre ; وهَيْدي سِيّارْتي.|w haydi siyyarti|et ceci est ma voiture
+L > Ces affaires sont à toi ? > هَوْدي الغْراض|hawdi el ghrad|ces affaires ; إلَك؟|elak?|à toi
+K > Je veux celui-là, pas celui-ci. > بَدّي هَيْداك،|baddi haydak,|je veux celui-là ; مِش هَيْدا.|mesh hayda|pas celui-ci
+L > Viens ici, s'il te plaît. > تَعا لَهَوْن،|ta3a la hon,|viens ici ; عْمول مَعْروف.|3mol ma3rouf|s'il te plaît
+K > Ce café est à moi. > هَيْدي القَهْوِة|haydi el ahweh|ce café ; إلي.|eli|à moi
+L > Il y a quelqu'un à la porte. > في حَدا|fi 7ada|il y a quelqu'un ; عَ الباب.|3al beb|à la porte
+K > Layla est là ? > لَيْلى|Layla| ; مَوْجودِة؟|mawjoudeh?|présente
+L > Fais comme ça. > عْمول|3mol|fais ; هَيْك.|hek|comme ça
+# dialogue
+K > Bonjour. Sami est là ? > مَرْحَبا.|mar7aba.|bonjour ; سامي مَوْجود؟|Sami mawjoud?|Sami est là
+L > Non, il n'est pas ici. Qui es-tu ? > لأ،|la2,|non ; هُوِّ مِش هَوْن.|huwwe mesh hon.|il n'est pas ici ; مين إنْتَ؟|min enta?|qui es-tu
+K > Je suis son ami. Ce sac est à lui. > أنا رْفيقو.|ana rfi2o.|je suis son ami ; هَيْدي الشَّنْطَة|haydi el shanta|ce sac ; إلو.|elo|à lui
+L > Merci ! Mets-le là-bas. > يِسْلَمو!|yeslamo!|merci ; حِطّا هَوْنيك.|7etta honik|mets-le là-bas
+K > Comme ça ? > هَيْك؟|hek?|comme ça
+L > Oui, comme ça, parfait. > إيه،|eh,|oui ; هَيْك تَمام.|hek tamem|comme ça, parfait

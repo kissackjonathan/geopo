@@ -1,0 +1,23 @@
+intro: Deuxième épisode sur les verbes. Bouger et agir. Aller, venir, faire, marcher. Écoute bien le début des mots, c'est là que tout se passe.
+astuce: Une astuce avant les phrases. En libanais, le présent commence par le son, be. {بْروح|brou7}, je vais. {بِتْروح|betrou7}, tu vas. {بيروح|birou7}, il va. Après, je veux, ou, je peux, ce be disparaît. {بَدّي روح|baddi rou7}, je veux aller.
+# phrases
+L > Je vais au travail à huit heures. > بْروح|brou7|je vais ; عَ الشِّغِل|3al sheghel|au travail ; السّاعَة|el se3a|l'heure ; تْماني.|tmeneh|huit
+K > Où tu vas ? > لَوَيْن|la wen|vers où ; رايْحَة؟|rey7a?|tu vas, à une femme
+L > Tu viens avec moi ? > بْتِجي|bteji|tu viens ; مَعي؟|ma3i?|avec moi
+K > Je reviens dans une heure. > بِرْجَع|berja3|je reviens ; بَعِد ساعَة.|ba3ed se3a|dans une heure
+L > Qu'est-ce que tu fais aujourd'hui ? > شو|shu|quoi ; بْتَعْمِل|bta3mel|tu fais ; اليوم؟|el yom?|aujourd'hui
+K > Je marche tous les jours. > بِمْشي|bemshi|je marche ; كِلّ يوم.|kell yom|chaque jour
+L > Je sors de la maison tôt. > بِطْلَع|betla3|je sors ; مِن البَيْت|men el bet|de la maison ; بَكّير.|bakkir|tôt
+K > Je descends au magasin. > بِنْزَل|benzal|je descends ; عَ المَحَلّ.|3al ma7all|au magasin
+L > Je pars de Beyrouth demain. > بِتْرُك|betrok|je quitte ; بَيْروت|bayrout|Beyrouth ; بُكْرا.|bokra|demain
+K > Je m'arrête ici, d'accord ? > بْوَقِّف|bwa22ef|je m'arrête ; هَوْن،|hon,|ici ; طَيِّب؟|tayyeb?|d'accord
+L > Pourquoi tu es debout ? > لَيْش|lesh|pourquoi ; واقِف؟|we2ef?|debout
+K > J'aide ma mère. > بْساعِد|bse3ed|j'aide ; إمّي.|emmi|ma mère
+L > J'ouvre la porte et je ferme la fenêtre. > بِفْتَح الباب|befta7 el beb|j'ouvre la porte ; وبْسَكِّر الشِّبّاك.|w bsakker el shebbek|et je ferme la fenêtre
+K > J'aime la course à pied. > بْحِبّ|b7eb|j'aime ; الرَّكِض.|el raked|la course
+# dialogue
+L > Karim, où tu vas ? > كَريم،|Karim,| ; لَوَيْن|la wen|vers où ; رايِح؟|reye7?|tu vas
+K > Je vais au club. Tu viens ? > رايِح|reye7|je vais ; عَ النّادي.|3al nede|à la salle de sport ; بْتِجي؟|bteji?|tu viens
+L > Non, je dois aider ma sœur. > لأ،|la2,|non ; لازِم|lezem|il faut ; ساعِد إخْتي.|se3ed ekhti|que j'aide ma sœur
+K > D'accord, je reviens à sept heures. > طَيِّب،|tayyeb,|d'accord ; بِرْجَع|berja3|je reviens ; السّاعَة سَبْعَة.|el se3a sab3a|à sept heures
+L > Et après, on marche un peu ? > وبَعْدَيْن|w ba3den|et après ; مْنِمْشي|mnemshi|nous marchons ; شْوَيّ؟|shway?|un peu

@@ -1,0 +1,25 @@
+intro: Dernier épisode des petits mots, ceux qui relient les idées. Avec, parce que, et mais, tu passes des phrases courtes à une vraie conversation.
+astuce: Une astuce avant les phrases. Le mot {يَلّي|yalli} traduit à la fois, qui, et, que. {الشَّبّ يَلّي هَوْن|el shabb yalli hon}, le jeune homme qui est ici. {الأكِل يَلّي بْحِبّو|el akel yalli b7ebbo}, la nourriture que j'aime. Un seul mot pour tout.
+# phrases
+L > Je veux du pain et du fromage. > بَدّي خِبِز|baddi khebez|je veux du pain ; وجِبْنِة.|w jebneh|et du fromage
+K > Thé ou café ? > شاي|shey|du thé ; أو|aw|ou ; قَهْوِة؟|ahweh?|du café
+L > Je veux venir, mais je suis fatiguée. > بَدّي إجي،|baddi eji,|je veux venir ; بَسّ|bas|mais ; تَعْبانِة.|ta3beneh|fatiguée
+K > Je reste ici parce qu'il pleut. > باقي هَوْن|be2e hon|je reste ici ; لأنّو|la2anno|parce que ; عَم تْشَتّي.|3am tshatti|il pleut
+L > J'apprends l'arabe pour parler avec toi. > بِتْعَلَّم عَرَبي|bet3allam 3arabi|j'apprends l'arabe ; كَرْمال|kermel|pour ; إحْكي مَعَك.|e7ki ma3ak|parler avec toi
+K > Moi aussi, je veux manger. > أنا كَمان|ana kamen|moi aussi ; بَدّي آكُل.|baddi ekol|je veux manger
+L > Un café sans sucre. > قَهْوِة|ahweh|un café ; بِدون|bidoun|sans ; سِكَّر.|sekkar|sucre
+K > Je suis avec mes amis. > أنا مَعَ|ana ma3|je suis avec ; رِفْقاتي.|ref2ati|mes amis
+L > Je suis libanaise, du Sud. > أنا لِبْنانِيِّة،|ana lebneniyyeh,|je suis libanaise ; مِن الجْنوب.|men el jnoub|du Sud
+K > J'habite à Beyrouth. > أنا ساكِن|ana seken|j'habite ; بِبَيْروت.|b bayrout|à Beyrouth
+L > Parle-moi de ton travail. > خَبِّرْني|khabberni|raconte-moi ; عَن شِغْلَك.|3an sheghlak|à propos de ton travail
+K > Si tu veux, on y va demain. > إذا بَدِّك،|eza baddik,|si tu veux, à une femme ; مِنْروح بُكْرا.|menrou7 bokra|on y va demain
+L > L'homme qui parle est mon oncle. > الزَّلَمِة|el zalameh|l'homme ; يَلّي عَم يِحْكي|yalli 3am ye7ki|qui parle ; عَمّي.|3ammi|mon oncle
+K > Je veux un téléphone comme le tien. > بَدّي تَلَفون|baddi telefon|je veux un téléphone ; مِتِل|metel|comme ; تَلَفونِك.|telefonik|ton téléphone
+L > Tu as une autre couleur ? > عِنْدَك|3endak|tu as ; غَيْر لَوْن؟|gher lon?|une autre couleur
+K > Tout est cher. > كِلّ شي|kell shi|tout ; غالي.|ghali|cher
+# dialogue
+K > Tu viens à la montagne avec nous ? > بْتِجي|bteji|tu viens ; عَ الجَبَل|3al jabal|à la montagne ; مَعْنا؟|ma3na?|avec nous
+L > Je veux bien, mais je n'ai pas de voiture. > بَدّي،|baddi,|je veux ; بَسّ|bas|mais ; ما عِنْدي سِيّارَة.|ma 3endi siyyara|je n'ai pas de voiture
+K > Pas grave, tu viens avec moi ou avec Sami. > مَعْليش،|ma3lesh,|pas grave ; بْتِجي مَعي|bteji ma3i|tu viens avec moi ; أو مَعَ سامي.|aw ma3 Sami|ou avec Sami
+L > Avec toi, parce que Sami conduit comme un fou ! > مَعَك،|ma3ak,|avec toi ; لأنّو سامي|la2anno Sami|parce que Sami ; بيسوق|bisou2|il conduit ; مِتِل المَجْنون!|metel el majnoun!|comme un fou
+K > Si tu veux, amène aussi ta sœur. > إذا بَدِّك،|eza baddik,|si tu veux ; جيبي إخْتِك|jibi ekhtik|amène ta sœur ; كَمان.|kamen|aussi

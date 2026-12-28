@@ -1,0 +1,25 @@
+intro: Aujourd'hui, les questions. Celui qui sait poser des questions n'est jamais bloqué dans une conversation, car il laisse parler l'autre.
+astuce: Une astuce avant les phrases. Il y a deux façons de dire non. Devant un verbe, on met {ما|ma}. {ما بَعْرِف|ma ba3ref}, je ne sais pas. Devant un nom ou un adjectif, on met {مِش|mesh}. {مِش هَوْن|mesh hon}, pas ici.
+# phrases
+L > Qu'est-ce que c'est ? > شو|shu|quoi ; هَيْدا؟|hayda?|ceci
+K > Qui parle ? > مين|min|qui ; عَم يِحْكي؟|3am ye7ki?|est en train de parler
+L > Où es-tu ? > وَيْنَك؟|wenak?|où es-tu, à un homme ; إنْتَ وَيْن؟|enta wen?|toi, où
+K > Quand est-ce que tu viens ? > إيمْتى|emta|quand ; بْتِجي؟|bteji?|tu viens
+L > Pourquoi es-tu fatigué ? > لَيْش|lesh|pourquoi ; تَعْبان؟|ta3ben?|fatigué
+K > Comment s'est passée ta journée ? > كيف كان|kif ken|comment était ; نْهارِك؟|nharik?|ta journée, à une femme
+L > Tu veux combien de kilos ? > كَم كيلو|kam kilo|combien de kilos ; بَدَّك؟|baddak?|tu veux
+K > Quelle rue ? > أيّا|ayya|quelle ; شارِع؟|shere3?|rue
+L > À qui est ce téléphone ? > لَمين|la min|à qui ; هَيْدا التَّلَفون؟|hayda el telefon?|ce téléphone
+K > J'ai une question et je veux une réponse. > عِنْدي سُؤال،|3endi so2al,|j'ai une question ; وبَدّي جَواب.|w baddi jaweb|et je veux une réponse
+L > Oui, bien sûr. > إيه،|eh,|oui ; أكيد.|akid|bien sûr
+K > Non, merci. > لأ،|la2,|non ; شُكْرا.|shukran|merci
+L > Si, si, je veux venir ! > مْبَلا،|mbala,|si ; بَدّي إجي!|baddi eji!|je veux venir
+K > Ce n'est pas loin. > مِش|mesh|pas ; بْعيد.|b3id|loin
+L > Je n'aime pas le froid. > ما|ma|ne pas ; بْحِبّ|b7eb|j'aime ; البَرْد.|el bared|le froid
+# dialogue
+K > Où vas-tu ? > لَوَيْن|la wen|vers où ; رايْحَة؟|rey7a?|tu vas, à une femme
+L > Au restaurant. Pourquoi ? > عَ المَطْعَم.|3al mat3am.|au restaurant ; لَيْش؟|lesh?|pourquoi
+K > Quel restaurant ? Avec qui ? > أيّا مَطْعَم؟|ayya mat3am?|quel restaurant ; مَعَ مين؟|ma3 min?|avec qui
+L > Avec ma sœur. Tu ne viens pas ? > مَعَ إخْتي.|ma3 ekhti.|avec ma sœur ; ما بْتِجي؟|ma bteji?|tu ne viens pas
+K > Si ! À quelle heure ? > مْبَلا!|mbala!|si ; أيّا ساعَة؟|ayya se3a?|à quelle heure
+L > Maintenant ! Allez ! > هَلّأ!|halla2!|maintenant ; يَلّا!|yalla!|allez

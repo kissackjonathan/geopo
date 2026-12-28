@@ -1,0 +1,25 @@
+intro: On passe aux verbes essentiels. Cet épisode est le plus important du cours. Avec vouloir, pouvoir et avoir, tu peux déjà demander presque tout.
+astuce: Une astuce avant les phrases. Ces petits verbes changent seulement à la fin. {بَدّي|baddi}, je veux. {بَدَّك|baddak}, tu veux, à un homme. {بَدِّك|baddik}, tu veux, à une femme. {بَدّو|baddo}, il veut. {بَدّا|badda}, elle veut. Les mêmes fins marchent avec les autres.
+# phrases
+L > Je veux de l'eau, s'il te plaît. > بَدّي|baddi|je veux ; مَيّ،|mayy,|de l'eau ; إذا بِتْريد.|eza betrid|s'il te plaît
+K > Tu veux un café ? > بَدِّك|baddik|tu veux, à une femme ; قَهْوِة؟|ahweh?|un café
+L > Tu peux m'aider ? > فيك|fik|tu peux ; تْساعِدْني؟|tse3edni?|m'aider
+K > Je peux venir demain. > فِيي|fiyyi|je peux ; إجي|eji|venir ; بُكْرا.|bokra|demain
+L > J'ai une question. > عِنْدي|3endi|j'ai ; سُؤال.|so2al|une question
+K > Tu as le temps maintenant ? > عِنْدِك|3endik|tu as, à une femme ; وَقِت|wa2et|du temps ; هَلّأ؟|halla2?|maintenant
+L > Tu as ton téléphone sur toi ? > مَعَك|ma3ak|tu as sur toi ; تَلَفونَك؟|telefonak?|ton téléphone
+K > Je dois partir. > لازِم|lezem|il faut ; روح.|rou7|que j'aille
+L > Il n'y a pas de problème. > ما في|ma fi|il n'y a pas ; مِشِكْلِة.|meshkleh|de problème
+K > Mon père était au travail. > بَيّي|bayyi|mon père ; كان|ken|il était ; بِالشِّغِل.|bel sheghel|au travail
+L > Ma mère était à la maison. > إمّي|emmi|ma mère ; كانِت|kenet|elle était ; بِالبَيْت.|bel bet|à la maison
+K > Il sera ici à six heures. > بيكون|bikoun|il sera ; هَوْن|hon|ici ; السّاعَة|el se3a|l'heure ; سِتِّة.|setteh|six
+L > Je ne sais pas où il est. > ما بَعْرِف|ma ba3ref|je ne sais pas ; وَيْنو.|weno|où il est
+K > J'aime la nourriture libanaise. > بْحِبّ|b7eb|j'aime ; الأكِل|el akel|la nourriture ; اللِّبْناني.|el lebneni|libanaise
+L > Je préfère le thé. > بْفَضِّل|bfaddel|je préfère ; الشّاي.|el shey|le thé
+K > Je comprends un peu l'arabe. > بِفْهَم|befham|je comprends ; عَرَبي|3arabi|l'arabe ; شْوَيّ.|shway|un peu
+# dialogue
+K > Tu veux manger quelque chose ? > بَدِّك|baddik|tu veux, à une femme ; تاكْلي|tekli|manger ; شي؟|shi?|quelque chose
+L > Oui, j'ai faim. Qu'est-ce qu'il y a ? > إيه،|eh,|oui ; أنا جوعانِة.|ana jou3aneh|j'ai faim ; شو في؟|shu fi?|qu'est-ce qu'il y a
+K > Il y a de la salade et du poulet. Tu aimes le poulet ? > في|fi|il y a ; سَلَطَة ودْجاج.|salata w djej|de la salade et du poulet ; بِتْحِبّي|bet7ebbi|tu aimes, à une femme ; الدْجاج؟|el djej?|le poulet
+L > Je préfère la salade. Je peux avoir de l'eau ? > بْفَضِّل|bfaddel|je préfère ; السَّلَطَة.|el salata|la salade ; فِيي|fiyyi|je peux ; آخُد مَيّ؟|ekhod mayy?|prendre de l'eau
+K > Bien sûr, avec plaisir ! > أكيد،|akid,|bien sûr ; تِكْرَمي!|tekrami!|avec plaisir

@@ -35,4 +35,9 @@ Les cartes SVG sont générées par `tools/gen-cartes.mjs`.
 - `podcast/podcast.js` est le lecteur ; `podcast/episodes.json` la liste ; `podcast/episodes/` l'audio et le texte minuté de chaque épisode (les 24 derniers).
 - Fabriquer un épisode (Python, gratuit, sans clé) : `pip install -r tools/podcast/requirements.txt`, écrire `script.txt` (sections `## Titre`, répliques `I: …` pour Ines et `J: …` pour John), puis lancer `tools/podcast/audio.py`, `verifier.py` et `publier.py`. Le mode d'emploi est en tête de chaque fichier ; les noms mal prononcés se corrigent dans `commun.py`.
 
-Crédits : voix Supertonic 3 (Supertone, licence MIT jointe au modèle) via sherpa-onnx, Natural Earth (frontières, vue française), Banque mondiale (CC BY 4.0), FMI, SIPRI, Wikidata (CC0), [The GDELT Project](https://www.gdeltproject.org/), mledoze/countries (ODbL).
+## Arabe
+- `arabe/arabe.js` est la page ; `arabe/cours.json` le programme (mots de tous les épisodes) ; `arabe/episodes/` l'audio et le texte minuté.
+- `tools/arabe/programme.txt` contient tous les mots, `tools/arabe/lecons/NN.txt` les phrases et le dialogue d'un épisode.
+- Ajouter un épisode (gratuit, sans clé) : écrire sa leçon sur le modèle de `lecons/01.txt`, puis lancer `voix_arabe.py NN` (sons libanais, avec vérification automatique) et `episode.py NN` (montage et mise à jour de l'app).
+
+Crédits : voix arabes [Lahgtna OmniVoice v2](https://huggingface.co/oddadmix/lahgtna-omnivoice-v2) (d'après OmniVoice, licence CC BY-NC : usage non commercial), narration de l'onglet Arabe par Piper (voix française SIWIS, CC BY 4.0), voix du podcast Supertonic 3 (Supertone, licence MIT jointe au modèle) via sherpa-onnx, Natural Earth (frontières, vue française), Banque mondiale (CC BY 4.0), FMI, SIPRI, Wikidata (CC0), [The GDELT Project](https://www.gdeltproject.org/), mledoze/countries (ODbL).

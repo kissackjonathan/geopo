@@ -1,0 +1,23 @@
+intro: Deuxième épisode, les jours de la semaine. Avec eux, tu pourras fixer un rendez-vous et raconter ta semaine. On commence par les mots.
+astuce: Une astuce avant les phrases. Écoute bien les jours, tu y retrouves les chiffres. {تْلاتِة|tleteh}, trois, donne {التَّلاتا|el taleta}, mardi. {خَمْسِة|khamseh}, cinq, donne {الخَميس|el khamis}, jeudi. C'est logique, car la semaine arabe commence le dimanche.
+# phrases
+L > La semaine compte sept jours. > الجِمْعَة|el jem3a|la semaine ; فيها|fiya|il y a dedans ; سَبِع تِيّام.|sabe3 tiyyem|sept jours
+K > Je travaille le lundi. > بِشْتِغِل|beshteghel|je travaille ; يوم التَّنَيْن.|yom el tanen|le lundi
+L > J'ai un cours d'arabe le mardi. > عِنْدي|3endi|j'ai ; دَرِس عَرَبي|dares 3arabi|un cours d'arabe ; يوم التَّلاتا.|yom el taleta|le mardi
+K > Mercredi je ne peux pas, je suis occupé. > الأرْبَعا|el orb3a|mercredi ; ما فِيي،|ma fiyyi,|je ne peux pas ; أنا مَشْغول.|ana mashghoul|je suis occupé
+L > Mon rendez-vous est jeudi à trois heures. > مَوْعِدي|maw3edi|mon rendez-vous ; يوم الخَميس|yom el khamis|le jeudi ; السّاعَة|el se3a|l'heure ; تْلاتِة.|tleteh|trois
+K > Qu'est-ce que tu fais vendredi soir ? > شو|shu|quoi ; عَم تَعِمْلي|3am ta3emli|tu es en train de faire, à une femme ; الجِمْعَة|el jem3a|vendredi ; المَسا؟|el masa?|le soir
+L > Samedi, je vais aller à la mer. > السَّبِت|el sabet|samedi ; رَح روح|ra7 rou7|je vais aller ; عَ البَحِر.|3al ba7er|à la mer
+K > Le dimanche, on mange avec la famille. > يوم الأحَد|yom el a7ad|le dimanche ; مْناكُل|mnekol|nous mangeons ; مَعَ العَيْلِة.|ma3 el 3ayleh|avec la famille
+L > Aujourd'hui, il fait beau. > اليوم|el yom|aujourd'hui ; الطَّقِس|el ta2es|la météo ; حِلو.|7elo|belle
+K > On se voit demain ! > بْشوفِك|bshoufik|je te vois, à une femme ; بُكْرا!|bokra!|demain
+K > Hier, j'étais fatigué. > مْبارِح|mbere7|hier ; كِنِت|kenet|j'étais ; تَعْبان.|ta3ben|fatigué
+L > Je vais revenir dans une semaine. > رَح إرْجَع|ra7 erja3|je vais revenir ; بَعِد جِمْعَة.|ba3ed jem3a|après une semaine
+L > Qu'est-ce que tu vas faire ce week-end ? > شو|shu|quoi ; رَح تَعْمِل|ra7 ta3mel|tu vas faire ; بِالويك إند؟|bel weekend?|le week-end
+# dialogue
+K > Layla, tu peux venir lundi ? > لَيْلى،|Layla,| ; فيكي|fiki|tu peux, à une femme ; تِجي|teji|venir ; يوم التَّنَيْن؟|yom el tanen?|le lundi
+L > Non, le lundi je travaille. Que dis-tu de mercredi ? > لأ،|la2,|non ; التَّنَيْن|el tanen|lundi ; بِشْتِغِل.|beshteghel.|je travaille ; شو رَأْيَك|shu ra2yak|qu'en penses-tu ; بِالأرْبَعا؟|bel orb3a?|de mercredi
+K > Mercredi, j'ai un cours. Et jeudi ? > الأرْبَعا|el orb3a|mercredi ; عِنْدي|3endi|j'ai ; دَرِس.|dares.|un cours ; والخَميس؟|w el khamis?|et jeudi
+L > Oui, jeudi c'est bien. À quelle heure ? > إيه،|eh,|oui ; الخَميس|el khamis|jeudi ; مْنيح.|mni7.|bien ; أيّا ساعَة؟|ayya se3a?|à quelle heure
+K > À sept heures du soir. > السّاعَة|el se3a|l'heure ; سَبْعَة|sab3a|sept ; المَسا.|el masa|le soir
+L > Parfait ! On se voit jeudi. > تَمام!|tamem!|parfait ; بْشوفَك|bshoufak|je te vois ; الخَميس.|el khamis|jeudi

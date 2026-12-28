@@ -1,0 +1,671 @@
+# Programme du cours d'arabe libanais.
+# « ## » : thème. « # » : épisode. Ligne : arabe vocalisé | prononciation | français
+## 🔢 Chiffres, jours et calcul
+# Compter de 0 à 12
+صِفِر | sefer | zéro
+واحَد / وِحْدِة | wa7ad / we7di | un / une
+تْنَيْن / تِنْتَيْن | tnen / tenten | deux (m. / f.)
+تْلاتِة | tleteh | trois
+أرْبْعَة | arb3a | quatre
+خَمْسِة | khamseh | cinq
+سِتِّة | setteh | six
+سَبْعَة | sab3a | sept
+تْماني | tmeneh | huit
+تِسْعَة | tes3a | neuf
+عَشْرَة | 3ashra | dix
+حْدَعِش | 7da3esh | onze
+تْنَعِش | tna3esh | douze
+رَقِم / أرْقام | ra2em / ar2am | un numéro / des numéros
+# Les jours de la semaine
+يوم / إيّام | yom / iyyem | un jour / des jours
+التَّنَيْن | el tanen | lundi
+التَّلاتا | el taleta | mardi
+الأرْبَعا | el orb3a | mercredi
+الخَميس | el khamis | jeudi
+الجِمْعَة | el jem3a | vendredi
+السَّبِت | el sabet | samedi
+الأحَد | el a7ad | dimanche
+اليوم | el yom | aujourd'hui
+بُكْرا | bokra | demain
+مْبارِح | mbere7 | hier
+جِمْعَة | jem3a | une semaine
+الويك إند | el weekend | le week-end
+# De 13 à 100
+تْلَتَّعِش | tletta3esh | treize
+أرْبَعْتَعِش | arba3ta3esh | quatorze
+خَمِسْتَعِش | khamesta3esh | quinze
+سِتَّعِش | setta3esh | seize
+سَبَعْتَعِش | saba3ta3esh | dix-sept
+تْمَنْتَعِش | tmanta3esh | dix-huit
+تِسَعْتَعِش | tesa3ta3esh | dix-neuf
+عِشْرين | 3eshrin | vingt
+خَمْسِة وعِشْرين | khamseh w 3eshrin | vingt-cinq (cinq et vingt)
+تْلاتين | tletin | trente
+أرْبْعين | arb3in | quarante
+خَمْسين | khamsin | cinquante
+سِتّين | settin | soixante
+سَبْعين | sab3in | soixante-dix
+تْمانين | tmenin | quatre-vingts
+تِسْعين | tes3in | quatre-vingt-dix
+مِيِّة | miyyeh | cent
+# Le calcul et les prix
+قَدَّيْش؟ | addesh? | combien ?
+ميتَيْن | miten | deux cents
+ألْف | alef | mille
+مِلْيون | malyoun | un million
+دولار | dolar | un dollar
+ليرَة | lira | une livre (la monnaie)
+زائِد | zeyed | plus
+ناقِص | ne2es | moins
+ضَرِب | dareb | fois
+بيساوي | biseweh | égale
+نُصّ | noss | la moitié, demi
+بْعِدّ | b3edd | je compte
+حَوالي | 7aweli | environ
+تَقْريبا | ta2riban | presque, à peu près
+## 🐈 Animaux et nature
+# Les animaux de tous les jours
+حَيَوان / حَيَوانات | 7ayawen / 7ayawenet | un animal / des animaux
+كَلِب | kaleb | un chien
+بْسَيْنِة | bsayneh | un chat
+عَصْفور | 3asfour | un oiseau
+سَمَكِة | samakeh | un poisson
+حْصان | 7san | un cheval
+حْمار | 7mar | un âne (aussi : idiot)
+بَقَرَة | ba2ara | une vache
+خَروف | kharouf | un mouton
+دْجاجِة | djejeh | une poule
+فار | far | une souris
+أرْنَب | arnab | un lapin
+# Animaux sauvages et insectes
+أسَد | asad | un lion
+فيل | fil | un éléphant
+قِرْد | 2ered | un singe
+جَمَل | jamal | un chameau
+ديب | dib | un loup
+دِبّ | debb | un ours
+حَيِّة | 7ayyeh | un serpent
+نَحْلِة | na7leh | une abeille
+دِبّانِة | debbeneh | une mouche
+بَرْغَشِة | barghasheh | un moustique
+صَرْصور | sarsour | un cafard
+بيخَوِّف | bikhawwef | qui fait peur
+# La nature et la météo
+الطَّقِس | el ta2es | la météo
+شَمِس | shames | le soleil
+قَمَر | 2amar | la lune
+شِتي | sheti | la pluie, l'hiver
+تَلْج | talej | la neige
+هَوا | hawa | le vent, l'air
+غَيْم | ghaym | les nuages
+شَوْب | shob | il fait chaud
+بَرْد | bared | il fait froid
+حَرارَة | 7arara | la température, la fièvre
+دَرَجِة | daraje | un degré
+بَحِر | ba7er | la mer
+جَبَل | jabal | la montagne
+شَجْرَة | shajra | un arbre
+وَرْدِة | wardeh | une fleur
+## 🏃 Verbes essentiels
+# Vouloir, pouvoir, avoir
+بَدّي / بَدَّك / بَدِّك | baddi / baddak / baddik | je veux / tu veux (m. / f.)
+فِيي / فيك / فيكي | fiyyi / fik / fiki | je peux / tu peux (m. / f.)
+عِنْدي / عِنْدَك / عِنْدِك | 3endi / 3endak / 3endik | j'ai / tu as (m. / f.)
+مَعي / مَعَك / مَعِك | ma3i / ma3ak / ma3ik | j'ai sur moi / tu as sur toi (m. / f.)
+لازِم | lezem | il faut, je dois
+في / ما في | fi / ma fi | il y a / il n'y a pas
+كان / كانِت | ken / kenet | il était / elle était
+بيكون | bikoun | il sera, il est (d'habitude)
+بَعْرِف / ما بَعْرِف | ba3ref / ma ba3ref | je sais / je ne sais pas
+بْحِبّ | b7eb | j'aime
+بْفَضِّل | bfaddel | je préfère
+بِفْهَم | befham | je comprends
+# Bouger et agir
+بْروح / بِتْروح / بيروح | brou7 / betrou7 / birou7 | je vais / tu vas / il va
+بِجي / بْتِجي / بْيِجي | beji / bteji / byeji | je viens / tu viens / il vient
+بِرْجَع | berja3 | je reviens
+بَعْمِل / بْتَعْمِل | ba3mel / bta3mel | je fais / tu fais
+بِمْشي | bemshi | je marche
+بِطْلَع | betla3 | je monte, je sors
+بِنْزَل | benzal | je descends
+بِتْرُك | betrok | je pars, je laisse
+بْوَقِّف | bwa22ef | je m'arrête
+واقِف / واقْفِة | we2ef / we2feh | debout
+بْساعِد | bse3ed | j'aide
+بِفْتَح / بْسَكِّر | befta7 / bsakker | j'ouvre / je ferme
+رَكِض | raked | la course à pied
+# Parler, voir, prendre
+بِحْكي | be7ki | je parle
+بْقول | b2oul | je dis
+بِسْأل | bes2al | je demande
+بْشوف | bshouf | je vois
+بِسْمَع | besma3 | j'entends, j'écoute
+صَوْت | sot | une voix, un bruit
+بِقْرا | be2ra | je lis
+بِكْتُب | bektob | j'écris
+بِتْعَلَّم | bet3allam | j'apprends
+باخُد | bekhod | je prends
+بَعْطي / عْطيني | ba3ti / 3tini | je donne / donne-moi
+بْجيب | bjib | j'apporte, j'obtiens
+بْفَكِّر | bfakker | je pense
+بِبَلِّش | bballesh | je commence
+بْخَلِّص | bkhalles | je termine
+## 👋 Saluer et sonner libanais
+# Bonjour, ça va ?
+مَرْحَبا / مَرْحَبْتَيْن | mar7aba / mar7abten | bonjour / bonjour en retour
+أهْلا وسَهْلا | ahla w sahla | bienvenue
+صَباح الخَيْر / صَباح النّور | saba7 el kher / saba7 el nour | bonjour (matin) / sa réponse
+مَسا الخَيْر / مَسا النّور | masa el kher / masa el nour | bonsoir / sa réponse
+كيفَك؟ / كيفِك؟ | kifak? / kifik? | comment vas-tu ? (m. / f.)
+مْنيح / مْنيحَة | mni7 / mni7a | bien, bon (m. / f.)
+الحَمْدِلله | el 7amdella | Dieu merci, ça va
+شو في ما في؟ | shu fi ma fi? | quoi de neuf ?
+كِلّ شي تَمام | kell shi tamem | tout va bien
+شو أخْبارَك؟ | shu akhbarak? | quelles nouvelles ?
+ماشي الحال | meshi el 7al | ça va, c'est d'accord
+شو إسْمَك؟ | shu esmak? | comment t'appelles-tu ?
+إسْمي | esmi | je m'appelle
+تْشَرَّفْنا | tsharrafna | enchanté
+# Politesse et au revoir
+شُكْرا | shukran | merci
+يِسْلَمو | yeslamo | merci (très libanais)
+تِكْرَم / تِكْرَمي | tekram / tekrami | de rien, avec plaisir (m. / f.)
+إذا بِتْريد / إذا بِتْريدي | eza betrid / eza betridi | s'il te plaît (m. / f.)
+لَوْ سَمَحِت | law sama7et | s'il vous plaît, pardon
+عْمول مَعْروف | 3mol ma3rouf | rends-moi service
+تْفَضَّل / تْفَضَّلي | tfaddal / tfaddali | je t'en prie, vas-y (m. / f.)
+عَفْوا | 3afwan | pardon
+بِعْتِذِر | be3tezer | je m'excuse
+كِلَّك ذَوْق | kellak zo2 | tu es très aimable
+بِالإذِن | bel ezen | avec ta permission (en partant)
+مَعَ السَّلامِة | ma3 el salemeh | au revoir
+يَعْطيك العافْيِة | ya3tik el 3afyeh | bon courage, bravo pour ton travail
+# Les mots qui font libanais
+يَلّا | yalla | allez, on y va
+خَلَص | khalas | ça suffit, c'est fini
+طَيِّب | tayyeb | d'accord ; bon, délicieux
+يَعْني | ya3ni | c'est-à-dire, genre
+عَنْجَد | 3anjad | vraiment, sérieusement
+إن شا الله | inshalla | si Dieu veut, j'espère
+حَبيبي / حَبيبْتي | 7abibi / 7abibti | mon cher / ma chère
+مَعْليش | ma3lesh | ce n'est pas grave
+وَلَوْ | walaw | mais voyons, de rien
+حَرام | 7aram | le pauvre, quel dommage
+عَ فِكْرَة | 3a fekra | au fait
+أكيد | akid | bien sûr
+مَبْروك | mabrouk | félicitations
+بِالمُناسَبِة | bel mounesabeh | à propos, au passage
+## 🧩 Les petits mots
+# Moi, toi, ceci, cela
+أنا | ana | moi, je
+إنْتَ / إنْتِ | enta / ente | toi (m. / f.)
+هُوِّ / هِيِّ | huwwe / hiyye | lui / elle
+نِحْنا | ne7na | nous
+إنْتو | ento | vous
+هِنّي | henne | eux, elles
+هَيْدا / هَيْدي | hayda / haydi | ceci, ce (m. / f.)
+هَوْدي | hawdi | ceux-ci
+هَيْداك / هَيْديك | haydak / haydik | celui-là / celle-là
+هَوْن | hon | ici
+هَوْنيك | honik | là-bas
+إلي / إلَك | eli / elak | à moi / à toi
+حَدا | 7ada | quelqu'un
+مَوْجود / مَوْجودِة | mawjoud / mawjoudeh | présent, là (m. / f.)
+هَيْك | hek | comme ça, ainsi
+# Les questions
+شو؟ | shu? | quoi ?
+مين؟ | min? | qui ?
+وَيْن؟ | wen? | où ?
+إيمْتى؟ | emta? | quand ?
+لَيْش؟ | lesh? | pourquoi ?
+كيف؟ | kif? | comment ?
+كَم؟ | kam? | combien de ?
+أيّا؟ | ayya? | lequel, quel ?
+لَمين؟ | la min? | à qui ?
+سُؤال / جَواب | so2al / jaweb | une question / une réponse
+إيه / لأ | eh / la2 | oui / non
+مْبَلا | mbala | si (contredire un non)
+مِش | mesh | ne… pas (avec un nom, un adjectif)
+ما | ma | ne… pas (avec un verbe)
+# Relier ses idées
+وَ | w | et
+أو | aw | ou
+بَسّ | bas | mais, seulement
+لأنّو | la2anno | parce que
+كَرْمال | kermel | pour, afin de
+كَمان | kamen | aussi
+مَعَ / بِدون | ma3 / bidoun | avec / sans
+مِن | men | de, depuis
+بِالبَيْت | bel bet | dans la maison
+عَن | 3an | à propos de
+إذا | eza | si (condition)
+يَلّي | yalli | qui, que
+مِتِل | metel | comme
+غَيْر | gher | autre, différent
+شي / كِلّ شي | shi / kell shi | quelque chose / tout
+## 👨‍👩‍👧 Les gens
+# La famille
+عَيْلِة | 3ayleh | la famille
+أهْل | ahel | les parents
+بَيّ / بَيّي | bayy / bayyi | père / mon père
+إمّ / إمّي | emm / emmi | mère / ma mère
+خَيّ / خَيّي | khayy / khayyi | frère / mon frère
+إخِت / إخْتي | ekhet / ekhti | sœur / ma sœur
+إخْوِة | ekhweh | frères et sœurs
+إبِن / بِنْت | eben / benet | fils / fille
+جَوْز / جَوْزي | joz / jozi | mari / mon mari
+مَرَة / مَرْتي | mara / marti | femme / ma femme
+جِدّو / تَيْتا | jeddo / teta | papi / mamie
+وَلَد / وْلاد | walad / wled | un enfant / des enfants
+عُمُر | 3omer | l'âge
+صورَة | soura | une photo
+# Les amis et les autres
+شَخِص / ناس | shakhes / nes | une personne / les gens
+زَلَمِة | zalameh | un homme, un type
+شَبّ / صَبِيِّة | shabb / sabiyyeh | un jeune homme / une jeune femme
+رْفيق / رْفيقَة | rfi2 / rfi2a | un ami / une amie
+صاحِب / صاحْبِة | sa7eb / sa7beh | petit ami / petite amie ; propriétaire
+جار / جيران | jar / jiren | un voisin / des voisins
+إسْتاذ / مْعَلْمِة | estez / m3allmeh | professeur (m. / f.)
+طالِب / طالْبِة | taleb / talbeh | étudiant / étudiante
+مْوَظَّف / مْوَظَّفِة | mwazzaf / mwazzafeh | employé / employée
+مُدير | moudir | un directeur, un patron
+حَكيم | 7akim | un médecin
+أجْنَبي / أجانِب | ajnabi / ajeneb | étranger / étrangers
+شاطِر / شاطْرَة | shater / shatra | doué / douée
+# Le corps
+جِسِم | jesem | le corps
+راس | ras | la tête
+وِجّ | wejj | le visage
+عَيْن / عْيون | 3ayn / 3youn | un œil / des yeux
+مِنْخار | menkhar | le nez
+تِمّ | temm | la bouche
+دَيْنِة | dayneh | une oreille
+سْنان | snen | les dents
+شَعِر | sha3er | les cheveux
+إيد / إيدَيْن | id / iden | une main / des mains
+إجِر / إجْرَيْن | ejer / ejren | une jambe, un pied / deux
+ضَهِر | daher | le dos
+قَلِب | aleb | le cœur
+بَطِن | baten | le ventre
+## ⏰ Le temps
+# Quelle heure est-il ?
+ساعَة | se3a | une heure, une montre
+قَدَّيْش السّاعَة؟ | addesh el se3a? | quelle heure est-il ?
+دْقيقَة / دَقايِق | d2i2a / da2aye2 | une minute / des minutes
+لَحْظَة | la7za | un instant
+رِبِع | rebe3 | un quart
+تِلْت | telet | vingt minutes (un tiers)
+إلّا | ella | moins (l'heure)
+هَلّأ | halla2 | maintenant
+وَقِت | wa2et | le temps
+بَكّير | bakkir | tôt
+مِتْأخِّر | met2akhkher | en retard
+مَوْعِد | maw3ed | un rendez-vous
+الصِّبِح | el sobe7 | le matin
+الضُّهُر | el doher | midi
+# Matin, soir et saisons
+العَصِر | el 3aser | l'après-midi
+المَسا | el masa | le soir
+اللَّيْلِة | el layleh | ce soir
+بِاللَّيْل | bel lel | la nuit
+نْهار | nhar | une journée
+شَهِر / أشْهُر | shaher / ashhor | un mois / des mois
+سِنِة / سْنين | seneh / snin | une année / des années
+فَصِل | fasel | une saison
+الصَّيْف | el sayf | l'été
+الشِّتي | el sheti | l'hiver
+الرَّبيع | el rabi3 | le printemps
+الخَريف | el kharif | l'automne
+عيد | 3id | une fête
+عُطْلِة | 3otleh | les vacances
+# Avant, après, souvent
+قَبِل | abel | avant
+بَعِد | ba3ed | après
+بَعْدَيْن | ba3den | ensuite, plus tard
+أوَّل / تاني / تالِت | awwal / teni / telet | premier / deuxième / troisième
+آخِر | ekher | dernier
+دايْما | deyman | toujours
+مَرَّة / مَرّات | marra / marrat | une fois / parfois
+أبَدا | abadan | jamais
+كِلّ يوم | kell yom | chaque jour
+بَعْدو | ba3do | encore, toujours en train de
+مِن زَمان | men zamen | il y a longtemps
+عَ طول | 3a toul | tout de suite, tout droit
+قَريبا | ariban | bientôt
+## 🍽️ Manger et boire
+# Au restaurant
+مَطْعَم | mat3am | un restaurant
+باكُل / بْتاكُل / بْياكُل | bekol / btekol / byekol | je mange / tu manges / il mange
+بِشْرَب | beshrab | je bois
+جوعان / جوعانِة | jou3an / jou3aneh | affamé / affamée
+عِطْشان / عِطْشانِة | 3atshan / 3atshaneh | assoiffé / assoiffée
+شْبِعِت | shbe3et | je n'ai plus faim
+أكِل | akel | la nourriture
+أكْلْتي المْفَضَّلِة | akelti el mfaddaleh | mon plat préféré
+طاوْلِة | tawleh | une table
+صَحِن | sa7en | une assiette
+مَلْعَقَة | mal3a2a | une cuillère
+سِكّين | sekkin | un couteau
+شَوْكِة | shawkeh | une fourchette
+كِبّايِة | kebbeyeh | un verre
+فاتورَة | fatoura | l'addition
+بَقْشيش | ba2shish | le pourboire
+# Les boissons et le petit-déjeuner
+مَيّ | mayy | l'eau
+قَهْوِة | ahweh | le café
+فِنْجان | fenjen | une tasse à café
+شاي | shey | le thé
+عَصير | 3asir | le jus
+حَليب | 7alib | le lait
+نْبيد | nbid | le vin
+بيرَة | bira | la bière
+سِكَّر | sekkar | le sucre
+خِبِز | khebez | le pain
+جِبْنِة | jebneh | le fromage
+لَبَن / لَبْنِة | laban / labneh | le yaourt / le labné
+بَيْض | bayd | des œufs
+مَنْقوشِة | man2ousheh | une manouché
+زَعْتَر | za3tar | le zaatar
+# Viande, légumes et fruits
+لَحْمِة | la7meh | la viande
+دْجاج | djej | le poulet
+سَمَك | samak | le poisson
+رِزّ | rezz | le riz
+بَطاطا | batata | les pommes de terre
+سَلَطَة | salata | la salade
+شَوْرَبا | shorba | la soupe
+خُضْرَة | khodra | les légumes
+بَنَدورَة | banadoura | une tomate
+خْيار | khyar | un concombre
+بَصَل / توم | basal / toum | l'oignon / l'ail
+مِلِح | mele7 | le sel
+فْواكِه | fweke | les fruits
+تِفّاح | teffe7 | les pommes
+مَوْز | moz | les bananes
+لَيْمون | laymoun | les oranges
+## 🚕 En ville
+# Demander son chemin
+شْمال | shmel | gauche ; nord
+يَمين | yamin | droite
+دِغْري | deghre | tout droit
+لِفّ / لِفّي | leff / leffi | tourne (m. / f.)
+قَريب / قَريبِة | arib / aribeh | proche (m. / f.)
+بْعيد / بْعيدِة | b3id / b3ideh | loin (m. / f.)
+شارِع | shere3 | une rue
+طَريق | tari2 | une route
+عِنْوان | 3enwen | une adresse
+مَنْطَقَة | manta2a | un quartier, une région
+مَدينِة | madineh | une ville
+ضَيْعَة | day3a | un village
+بَلَد | balad | un pays
+لِبْنان / فْرَنْسا | lebnen / fransa | le Liban / la France
+جْنوب / شَرِق / غَرِب | jnoub / share2 / ghareb | sud / est / ouest
+# Se déplacer
+سِيّارَة | siyyara | une voiture
+تاكْسي | taxi | un taxi
+باص | bas | un bus
+مْحَطَّة | m7atta | une station, une gare
+طِيّارَة | tiyyara | un avion
+مَطار | matar | l'aéroport
+بِسْكْلات | besklet | un vélo
+عَجْقَة | 3aj2a | des embouteillages
+بْسوق | bsou2 | je conduis
+نَزِّلْني هَوْن | nazzelni hon | dépose-moi ici
+مَوْقَف | maw2af | un parking, un arrêt
+سَفَر | safar | le voyage
+بْسافِر | bsefer | je voyage
+# Lieux et positions
+مَحَلّ | ma7all | un magasin, un endroit
+سوبِرْمارْكِت | supermarket | un supermarché
+بَنْك | bank | une banque
+صَيْدَلِيِّة | saydaliyyeh | une pharmacie
+مِسْتَشْفى | mestashfa | un hôpital
+أوتيل | otel | un hôtel
+مَتْحَف | mat7af | un musée
+جامِع / كْنيسِة | jeme3 / kniseh | une mosquée / une église
+عَلى / فَوْق | 3ala / fo2 | sur / au-dessus
+تَحِت | ta7et | sous, en bas
+قِدّام / وَرا | eddem / wara | devant / derrière
+جُوّا / بَرّا | juwwa / barra | dedans / dehors
+حَدّ | 7add | à côté de
+بَيْن | ben | entre
+## 🎨 Décrire
+# Grand, petit, beau
+كْبير / كْبيرِة | kbir / kbireh | grand / grande
+زْغير / زْغيرِة | zghir / zghireh | petit / petite
+طَويل / طَويلِة | tawil / tawileh | grand, long (m. / f.)
+قَصير / قَصيرِة | asir / asireh | court, petit (m. / f.)
+حِلو / حِلْوِة | 7elo / 7elweh | beau / belle
+بِشِع / بِشْعَة | beshe3 / besh3a | laid / laide
+جْديد / جْديدِة | jdid / jdideh | nouveau / nouvelle
+قَديم / قَديمِة | adim / adimeh | ancien / ancienne (objet)
+نْضيف / نْضيفِة | ndif / ndifeh | propre
+وِسِخ / وِسْخَة | wesekh / weskha | sale
+مَلْيان / مَلْيانِة | malyen / malyeneh | plein / pleine
+فاضي / فاضْيِة | fadi / fadyeh | vide, libre (m. / f.)
+سِخِن / بارِد | sekhen / bered | chaud / froid
+# Le caractère
+زَكي / زَكِيِّة | zaki / zakiyyeh | intelligent / intelligente
+غَبي / غَبِيِّة | ghabi / ghabiyyeh | bête
+مَهْضوم / مَهْضومِة | mahdoum / mahdoumeh | drôle, attachant (m. / f.)
+كَريم / كَريمِة | karim / karimeh | généreux / généreuse
+بَخيل / بَخيلِة | bakhil / bakhileh | radin / radine
+لَطيف / لَطيفِة | latif / latifeh | gentil / gentille
+تْقيل / تْقيلِة | t2il / t2ileh | lourd, pénible (m. / f.)
+مِزْعِج / مِزْعْجِة | mez3ej / mez3jeh | agaçant / agaçante
+قَوي / قَوِيِّة | awi / awiyyeh | fort / forte
+ضْعيف / ضْعيفِة | d3if / d3ifeh | faible, mince (m. / f.)
+كِسْلان / كِسْلانِة | keslen / kesleneh | paresseux / paresseuse
+قَلْبو طَيِّب | albo tayyeb | il a bon cœur
+عادي | 3adi | normal, ordinaire
+# Comparer et donner son avis
+كْتير | ktir | très, beaucoup
+شْوَيّ | shway | un peu
+أكْبَر | akbar | plus grand
+أزْغَر | azghar | plus petit
+أحْسَن | a7san | mieux, meilleur
+أحْلى | a7la | plus beau
+أكْتَر / أقَلّ | aktar / a2all | plus / moins
+نَفْس الشّي | nafs el shi | la même chose
+سَهِل / سَهْلِة | sahel / sahleh | facile
+صَعِب / صَعْبِة | sa3eb / sa3beh | difficile
+مُهِمّ / مُهِمِّة | mohemm / mohemmeh | important / importante
+سَريع / سَريعَة | sari3 / sari3a | rapide
+بَطيء / بَطيئَة | bati2 / bati2a | lent / lente
+صَحّ / غَلَط | sa7 / ghalat | juste / faux
+مُمْتاز | momtez | excellent
+سَيِّء / سَيِّئَة | sayye2 / sayy2a | mauvais / mauvaise
+## 🏠 La maison et les objets
+# Chez moi
+بَيْت / بْيوت | bet / byout | une maison / des maisons
+شِقَّة | sha22a | un appartement
+غِرْفِة | ghorfeh | une chambre, une pièce
+مَطْبَخ | matbakh | la cuisine
+حَمّام | 7ammem | la salle de bain
+باب | beb | une porte
+شِبّاك | shebbek | une fenêtre
+تَخِت | takhet | un lit
+كِرْسي | kersi | une chaise
+ضَوّ / عَتْمِة | daww / 3atmeh | la lumière / l'obscurité
+ضَوّي / طَفّي | dawwi / taffi | allume / éteins
+مِفْتاح | mefte7 | une clé
+بْنايِة | bneyeh | un immeuble
+بْنَضِّف | bnaddef | je nettoie
+بُطْبُخ | botbokh | je cuisine
+# Les objets utiles
+تَلَفون | telefon | un téléphone
+كْتاب / كِتُب | kteb / kotob | un livre / des livres
+دَفْتَر | daftar | un cahier
+قَلَم | alam | un stylo
+وَرْقَة / وْراق | war2a / wra2 | une feuille / des papiers
+شَنْطَة | shanta | un sac
+جَريدِة | jarideh | un journal
+هَوِيِّة | hawiyyeh | une carte d'identité
+شاشِة | sheshe | un écran
+غَرَض / غْراض | gharad / ghrad | un objet / des affaires
+إزاز / قَنّينِة | ezez / annineh | du verre / une bouteille
+فانوس | fanous | une lanterne
+كِلْمِة / جِمْلِة | kelmeh / jemleh | un mot / une phrase
+# Couleurs et vêtements
+لَوْن / ألْوان | lon / alwen | une couleur / des couleurs
+أبْيَض / بَيْضا | abyad / bayda | blanc / blanche
+أسْوَد / سَوْدا | aswad / sawda | noir / noire
+أحْمَر / حَمْرا | a7mar / 7amra | rouge
+أزْرَق / زَرْقا | azra2 / zar2a | bleu / bleue
+أخْضَر / خَضْرا | akhdar / khadra | vert / verte
+أصْفَر / صَفْرا | asfar / safra | jaune
+زَهْر | zaher | rose
+تْياب | tyeb | des vêtements
+قَميص | amis | une chemise
+بَنْطَلون | bantalon | un pantalon
+فِسْتان | festen | une robe
+صُبّاط | sobbat | des chaussures
+جاكيت | jaket | une veste
+قْياس | 2yes | la taille
+## 💼 Argent, travail et études
+# Faire ses achats
+مَصاري | masari | l'argent
+قَدَّيْش حَقّو؟ | addesh 7a22o? | combien ça coûte ?
+غالي / غالْيِة | ghali / ghalyeh | cher / chère
+رْخيص / رْخيصَة | rkhis / rkhisa | bon marché
+خَصِم | khasem | une remise
+بِشْتِري | beshteri | j'achète
+بْبيع | bbi3 | je vends
+بِدْفَع | bedfa3 | je paie
+صْرافِة | srafeh | la monnaie
+الباقي | el be2e | le reste
+شِغِل يَدَوي | sheghel yadawi | fait main
+مْمَيَّز | mmayyaz | spécial
+مِسْتَعْمَل | mesta3mal | d'occasion
+زْبون / زَباين | zboun / zabeyin | un client / des clients
+# Le travail
+شِغِل | sheghel | le travail
+بِشْتِغِل | beshteghel | je travaille
+مَكْتَب | maktab | un bureau
+شِرْكِة | sherkeh | une entreprise
+إجْتِماع | ejtime3 | une réunion
+مُقابَلِة | mou2abaleh | un entretien
+مَشْغول / مَشْغولِة | mashghoul / mashghouleh | occupé / occupée
+فِرْصَة | forsa | une pause, une chance
+مَشْروع | mashrou3 | un projet
+مَلَفّ / مَلَفّات | malaff / malaffet | un dossier / des dossiers
+حْساب | 7seb | un compte
+إمْضا | emda | une signature
+تِجارَة | tijara | le commerce
+مِشِكْلِة / مَشاكِل | meshkleh / mashekel | un problème / des problèmes
+# L'école et les langues
+مَدْرَسِة | madraseh | une école
+جامْعَة | jem3a | une université
+صَفّ | saff | une classe
+دَرِس / دْروس | dares / drous | une leçon / des leçons
+فَرِض | fared | un devoir
+لُغَة | lougha | une langue
+عَرَبي | 3arabi | arabe
+فْرَنْساوي | fransewi | français
+لِبْناني / لِبْنانِيِّة | lebneni / lebneniyyeh | libanais / libanaise
+شو يَعْني؟ | shu ya3ni? | qu'est-ce que ça veut dire ?
+مَعْنى | ma3na | le sens, la signification
+عيدا | 3ida | répète
+عَ مَهْلَك | 3a mahlak | doucement, prends ton temps
+مِثال | mesel | un exemple
+مَكْتَبِة | maktabeh | une bibliothèque, une librairie
+بَرْنامَج | bernemej | un programme, un planning
+## ❤️ Santé et émotions
+# Chez le médecin
+مَريض / مَريضَة | marid / marida | malade
+وَجَع | waja3 | une douleur
+عَم يوجَعْني راسي | 3am youja3ni rasi | j'ai mal à la tête
+دَوا | dawa | un médicament
+شْراب | shrab | un sirop
+كَحَّة | ka77a | la toux
+حَساسِيِّة | 7asesiyyeh | une allergie
+عِيادِة | 3iyedeh | un cabinet médical
+حَكيم سْنان | 7akim snen | un dentiste
+مُمَرّضَة | moumarrda | une infirmière
+إسْعاف | es3af | une ambulance
+دَمّ | damm | le sang
+صِحَّة | sa77a | la santé
+سَلامْتَك / سَلامْتِك | salemtak / salemtik | bon rétablissement (m. / f.)
+بِحْجُز | be7joz | je réserve
+# Ce que je ressens
+مَبْسوط / مَبْسوطَة | mabsout / mabsouta | content / contente
+زَعْلان / زَعْلانِة | za3len / za3leneh | triste, fâché (m. / f.)
+تَعْبان / تَعْبانِة | ta3ben / ta3beneh | fatigué / fatiguée
+خايِف / خايْفِة | khayef / khayfeh | effrayé / effrayée
+مْعَصِّب / مْعَصّبِة | m3asseb / m3assbeh | énervé / énervée
+نِعْسان / نِعْسانِة | ne3sen / ne3seneh | qui a sommeil (m. / f.)
+زِهْقان / زِهْقانِة | zeh2an / zeh2aneh | qui s'ennuie (m. / f.)
+حابِب / حابّة | 7abeb / 7abbeh | qui a envie de (m. / f.)
+مِشْتاق / مِشْتاقَة | meshte2 / meshte2a | qui manque de quelqu'un (m. / f.)
+بِضْحَك | bed7ak | je ris
+بِبْكي | bebki | je pleure
+حاسِس / حاسّة | 7ases / 7asseh | je me sens (m. / f.)
+طَوِّل بالَك | tawwel belak | calme-toi, patience
+# Le quotidien
+بْفيق | bfi2 | je me réveille
+بْنام | bnem | je dors
+نايِم / نايْمِة | neyem / neymeh | endormi / endormie
+بِلْبُس | belbos | je m'habille
+بِتْحَمَّم | bet7ammam | je me douche
+بْشيل | bshil | je porte, je soulève
+نادي | nede | la salle de sport
+رِياضَة | riyada | le sport
+موسيقى | mousi2a | la musique
+فيلْم | film | un film
+بِلْعَب | bel3ab | je joue
+بِتْفَرَّج | betfarraj | je regarde
+بِرْتاح | berte7 | je me repose
+بِسْتَنّى / سْتَنّى | bestanna / stanna | j'attends / attends
+## 💬 Tenir une conversation
+# Raconter au passé
+رِحِت / راح | re7et / ra7 | je suis allé / il est allé
+إجيت / إجا | jit / eja | je suis venu / il est venu
+عْمِلِت / عِمِل | 3melet / 3emel | j'ai fait / il a fait
+شِفِت / شاف | shefet / shef | j'ai vu / il a vu
+أكَلِت / أكَل | akalet / akal | j'ai mangé / il a mangé
+شْرِبِت / شِرِب | shrebet / shereb | j'ai bu / il a bu
+نِمِت / نام | nemet / nem | j'ai dormi / il a dormi
+رْجِعِت / رِجِع | rje3et / reje3 | je suis rentré / il est rentré
+قِلِت / قال | elet / el | j'ai dit / il a dit
+بَلَّشِت | ballashet | j'ai commencé
+خَلَّصِت | khallaset | j'ai fini
+تْأخَّرِت | t2akhkharet | je suis en retard
+فِتِت | fetet | je suis entré
+وْقِعِت / وِقِع | w2e3et / we2e3 | je suis tombé / il est tombé
+فَجْأة | faj2a | soudain
+شو صار؟ | shu sar? | que s'est-il passé ?
+كِنِت | kenet | j'étais
+# En ce moment et au futur
+عَم | 3am | en train de
+رَح | ra7 | marque du futur
+عَم بِشْتِغِل | 3am beshteghel | je suis en train de travailler
+رَح روح | ra7 rou7 | je vais aller
+خَلّينا | khallina | allons, restons
+بُكْرا الصِّبِح | bokra el sobe7 | demain matin
+الجِمْعَة الجايِة | el jem3a el jeyeh | la semaine prochaine
+إذا الله راد | eza alla rad | si Dieu veut
+مُمْكِن | momken | peut-être, c'est possible
+بَرْكي | barki | peut-être, si jamais
+مْناسِب | mneseb | qui convient
+بِتْمَنّالَك | betmannalak | je te souhaite
+بِالتَّوْفيق | bel tawfi2 | bonne chance
+حَظّ | 7azz | la chance
+# Donner son avis et relancer
+شو رَأْيَك؟ | shu ra2yak? | qu'en penses-tu ?
+بِرَأْيي | bra2yi | à mon avis
+مَعَك حَقّ | ma3ak 7a22 | tu as raison
+مْوافِق / مْوافْقَة | mwefe2 / mwef2a | d'accord (m. / f.)
+مِش مَعْقول | mesh ma32oul | incroyable
+صَحيح | sa7i7 | exact
+فِكْرَة | fekra | une idée
+مَوْضوع | mawdou3 | un sujet
+وَضِع | wade3 | la situation
+قِصَّة | ossa | une histoire
+مَثَلا | masalan | par exemple
+بْصَراحَة | bsara7a | franchement
+يِمْكِن | yemken | peut-être
+خَبِّرْني | khabberni | raconte-moi
+فْهِمِت عْلَيّي؟ | fhemet 3layyi? | tu m'as compris ?
+ما تِعْتَل هَمّ | ma te3tal hamm | ne t'en fais pas
+المُهِمّ | el mohemm | bref, l'important c'est que

@@ -1,0 +1,6 @@
+omnivoice
+piper-tts
+faster-whisper
+soundfile
+scipy
+numpy

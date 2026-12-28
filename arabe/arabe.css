@@ -1,0 +1,29 @@
+/* ---------- Arabe ---------- */
+.ar-intro { color: var(--muted); margin: 0 0 16px; }
+.ar-theme { margin: 26px 0 10px; font-size: 18px; }
+.ar-episode { display: block; width: 100%; margin-bottom: 10px; padding: 14px 16px; color: inherit; font: inherit; text-align: left; text-decoration: none; }
+.ar-episode strong { display: block; }
+.ar-episode .small { color: var(--muted); }
+.ar-episode .pret { color: var(--accent); font-weight: 600; }
+.ar-lecteur { position: sticky; top: calc(env(safe-area-inset-top) + 58px); z-index: 5; padding: 12px 14px; margin-bottom: 16px; }
+.ar-lecteur .pod-commandes { margin: 0; }
+.ar-lecteur .pod-commandes #ar-recul { grid-column: 2; }
+.ar-lecteur .pod-commandes #ar-jouer { grid-column: 3; width: 56px; height: 56px; min-width: 56px; border-radius: 50%; background: var(--accent); color: #04111d; font-size: 20px; }
+.ar-lecteur .pod-commandes #ar-avance { grid-column: 4; }
+.ar-lecteur .pod-commandes #ar-vitesse { grid-column: 5; color: var(--accent); }
+.ar-erreur { color: #ff9b8f; margin: 8px 0 0; }
+.ar-erreur:empty, #ar-message:empty { display: none; }
+.ar-chapitres { display: flex; gap: 8px; margin: 0 -16px 8px; padding: 0 16px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.ar-chapitres button { flex: none; min-height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: inherit; font: inherit; font-size: 14.5px; }
+.ar-chapitres button.actif { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.ar-liste h3 { margin: 24px 0 4px; font-size: 17px; }
+.ar-ligne { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; width: 100%; padding: 10px 8px; border: 0; border-bottom: 1px solid var(--line); background: none; color: inherit; font: inherit; text-align: left; scroll-margin: 200px; }
+.ar-ligne .ar { grid-column: 2; grid-row: 1; direction: rtl; font-size: 22px; line-height: 1.5; text-align: right; }
+.ar-ligne .pr { grid-column: 1; grid-row: 1; align-self: center; color: var(--accent); font-weight: 600; }
+.ar-ligne .fr { grid-column: 1 / -1; color: var(--muted); font-size: 15px; }
+.ar-ligne.phrase { grid-template-columns: 1fr; }
+.ar-ligne.phrase .ar { grid-column: 1; grid-row: auto; }
+.ar-ligne.phrase .pr { grid-row: auto; }
+.ar-ligne.actif { background: var(--line); border-radius: 8px; }
+#ar-theme { display: block; }
+.ar-ligne .mam { grid-column: 1 / -1; font-size: 14px; line-height: 1.5; color: #c9d6e6; }

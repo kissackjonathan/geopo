@@ -1,0 +1,22 @@
+intro: Avant, après, toujours, jamais. Ces petits mots mettent de l'ordre dans ce que tu racontes. On les écoute.
+astuce: Une astuce avant les phrases. Le mot {بَعْد|ba3d} a deux sens. Devant un nom, il veut dire après. {بَعْد الأكِل|ba3d el akel}, après le repas. Avec une personne, il veut dire encore. {بَعْدو هَوْن|ba3do hon}, il est encore ici.
+# phrases
+L > Je bois un café avant le travail. > بِشْرَب قَهْوِة|beshrab ahweh|je bois un café ; قَبِل الشِّغِل.|abel el sheghel|avant le travail
+K > On se voit après le cours. > مْنِتْلاقى|mnetle2a|on se retrouve ; بَعِد الدَّرِس.|ba3ed el dares|après le cours
+L > D'abord on mange, ensuite on sort. > أوَّل شي|awwal shi|d'abord ; مْناكُل،|mnekol,|on mange ; وبَعْدَيْن|w ba3den|et ensuite ; مْنِضْهَر.|mned-har|on sort
+K > Ma maison est au deuxième étage. > بَيْتي|bayti|ma maison ; بِالطّابِق التّاني.|bel tabe2 el teni|au deuxième étage
+L > C'est la dernière fois ! > هَيْدي|haydi|ceci ; آخِر مَرَّة!|ekher marra!|la dernière fois
+K > Il est toujours en retard. > هُوِّ دايْما|huwwe deyman|il est toujours ; مِتْأخِّر.|met2akhkher|en retard
+L > Parfois, je mange dehors. > مَرّات|marrat|parfois ; باكُل بَرّا.|bekol barra|je mange dehors
+K > Je ne fume jamais. > ما بْدَخِّن|ma bdakhkhen|je ne fume pas ; أبَدا.|abadan|jamais
+L > J'étudie chaque jour. > بِدْرُس|bedros|j'étudie ; كِلّ يوم.|kell yom|chaque jour
+K > Mon père dort encore. > بَيّي|bayyi|mon père ; بَعْدو نايِم.|ba3do neyem|il dort encore
+L > Je te connais depuis longtemps. > بَعِرْفَك|ba3erfak|je te connais ; مِن زَمان.|men zamen|depuis longtemps
+K > Va tout droit. > روحي|rou7i|va, à une femme ; عَ طول.|3a toul|tout droit
+L > On se voit bientôt ! > مْنِتْلاقى|mnetle2a|on se retrouve ; قَريبا!|ariban!|bientôt
+# dialogue
+K > Tu vas toujours à la salle de sport ? > بَعْدِك|ba3dik|tu es encore, à une femme ; بِتْروحي|betrou7i|tu vas ; عَ النّادي؟|3al nede?|à la salle de sport
+L > Oui, trois fois par semaine. Et toi ? > إيه،|eh,|oui ; تْلات مَرّات|tlet marrat|trois fois ; بِالجِمْعَة.|bel jem3a.|par semaine ; وإنْتَ؟|w enta?|et toi
+K > Jamais ! Je n'ai pas le temps. > أبَدا!|abadan!|jamais ; ما عِنْدي وَقِت.|ma 3endi wa2et|je n'ai pas le temps
+L > Viens avec moi après le travail. > تَعا مَعي|ta3a ma3i|viens avec moi ; بَعْد الشِّغِل.|ba3d el sheghel|après le travail
+K > D'accord, mais avant, on mange ! > طَيِّب،|tayyeb,|d'accord ; بَسّ قَبِل،|bas abel,|mais avant ; مْناكُل!|mnekol!|on mange

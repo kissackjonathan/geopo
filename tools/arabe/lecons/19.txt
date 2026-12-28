@@ -1,0 +1,24 @@
+intro: Le corps, de la tête aux pieds. Utile chez le médecin, à la salle de sport, et dans beaucoup d'expressions libanaises.
+astuce: Une astuce avant les phrases. Pour deux yeux, deux mains, deux jambes, on ajoute la fin du deux. {إيد|id}, une main. {إيدَيْن|iden}, deux mains. Et une expression à connaître. {عَ راسي|3a rasi}, sur ma tête, veut dire avec grand plaisir.
+# phrases
+L > Mon corps est fatigué. > جِسْمي|jesmi|mon corps ; تَعْبان.|ta3ben|fatigué
+K > J'ai mal à la tête. > راسي|rasi|ma tête ; عَم يوجَعْني.|3am youja3ni|me fait mal
+L > Lave ton visage. > غَسِّل|ghassel|lave ; وِجَّك.|wejjak|ton visage
+K > Tes yeux sont beaux. > عْيونِك|3younik|tes yeux, à une femme ; حِلْوين.|7elwin|beaux
+L > Son nez est grand. > مِنْخارو|menkharo|son nez à lui ; كْبير.|kbir|grand
+K > Ferme ta bouche ! > سَكِّر|sakker|ferme ; تِمَّك!|temmak!|ta bouche
+L > Mon oreille me fait mal. > دَيْنْتي|daynti|mon oreille ; عَم توجَعْني.|3am touja3ni|me fait mal
+K > Je lave mes dents. > بْفَرْشي|bfarshi|je brosse ; سْناني.|sneni|mes dents
+L > Mes cheveux sont longs. > شَعْري|sha3ri|mes cheveux ; طَويل.|tawil|longs
+K > Donne-moi ta main. > عْطيني|3tini|donne-moi ; إيدِك.|idik|ta main, à une femme
+L > Ma jambe est cassée. > إجْري|ejri|ma jambe ; مَكْسورَة.|maksoura|cassée
+K > J'ai mal au dos. > ضَهْري|dahri|mon dos ; عَم يوجَعْني.|3am youja3ni|me fait mal
+L > Tu es dans mon cœur. > إنْتَ|enta|toi ; بِقَلْبي.|b albi|dans mon cœur
+K > J'ai le ventre plein. > بَطْني|batni|mon ventre ; مَلْيان.|malyen|plein
+# dialogue
+L > Aïe, ma main ! > آخ،|akh,|aïe ; إيدي!|idi!|ma main
+K > Qu'est-ce qu'elle a, ta main ? > شو با|shu ba|qu'est-ce qu'elle a ; إيدِك؟|idik?|ta main
+L > Je suis tombée à la salle de sport. Et mon dos aussi. > وْقِعِت|w2e3et|je suis tombée ; بِالنّادي.|bel nede.|à la salle de sport ; وضَهْري|w dahri|et mon dos ; كَمان.|kamen|aussi
+K > Montre-moi. Tu peux bouger ta main ? > فَرْجيني.|farjini.|montre-moi ; فيكي|fiki|tu peux ; تْحَرّْكي إيدِك؟|t7arrki idik?|bouger ta main
+L > Oui, un peu. > إيه،|eh,|oui ; شْوَيّ.|shway|un peu
+K > Allez, on va chez le médecin. > يَلّا،|yalla,|allez ; مِنْروح|menrou7|on va ; عِنْد الحَكيم.|3end el 7akim|chez le médecin

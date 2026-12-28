@@ -1,0 +1,24 @@
+intro: Aujourd'hui, les amis, les voisins et les collègues. Tous ces gens dont on parle à longueur de journée.
+astuce: Une astuce avant les phrases. Attention à ce mot. {صاحْبي|sa7bi} peut vouloir dire mon ami, mais dit par une femme, c'est souvent mon petit ami. Pour un ami simple, dis {رْفيقي|rfi2i}, et pour une amie, {رْفيقْتي|rfi2ti}. Ça évite les malentendus.
+# phrases
+L > Il y a beaucoup de gens ici. > في|fi|il y a ; ناس كْتير|nes ktir|beaucoup de gens ; هَوْن.|hon|ici
+K > Cet homme est mon voisin. > هَيْدا الزَّلَمِة|hayda el zalameh|cet homme ; جاري.|jari|mon voisin
+L > C'est un jeune homme sympathique. > هَيْدا شَبّ|hayda shabb|c'est un jeune homme ; مَهْضوم.|mahdoum|sympathique
+K > Je suis sorti avec mon ami. > ضْهَرِت|d-haret|je suis sorti ; مَعَ رْفيقي.|ma3 rfi2i|avec mon ami
+L > Il a une petite amie ? > عِنْدو|3endo|il a ; صاحْبِة؟|sa7beh?|une petite amie
+K > Le propriétaire est chez lui. > صاحِب البَيْت|sa7eb el bet|le propriétaire ; مَوْجود.|mawjoud|présent
+L > Mes voisins sont gentils. > جيراني|jirani|mes voisins ; لُطَفا.|loutafa|gentils
+K > Mon professeur est libanais. > إسْتاذي|estezi|mon professeur ; لِبْناني.|lebneni|libanais
+L > Je suis étudiante à l'université. > أنا طالْبِة|ana talbeh|je suis étudiante ; بِالجامْعَة.|bel jem3a|à l'université
+K > Je suis employé dans une banque. > أنا مْوَظَّف|ana mwazzaf|je suis employé ; بِبَنْك.|b bank|dans une banque
+L > Le patron est très occupé. > المُدير|el moudir|le patron ; مَشْغول|mashghoul|occupé ; كْتير.|ktir|très
+K > Mon oncle est médecin. > عَمّي|3ammi|mon oncle ; حَكيم.|7akim|médecin
+L > Tu es étranger ? > إنْتَ|enta|toi ; أجْنَبي؟|ajnabi?|étranger
+K > Elle est douée en arabe. > هِيِّ شاطْرَة|hiyye shatra|elle est douée ; بِالعَرَبي.|bel 3arabi|en arabe
+L > Ce type parle beaucoup. > هَيْدا الشَّخِص|hayda el shakhes|cette personne ; بْيِحْكي كْتير.|bye7ki ktir|parle beaucoup
+# dialogue
+K > Qui est ce jeune homme ? > مين|min|qui ; هَيْدا الشَّبّ؟|hayda el shabb?|ce jeune homme
+L > C'est mon ami de l'université. > هَيْدا رْفيقي|hayda rfi2i|c'est mon ami ; مِن الجامْعَة.|men el jem3a|de l'université
+K > Ton ami, ou ton petit ami ? > رْفيقِك|rfi2ik|ton ami ; أو صاحْبِك؟|aw sa7bik?|ou ton petit ami
+L > Mon ami, c'est tout ! Il est très doué. > رْفيقي وبَسّ!|rfi2i w bas!|mon ami, c'est tout ; هُوِّ شاطِر|huwwe shater|il est doué ; كْتير.|ktir|très
+K > D'accord, d'accord, je te crois ! > طَيِّب، طَيِّب،|tayyeb, tayyeb,|d'accord, d'accord ; مْصَدّقِك!|msadd2ik!|je te crois
