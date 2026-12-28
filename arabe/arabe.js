@@ -23,6 +23,30 @@ window.GeopoArabe = (() => {
     return `${Math.floor(s / 60)}:${deux(s % 60)}`;
   }
 
+  // Les leçons ne notent pas les voyelles devant ا, و et ي (كان). On les écrit à l'affichage (كَان).
+  function voyelles(ar) {
+    const marque = /[\u064b-\u0652]/;
+    return ar.replace(/[\u0621-\u0652]+/g, mot => {
+      let res = '';
+      for (let i = 0; i < mot.length; i++) {
+        const c = mot[i], double = mot[i + 1] === 'ّ';
+        res += c;
+        if (marque.test(c) || 'اىآةؤئ'.includes(c)) continue;
+        const j = double ? i + 2 : i + 1, s = mot[j], apres = mot[j + 1] || '';
+        if (double) { res += 'ّ'; i++; }
+        if (marque.test(s || '')) continue;
+        if (c === 'ل' && /^[وبك]?[\u064b-\u0652]?ا$/.test(mot.slice(0, i)) && s !== 'ا') continue; // article ال
+        if (c === 'و' && !double && s === 'ا' && j === mot.length - 1) continue; // pluriel en وا
+        if (s === 'ا' || s === 'ى' || (double && s === 'أ')) res += 'َ';
+        else if (s === 'و' && !marque.test(apres)) res += 'ُ';
+        else if (s === 'ي' && !marque.test(apres)) res += 'ِ';
+        else if (c === 'أ' && s) res += 'َ';
+        else if (c === 'إ') res += 'ِ';
+      }
+      return res;
+    });
+  }
+
   async function afficher(arg) {
     if (!cours) {
       try {
@@ -37,7 +61,15 @@ window.GeopoArabe = (() => {
       dessinerProgramme();
     }
     const ep = cours.find(e => e.num === Number(arg));
-    $('ar-programme').hidden = !!ep;
+    const lexique = arg === 'lexique';
+    $('ar-programme').hidden = !!ep || lexique;
+    $('ar-lexique').hidden = !lexique;
+    $('ar-onglets').hidden = !!ep;
+    [...$('ar-onglets').children].forEach(a => {
+      if ((a.hash === '#arabe/lexique') === lexique) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    if (lexique && !$('ar-themes').childElementCount) dessinerLexique();
     $('ar-episode').hidden = !ep;
     if (ep && ep !== courant) await ouvrir(ep);
   }
@@ -57,9 +89,61 @@ window.GeopoArabe = (() => {
     });
   }
 
+  // Tous les mots du cours, par thème : français, arabe vocalisé, prononciation.
+  function dessinerLexique() {
+    const themes = new Map();
+    cours.forEach(ep => {
+      if (!themes.has(ep.theme)) themes.set(ep.theme, new Map());
+      ep.mots.forEach(m => { if (!themes.get(ep.theme).has(m.ar)) themes.get(ep.theme).set(m.ar, m); });
+    });
+    const variantes = (cls, texte) => {
+      const td = el('td', cls);
+      td.append(...texte.split(' / ').map(v => el('span', null, v)));
+      return td;
+    };
+    themes.forEach((mots, theme) => {
+      const bloc = el('section', 'lex-theme'), table = el('table', 'lex'), tete = el('tr'), corps = el('tbody');
+      ['Français', 'Arabe', 'Phonétique'].forEach(t => { const th = el('th', null, t); th.scope = 'col'; tete.append(th); });
+      mots.forEach(m => {
+        const tr = el('tr'), ar = variantes('ar', voyelles(m.ar));
+        ar.lang = 'apc';
+        tr.dataset.cherche = simple(`${m.fr} ${m.pr} ${m.ar}`);
+        tr.append(el('td', 'fr', m.fr), ar, variantes('pr', m.pr));
+        corps.append(tr);
+      });
+      const thead = el('thead');
+      thead.append(tete);
+      table.append(thead, corps);
+      const titre = el('h2', 'ar-theme', theme);
+      bloc.append(titre, table);
+      $('ar-mots').append(bloc);
+      const puce = el('button', null, theme);
+      puce.type = 'button';
+      puce.addEventListener('click', () => {
+        $('ar-cherche').value = '';
+        filtrer();
+        bloc.scrollIntoView({ block: 'start' });
+      });
+      $('ar-themes').append(puce);
+    });
+  }
+  // Sans accents ni voyelles arabes, pour chercher « ete » ou « كتاب ».
+  const simple = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655]/g, '').toLowerCase();
+  function filtrer() {
+    const q = simple($('ar-cherche').value.trim());
+    let trouve = false;
+    $('ar-mots').querySelectorAll('.lex-theme').forEach(bloc => {
+      let n = 0;
+      bloc.querySelectorAll('tbody tr').forEach(tr => { tr.hidden = !tr.dataset.cherche.includes(q); if (!tr.hidden) n++; });
+      bloc.hidden = !n;
+      trouve = trouve || n > 0;
+    });
+    $('ar-rien').hidden = trouve;
+  }
+
   function ligne(m, cls, qui) {
     const b = el(m.t == null ? 'div' : 'button', 'ar-ligne ' + cls);
-    const ar = el('span', 'ar', m.ar);
+    const ar = el('span', 'ar', voyelles(m.ar));
     ar.lang = 'apc';
     b.append(ar, el('span', 'pr', (qui ? qui + ' : ' : '') + m.pr), el('span', 'fr', m.fr));
     if (m.mots) b.append(el('span', 'mam', m.mots.map(x => `${x.pr} = ${x.fr}`).join(' · ')));
@@ -163,6 +247,7 @@ window.GeopoArabe = (() => {
     peindre.derniere = active;
   }
 
+  $('ar-cherche').addEventListener('input', filtrer);
   $('ar-jouer').addEventListener('click', () => (audio.paused ? jouer() : audio.pause()));
   $('ar-recul').addEventListener('click', () => aller(position - 10));
   $('ar-avance').addEventListener('click', () => aller(position + 10));

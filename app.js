@@ -3,7 +3,7 @@ const tabs = document.querySelectorAll('.tabbar a');
 const title = document.getElementById('page-title');
 const COURS = window.GEOPO_COURS || [];
 
-// Routes: #carte, #carte/<pays>, #marches, #base, #podcast, #arabe, #arabe/<épisode>, #cours/<id>
+// Routes: #carte, #carte/<pays>, #marches, #base, #podcast, #arabe, #arabe/<épisode>, #arabe/lexique, #cours/<id>
 function show() {
   const hash = (location.hash || '#carte').slice(1);
   const [route, arg] = hash.split('/');
