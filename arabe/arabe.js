@@ -69,7 +69,7 @@ window.GeopoArabe = (() => {
       if ((a.hash === '#arabe/lexique') === lexique) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    if (lexique && !$('ar-themes').childElementCount) dessinerLexique();
+    if (lexique && !$('ar-mots').childElementCount) dessinerLexique();
     $('ar-episode').hidden = !ep;
     if (ep && ep !== courant) await ouvrir(ep);
   }
@@ -92,53 +92,88 @@ window.GeopoArabe = (() => {
     });
   }
 
-  // Tous les mots du cours, par thème : français, arabe vocalisé, prononciation.
+  // Tous les mots du cours, dans des thèmes à ouvrir : français, arabe vocalisé (à toucher pour l'écouter), prononciation.
   function dessinerLexique() {
     const themes = new Map();
     cours.forEach(ep => {
-      if (!themes.has(ep.theme)) themes.set(ep.theme, new Map());
-      ep.mots.forEach(m => { if (!themes.get(ep.theme).has(m.ar)) themes.get(ep.theme).set(m.ar, m); });
+      if (!themes.has(ep.theme)) themes.set(ep.theme, []);
+      themes.get(ep.theme).push(ep);
     });
-    const variantes = (cls, texte) => {
-      const td = el('td', cls);
-      td.append(...texte.split(' / ').map(v => el('span', null, v)));
-      return td;
-    };
-    themes.forEach((mots, theme) => {
-      const bloc = el('section', 'lex-theme'), table = el('table', 'lex'), tete = el('tr'), corps = el('tbody');
+    themes.forEach((episodes, theme) => {
+      const bloc = el('details', 'card lex-theme'), titre = el('summary'), table = el('table', 'lex'), tete = el('tr'), thead = el('thead');
       ['Français', 'Arabe', 'Phonétique'].forEach(t => { const th = el('th', null, t); th.scope = 'col'; tete.append(th); });
-      mots.forEach(m => {
-        const tr = el('tr'), ar = variantes('ar', voyelles(m.ar));
-        ar.lang = 'apc';
-        tr.dataset.cherche = simple(`${m.fr} ${m.pr} ${m.ar}`);
-        tr.append(el('td', 'fr', m.fr), ar, variantes('pr', m.pr));
-        corps.append(tr);
-      });
-      const thead = el('thead');
       thead.append(tete);
-      table.append(thead, corps);
-      const titre = el('h2', 'ar-theme', theme);
+      table.append(thead);
+      const vus = new Set();
+      episodes.forEach(ep => {
+        const corps = el('tbody'), sousTitre = el('tr', 'lex-titre'), th = el('th', null, ep.titre);
+        th.colSpan = 3;
+        th.scope = 'rowgroup';
+        sousTitre.append(th);
+        corps.append(sousTitre);
+        ep.mots.forEach((m, i) => {
+          if (vus.has(m.ar)) return;
+          vus.add(m.ar);
+          const tr = el('tr', 'lex-mot'), ar = el('td', 'ar'), pr = el('td', 'pr');
+          ar.lang = 'apc';
+          m.ar.split(' / ').forEach((v, k) => ar.append(ep.duree ? motParle(voyelles(v), `${deux(ep.num)}-${i}-${k}`) : el('span', null, voyelles(v))));
+          pr.append(...m.pr.split(' / ').map(v => el('span', null, v)));
+          tr.dataset.cherche = simple(`${m.fr} ${m.pr} ${m.ar}`);
+          tr.append(el('td', 'fr', m.fr), ar, pr);
+          corps.append(tr);
+        });
+        table.append(corps);
+      });
+      titre.append(el('strong', null, theme), el('span', 'small', `${vus.size} mots`));
       bloc.append(titre, table);
       $('ar-mots').append(bloc);
-      const puce = el('button', null, theme);
-      puce.type = 'button';
-      puce.addEventListener('click', () => {
-        $('ar-cherche').value = '';
-        filtrer();
-        bloc.scrollIntoView({ block: 'start' });
-      });
-      $('ar-themes').append(puce);
     });
   }
+
+  // Prononciation d'un mot à vitesse normale. Un seul lecteur : un nouveau mot coupe le précédent.
+  const voix = new Audio();
+  let motActif = null;
+  function finMot() {
+    if (motActif) motActif.classList.remove('actif');
+    motActif = null;
+  }
+  function motParle(texte, son) {
+    const b = el('button', null, texte);
+    b.type = 'button';
+    b.addEventListener('click', () => {
+      finMot();
+      motActif = b;
+      b.classList.add('actif');
+      $('ar-son-erreur').textContent = '';
+      voix.src = `arabe/mots/${son}.mp3`;
+      voix.play().catch(err => {
+        if (err.name === 'AbortError') return;
+        finMot();
+        $('ar-son-erreur').textContent = "Le mot n'a pas pu être lu. Vérifie ta connexion puis réessaie.";
+      });
+    });
+    return b;
+  }
+  voix.addEventListener('ended', finMot);
+  voix.addEventListener('play', () => document.dispatchEvent(new CustomEvent('geopo-lecture', { detail: voix })));
+  document.addEventListener('geopo-lecture', e => { if (e.detail !== voix) { voix.pause(); finMot(); } });
+
   // Sans accents ni voyelles arabes, pour chercher « ete » ou « كتاب ».
   const simple = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655]/g, '').toLowerCase();
+  // Pendant une recherche, les thèmes qui contiennent le mot s'ouvrent ; ils se referment quand on l'efface.
   function filtrer() {
     const q = simple($('ar-cherche').value.trim());
     let trouve = false;
     $('ar-mots').querySelectorAll('.lex-theme').forEach(bloc => {
       let n = 0;
-      bloc.querySelectorAll('tbody tr').forEach(tr => { tr.hidden = !tr.dataset.cherche.includes(q); if (!tr.hidden) n++; });
+      bloc.querySelectorAll('tbody').forEach(corps => {
+        let ici = 0;
+        corps.querySelectorAll('.lex-mot').forEach(tr => { tr.hidden = !tr.dataset.cherche.includes(q); if (!tr.hidden) ici++; });
+        corps.hidden = !ici;
+        n += ici;
+      });
       bloc.hidden = !n;
+      bloc.open = q !== '' && n > 0;
       trouve = trouve || n > 0;
     });
     $('ar-rien').hidden = trouve;

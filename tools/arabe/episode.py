@@ -1,7 +1,7 @@
 """Assemble les épisodes d'arabe et met à jour la page. Usage : episode.py 1 2 3 (sans numéro : seulement la liste des épisodes)
 
 À lancer après voix_arabe.py. La narration en français est dite par Piper (voix SIWIS).
-Crée arabe/episodes/NN.mp3 et NN.json, puis arabe/cours.json et la version du cache dans sw.js.
+Crée arabe/episodes/NN.mp3 et NN.json, arabe/mots/NN-*.mp3 (lexique), puis arabe/cours.json et la version du cache dans sw.js.
 """
 import hashlib
 import json
@@ -74,6 +74,25 @@ def arabe(qui, ar, lent=False):
     return propre(*sf.read(source, dtype='float32'))
 
 
+def meilleure_voix(qui, ar):
+    """Mot mal dit par une voix et bien dit par l'autre : on prend l'autre."""
+    autre = 'K' if qui == 'L' else 'L'
+    return autre if fichier(autre, ar).exists() and note(qui, ar) < .7 < note(autre, ar) else qui
+
+
+def mots_du_lexique(num, mots):
+    """Un petit fichier par mot, à vitesse normale : arabe/mots/<épisode>-<mot>-<variante>.mp3."""
+    dossier = RACINE / 'arabe' / 'mots'
+    dossier.mkdir(parents=True, exist_ok=True)
+    for vieux in dossier.glob(f'{num:02d}-*.mp3'):
+        vieux.unlink()
+    for i, m in enumerate(mots):
+        for k, v in enumerate(variantes(m['ar'])):
+            x = arabe(meilleure_voix('K', v), v)
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'volume=6dB,alimiter=limit=.9:level=0',
+                            '-b:a', '48k', dossier / f'{num:02d}-{i}-{k}.mp3'], input=x.tobytes(), check=True)
+
+
 class Piste:
     def __init__(self):
         self.sons, self.n, self.chapitres = [], 0, []
@@ -101,14 +120,7 @@ class Piste:
 
     def ar(self, qui, ar, apres=.5, lent=False):
         for v in variantes(ar):
-            # Mot mal dit par une voix et bien dit par l'autre : on prend l'autre.
-            autre = 'K' if qui == 'L' else 'L'
-            if fichier(autre, v).exists() and note(qui, v) < .7 < note(autre, v):
-                qui_dit = autre
-            else:
-                qui_dit = qui
-            x = arabe(qui_dit, v, lent)
-            self.son(x)
+            self.son(arabe(meilleure_voix(qui, v), v, lent))
             self.silence(.45)
         self.silence(max(0, apres - .45))
 
@@ -168,6 +180,7 @@ def assemble(ep):
     sf.write(wav, np.concatenate(p.sons), SR)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '1', '-b:a', '48k',
                     '-metadata', f"title={ep['titre']}", '-metadata', 'artist=Geopo', dossier / f'{num:02d}.mp3'], check=True)
+    mots_du_lexique(num, mots)
     astuce = re.sub(r'\{([^|}]+)\|([^}]+)\}', r'\2 (\1)', l['astuce']).replace('Une astuce avant les phrases. ', '')
     ecrit(dossier / f'{num:02d}.json', {'duree': round(p.n / SR), 'chapitres': p.chapitres, 'mots': mots, 'astuce': astuce,
                                         'phrases': phrases, 'dialogue': l['dialogue']})
