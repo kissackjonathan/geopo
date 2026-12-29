@@ -64,7 +64,9 @@ jobs:
           python tools/arabe/episode.py ${{ matrix.numero }}
           mkdir sortie
           n=$(printf '%02d' ${{ matrix.numero }})
+          mkdir sortie/mots
           cp arabe/episodes/$n.mp3 arabe/episodes/$n.json sortie/
+          cp arabe/mots/$n-*.mp3 sortie/mots/
           python tools/arabe/voix_arabe.py ${{ matrix.numero }} | grep '^  épisode' > sortie/$n.bilan || true
       - uses: actions/upload-artifact@v4
         with:
@@ -93,6 +95,8 @@ jobs:
             git fetch -q origin ${{ github.ref_name }}
             git reset -q --hard FETCH_HEAD
             cp /tmp/sortie/*.mp3 /tmp/sortie/*.json arabe/episodes/
+            for m in /tmp/sortie/*.mp3; do rm -f arabe/mots/$(basename $m .mp3)-*.mp3; done
+            cp /tmp/sortie/mots/*.mp3 arabe/mots/
             cat /tmp/sortie/*.bilan >> tools/arabe/bilan.txt
             python tools/arabe/episode.py
             git add arabe tools/arabe/bilan.txt sw.js
