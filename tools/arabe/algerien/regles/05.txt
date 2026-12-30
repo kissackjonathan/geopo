@@ -1,0 +1,47 @@
+titre: Dire non
+resume: Le mot entouré par ma et sh, et le petit mot mashi.
+# Ma … sh
+On met {ما|ma} devant le verbe et le son sh à la fin.
+ما نَعْرَفْش | ma na3refsh | je ne sais pas
+ما نَقْدَرْش | ma ne9dersh | je ne peux pas
+ما فْهَمْتْش | ma fhemtsh | je n'ai pas compris
+ما جاش | ma jash | il n'est pas venu
+ما رانيش | ma ranish | je ne suis pas
+ما عَنْديش | ma 3andish | je n'ai pas
+# Mashi
+Devant un nom ou un adjectif, on dit {ماشي|mashi} : {ماشي غالي|mashi ghali}, pas cher. {ماشي أنا|mashi ana}, ce n'est pas moi.
+# Sans le sh
+Quand il y a déjà un autre mot négatif, le sh tombe : {ما عَنْدي والو|ma 3andi walou}, je n'ai rien. {ما شُفْت حَتّى واحَد|ma shoft 7atta wa7ed}, je n'ai vu personne.
+# Interdire
+Pareil, avec « tu » : {ما تْروحْش|ma trou7sh}, n'y va pas. {ما تْخافْش|ma tkhafsh}, n'aie pas peur.
+# test
+? Comment dit-on « je ne sais pas » ?
++ ما نَعْرَفْش (ma na3refsh)
+- نَعْرَف (na3ref)
+- ما نَقْدَرْش (ma ne9dersh)
+- ماشي أنا (mashi ana)
+! ma devant, sh derrière.
+? « Pas cher » se dit…
++ ماشي غالي (mashi ghali)
+- ما غاليش (ma ghalish)
+- غالي بَزّاف (ghali bezzaf)
+- ما عَنْديش (ma 3andish)
+! Devant un adjectif, on utilise mashi.
+? ما فْهَمْتْش (ma fhemtsh) veut dire…
++ je n'ai pas compris
+- je ne parle pas
+- je comprends
+- il ne vient pas
+! fhemt, j'ai compris, entouré par ma et sh.
+? ما عَنْدي والو (ma 3andi walou) veut dire…
++ je n'ai rien
+- j'ai tout
+- je n'ai vu personne
+- je ne suis pas là
+! walou = rien. Avec lui, le sh disparaît.
+? ما تْروحْش (ma trou7sh) veut dire…
++ n'y va pas
+- je n'y vais pas
+- il n'y va pas
+- vas-y
+! trou7, tu vas, entouré par ma et sh.

@@ -5,7 +5,7 @@ const COURS = window.GEOPO_COURS || [];
 const FAMILLES = window.GEOPO_FAMILLES || [];
 const familleDe = cours => FAMILLES.find(f => f.famille === cours.famille);
 
-// Routes: #carte, #carte/<pays>, #marches, #base, #base/<catégorie>, #podcast, #podcast/<épisode>, #arabe, #arabe/<épisode>, #arabe/lexique, #arabe/cours, #arabe/regles-<n>, #cours/<id>
+// Routes: #carte, #carte/<pays>, #marches, #base, #base/<catégorie>, #podcast, #podcast/<épisode>, #arabe, #arabe/<épisode>, #arabe/lexique, #arabe/cours, #arabe/regles-<n>, #arabe/algerien, #arabe/dz-<page>, #cours/<id>
 function show() {
   const hash = (location.hash || '#carte').slice(1);
   const [route, arg] = hash.split('/');

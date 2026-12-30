@@ -1,0 +1,50 @@
+titre: Être, être en train de, et le futur
+resume: Rani, rak, rah : un seul outil pour « je suis » et « je suis en train de ».
+# Rani : je suis, en ce moment
+راني | rani | je suis
+راك | rak | tu es, à un homme
+راكي | raki | tu es, à une femme
+راه | rah | il est
+راهي | rahi | elle est
+رانا | rana | nous sommes
+راكُم | rakom | vous êtes
+راهُم | rahom | ils sont
+On l'utilise pour un lieu ou un état : {راني في الدّار|rani feddar}, je suis à la maison. {راك عَيّان|rak 3eyyan}, tu es fatigué.
+# En train de
+Il suffit d'ajouter le présent : {راني نَخْدَم|rani nekhdem}, je suis en train de travailler. {واش راك تْدير؟|wesh rak tdir?}, qu'est-ce que tu es en train de faire ?
+# Le futur
+- Le plus simple : le présent avec un mot de temps. {غُدْوَة نْروح|ghodwa nrou7}, demain j'irai.
+- Avec {رايَح|raye7}, au féminin {رايْحَة|ray7a}, comme « je vais » en français : {راني رايَح نَخْدَم|rani raye7 nekhdem}, je vais travailler.
+# Être au passé
+{كُنْت|kont}, j'étais. {كان|kan}, il était. {كُنْت في الدّار|kont feddar}, j'étais à la maison.
+# test
+? Comment dit-on « je suis à la maison » ?
++ راني في الدّار (rani feddar)
+- راك في الدّار (rak feddar)
+- راه في الدّار (rah feddar)
+- كُنْت في الدّار (kont feddar)
+! rani = je suis, en ce moment.
+? راني نَخْدَم (rani nekhdem) veut dire…
++ je suis en train de travailler
+- j'ai travaillé
+- il travaille
+- je ne travaille pas
+! rani + présent = en train de.
+? « Elle est » se dit…
++ راهي (rahi)
+- راكي (raki)
+- راه (rah)
+- راهُم (rahom)
+! raki = tu es, à une femme ; rahi = elle est.
+? Comment dire simplement « demain j'irai » ?
++ غُدْوَة نْروح (ghodwa nrou7)
+- البارَح رُحْت (el bare7 ro7t)
+- دُرْك نْروح (dork nrou7)
+- غُدْوَة رُحْت (ghodwa ro7t)
+! Le présent et un mot de temps suffisent.
+? كُنْت (kont) veut dire…
++ j'étais
+- je serai
+- je suis
+- ils sont
+! C'est « être » au passé.

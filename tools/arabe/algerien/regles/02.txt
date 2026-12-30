@@ -1,0 +1,55 @@
+titre: Le verbe au présent
+resume: Je, tu, il, nous : les petites lettres du début, sans le b libanais.
+# La recette
+On garde le cœur du verbe et on change le début. Pas de b comme au Liban. La grande différence : je commence par n.
+نَخْدَم | nekhdem | je travaille
+تَخْدَم | tekhdem | tu travailles, à un homme
+تْخَدْمي | tkhedmi | tu travailles, à une femme
+يَخْدَم | yekhdem | il travaille
+تَخْدَم | tekhdem | elle travaille
+نْخَدْمو | nkhedmou | nous travaillons
+تْخَدْمو | tkhedmou | vous travaillez
+يْخَدْمو | ykhedmou | ils travaillent
+# Je et nous
+Les deux commencent par n. Ce qui les sépare, c'est le ou à la fin : {نْروح|nrou7}, je vais. {نْروحو|nrou7ou}, nous allons.
+# Un verbe court : aller
+نْروح | nrou7 | je vais
+تْروح | trou7 | tu vas, à un homme, ou elle va
+تْروحي | trou7i | tu vas, à une femme
+يْروح | yrou7 | il va
+نْروحو | nrou7ou | nous allons
+تْروحو | trou7ou | vous allez
+يْروحو | yrou7ou | ils vont
+# Deux verbes à la suite
+On met simplement les deux verbes à la même personne : {نْحَبّ نْروح|n7ebb nrou7}, je veux aller. {تْحَبّ تْروح|t7ebb trou7}, tu veux aller. {لازَم نَخْدَم|lazem nekhdem}, il faut que je travaille.
+# test
+? Comment dit-on « je vais » ?
++ نْروح (nrou7)
+- يْروح (yrou7)
+- تْروح (trou7)
+- نْروحو (nrou7ou)
+! En algérien, je commence par n.
+? نْروحو (nrou7ou) veut dire…
++ nous allons
+- je vais
+- ils vont
+- vous allez
+! n au début et ou à la fin : c'est nous.
+? تْخَدْمي (tkhedmi), à qui parle-t-on ?
++ À une femme
+- À un homme
+- À un groupe
+- On parle de lui
+! Le i de la fin marque le féminin de « tu ».
+? Comment dit-on « ils travaillent » ?
++ يْخَدْمو (ykhedmou)
+- يَخْدَم (yekhdem)
+- نْخَدْمو (nkhedmou)
+- تَخْدَم (tekhdem)
+! y pour « il », et ou pour le pluriel.
+? Quelle phrase veut dire « je veux aller » ?
++ نْحَبّ نْروح (n7ebb nrou7)
+- نْحَبّ يْروح (n7ebb yrou7)
+- تْحَبّ تْروح (t7ebb trou7)
+- يْحَبّ يْروح (y7ebb yrou7)
+! Les deux verbes se mettent à la personne « je ».

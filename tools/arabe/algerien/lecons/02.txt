@@ -1,0 +1,16 @@
+intro: Épisode deux de l'algérien. On apprend à dire moi, toi, il y a, et j'ai. Répète à voix haute pendant les silences.
+astuce: Une astuce avant les phrases. Pour dire non, on entoure le mot : ma devant, et sh derrière. {عَنْدي|3andi}, j'ai. {ما عَنْديش|ma 3andish}, je n'ai pas. Et {كايَن|kayen}, il y a, devient {ماكانْش|makansh}, il n'y a pas.
+# phrases
+K > Je suis à la maison. > راني|rani|je suis ; في الدّار.|feddar|à la maison
+L > Toi, tu es algérien ? > نْتا|nta|toi ; جَزايْري؟|jazayri?|algérien
+K > Celui-ci, c'est mon ami. > هادا|hada|celui-ci ; صاحْبي.|sa7bi|mon ami
+L > J'ai un frère et une sœur. > عَنْدي|3andi|j'ai ; خو|khou|un frère ; و خْت.|w kht|et une sœur
+K > Je n'ai pas de voiture. > ما عَنْديش|ma 3andish|je n'ai pas ; طوموبيل.|tomobil|de voiture
+L > Il y a du café, il n'y a pas de pain. > كايَن|kayen|il y a ; القَهْوَة،|el 9ahwa,|le café ; ماكانْش|makansh|il n'y a pas ; الخُبْز.|el khobz|le pain
+K > Cette maison est à moi. > هاد الدّار|had eddar|cette maison ; تاعي.|ta3i|à moi
+L > Nous, nous sommes d'Alger. > حْنا|7na|nous ; مِن الدّْزاير.|men dzayer|d'Alger, ou d'Algérie
+# dialogue
+L > Karim, tu as du café ? > كَريم،|Karim,| ; عَنْدَك|3andek|tu as ; القَهْوَة؟|el 9ahwa?|du café
+K > Non, je n'en ai pas. Il y a de l'eau. > لا،|la,|non ; ما عَنْديش.|ma 3andish.|je n'ai pas ; كايَن|kayen|il y a ; الما.|el ma|de l'eau
+L > Celui-là, c'est qui ? > هاداك|hadak|celui-là ; شْكون؟|shkoun?|qui
+K > C'est mon frère. Lui, il est à la maison avec nous. > هاداك|hadak|celui-là ; خويا.|khouya.|mon frère ; هُوَ|houwa|lui ; في الدّار|feddar|à la maison ; مْعانا.|m3ana|avec nous

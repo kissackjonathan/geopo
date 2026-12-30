@@ -1,0 +1,16 @@
+intro: Épisode cinq. D'autres verbes de tous les jours : manger, boire, travailler, dormir, acheter.
+astuce: Une astuce avant les phrases. Au passé, je finit par un t. {خْدَمْت|khdemt}, j'ai travaillé. {خْدَم|khdem}, il a travaillé. {خَدْمَت|khedmet}, elle a travaillé. {خَدْمو|khedmou}, ils ont travaillé.
+# phrases
+K > J'ai mangé chez ma mère. > كْليت|klit|j'ai mangé ; عَنْد يَمّا.|3and yemma|chez ma mère
+L > Je travaille tous les jours. > نَخْدَم|nekhdem|je travaille ; كُلّ يوم.|koll youm|tous les jours
+K > J'habite à Alger. > نَسْكُن|neskon|j'habite ; في الدّْزاير.|fi dzayer|à Alger
+L > J'ai bien dormi hier. > رْقَدْت|r9edt|j'ai dormi ; مْليح|mli7|bien ; البارَح.|el bare7|hier
+K > Je veux acheter du pain. > نْحَبّ|n7ebb|je veux ; نَشْري|neshri|acheter ; الخُبْز.|el khobz|du pain
+L > Attends-moi un peu. > سْتَنّاني|stennani|attends-moi ; شْوِيَّة.|shwiya|un peu
+K > Je cherche une maison. > راني نْحَوَّس|rani n7awwes|je suis en train de chercher ; عْلى دار.|3la dar|une maison
+L > J'ai payé le café. > خَلَّصْت|khallest|j'ai payé ; القَهْوَة.|el 9ahwa|le café
+# dialogue
+K > Qu'est-ce que tu as fait hier ? > واش|wesh|quoi ; دَرْتي|derti|tu as fait, à une femme ; البارَح؟|el bare7?|hier
+L > J'ai travaillé, et après j'ai mangé avec mon amie. > خْدَمْت،|khdemt,|j'ai travaillé ; و مْبَعْد|w mbe3d|et après ; كْليت|klit|j'ai mangé ; مْعَ صاحَبْتي.|m3a sa7ebti|avec mon amie
+K > Et qui a payé ? > و شْكون|w shkoun|et qui ; خَلَّص؟|khalles?|a payé
+L > Moi ! Et toi, tu as dormi ? > أنا!|ana!|moi ; و نْتا،|w nta,|et toi ; رْقَدْت؟|r9edt?|tu as dormi

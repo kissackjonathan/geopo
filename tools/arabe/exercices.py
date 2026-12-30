@@ -11,11 +11,11 @@ import re
 import subprocess
 import sys
 
-from commun import ICI, RACINE, programme
+from commun import PAGE, TEXTES, programme
 from episode import SR, arabe, ecrit, meilleure_voix
 from voix_arabe import bilan, fabriquer, variantes
 
-SONS = RACINE / 'arabe' / 'sons'
+SONS = PAGE / 'sons'
 PAR_SERIE = 8  # phrases seules réunies dans un même exercice
 episodes = programme()
 deja = {v: f"mots/{e['num']:02d}-{i}-{k}" for e in reversed(episodes) for i, m in enumerate(e['mots']) for k, v in enumerate(variantes(m['ar']))}
@@ -62,7 +62,7 @@ def verifie(titre, questions):
 def lexique():
     themes = []
     connus = {m['ar'] for e in episodes for m in e['mots']}
-    for t in (ICI / 'lexique.txt').read_text().splitlines()[1:]:
+    for t in (TEXTES / 'lexique.txt').read_text().splitlines()[1:]:
         if t.startswith('## '):
             themes.append({'theme': t[3:], 'mots': []})
         elif t:
@@ -99,7 +99,7 @@ def regle(chemin):
 def exercices(nom):
     """Les phrases seules (un seul texte, une seule question) sont réunies en séries."""
     liste, niveau = [], ''
-    for t in (ICI / nom).read_text().splitlines()[1:]:
+    for t in (TEXTES / nom).read_text().splitlines()[1:]:
         if t.startswith('## '):
             niveau = t[3:].split('. ')[1]
         elif t.startswith('# '):
@@ -123,7 +123,7 @@ def exercices(nom):
 
 
 def tout():
-    return {'lexique': lexique(), 'regles': [regle(f) for f in sorted((ICI / 'regles').glob('*.txt'))],
+    return {'lexique': lexique(), 'regles': [regle(f) for f in sorted((TEXTES / 'regles').glob('*.txt'))],
             'lecture': exercices('lecture.txt'), 'ecoute': exercices('ecoute.txt')}
 
 
@@ -147,7 +147,7 @@ if __name__ == '__main__':
         for f in SONS.glob('*.mp3'):
             if f.stem not in voulus:
                 f.unlink()
-        ecrit(RACINE / 'arabe' / 'exercices.json', contenu)
+        ecrit(PAGE / 'exercices.json', contenu)
         faits = sum((SONS / f'{n}.mp3').exists() for n in voulus)
         print(f"{sum(len(t['mots']) for t in contenu['lexique'])} mots, {len(contenu['regles'])} cours, {len(contenu['lecture'])} lectures, "
               f"{len(contenu['ecoute'])} écoutes, {faits}/{len(voulus)} sons")

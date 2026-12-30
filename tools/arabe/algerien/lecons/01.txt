@@ -1,0 +1,16 @@
+intro: Bienvenue au cours d'algérien, la darija. Aujourd'hui, on se salue. D'abord les mots, ensuite des phrases, puis un petit test. Répète à voix haute pendant les silences.
+astuce: Une astuce avant les phrases. Le mot {راك|rak} veut dire tu es, en ce moment. À une femme, on dit {راكي|raki}. Et {صَحّا|sa77a} sert à tout : merci, d'accord, ça marche.
+# phrases
+K > Salut, ça va ? > سَلام،|salam,|salut ; واش راكي؟|wesh raki?|comment ça va, à une femme
+L > Ça va bien, Dieu merci. > لاباس،|labas,|ça va ; الحَمْدُ لله.|el 7amdoullah|Dieu merci
+L > Et toi, ça va ? > و نْتا،|w nta,|et toi ; واش راك؟|wesh rak?|comment ça va, à un homme
+K > Je m'appelle Karim. > اسْمي|esmi|mon nom ; كَريم.|Karim|
+L > Excuse-moi, comment tu t'appelles ? > سْمَحْلي،|sma7li,|excuse-moi ; واش اسْمَك؟|wesh esmek?|comment tu t'appelles
+K > Un café, s'il te plaît. > قَهْوَة،|9ahwa,|un café ; مِن فَضْلَك.|men fadlek|s'il te plaît
+L > Non, merci mon frère. > لا،|la,|non ; صَحّا|sa77a|merci ; خويا.|khouya|mon frère
+K > Merci beaucoup, au revoir. > بارَك الله فيك،|barak allah fik,|merci beaucoup ; بْقاي عْلى خير.|b9ay 3la khir|au revoir, à une femme
+# dialogue
+K > Salut ! Ça va ? > سَلام!|salam!|salut ; واش راكي؟|wesh raki?|comment ça va
+L > Ça va, merci. Et toi ? > لاباس،|labas,|ça va ; صَحّا.|sa77a.|merci ; و نْتا؟|w nta?|et toi
+K > Dieu merci. Comment tu t'appelles ? > الحَمْدُ لله.|el 7amdoullah.|Dieu merci ; واش اسْمَك؟|wesh esmek?|comment tu t'appelles
+L > Je m'appelle Layla. Au revoir, mon frère ! > اسْمي|esmi|mon nom ; لَيْلى.|Layla.| ; بْقا عْلى خير|b9a 3la khir|au revoir ; خويا!|khouya!|mon frère

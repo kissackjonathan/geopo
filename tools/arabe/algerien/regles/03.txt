@@ -1,0 +1,47 @@
+titre: Le passé
+resume: Au passé, tout se joue à la fin du verbe.
+# La recette
+On part de « il », la forme la plus simple, et on ajoute une fin.
+خْدَم | khdem | il a travaillé
+خَدْمَت | khedmet | elle a travaillé
+خْدَمْت | khdemt | j'ai travaillé, ou tu as travaillé, à un homme
+خْدَمْتي | khdemti | tu as travaillé, à une femme
+خْدَمْنا | khdemna | nous avons travaillé
+خْدَمْتو | khdemtou | vous avez travaillé
+خَدْمو | khedmou | ils ont travaillé
+« J'ai » et « tu as », à un homme, ont la même forme. Le reste de la phrase te dit qui parle.
+# Les verbes courts
+Leur voyelle change avec « je » : {راح|ra7}, il est allé, mais {رُحْت|ro7t}, je suis allé. {شاف|shaf}, il a vu, mais {شُفْت|shoft}, j'ai vu. {دار|dar}, il a fait, mais {دَرْت|dert}, j'ai fait.
+# Les verbes qui finissent par une voyelle
+On ajoute it : {شْرا|shra}, il a acheté, et {شْريت|shrit}, j'ai acheté. {كْلا|kla}, il a mangé, et {كْليت|klit}, j'ai mangé. Pareil quand la fin est double : {حَبّ|7ebb}, il a aimé, et {حَبّيت|7ebbit}, j'ai aimé.
+# test
+? Comment dit-on « j'ai travaillé » ?
++ خْدَمْت (khdemt)
+- خْدَم (khdem)
+- نَخْدَم (nekhdem)
+- خَدْمو (khedmou)
+! Le t de la fin marque « je » au passé.
+? خَدْمَت (khedmet), qui a travaillé ?
++ Elle
+- Il
+- Moi
+- Nous
+! La fin en et, c'est « elle ».
+? Comment dit-on « nous avons travaillé » ?
++ خْدَمْنا (khdemna)
+- خْدَمْتو (khdemtou)
+- نْخَدْمو (nkhedmou)
+- خَدْمو (khedmou)
+! La fin en na, c'est « nous » au passé.
+? شُفْت (shoft) veut dire…
++ j'ai vu
+- je vois
+- il a vu
+- ils ont vu
+! shaf, il a vu ; shoft, j'ai vu.
+? « Tu as travaillé », à une femme ?
++ خْدَمْتي (khdemti)
+- خْدَمْت (khdemt)
+- تْخَدْمي (tkhedmi)
+- خَدْمَت (khedmet)
+! ti à la fin : tu, à une femme, au passé.

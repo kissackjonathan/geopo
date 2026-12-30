@@ -1,0 +1,16 @@
+intro: Épisode trois. Voici les mots pour poser des questions, et les petits mots qui relient les phrases.
+astuce: Une astuce avant les phrases. Beaucoup de questions finissent par ash, comme le mot quoi. {كيفاش|kifash}, comment. {وَقْتاش|we9tash}, quand. {عْلاش|3lash}, pourquoi. Et {واش|wesh}, tout seul, veut dire quoi.
+# phrases
+L > Tu es où ? > وين|win|où ; راك؟|rak?|tu es, à un homme
+K > Tu viens quand ? > وَقْتاش|we9tash|quand ; تْجي؟|tji?|tu viens
+L > Combien ça coûte ? > شْحال|sh7al|combien ; هادا؟|hada?|ceci
+K > C'est qui, cet homme ? > شْكون|shkoun|qui ; هاد الرّاجَل؟|had errajel?|cet homme
+L > Pourquoi tu ne parles pas ? > عْلاش|3lash|pourquoi ; ما تَهْدَرْش؟|ma tehdersh?|tu ne parles pas
+K > Il est cher, mais il est bien. > غالي،|ghali,|cher ; بَصَّح|bessa7|mais ; مْليح.|mli7|bien
+L > Je travaille pour avoir de l'argent. > نَخْدَم|nekhdem|je travaille ; باش|bash|pour ; نْجيب|njib|j'apporte ; الدّْراهَم.|eddrahem|l'argent
+K > Je bois le café sans sucre. > نَشْرَب|neshreb|je bois ; القَهْوَة|el 9ahwa|le café ; بْلا سُكَّر.|bla sokkor|sans sucre
+# dialogue
+K > Tu es où, Layla ? > وين|win|où ; راكي،|raki,|tu es, à une femme ; لَيْلى؟|Layla?|
+L > Je suis à la maison, avec ma mère. > راني|rani|je suis ; في الدّار،|feddar,|à la maison ; مْعَ يَمّا.|m3a yemma|avec ma mère
+K > Pourquoi tu n'es pas venue ? > عْلاش|3lash|pourquoi ; ما جيتيش؟|ma jitish?|tu n'es pas venue
+L > Parce que je suis fatiguée. > عْلى خاطَر|3la khater|parce que ; راني|rani|je suis ; عَيّانَة.|3eyyana|fatiguée

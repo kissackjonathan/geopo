@@ -3,13 +3,19 @@ window.GeopoArabe = (() => {
   const VITESSES = [1, 1.25, 0.8];
   const NOMS = { L: 'Layla', K: 'Karim' };
   const L = GeopoLecteur, temps = L.temps;
+  // Deux dialectes, avec les mêmes pages : #arabe/lexique pour le libanais, #arabe/dz-lexique pour l'algérien.
+  const DIALECTES = {
+    libanais: { nom: 'Libanais', du: 'du libanais', prefixe: '', dossier: 'arabe/', memo: 'arabe-', langue: 'apc', salut: 'مرحبا' },
+    algerien: { nom: 'Algérien', du: "de l'algérien", prefixe: 'dz-', dossier: 'arabe/algerien/', memo: 'arabe-dz-', langue: 'arq', salut: 'واش راك؟' },
+  };
+  let D = null; // dialecte affiché
   let cours = null, demande = null, courant = null, lignes = [];
 
   const $ = id => document.getElementById(id);
   const deux = n => String(n).padStart(2, '0');
   const memoire = {
-    lire(k) { try { return localStorage.getItem('arabe-' + k); } catch { return null; } },
-    ecrire(k, v) { try { localStorage.setItem('arabe-' + k, v); } catch { /* stockage plein ou bloqué */ } },
+    lire(k) { try { return localStorage.getItem(D.memo + k); } catch { return null; } },
+    ecrire(k, v) { try { localStorage.setItem(D.memo + k, v); } catch { /* stockage plein ou bloqué */ } },
   };
   function el(tag, cls, text) {
     const e = document.createElement(tag);
@@ -44,31 +50,51 @@ window.GeopoArabe = (() => {
 
   // Lexique en plus, cours de règles, lecture et écoute : chargés à la première visite du lexique ou des cours.
   let exercices = null;
-  async function chargerExercices() {
-    if (exercices) return true;
+  async function charger(d, nom) {
+    if (d[nom]) return d[nom];
     try {
-      const res = await fetch('arabe/exercices.json');
+      const res = await fetch(`${d.dossier}${nom}.json`);
       if (!res.ok) throw new Error(res.status);
-      exercices = await res.json();
-      return true;
+      return (d[nom] = await res.json());
     } catch {
-      return false;
+      return null;
     }
   }
 
-  async function afficher(arg) {
-    demande = arg;
+  // Le choix est gardé : « #arabe » seul rouvre le dernier dialecte, toute autre adresse dit le sien.
+  function dialecteDe(arg) {
+    if (arg) return arg === 'algerien' || arg.startsWith('dz-') ? DIALECTES.algerien : DIALECTES.libanais;
+    let garde = null;
+    try { garde = localStorage.getItem('arabe-dialecte'); } catch { /* stockage bloqué */ }
+    return DIALECTES[garde] || DIALECTES.libanais;
+  }
+  const adresse = (page, d = D) => '#arabe/' + (page ? d.prefixe + page : Object.keys(DIALECTES).find(k => DIALECTES[k] === d));
+  function choisirDialecte(d) {
+    if (d === D) return;
+    D = d;
+    try { localStorage.setItem('arabe-dialecte', adresse('').slice(7)); } catch { /* stockage plein ou bloqué */ }
+    cours = exercices = courant = null;
+    lignes = [];
+    lexiqueComplet = false;
+    $('ar-programme').replaceChildren();
+    $('ar-mots').replaceChildren();
+    $('ar-cours').replaceChildren();
+    $('ar-cherche').value = '';
+    $('ar-rien').hidden = true;
+    $('ar-episode').querySelector('.back').href = adresse('');
+  }
+
+  async function afficher(adr) {
+    demande = adr;
     taire();
+    choisirDialecte(dialecteDe(adr));
+    const arg = (adr || '').slice(D.prefixe.length);
     if (!cours) {
-      try {
-        const res = await fetch('arabe/cours.json');
-        if (!res.ok) throw new Error(res.status);
-        cours = await res.json();
-        $('ar-message').textContent = '';
-      } catch {
-        $('ar-message').textContent = 'Impossible de charger le cours. Vérifie ta connexion puis réessaie.';
-        return;
-      }
+      const lu = await charger(D, 'cours');
+      if (demande !== adr) return;
+      $('ar-message').textContent = lu ? '' : 'Impossible de charger le cours. Vérifie ta connexion puis réessaie.';
+      if (!lu) return;
+      cours = lu;
       dessinerProgramme();
     }
     const ep = cours.find(e => e.num === Number(arg));
@@ -76,13 +102,21 @@ window.GeopoArabe = (() => {
     ['programme', 'lexique', 'cours', 'episode'].forEach(v => { $('ar-' + v).hidden = v !== vue; });
     // Dans un cours ou un exercice, comme dans un épisode, le lien de retour remplace les onglets.
     $('ar-onglets').hidden = !!ep || (vue === 'cours' && arg !== 'cours');
+    $('ar-dialecte').hidden = $('ar-onglets').hidden;
+    [...$('ar-dialecte').children].forEach(a => {
+      const d = DIALECTES[a.dataset.dialecte];
+      a.href = adresse(vue === 'programme' ? '' : vue, d); // on reste sur le même onglet
+      if (d === D) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
     [...$('ar-onglets').children].forEach(a => {
+      a.href = adresse(a.dataset.vue === 'programme' ? '' : a.dataset.vue);
       if (a.dataset.vue === vue) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
     if (vue === 'lexique' || vue === 'cours') {
-      const charge = await chargerExercices();
-      if (demande !== arg) return;
+      const charge = exercices = await charger(D, 'exercices');
+      if (demande !== adr) return;
       $('ar-message').textContent = charge ? '' : 'Impossible de charger la suite. Vérifie ta connexion puis réessaie.';
       if (vue === 'cours') charge ? GeopoExercices.dessiner($('ar-cours'), exercices, arg) : $('ar-cours').replaceChildren();
       if (vue === 'lexique' && (charge ? !lexiqueComplet : !$('ar-mots').childElementCount)) dessinerLexique();
@@ -93,15 +127,16 @@ window.GeopoArabe = (() => {
   function dessinerProgramme() {
     const boite = $('ar-programme'), prets = cours.filter(e => e.duree).length;
     const mots = cours.reduce((n, e) => n + e.mots.length, 0);
-    const bandeau = el('div', 'bandeau'), salut = el('p', 'bandeau-mot', 'مرحبا');
-    salut.lang = 'ar';
-    bandeau.append(salut, el('p', null, `${cours.length} épisodes et ${mots} mots, verbes et expressions du libanais de tous les jours. D'abord les mots, puis les phrases. ${prets} épisodes à écouter, les autres listes sont déjà à lire.`));
+    const bandeau = el('div', 'bandeau'), salut = el('p', 'bandeau-mot', D.salut);
+    salut.lang = D.langue;
+    salut.classList.toggle('long', D.salut.length > 6);
+    bandeau.append(salut, el('p', null, `${cours.length} épisodes et ${mots} mots, verbes et expressions ${D.du} de tous les jours. D'abord les mots, puis les phrases.` + (prets < cours.length ? ` ${prets} épisodes à écouter, les autres listes sont déjà à lire.` : '')));
     boite.replaceChildren(bandeau);
     let theme = null;
     cours.forEach(ep => {
       if (ep.theme !== theme) boite.append(el('h2', 'ar-theme', theme = ep.theme));
       const a = el('a', 'card ar-episode');
-      a.href = '#arabe/' + ep.num;
+      a.href = adresse(ep.num);
       a.append(el('strong', null, `${ep.num}. ${ep.titre}`),
         el('span', ep.duree ? 'small pret' : 'small', `${ep.mots.length} mots · ${ep.duree ? '🎧 ' + Math.round(ep.duree / 60) + ' min' : 'audio à venir'}`));
       boite.append(a);
@@ -119,7 +154,7 @@ window.GeopoArabe = (() => {
     });
     $('ar-mots').replaceChildren(...[...themes].map(([theme, groupes]) => themeLexique(theme, groupes)));
     if (exercices) {
-      $('ar-mots').append(el('h2', 'ar-theme', 'Encore plus de mots'), ...exercices.lexique.map(t => themeLexique(t.theme, [t])));
+      if (exercices.lexique.length) $('ar-mots').append(el('h2', 'ar-theme', 'Encore plus de mots'), ...exercices.lexique.map(t => themeLexique(t.theme, [t])));
       lexiqueComplet = true;
     }
     if ($('ar-cherche').value) filtrer();
@@ -148,7 +183,7 @@ window.GeopoArabe = (() => {
         if (vus.has(m.ar)) return;
         vus.add(m.ar);
         const tr = el('tr', 'lex-mot'), ar = el('td', 'ar'), pr = el('td', 'pr');
-        ar.lang = 'apc';
+        ar.lang = D.langue;
         m.ar.split(' / ').forEach((v, k) => ar.append(motParle(v, m.s[k])));
         pr.append(...m.pr.split(' / ').map(v => el('span', null, v)));
         tr.dataset.cherche = simple(`${m.fr} ${m.pr} ${m.ar}`);
@@ -171,8 +206,8 @@ window.GeopoArabe = (() => {
   }
   function suivant() {
     if (!file.length) return taire();
-    voix.src = `arabe/${file.shift()}.mp3`;
-    if (file.length) fetch(`arabe/${file[0]}.mp3`).catch(() => {});
+    voix.src = `${D.dossier}${file.shift()}.mp3`;
+    if (file.length) fetch(`${D.dossier}${file[0]}.mp3`).catch(() => {});
     voix.play().catch(err => {
       if (err.name === 'AbortError') return;
       taire();
@@ -227,7 +262,7 @@ window.GeopoArabe = (() => {
   function ligne(m, cls, qui) {
     const b = el(m.t == null ? 'div' : 'button', 'ar-ligne ' + cls);
     const ar = el('span', 'ar', voyelles(m.ar));
-    ar.lang = 'apc';
+    ar.lang = D.langue;
     b.append(ar, el('span', 'pr', (qui ? qui + ' : ' : '') + m.pr), el('span', 'fr', m.fr));
     if (m.mots) b.append(el('span', 'mam', m.mots.map(x => `${x.pr} = ${x.fr}`).join(' · ')));
     if (m.t != null) {
@@ -253,7 +288,7 @@ window.GeopoArabe = (() => {
     liste.textContent = 'Chargement…';
     peindre();
     try {
-      const res = await fetch(`arabe/episodes/${deux(ep.num)}.json`);
+      const res = await fetch(`${D.dossier}episodes/${deux(ep.num)}.json`);
       if (!res.ok) throw new Error(res.status);
       const d = await res.json();
       if (courant !== ep) return;
@@ -280,8 +315,8 @@ window.GeopoArabe = (() => {
 
   // Le son et la barre du bas sont dans lecteur/lecteur.js : ouvrir un autre épisode ne coupe pas celui qui joue.
   const piste = ep => ({
-    cle: 'arabe/' + ep.num, genre: 'arabe', src: `arabe/episodes/${deux(ep.num)}.mp3`, titre: `${ep.num}. ${ep.titre}`,
-    album: "Cours d'arabe libanais", duree: ep.duree, memo: 'arabe-position-' + ep.num, lien: '#arabe/' + ep.num,
+    cle: 'arabe/' + D.prefixe + ep.num, genre: 'arabe', src: `${D.dossier}episodes/${deux(ep.num)}.mp3`, titre: `${ep.num}. ${ep.titre}`,
+    album: `Arabe ${D.nom.toLowerCase()}`, duree: ep.duree, memo: `${D.memo}position-${ep.num}`, lien: adresse(ep.num),
   });
   const aller = (t, lire) => L.aller(piste(courant), t, lire);
 
@@ -322,5 +357,5 @@ window.GeopoArabe = (() => {
 
   document.addEventListener('geopo-lecteur', peindre);
 
-  return { afficher, el, memoire, voyelles, tableMots, motParle, lire, NOMS };
+  return { afficher, adresse, dialecte: () => D, el, memoire, voyelles, tableMots, motParle, lire, NOMS };
 })();

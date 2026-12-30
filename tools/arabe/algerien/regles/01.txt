@@ -1,0 +1,49 @@
+titre: L'algérien par rapport au libanais
+resume: Les sons, les voyelles avalées, le 9, et les mots qui changent complètement.
+# Des mots plus courts
+L'algérien avale beaucoup de voyelles. Le mot commence souvent par deux consonnes collées : {كْبير|kbir}, grand. {شْحال|sh7al}, combien. {خْدَمْت|khdemt}, j'ai travaillé.
+# Le son 9
+La lettre ق se prononce vraiment, au fond de la gorge. On l'écrit 9. Un Libanais dit ahweh pour le café, un Algérien dit {قَهْوَة|9ahwa}. Dans certaines régions, tu entendras aussi un g, comme dans gare.
+# La fin des mots
+Au Liban, beaucoup de mots féminins finissent en eh. En Algérie, ils finissent en a : {كْبيرَة|kbira}, grande. {خَمْسَة|khamsa}, cinq.
+# Les mots qui changent
+وين | win | où (libanais : wen)
+بَزّاف | bezzaf | beaucoup (libanais : ktir)
+دُرْك | dork | maintenant (libanais : halla2)
+غُدْوَة | ghodwa | demain (libanais : bokra)
+بَصَّح | bessa7 | mais (libanais : bas)
+مْليح | mli7 | bien (libanais : mni7)
+نَهْدَر | nehder | je parle (libanais : be7ki)
+# Le français est partout
+Beaucoup de mots viennent du français : {طوموبيل|tomobil}, une voiture. {طابْلَة|tabla}, une table. Si un mot te manque, essaie le mot français, on te comprendra souvent.
+# test
+? Comment dit-on « beaucoup » en algérien ?
++ بَزّاف (bezzaf)
+- شْوِيَّة (shwiya)
+- دُرْك (dork)
+- وين (win)
+! Au Liban on dit ktir, en Algérie bezzaf.
+? Que veut dire دُرْك (dork) ?
++ maintenant
+- demain
+- hier
+- toujours
+! C'est le halla2 des Libanais.
+? Dans l'écriture en lettres latines, à quoi sert le 9 ?
++ À écrire la lettre ق
+- À écrire la lettre ع
+- À écrire la lettre ح
+- À compter seulement
+! ق = 9, ع = 3, ح = 7.
+? Comment dit-on « demain » ?
++ غُدْوَة (ghodwa)
+- البارَح (el bare7)
+- اليوم (el youm)
+- ديما (dima)
+! ghodwa = demain, el bare7 = hier.
+? Que veut dire بَصَّح (bessa7) ?
++ mais
+- avec
+- pourquoi
+- merci
+! C'est le bas des Libanais.

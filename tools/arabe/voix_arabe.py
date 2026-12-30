@@ -1,6 +1,6 @@
 """Fabrique les sons arabes d'un ou plusieurs épisodes. Usage : voix_arabe.py 1 2 3
 
-Voix : Lahgtna OmniVoice v2 (licence non commerciale), code de langue « lb » (libanais).
+Voix : Lahgtna OmniVoice v2 (licence non commerciale), code de langue « lb » (libanais) ou « arq » (algérien).
 Layla et Karim sont des voix inventées par le modèle ; voix/*.flac sert à garder le même timbre partout.
 Chaque son est réécouté par Whisper ; s'il est mal compris, on retente avec un autre tirage et on garde le meilleur.
 Compter environ 12 secondes de calcul par son sur 4 cœurs (processeur avec AMX). Tout est en cache : on peut relancer sans rien perdre.
@@ -21,10 +21,10 @@ os.environ.setdefault('KMP_BLOCKTIME', '0')
 import numpy as np
 import soundfile as sf
 
-from commun import ICI, lecon, morceaux_astuce, programme
+from commun import DIALECTE, ICI, LANGUE, lecon, morceaux_astuce, programme
 
 SR = 24000
-CACHE = Path.home() / '.cache' / 'geopo-arabe'
+CACHE = Path.home() / '.cache' / ('geopo-arabe' if DIALECTE == 'libanais' else f'geopo-{DIALECTE}')
 ESSAIS = 3
 PHRASE_REPERE = "مَرْحَبا، كيفَك؟ إسْمي {}، وأنا مِن بَيْروت."
 VOIX = {'L': ('layla', 'لَيْلى'), 'K': ('karim', 'كَريم')}
@@ -97,7 +97,7 @@ def fabriquer(liste):
                 torch.manual_seed(100 + essai)
                 texte = DIRE.get(ar, ar)
                 texte = texte if texte[-1] in '.؟!' else texte + '.'
-                x = np.asarray(modele.generate(text=texte, language='lb', voice_clone_prompt=repere[q], num_step=16)[0], np.float32)
+                x = np.asarray(modele.generate(text=texte, language=LANGUE, voice_clone_prompt=repere[q], num_step=16)[0], np.float32)
                 entendu = ' '.join(s.text for s in oreille.transcribe(
                     torchaudio.functional.resample(torch.tensor(np.pad(x, 6000)), SR, 16000).numpy(), language='ar', beam_size=3)[0])
                 note = difflib.SequenceMatcher(None, squelette(ar), squelette(entendu)).ratio()

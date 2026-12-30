@@ -1,0 +1,16 @@
+intro: Dernier épisode de l'algérien. Aujourd'hui, demain, hier, et les premiers chiffres. Après, tu connais plus de cent mots !
+astuce: Une astuce avant les phrases. Deux, en algérien, se dit {زوج|zouj}, comme une paire. {زوج قْهاوي|zouj 9hawi}, deux cafés. Et {مازال|mazal} veut dire encore, ou pas encore. {مازال ما جاش|mazal ma jash}, il n'est pas encore venu.
+# phrases
+K > Maintenant, je suis au travail. > دُرْك|dork|maintenant ; راني|rani|je suis ; في الخَدْمَة.|fel khedma|au travail
+L > Demain, je vais à Oran. > غُدْوَة|ghodwa|demain ; نْروح|nrou7|je vais ; لْوَهْران.|l wahran|à Oran
+K > Hier, j'ai dormi à dix heures. > البارَح|el bare7|hier ; رْقَدْت|r9edt|j'ai dormi ; عْلى العَشْرَة.|3la el 3ashra|à dix heures
+L > Je bois toujours un café le matin. > ديما|dima|toujours ; نَشْرَب|neshreb|je bois ; قَهْوَة|9ahwa|un café ; الصّْباح.|essba7|le matin
+K > J'ai trois enfants. > عَنْدي|3andi|j'ai ; تْلاتَة وْلاد.|tlata wlad|trois enfants
+L > Je n'ai pas encore mangé. > مازال|mazal|pas encore ; ما كْليتْش.|ma klitsh|je n'ai pas mangé
+K > On se voit cet après-midi. > نْتْشاوْفو|netshawfou|on se voit ; العْشِيَّة.|el 3shiya|cet après-midi
+L > Un café et deux eaux, s'il te plaît. > واحَد القَهْوَة|wa7ed el 9ahwa|un café ; و زوج ما،|w zouj ma,|et deux eaux ; مِن فَضْلَك.|men fadlek|s'il te plaît
+# dialogue
+K > Qu'est-ce que tu fais demain ? > واش|wesh|quoi ; تْديري|tdiri|tu fais, à une femme ; غُدْوَة؟|ghodwa?|demain
+L > Le matin, je travaille. Après, je n'ai rien. > الصّْباح|essba7|le matin ; نَخْدَم.|nekhdem.|je travaille ; مْبَعْد|mbe3d|après ; ما عَنْدي والو.|ma 3andi walou|je n'ai rien
+K > Viens à cinq heures, on boit un café. > أَرْواحي|arwa7i|viens, à une femme ; عْلى الخَمْسَة،|3la el khamsa,|à cinq heures ; نَشَّرْبو|nesherbou|on boit ; قَهْوَة.|9ahwa|un café
+L > D'accord ! À demain. > صَحّا!|sa77a!|d'accord ; غُدْوَة|ghodwa|demain ; نْتْشاوْفو.|netshawfou|on se voit

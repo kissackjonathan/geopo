@@ -1,0 +1,16 @@
+intro: Épisode six. On décrit : beaucoup, un peu, bon, beau, cher, chaud, froid. Chaque adjectif est donné au masculin, puis au féminin.
+astuce: Une astuce avant les phrases. Pour le féminin, on ajoute simplement a à la fin. {كْبير|kbir}, grand. {كْبيرَة|kbira}, grande. Et {بَزّاف|bezzaf}, beaucoup, se met après l'adjectif. {غالي بَزّاف|ghali bezzaf}, très cher.
+# phrases
+K > C'est très cher ! > هادا|hada|ceci ; غالي|ghali|cher ; بَزّاف!|bezzaf!|très
+L > La maison est petite, mais belle. > الدّار|eddar|la maison ; صْغيرَة،|sghira,|petite ; بَصَّح|bessa7|mais ; شابَّة.|shabba|belle
+K > Le café est froid. > القَهْوَة|el 9ahwa|le café ; بارْدَة.|barda|froide
+L > Je suis un peu fatiguée. > راني|rani|je suis ; عَيّانَة|3eyyana|fatiguée ; شْوِيَّة.|shwiya|un peu
+K > J'ai une nouvelle voiture. > عَنْدي|3andi|j'ai ; طوموبيل|tomobil|une voiture ; جْديدَة.|jdida|nouvelle
+L > Tout va bien. > كُلّ شي|koll shi|tout ; مْليح.|mli7|bien
+K > Le pain est chaud. > الخُبْز|el khobz|le pain ; سْخون.|skhoun|chaud
+L > Ce magasin est vieux. > هاد الحانوت|had el 7anout|ce magasin ; قْديم.|9dim|vieux
+# dialogue
+L > Combien, cette voiture ? > شْحال|sh7al|combien ; هاد الطّوموبيل؟|had ettomobil?|cette voiture
+K > Elle n'est pas chère, elle est ancienne. > ماشي غالْيَة،|mashi ghalya,|pas chère ; قْديمَة.|9dima|ancienne
+L > Elle est belle, mais trop petite. > شابَّة،|shabba,|belle ; بَصَّح|bessa7|mais ; صْغيرَة بَزّاف.|sghira bezzaf|très petite
+K > J'en ai une autre, grande et neuve ! > عَنْدي|3andi|j'ai ; وَحْدَة خْرى،|we7da khra,|une autre ; كْبيرَة|kbira|grande ; و جْديدَة!|w jdida!|et neuve

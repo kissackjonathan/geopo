@@ -1,9 +1,9 @@
-// Onglet « Cours » de la page Arabe : règles du levantin, lecture et écoute, chacune avec ses tests.
-// Adresses : #arabe/cours, puis #arabe/regles (liste) et #arabe/regles-3 (un cours) ; pareil pour lecture et ecoute.
+// Onglet « Cours » de la page Arabe : règles du dialecte, lecture et écoute, chacune avec ses tests.
+// Adresses : #arabe/cours, puis #arabe/regles (liste) et #arabe/regles-3 (un cours) ; pareil pour lecture et ecoute. En algérien : #arabe/dz-cours…
 window.GeopoExercices = (() => {
-  const { el, memoire, voyelles, tableMots, motParle, lire, NOMS } = GeopoArabe;
+  const { adresse, dialecte, el, memoire, voyelles, tableMots, motParle, lire, NOMS } = GeopoArabe;
   const RUBRIQUES = {
-    regles: { titre: 'Cours', arabe: 'قَواعِد', texte: 'Les règles du levantin, une par une : les verbes, le passé, le futur, je, tu, il… Un test à la fin de chaque cours.', unite: 'cours' },
+    regles: { titre: 'Cours', arabe: 'قَواعِد', texte: 'Les règles, une par une : les verbes, le passé, le futur, je, tu, il… Un test à la fin de chaque cours.', unite: 'cours' },
     lecture: { titre: 'Lecture', arabe: 'قِرايِة', texte: "Des textes en lettres arabes. D'abord une phrase, puis des histoires avec des questions précises.", unite: 'exercices' },
     ecoute: { titre: 'Listening', arabe: 'سَمَع', texte: "La même chose à l'oreille : tu écoutes, puis tu réponds. Le texte apparaît après.", unite: 'exercices' },
   };
@@ -29,7 +29,7 @@ window.GeopoExercices = (() => {
     texte = texte.replace(/ ([?!:;»])/g, '\u00a0$1');
     texte.split(/([\u0621-\u0652]+(?:[ ،]+[\u0621-\u0652]+)*[؟!.]?)/).forEach((bout, i) => {
       if (!bout) return;
-      if (i % 2) { const b = el('bdi', 'ar-dans', voyelles(bout)); b.lang = 'apc'; parent.append(b); } else parent.append(bout);
+      if (i % 2) { const b = el('bdi', 'ar-dans', voyelles(bout)); b.lang = dialecte().langue; parent.append(b); } else parent.append(bout);
     });
     if (/^[\u0621-\u0652]/.test(texte) && !/[a-zà-ÿ]/i.test(texte)) parent.dir = 'rtl';
     return parent;
@@ -45,8 +45,8 @@ window.GeopoExercices = (() => {
     return Object.entries(RUBRIQUES).map(([rub, r]) => {
       const faits = donnees[rub].filter((_, i) => score(rub, i + 1)).length;
       const mot = el('span', 'ex-mot', voyelles(r.arabe));
-      mot.lang = 'apc';
-      const a = lien('#arabe/' + rub, 'ex-rubrique', r.titre, el('span', 'ex-texte', r.texte),
+      mot.lang = dialecte().langue;
+      const a = lien(adresse(rub), 'ex-rubrique', r.titre, el('span', 'ex-texte', r.texte),
         el('span', 'ex-compte', `${donnees[rub].length} ${r.unite}` + (faits ? ` · ${faits} faits` : '')));
       a.dataset.rubrique = rub;
       a.prepend(mot);
@@ -61,13 +61,13 @@ window.GeopoExercices = (() => {
   }
 
   function liste(donnees, rub) {
-    const r = RUBRIQUES[rub], noeuds = [retour('#arabe/cours', 'Retour'), el('h2', 'ex-titre', r.titre)];
+    const r = RUBRIQUES[rub], noeuds = [retour(adresse('cours'), 'Retour'), el('h2', 'ex-titre', r.titre)];
     let niveau = null;
     donnees[rub].forEach((x, i) => {
       if (x.niveau && x.niveau !== niveau) noeuds.push(el('h3', 'ar-theme', niveau = x.niveau));
       const fait = score(rub, i + 1), nb = nombreDe(x);
       const detail = el('span', fait ? 'small pret' : 'small', fait ? `Meilleur score : ${fait} sur ${nb}` : `${nb} questions`);
-      noeuds.push(lien(`#arabe/${rub}-${i + 1}`, 'card ar-episode', '', ...(x.resume ? [el('span', 'small ex-resume', x.resume)] : []), detail));
+      noeuds.push(lien(adresse(`${rub}-${i + 1}`), 'card ar-episode', '', ...(x.resume ? [el('span', 'small ex-resume', x.resume)] : []), detail));
       mixte(noeuds.at(-1).firstChild, `${i + 1}. ${x.titre}`);
     });
     return noeuds;
@@ -87,7 +87,7 @@ window.GeopoExercices = (() => {
         const res = el('p', 'quiz-score', `${bon} sur ${total}` + (bon === total ? ' : parfait !' : ''));
         res.setAttribute('role', 'status');
         pied.append(res, bouton('ex-recommencer', 'Recommencer', () => { commencer(); corps.scrollIntoView({ block: 'start' }); }));
-        if (suivant) { const a = mixte(el('a', 'ex-suivant'), `Suivant : ${suivant.titre}`); a.href = `#arabe/${rub}-${n + 1}`; a.dir = 'ltr'; pied.append(a); }
+        if (suivant) { const a = mixte(el('a', 'ex-suivant'), `Suivant : ${suivant.titre}`); a.href = adresse(`${rub}-${n + 1}`); a.dir = 'ltr'; pied.append(a); }
       };
       pied.replaceChildren();
       corps.replaceChildren(...(rub === 'regles'
@@ -95,7 +95,7 @@ window.GeopoExercices = (() => {
         : x.blocs.map((b, i) => bloc(b, rub, x.blocs.length > 1 ? i + 1 : 0, surReponse))));
     };
     commencer();
-    return [retour('#arabe/' + rub, r.titre), titre, corps, pied];
+    return [retour(adresse(rub), r.titre), titre, corps, pied];
   }
 
   function regle(x) {
@@ -117,7 +117,7 @@ window.GeopoExercices = (() => {
     bouts.forEach(b => {
       if (typeof b === 'string') return mixte(parent, b);
       const ar = el('bdi', 'ex-exemple');
-      ar.lang = 'apc';
+      ar.lang = dialecte().langue;
       ar.append(motParle(b.ar, b.s));
       parent.append(ar, ' ', el('span', 'ex-pr', b.pr));
     });
@@ -131,7 +131,7 @@ window.GeopoExercices = (() => {
     if (num) boite.append(el('h3', null, `Phrase ${num}`));
     if (rub === 'lecture') {
       const t = el('p', 'ex-lecture card', b.lignes.map(l => voyelles(l.ar)).join(' '));
-      t.lang = 'apc';
+      t.lang = dialecte().langue;
       t.dir = 'rtl';
       boite.append(t);
     } else {
@@ -145,7 +145,7 @@ window.GeopoExercices = (() => {
     correction.hidden = true;
     correction.append(...(seul ? [] : [el('h3', null, 'Le texte, ligne par ligne')]), ...b.lignes.map(l => {
       const d = el('div', 'ar-ligne phrase'), ar = el('span', 'ar');
-      ar.lang = 'apc';
+      ar.lang = dialecte().langue;
       ar.append(motParle(l.ar, l.s));
       d.append(ar, el('span', 'pr', (rub === 'ecoute' && !seul ? NOMS[l.qui] + ' : ' : '') + l.pr), el('span', 'fr', l.fr));
       return d;
