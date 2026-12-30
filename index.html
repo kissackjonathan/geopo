@@ -90,17 +90,19 @@
     <section id="arabe" class="page" data-title="Arabe libanais" hidden>
       <p id="ar-message">Chargement…</p>
       <nav id="ar-onglets" class="ar-onglets" aria-label="Cours d'arabe">
-        <a href="#arabe">🎧 Épisodes</a>
-        <a href="#arabe/lexique">📖 Lexique</a>
+        <a href="#arabe" data-vue="programme">🎧 Épisodes</a>
+        <a href="#arabe/lexique" data-vue="lexique">📖 Lexique</a>
+        <a href="#arabe/cours" data-vue="cours">🎓 Cours</a>
       </nav>
       <div id="ar-programme"></div>
       <div id="ar-lexique" hidden>
         <p class="ar-intro">Ouvre un thème, puis touche un mot en arabe pour l'entendre.</p>
         <input id="ar-cherche" class="ar-cherche" type="search" placeholder="Chercher un mot" aria-label="Chercher un mot" autocomplete="off">
-        <p id="ar-son-erreur" class="ar-erreur" role="alert"></p>
         <p id="ar-rien" class="ar-intro" hidden>Aucun mot trouvé.</p>
         <div id="ar-mots"></div>
       </div>
+      <div id="ar-cours" hidden></div>
+      <p id="ar-son-erreur" class="ar-erreur" role="alert"></p>
       <div id="ar-episode" hidden>
         <a class="back" href="#arabe">‹ Tous les épisodes</a>
         <span id="ar-theme" class="cours-card-fam"></span>
@@ -141,6 +143,7 @@
   <script src="marches/marches.js"></script>
   <script src="podcast/podcast.js"></script>
   <script src="arabe/arabe.js"></script>
+  <script src="arabe/exercices.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

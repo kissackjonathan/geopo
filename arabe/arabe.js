@@ -4,7 +4,7 @@ window.GeopoArabe = (() => {
   const NOMS = { L: 'Layla', K: 'Karim' };
   const audio = new Audio();
   audio.preload = 'none';
-  let cours = null, courant = null, position = 0, lignes = [], sauve = 0;
+  let cours = null, demande = null, courant = null, position = 0, lignes = [], sauve = 0;
 
   const $ = id => document.getElementById(id);
   const deux = n => String(n).padStart(2, '0');
@@ -47,7 +47,23 @@ window.GeopoArabe = (() => {
     });
   }
 
+  // Lexique en plus, cours de règles, lecture et écoute : chargés à la première visite du lexique ou des cours.
+  let exercices = null;
+  async function chargerExercices() {
+    if (exercices) return true;
+    try {
+      const res = await fetch('arabe/exercices.json');
+      if (!res.ok) throw new Error(res.status);
+      exercices = await res.json();
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
   async function afficher(arg) {
+    demande = arg;
+    taire();
     if (!cours) {
       try {
         const res = await fetch('arabe/cours.json');
@@ -61,16 +77,21 @@ window.GeopoArabe = (() => {
       dessinerProgramme();
     }
     const ep = cours.find(e => e.num === Number(arg));
-    const lexique = arg === 'lexique';
-    $('ar-programme').hidden = !!ep || lexique;
-    $('ar-lexique').hidden = !lexique;
-    $('ar-onglets').hidden = !!ep;
+    const vue = ep ? 'episode' : arg === 'lexique' ? 'lexique' : GeopoExercices.connait(arg) ? 'cours' : 'programme';
+    ['programme', 'lexique', 'cours', 'episode'].forEach(v => { $('ar-' + v).hidden = v !== vue; });
+    // Dans un cours ou un exercice, comme dans un épisode, le lien de retour remplace les onglets.
+    $('ar-onglets').hidden = !!ep || (vue === 'cours' && arg !== 'cours');
     [...$('ar-onglets').children].forEach(a => {
-      if ((a.hash === '#arabe/lexique') === lexique) a.setAttribute('aria-current', 'page');
+      if (a.dataset.vue === vue) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    if (lexique && !$('ar-mots').childElementCount) dessinerLexique();
-    $('ar-episode').hidden = !ep;
+    if (vue === 'lexique' || vue === 'cours') {
+      const charge = await chargerExercices();
+      if (demande !== arg) return;
+      $('ar-message').textContent = charge ? '' : 'Impossible de charger la suite. Vérifie ta connexion puis réessaie.';
+      if (vue === 'cours') charge ? GeopoExercices.dessiner($('ar-cours'), exercices, arg) : $('ar-cours').replaceChildren();
+      if (vue === 'lexique' && (charge ? !lexiqueComplet : !$('ar-mots').childElementCount)) dessinerLexique();
+    }
     if (ep && ep !== courant) await ouvrir(ep);
   }
 
@@ -92,71 +113,99 @@ window.GeopoArabe = (() => {
     });
   }
 
-  // Tous les mots du cours, dans des thèmes à ouvrir : français, arabe vocalisé (à toucher pour l'écouter), prononciation.
+  // Tous les mots, dans des thèmes à ouvrir : français, arabe vocalisé (à toucher pour l'écouter), prononciation.
+  let lexiqueComplet = false;
   function dessinerLexique() {
     const themes = new Map();
     cours.forEach(ep => {
       if (!themes.has(ep.theme)) themes.set(ep.theme, []);
-      themes.get(ep.theme).push(ep);
+      const sons = (m, i) => m.ar.split(' / ').map((_, k) => (ep.duree ? `mots/${deux(ep.num)}-${i}-${k}` : null));
+      themes.get(ep.theme).push({ titre: ep.titre, mots: ep.mots.map((m, i) => ({ ...m, s: sons(m, i) })) });
     });
-    themes.forEach((episodes, theme) => {
-      const bloc = el('details', 'card lex-theme'), titre = el('summary'), table = el('table', 'lex'), tete = el('tr'), thead = el('thead');
-      ['Français', 'Arabe', 'Phonétique'].forEach(t => { const th = el('th', null, t); th.scope = 'col'; tete.append(th); });
-      thead.append(tete);
-      table.append(thead);
-      const vus = new Set();
-      episodes.forEach(ep => {
-        const corps = el('tbody'), sousTitre = el('tr', 'lex-titre'), th = el('th', null, ep.titre);
+    $('ar-mots').replaceChildren(...[...themes].map(([theme, groupes]) => themeLexique(theme, groupes)));
+    if (exercices) {
+      $('ar-mots').append(el('h2', 'ar-theme', 'Encore plus de mots'), ...exercices.lexique.map(t => themeLexique(t.theme, [t])));
+      lexiqueComplet = true;
+    }
+    if ($('ar-cherche').value) filtrer();
+  }
+  function themeLexique(theme, groupes) {
+    const bloc = el('details', 'card lex-theme'), titre = el('summary'), table = tableMots(groupes);
+    titre.append(el('strong', null, theme), el('span', 'small', `${table.querySelectorAll('.lex-mot').length} mots`));
+    bloc.append(titre, table);
+    return bloc;
+  }
+  function tableMots(groupes) {
+    const table = el('table', 'lex'), tete = el('tr'), thead = el('thead'), vus = new Set();
+    ['Français', 'Arabe', 'Phonétique'].forEach(t => { const th = el('th', null, t); th.scope = 'col'; tete.append(th); });
+    thead.append(tete);
+    table.append(thead);
+    groupes.forEach(g => {
+      const corps = el('tbody');
+      if (g.titre) {
+        const sousTitre = el('tr', 'lex-titre'), th = el('th', null, g.titre);
         th.colSpan = 3;
         th.scope = 'rowgroup';
         sousTitre.append(th);
         corps.append(sousTitre);
-        ep.mots.forEach((m, i) => {
-          if (vus.has(m.ar)) return;
-          vus.add(m.ar);
-          const tr = el('tr', 'lex-mot'), ar = el('td', 'ar'), pr = el('td', 'pr');
-          ar.lang = 'apc';
-          m.ar.split(' / ').forEach((v, k) => ar.append(ep.duree ? motParle(voyelles(v), `${deux(ep.num)}-${i}-${k}`) : el('span', null, voyelles(v))));
-          pr.append(...m.pr.split(' / ').map(v => el('span', null, v)));
-          tr.dataset.cherche = simple(`${m.fr} ${m.pr} ${m.ar}`);
-          tr.append(el('td', 'fr', m.fr), ar, pr);
-          corps.append(tr);
-        });
-        table.append(corps);
+      }
+      g.mots.forEach(m => {
+        if (vus.has(m.ar)) return;
+        vus.add(m.ar);
+        const tr = el('tr', 'lex-mot'), ar = el('td', 'ar'), pr = el('td', 'pr');
+        ar.lang = 'apc';
+        m.ar.split(' / ').forEach((v, k) => ar.append(motParle(v, m.s[k])));
+        pr.append(...m.pr.split(' / ').map(v => el('span', null, v)));
+        tr.dataset.cherche = simple(`${m.fr} ${m.pr} ${m.ar}`);
+        tr.append(el('td', 'fr', m.fr), ar, pr);
+        corps.append(tr);
       });
-      titre.append(el('strong', null, theme), el('span', 'small', `${vus.size} mots`));
-      bloc.append(titre, table);
-      $('ar-mots').append(bloc);
+      table.append(corps);
     });
+    return table;
   }
 
-  // Prononciation d'un mot à vitesse normale. Un seul lecteur : un nouveau mot coupe le précédent.
+  // Mots et phrases à la suite. Un seul lecteur : un nouveau bouton coupe le précédent, le même bouton arrête.
   const voix = new Audio();
-  let motActif = null;
-  function finMot() {
-    if (motActif) motActif.classList.remove('actif');
-    motActif = null;
+  let boutonActif = null, file = [];
+  function taire() {
+    file = [];
+    voix.pause();
+    if (boutonActif) boutonActif.classList.remove('actif');
+    boutonActif = null;
   }
-  function motParle(texte, son) {
-    const b = el('button', null, texte);
-    b.type = 'button';
-    b.addEventListener('click', () => {
-      finMot();
-      motActif = b;
-      b.classList.add('actif');
-      $('ar-son-erreur').textContent = '';
-      voix.src = `arabe/mots/${son}.mp3`;
-      voix.play().catch(err => {
-        if (err.name === 'AbortError') return;
-        finMot();
-        $('ar-son-erreur').textContent = "Le mot n'a pas pu être lu. Vérifie ta connexion puis réessaie.";
-      });
+  function suivant() {
+    if (!file.length) return taire();
+    voix.src = `arabe/${file.shift()}.mp3`;
+    if (file.length) fetch(`arabe/${file[0]}.mp3`).catch(() => {});
+    voix.play().catch(err => {
+      if (err.name === 'AbortError') return;
+      taire();
+      $('ar-son-erreur').textContent = "Le son n'a pas pu être lu. Vérifie ta connexion puis réessaie.";
     });
+  }
+  function lire(sons, bouton, vitesse = 1) {
+    const arret = bouton === boutonActif;
+    taire();
+    $('ar-son-erreur').textContent = '';
+    if (arret) return;
+    file = [...sons];
+    boutonActif = bouton;
+    bouton.classList.add('actif');
+    voix.defaultPlaybackRate = voix.playbackRate = vitesse;
+    suivant();
+  }
+  // Texte arabe à toucher pour l'entendre ; simple texte tant que le son n'est pas enregistré.
+  function motParle(texte, son) {
+    if (!son) return el('span', null, voyelles(texte));
+    const b = el('button', null, voyelles(texte));
+    b.type = 'button';
+    b.addEventListener('click', () => lire([son], b));
     return b;
   }
-  voix.addEventListener('ended', finMot);
+  voix.addEventListener('ended', suivant);
   voix.addEventListener('play', () => document.dispatchEvent(new CustomEvent('geopo-lecture', { detail: voix })));
-  document.addEventListener('geopo-lecture', e => { if (e.detail !== voix) { voix.pause(); finMot(); } });
+  document.addEventListener('geopo-lecture', e => { if (e.detail !== voix) taire(); });
 
   // Sans accents ni voyelles arabes, pour chercher « ete » ou « كتاب ».
   const simple = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655]/g, '').toLowerCase();
@@ -176,6 +225,7 @@ window.GeopoArabe = (() => {
       bloc.open = q !== '' && n > 0;
       trouve = trouve || n > 0;
     });
+    $('ar-mots').querySelectorAll('.ar-theme').forEach(h => { h.hidden = q !== ''; });
     $('ar-rien').hidden = trouve;
   }
 
@@ -310,5 +360,5 @@ window.GeopoArabe = (() => {
   // Un seul lecteur à la fois : le podcast et le cours se coupent l'un l'autre.
   document.addEventListener('geopo-lecture', e => { if (e.detail !== audio) audio.pause(); });
 
-  return { afficher };
+  return { afficher, el, memoire, voyelles, tableMots, motParle, lire, NOMS };
 })();
