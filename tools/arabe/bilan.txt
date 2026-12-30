@@ -263,3 +263,39 @@
   épisode 43 L 0.57 | مَعِك | مايك
   épisode 43 L 0.67 | صَعِب | سعي
   épisode 43 L 0.67 | عْلَيّي | أليه؟
+  exercices K 0.67 | غَنَّيْت | غنة
+  exercices K 0.33 | بْحُطّ | فات
+  exercices K 0.60 | شْتَرَيْت | اشترك
+  exercices K 0.57 | حُمُّص | هموس
+  exercices K 0.50 | عِنّا | انه
+  exercices K 0.67 | مازَة | ماذا؟
+  exercices K 0.40 | شُجاع | شكرا
+  exercices K 0.40 | نَيّ | نعم
+  exercices K 0.67 | نَعْنَع | نانا
+  exercices K 0.57 | قِري | ايدي
+  exercices K 0.20 | وَيْن ساكِن؟ | حسناً
+  exercices K 0.67 | بِبْعَت | ببعد
+  exercices K 0.73 | عَزّابِيِّة | أزابعي
+  exercices K 0.40 | شُجاعَة | شكرا
+  exercices K 0.57 | غَميقَة | رميعة
+  exercices K 0.67 | ضَيِّق | دعي
+  exercices K 0.67 | مُمَثّْلِة | مسلِ
+  exercices K 0.67 | كَذّاب | كده
+  exercices K 0.67 | ساعات | سعاد
+  exercices K 0.67 | عِنْدا | اندا
+  exercices K 0.67 | عَدَس | آدس
+  exercices K 0.73 | حَقُّن خَمْسِة وتْلاتين دولار. | حق 5.30$
+  exercices K 0.67 | ما رِحِت | مرحبا
+  exercices K 0.57 | مَعو | ماهو
+  exercices K 0.57 | النّاس | نس
+  exercices K 0.33 | شَعِب | شكرا
+  exercices K 0.67 | بْكِبّ | بكي
+  exercices K 0.57 | حَطَّيْت | حتد
+  exercices K 0.73 | رَح تِكْتُب | ستكتب
+  exercices K 0.67 | حْكوا | حقّو
+  exercices K 0.57 | غَميق | رمي
+  exercices K 0.40 | نَيِّة | نعم
+  exercices K 0.40 | زَيْت | زد
+  exercices K 0.00 | ال | 
+  exercices K 0.40 | شَطّ | شكراً
+  exercices K 0.29 | بْكَذِّب | قزب
