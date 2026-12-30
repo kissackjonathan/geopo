@@ -9,7 +9,7 @@ const ASSETS = [
   'carte/vendor.js', 'carte/reference.js', 'carte/controle.js', 'carte/zones.json', 'carte/territoires.js', 'carte/carte.js', 'carte/carte.css', 'carte/monde.json',
   'carte/data/actu.json', 'carte/data/pays.json',
   'marches/marches.js', 'marches/marches.css', 'marches/marches.json',
-  'arabe/arabe.js', 'arabe/exercices.js', 'arabe/exercices.json', 'arabe/arabe.css', 'arabe/cours.json',
+  'arabe/arabe.js', 'arabe/exercices.js', 'arabe/exercices.json', 'arabe/arabe.css', 'arabe/cours.json', 'arabe/algerien/cours.json', 'arabe/algerien/exercices.json',
   'lecteur/lecteur.js', 'lecteur/lecteur.css',
   'podcast/podcast.js', 'podcast/podcast.css', 'podcast/episodes.json',
   'cours/catalogue.js', 'cours/familles.js', 'polices/archivo.woff2',

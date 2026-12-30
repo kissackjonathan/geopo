@@ -28,6 +28,13 @@
 #ar-theme { display: block; }
 .ar-ligne .mam { grid-column: 1 / -1; font-size: 14px; line-height: 1.5; color: #c9d6e6; }
 
+/* Choix du dialecte */
+.ar-dialecte { display: flex; gap: 10px; margin-bottom: 12px; }
+.ar-dialecte[hidden] { display: none; }
+.ar-dialecte a { flex: 1; padding: 13px 8px; border: 2px solid var(--line); border-radius: 14px; color: var(--muted); font: 700 17px/1.2 var(--titre); text-align: center; text-decoration: none; }
+.ar-dialecte a[aria-current] { border-color: var(--accent); background: var(--accent); color: var(--encre); }
+.bandeau .bandeau-mot.long { font-size: 56px; }
+
 /* Lexique */
 .ar-onglets { display: flex; gap: 6px; margin-bottom: 16px; padding: 4px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
 .ar-onglets[hidden] { display: none; }
