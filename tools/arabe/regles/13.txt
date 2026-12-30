@@ -1,7 +1,7 @@
 titre: « el » et les phrases sans verbe
 resume: L'article, les lettres qui le mangent, et comment dire être sans verbe être.
 # Un seul article
-{ال|el} veut dire le, la et les. Pour dire un ou une, on ne met rien.
+ال (el) veut dire le, la et les. Pour dire un ou une, on ne met rien.
 كْتاب / الكْتاب | kteb / el kteb | un livre / le livre
 قَهْوِة / القَهْوِة | ahweh / el ahweh | un café / le café
 # Les lettres qui mangent le l
