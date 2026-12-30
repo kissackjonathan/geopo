@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="marches/marches.css">
   <link rel="stylesheet" href="podcast/podcast.css">
   <link rel="stylesheet" href="arabe/arabe.css">
+  <link rel="stylesheet" href="lecteur/lecteur.css">
 </head>
 <body>
   <header class="topbar">
@@ -68,9 +69,9 @@
         <input id="pod-barre" class="pod-barre" type="range" min="0" max="1" step="1" value="0" aria-label="Position dans l'épisode">
         <div class="pod-durees"><span id="pod-ecoule">0:00</span><span id="pod-reste"></span></div>
         <div class="pod-commandes">
-          <button id="pod-recul" type="button" aria-label="Reculer de 15 secondes">−15 s</button>
+          <button id="pod-recul" type="button" aria-label="Reculer de 10 secondes">−10 s</button>
           <button id="pod-jouer" type="button" aria-label="Lire">▶</button>
-          <button id="pod-avance" type="button" aria-label="Avancer de 30 secondes">+30 s</button>
+          <button id="pod-avance" type="button" aria-label="Avancer de 10 secondes">+10 s</button>
           <button id="pod-vitesse" type="button" aria-label="Vitesse de lecture">1×</button>
         </div>
         <p id="pod-erreur" class="pod-erreur" role="alert"></p>
@@ -125,6 +126,15 @@
     </section>
   </main>
 
+  <aside id="lecteur" aria-label="Lecture en cours" hidden>
+    <div class="lecteur-rail"><div id="lecteur-avancee"></div></div>
+    <a id="lecteur-lien" href="#podcast"><span id="lecteur-titre"></span><span id="lecteur-temps"></span></a>
+    <button id="lecteur-recul" type="button" aria-label="Reculer de 10 secondes">−10</button>
+    <button id="lecteur-jouer" type="button" aria-label="Lire"><svg class="i-lire" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+    <button id="lecteur-avance" type="button" aria-label="Avancer de 10 secondes">+10</button>
+    <button id="lecteur-fermer" type="button" aria-label="Fermer le lecteur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </aside>
+
   <nav class="tabbar">
     <a href="#carte" data-tab="carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20zM9 4v13.5M15 6.5V20"/></svg>Carte</a>
     <a href="#marches" data-tab="marches"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17.5 9 11l4 4 8-9M15.5 6H21v5.5"/></svg>Marchés</a>
@@ -141,6 +151,7 @@
   <script src="carte/territoires.js"></script>
   <script src="carte/carte.js"></script>
   <script src="marches/marches.js"></script>
+  <script src="lecteur/lecteur.js"></script>
   <script src="podcast/podcast.js"></script>
   <script src="arabe/arabe.js"></script>
   <script src="arabe/exercices.js"></script>

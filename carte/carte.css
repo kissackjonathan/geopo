@@ -7,7 +7,7 @@
 #carte:not([hidden]) {
   position: fixed; left: 0; right: 0; overflow: hidden;
   top: calc(env(safe-area-inset-top) + 58px);
-  bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  bottom: calc(var(--tabbar-h) + var(--lecteur-h) + env(safe-area-inset-bottom));
   background: #0a2342;
 }
 #carte-toile { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }

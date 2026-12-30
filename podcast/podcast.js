@@ -1,16 +1,15 @@
 // Onglet Podcast : liste des épisodes, lecteur, chapitres et texte synchronisé.
 window.GeopoPodcast = (() => {
   const VITESSES = [1, 1.25, 1.5, 0.85];
-  const audio = new Audio();
-  audio.preload = 'none';
+  const L = GeopoLecteur, temps = L.temps;
   let episodes = null, courant = null, texteCourant = null, repliques = [];
 
   const $ = id => document.getElementById(id);
   const fichier = (ep, ext) => `podcast/episodes/${ep.id}.${ext}`;
-  const memoire = {
-    lire(k) { try { return localStorage.getItem('podcast-' + k); } catch { return null; } },
-    ecrire(k, v) { try { localStorage.setItem('podcast-' + k, v); } catch { /* stockage plein ou bloqué */ } },
-  };
+  const piste = ep => ({
+    cle: 'podcast/' + ep.id, genre: 'podcast', src: fichier(ep, 'mp3'), titre: ep.titre, album: dateLongue(ep.id),
+    duree: ep.duree, memo: 'podcast-position-' + ep.id, lien: '#podcast/' + ep.id,
+  });
 
   function el(tag, cls, text) {
     const e = document.createElement(tag);
@@ -24,15 +23,11 @@ window.GeopoPodcast = (() => {
     b.addEventListener('click', action);
     return b;
   }
-  function temps(s) {
-    s = Math.max(0, Math.floor(s || 0));
-    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-  }
   function dateLongue(id) {
     return new Date(id.slice(0, 10) + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   }
 
-  async function afficher() {
+  async function afficher(id) {
     try {
       const res = await fetch('podcast/episodes.json');
       if (!res.ok) throw new Error(res.status);
@@ -42,7 +37,10 @@ window.GeopoPodcast = (() => {
       return;
     }
     $('podcast-message').textContent = episodes.length ? '' : 'Aucun épisode pour le moment.';
-    if (!courant && episodes.length) choisir(episodes[0]);
+    // L'épisode demandé, sinon celui déjà ouvert, sinon celui en cours de lecture, sinon le dernier paru.
+    const ep = episodes.find(e => e.id === id) || courant
+      || episodes.find(e => L.est(piste(e))) || episodes[0];
+    if (ep && ep !== courant) choisir(ep);
     else dessinerListe();
   }
 
@@ -50,23 +48,21 @@ window.GeopoPodcast = (() => {
     const autres = episodes.filter(e => e.id !== courant.id);
     $('podcast-autres').hidden = !autres.length;
     $('podcast-liste').replaceChildren(...autres.map(ep => {
-      const b = bouton('card pod-episode', null, () => { choisir(ep); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      const b = el('a', 'card pod-episode');
+      b.href = '#podcast/' + ep.id;
       b.append(el('span', 'cours-card-fam', dateLongue(ep.id)), el('strong', null, ep.titre), el('span', 'small', temps(ep.duree)));
       return b;
     }));
   }
 
   function choisir(ep) {
-    audio.pause();
     courant = ep;
     texteCourant = null;
     repliques = [];
-    audio.src = fichier(ep, 'mp3');
     $('pod-date').textContent = dateLongue(ep.id);
     $('pod-titre').textContent = ep.titre;
     $('pod-resume').textContent = ep.resume;
     $('pod-barre').max = ep.duree;
-    $('pod-erreur').textContent = '';
     $('pod-chapitres').replaceChildren(...ep.chapitres.map(([t, titre]) => {
       const b = bouton('pod-chapitre', null, () => aller(t, true));
       b.dataset.t = t;
@@ -76,41 +72,11 @@ window.GeopoPodcast = (() => {
     $('pod-texte').open = false;
     $('pod-texte-corps').textContent = '';
     $('pod-lecteur').hidden = false;
-    const reprise = Number(memoire.lire('position-' + ep.id)) || 0;
-    position = reprise < ep.duree - 15 ? reprise : 0;
     peindre();
     dessinerListe();
   }
 
-  // Tant que l'audio n'est pas chargé, `position` garde l'endroit où commencer.
-  let position = 0;
-  function aller(t, lire) {
-    position = Math.min(Math.max(0, t), courant.duree);
-    if (audio.readyState >= 1) audio.currentTime = position;
-    peindre();
-    if (lire && audio.paused) jouer();
-  }
-  function jouer() {
-    $('pod-erreur').textContent = '';
-    audio.play().catch(err => {
-      if (err.name !== 'AbortError') $('pod-erreur').textContent = "L'audio n'a pas pu démarrer. Vérifie ta connexion puis réessaie.";
-    });
-    if ('mediaSession' in navigator) {
-      navigator.mediaSession.metadata = new MediaMetadata({
-        title: courant.titre, artist: 'Geopo', album: dateLongue(courant.id),
-        artwork: [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
-      });
-    }
-  }
-
-  // Repris à chaque lecture : l'onglet Arabe utilise aussi les commandes de l'écran verrouillé.
-  function commandes() {
-    if (!('mediaSession' in navigator)) return;
-    const m = navigator.mediaSession;
-    [['play', jouer], ['pause', () => audio.pause()], ['seekbackward', () => aller(position - 15)],
-      ['seekforward', () => aller(position + 30)], ['seekto', d => aller(d.seekTime)]]
-      .forEach(([nom, f]) => { try { m.setActionHandler(nom, f); } catch { /* action non gérée */ } });
-  }
+  const aller = (t, lire) => L.aller(piste(courant), t, lire);
 
   function dernier(liste, t) {
     let i = -1;
@@ -119,17 +85,19 @@ window.GeopoPodcast = (() => {
   }
   function peindre() {
     if (!courant) return;
+    const p = piste(courant), position = L.positionDe(p), joue = L.joue(p);
     const barre = $('pod-barre');
     barre.value = position;
     barre.setAttribute('aria-valuetext', `${temps(position)} sur ${temps(courant.duree)}`);
     $('pod-ecoule').textContent = temps(position);
     $('pod-reste').textContent = '-' + temps(courant.duree - position);
-    $('pod-jouer').textContent = audio.paused ? '▶' : '❚❚';
-    $('pod-jouer').setAttribute('aria-label', audio.paused ? 'Lire' : 'Pause');
+    $('pod-jouer').textContent = joue ? '❚❚' : '▶';
+    $('pod-jouer').setAttribute('aria-label', joue ? 'Pause' : 'Lire');
+    $('pod-erreur').textContent = L.erreurDe(p);
     const chapitres = [...$('pod-chapitres').children], actif = dernier(chapitres, position);
     chapitres.forEach((c, i) => c.classList.toggle('actif', i === actif));
     const r = dernier(repliques, position);
-    repliques.forEach((p, i) => p.classList.toggle('actif', i === r));
+    repliques.forEach((x, i) => x.classList.toggle('actif', i === r));
   }
 
   async function chargerTexte() {
@@ -177,29 +145,17 @@ window.GeopoPodcast = (() => {
     }
   }
 
-  $('pod-jouer').addEventListener('click', () => (audio.paused ? jouer() : audio.pause()));
-  $('pod-recul').addEventListener('click', () => aller(position - 15));
-  $('pod-avance').addEventListener('click', () => aller(position + 30));
+  $('pod-jouer').addEventListener('click', () => L.basculer(piste(courant)));
+  $('pod-recul').addEventListener('click', () => aller(L.positionDe(piste(courant)) - L.PAS));
+  $('pod-avance').addEventListener('click', () => aller(L.positionDe(piste(courant)) + L.PAS));
   $('pod-barre').addEventListener('input', e => aller(Number(e.target.value)));
   $('pod-texte').addEventListener('toggle', e => { if (e.target.open) chargerTexte(); });
   $('pod-vitesse').addEventListener('click', e => {
-    const v = VITESSES[(VITESSES.indexOf(audio.playbackRate) + 1) % VITESSES.length];
-    audio.defaultPlaybackRate = audio.playbackRate = v;
+    const v = VITESSES[(VITESSES.indexOf(L.vitesse('podcast')) + 1) % VITESSES.length];
+    L.vitesse('podcast', v);
     e.target.textContent = String(v).replace('.', ',') + '×';
   });
 
-  audio.addEventListener('loadedmetadata', () => { if (position) audio.currentTime = position; });
-  let sauve = 0;
-  audio.addEventListener('timeupdate', () => {
-    if (audio.seeking) return;
-    position = audio.currentTime;
-    if (Math.abs(position - sauve) > 5) { sauve = position; memoire.ecrire('position-' + courant.id, Math.floor(position)); }
-    peindre();
-  });
-  audio.addEventListener('play', () => { document.dispatchEvent(new CustomEvent('geopo-lecture', { detail: audio })); commandes(); peindre(); });
-  document.addEventListener('geopo-lecture', e => { if (e.detail !== audio) audio.pause(); });
-  audio.addEventListener('pause', () => { if (position) memoire.ecrire('position-' + courant.id, Math.floor(position)); peindre(); });
-  audio.addEventListener('ended', () => { memoire.ecrire('position-' + courant.id, 0); position = 0; peindre(); });
-  audio.addEventListener('error', () => { if (courant) { $('pod-erreur').textContent = "L'audio n'a pas pu être chargé. Vérifie ta connexion puis réessaie."; peindre(); } });
+  document.addEventListener('geopo-lecteur', peindre);
   return { afficher };
 })();

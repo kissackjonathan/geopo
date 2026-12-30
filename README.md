@@ -33,6 +33,9 @@ Les catégories (nom, couleur, dessin, ordre) sont dans `cours/familles.js` ; le
 - Le robot lit Yahoo Finance (métaux, énergie, actions, indices, bitcoin) et FRED, avec la Fed de New York en secours (taux de la Fed) toutes les heures, dans la même tâche que la carte, et écrit `marches.json` dans la branche `data`. Yahoo Finance n'est pas une API officielle : en cas de panne, l'app garde la dernière valeur avec sa date.
 - `marches/marches.json` est la copie de secours.
 
+## Barre de lecture
+- `lecteur/lecteur.js` contient le seul lecteur des épisodes (podcast et arabe), la barre du bas et les commandes de l'écran verrouillé. Une page lui passe une « piste » (décrite en tête du fichier) ; `cle` et `memo` doivent être uniques par épisode.
+
 ## Podcast
 - `podcast/podcast.js` est le lecteur ; `podcast/episodes.json` la liste ; `podcast/episodes/` l'audio et le texte minuté de chaque épisode (les 24 derniers).
 - Fabriquer un épisode (Python, gratuit, sans clé) : `pip install -r tools/podcast/requirements.txt`, écrire `script.txt` (sections `## Titre`, répliques `I: …` pour Ines et `J: …` pour John), puis lancer `tools/podcast/audio.py`, `verifier.py` et `publier.py`. Le mode d'emploi est en tête de chaque fichier ; les noms mal prononcés se corrigent dans `commun.py`.
