@@ -1,0 +1,58 @@
+titre: Poser une question
+resume: Les mots de question, leur place, et l'intonation qui suffit souvent.
+# La question oui ou non
+On garde la phrase et on monte la voix à la fin. C'est tout.
+إنْتَ تَعْبان؟ | enta ta3ben? | tu es fatigué ?
+بَدَّك قَهْوِة؟ | baddak ahweh? | tu veux un café ?
+في خِبِز؟ | fi khebez? | il y a du pain ?
+# Les mots de question
+شو؟ | shu? | quoi ?
+مين؟ | min? | qui ?
+وَيْن؟ | wen? | où ?
+إيمْتى؟ | emta? | quand ?
+كيف؟ | kif? | comment ?
+لَيْش؟ | lesh? | pourquoi ?
+قَدَّيْش؟ | addesh? | combien (prix, quantité) ?
+كَم؟ | kam? | combien de ?
+أيّا؟ | ayya? | quel, quelle ?
+# Leur place
+Le mot de question vient en général au début.
+شو عَم تَعْمِل؟ | shu 3am ta3mel? | qu'est-ce que tu fais ?
+وَيْن ساكِن؟ | wen seken? | où habites-tu ?
+مَعَ مين رِحِت؟ | ma3 min re7et? | avec qui es-tu allé ?
+مِن وَيْن إنْتَ؟ | men wen enta? | d'où viens-tu ?
+# kam et addesh
+Après {كَم|kam}, le nom est au singulier : {كَم وَلَد عِنْدَك؟|kam walad 3endak?}, combien d'enfants as-tu ? {قَدَّيْش|addesh} sert pour le prix, l'âge et l'heure : {قَدَّيْش عُمْرَك؟|addesh 3omrak?}, quel âge as-tu ?
+# Répondre à « pourquoi »
+{لَيْش|lesh} appelle {لأنّو|la2anno}, parce que. {لَيْش مِتْأخِّر؟|lesh met2akhkher?} {لأنّو في عَجْقَة|la2anno fi 3aj2a}. Pourquoi es-tu en retard ? Parce qu'il y a des embouteillages.
+# test
+? « Où habites-tu ? » :
++ وَيْن ساكِن؟ (wen seken?)
+- مين ساكِن؟ (min seken?)
+- لَيْش ساكِن؟ (lesh seken?)
+- كيف ساكِن؟ (kif seken?)
+! wen = où.
+? Comment transformer بَدَّك قَهْوِة en question ?
++ On monte la voix à la fin
+- On ajoute شو au début
+- On inverse les deux mots
+- On ajoute مِش
+! baddak ahweh ? L'intonation suffit.
+? « Combien d'enfants » :
++ كَم وَلَد (kam walad)
+- كَم وْلاد (kam wled)
+- قَدَّيْش وَلَد (addesh walad)
+- أيّا وَلَد (ayya walad)
+! Après kam, le nom est au singulier.
+? قَدَّيْش عُمْرَك؟ (addesh 3omrak?) :
++ Quel âge as-tu ?
+- Combien ça coûte ?
+- Quelle heure est-il ?
+- Où est ta maison ?
+! 3omor, c'est l'âge.
+? À لَيْش؟ (lesh?), on répond avec…
++ لأنّو (la2anno)
+- إيمْتى (emta)
+- يَلّي (yalli)
+- لَكان (laken)
+! Pourquoi ? Parce que.

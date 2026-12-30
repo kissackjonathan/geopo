@@ -1,0 +1,59 @@
+titre: « el » et les phrases sans verbe
+resume: L'article, les lettres qui le mangent, et comment dire être sans verbe être.
+# Un seul article
+{ال|el} veut dire le, la et les. Pour dire un ou une, on ne met rien.
+كْتاب / الكْتاب | kteb / el kteb | un livre / le livre
+قَهْوِة / القَهْوِة | ahweh / el ahweh | un café / le café
+# Les lettres qui mangent le l
+Devant certaines lettres, le l ne s'entend plus et la lettre se double. Ce sont celles qu'on dit avec la pointe de la langue : t, d, s, sh, z, r, n et leurs versions lourdes. Dans ce cours, on continue d'écrire « el ».
+الشَّمِس | el shames | le soleil : on dit esh-shames
+النّاس | el nes | les gens : on dit en-nes
+السِّيّارَة | el siyyara | la voiture : on dit es-siyyara
+الدَّرِس | el dares | la leçon : on dit ed-dares
+Avec les autres lettres, le l s'entend : {البَيْت|el bet}, {القَمَر|el amar}.
+# Coller el à un petit mot
+بِالبَيْت | bel bet | dans la maison
+عَ البَيْت | 3al bet | à la maison (on y va)
+مِن البَيْت | men el bet | de la maison
+لَلْبَيْت | lal bet | pour la maison
+# La phrase sans verbe
+Au présent, on met simplement le sujet puis ce qu'on dit de lui.
+أنا تَعْبان | ana ta3ben | je suis fatigué
+القَهْوِة سِخْنِة | el ahweh sekhneh | le café est chaud
+خَيّي بِالشِّغِل | khayyi bel sheghel | mon frère est au travail
+هَيْدا بَيْتي | hayda bayti | c'est ma maison
+# Au passé et au futur, on ajoute ken
+كِنِت تَعْبان | kenet ta3ben | j'étais fatigué
+القَهْوِة كانِت سِخْنِة | el ahweh kenet sekhneh | le café était chaud
+رَح كون بِالشِّغِل | ra7 koun bel sheghel | je serai au travail
+# test
+? Comment dit-on « un livre » ?
++ كْتاب (kteb)
+- الكْتاب (el kteb)
+- واحَد الكْتاب (wa7ad el kteb)
+- هَيْدا كْتاب (hayda kteb)
+! Pas d'article pour un et une. hayda kteb veut dire « c'est un livre ».
+? Dans quel mot le l de « el » ne s'entend pas ?
++ الشَّمِس
+- القَمَر
+- البَيْت
+- الكْتاب
+! Devant ش, le l est mangé : esh-shames.
+? « Je suis fatigué » :
++ أنا تَعْبان (ana ta3ben)
+- أنا كون تَعْبان (ana koun ta3ben)
+- أنا كان تَعْبان (ana ken ta3ben)
+- عِنْدي تَعْبان (3endi ta3ben)
+! Pas de verbe être au présent.
+? « J'étais fatigué » :
++ كِنِت تَعْبان (kenet ta3ben)
+- أنا تَعْبان (ana ta3ben)
+- رَح كون تَعْبان (ra7 koun ta3ben)
+- كان تَعْبان (ken ta3ben)
+! kenet = j'étais, ken = il était.
+? بِالبَيْت (bel bet) :
++ dans la maison
+- vers la maison
+- de la maison
+- une maison
+! b + el = bel. 3al bet, c'est vers la maison.

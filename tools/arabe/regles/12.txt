@@ -1,0 +1,60 @@
+titre: Deux, plusieurs, et compter
+resume: Le duel, les deux sortes de pluriel, et la règle étrange des nombres.
+# Deux : une terminaison suffit
+Pour deux choses, on ajoute -en à la fin. Pas besoin de dire le chiffre.
+يوم / يومَيْن | yom / yomen | un jour / deux jours
+بَيْت / بَيْتَيْن | bet / bayten | une maison / deux maisons
+سِنِة / سِنْتَيْن | seneh / senten | un an / deux ans
+مَرَّة / مَرّْتَيْن | marra / marten | une fois / deux fois
+# Le pluriel facile
+Pour des personnes, on ajoute souvent -in. Pour beaucoup de mots féminins, on ajoute -et.
+مْوَظَّف / مْوَظَّفين | mwazzaf / mwazzafin | un employé / des employés
+لِبْناني / لِبْنانِيّين | lebneni / lebneniyyin | un Libanais / des Libanais
+سِيّارَة / سِيّارات | siyyara / siyyarat | une voiture / des voitures
+ساعَة / ساعات | se3a / se3at | une heure / des heures
+# Le pluriel cassé
+L'intérieur du mot change, comme « œil » et « yeux ». Il faut l'apprendre avec le mot.
+كْتاب / كِتُب | kteb / kotob | un livre / des livres
+وَلَد / وْلاد | walad / wled | un enfant / des enfants
+بَيْت / بْيوت | bet / byout | une maison / des maisons
+شَهِر / إشْهُر | shaher / eshhor | un mois / des mois
+رِجّال / رْجال | rejjel / rjel | un homme / des hommes
+# La règle des nombres
+- De 3 à 10 : le nom est au pluriel, et le nombre perd sa fin. {تْلات كِتُب|tlet kotob}, trois livres.
+- À partir de 11 : le nom revient au singulier ! {عِشْرين كْتاب|3eshrin kteb}, vingt livres.
+تْلات سْنين | tlet snin | trois ans
+خَمِس وْلاد | khames wled | cinq enfants
+حْدَعْشَر سِنِة | 7da3shar seneh | onze ans
+ميت دولار | mit dolar | cent dollars
+Devant un nom, les nombres de 11 à 19 prennent un petit -ar : 7da3esh devient 7da3shar.
+# test
+? يومَيْن (yomen) :
++ deux jours
+- des jours
+- un jour
+- aujourd'hui
+! -en = deux.
+? « Vingt livres » :
++ عِشْرين كْتاب (3eshrin kteb)
+- عِشْرين كِتُب (3eshrin kotob)
+- عِشْرين كْتابَيْن (3eshrin kteben)
+- كْتاب عِشْرين (kteb 3eshrin)
+! À partir de 11, le nom est au singulier.
+? « Trois livres » :
++ تْلات كِتُب (tlet kotob)
+- تْلات كْتاب (tlet kteb)
+- تْلاتِة كْتاب (tleteh kteb)
+- كْتابَيْن (kteben)
+! De 3 à 10, le nom est au pluriel.
+? Le pluriel de وَلَد (walad) :
++ وْلاد (wled)
+- وَلَدين (waladin)
+- وَلَدات (waladet)
+- وَلَدَيْن (waladen)
+! C'est un pluriel cassé. waladen veut dire « deux enfants ».
+? Le pluriel de سِيّارَة (siyyara) :
++ سِيّارات (siyyarat)
+- سِيّارين (siyyarin)
+- سْيور (syour)
+- سِيّارْتَيْن (siyyarten)
+! Beaucoup de mots en ة font leur pluriel en -at ou -et.

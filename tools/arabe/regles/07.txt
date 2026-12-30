@@ -1,0 +1,66 @@
+titre: Vouloir, pouvoir, devoir
+resume: Trois mots qui ouvrent toutes les phrases, et la règle du deuxième verbe.
+# Je veux : baddi
+Ce n'est pas un vrai verbe. On ajoute à {بَدّ|badd} les mêmes terminaisons que pour dire mon, ton, son.
+بَدّي | baddi | je veux
+بَدَّك | baddak | tu veux, à un homme
+بَدِّك | baddik | tu veux, à une femme
+بَدّو | baddo | il veut
+بَدّا | badda | elle veut
+بَدْنا | badna | nous voulons
+بَدْكُن | badkon | vous voulez
+بَدُّن | baddon | ils veulent
+# Je peux : fiyyi
+فِيي | fiyyi | je peux
+فيك | fik | tu peux, à un homme
+فيكي | fiki | tu peux, à une femme
+فِي | fi | il peut
+فِيّا | fiya | elle peut
+فينا | fina | nous pouvons
+فيكُن | fikon | vous pouvez
+فِيُّن | fiyyon | ils peuvent
+On entend aussi le verbe {بِقْدِر|be2der}, je peux, qui se conjugue normalement.
+# Il faut : lezem
+{لازِم|lezem} ne change jamais. C'est le verbe suivant qui dit qui doit faire l'action.
+لازِم روح | lezem rou7 | je dois aller
+لازِم تْروح | lezem trou7 | tu dois aller
+لازِم نْروح | lezem nrou7 | nous devons aller
+# La règle du deuxième verbe
+Quand deux verbes se suivent, on conjugue aussi le deuxième, sans le b. En français, on dit « je veux manger ». En libanais, on dit « je veux je mange ».
+بَدّي آكُل | baddi ekol | je veux manger
+بَدّو ياكُل | baddo yekol | il veut manger
+فينا نِحْكي | fina ne7ki | nous pouvons parler
+حابِب إتْعَلَّم | 7abeb et3allam | j'ai envie d'apprendre
+# Au passé
+Mets {كان|ken} devant : {كان بَدّي|ken baddi}, je voulais. {كان لازِم|ken lezem}, il fallait. {كان فِيي|ken fiyyi}, je pouvais.
+# test
+? « Elle veut » :
++ بَدّا (badda)
+- بَدّو (baddo)
+- بَدِّك (baddik)
+- بَدْنا (badna)
+! -a pour elle, -o pour lui.
+? « Il veut manger » :
++ بَدّو ياكُل (baddo yekol)
+- بَدّو باكُل (baddo bekol)
+- بَدّو آكُل (baddo ekol)
+- بَدّو أكَل (baddo akal)
+! Le deuxième verbe se met aussi à « il », sans b.
+? لازِم نْروح (lezem nrou7) :
++ nous devons aller
+- je dois aller
+- ils doivent aller
+- nous voulons aller
+! lezem ne change pas, c'est le n qui dit « nous ».
+? « Tu peux », à une femme :
++ فيكي (fiki)
+- فيك (fik)
+- فِيّا (fiya)
+- فيكُن (fikon)
+! -ki au féminin.
+? كان بَدّي (ken baddi) :
++ je voulais
+- je voudrai
+- je ne veux pas
+- je peux
+! ken met baddi au passé.

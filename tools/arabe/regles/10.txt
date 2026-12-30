@@ -1,0 +1,65 @@
+titre: Mon, ton, son, me, te, le
+resume: Une seule série de petites terminaisons pour les noms, les verbes et les prépositions.
+# Sur un nom : mon, ton, son
+بَيْتي | bayti | ma maison
+بَيْتَك | baytak | ta maison, à un homme
+بَيْتِك | baytik | ta maison, à une femme
+بَيْتو | bayto | sa maison, à lui
+بَيْتا | bayta | sa maison, à elle
+بَيْتْنا | baytna | notre maison
+بَيْتْكُن | baytkon | votre maison
+بَيْتُن | bayton | leur maison
+En français, « sa » dépend de l'objet. En arabe, la terminaison dépend du propriétaire : -o pour lui, -a pour elle.
+# Quand le nom est féminin
+Le ة de la fin devient un t devant la terminaison.
+سِيّارَة / سِيّارْتي | siyyara / siyyarti | une voiture / ma voiture
+عَيْلِة / عَيْلْتَك | 3ayleh / 3ayltak | une famille / ta famille
+# Sur un verbe : me, te, le, la
+Ce sont les mêmes, sauf pour « me », qui se dit -ni.
+بيشوفْني | bishoufni | il me voit
+بيشوفَك | bishoufak | il te voit, à un homme
+بيشوفو | bishoufo | il le voit
+بيشوفا | bishoufa | il la voit
+بيشوفْنا | bishoufna | il nous voit
+بيشوفُن | bishoufon | il les voit
+# Sur une préposition
+مَعي / مَعَك / مَعو | ma3i / ma3ak / ma3o | avec moi / avec toi / avec lui
+عِنْدي / عِنْدا | 3endi / 3enda | chez moi, j'ai / chez elle, elle a
+إلي / إلَك | eli / elak | à moi / à toi
+مِنّي / مِنَّك | menni / mennak | de moi / de toi
+# À moi, à lui : le verbe avec un l
+Pour « me dire », « lui donner », on ajoute un l avant la terminaison.
+قِلّي | elli | dis-moi
+قِلْتِلّو | eltello | je lui ai dit
+جِبْتِلَّك | jebtellak | je t'ai apporté
+# test
+? بَيْتا (bayta), c'est la maison de qui ?
++ d'elle
+- de lui
+- de moi
+- d'eux
+! -a pour elle, -o pour lui.
+? « Ma voiture » :
++ سِيّارْتي (siyyarti)
+- سِيّارَةي (siyyarayi)
+- سِيّارَتَك (siyyartak)
+- سِيّارَة أنا (siyyara ana)
+! Le ة devient t, puis on ajoute i.
+? « Il me voit » :
++ بيشوفْني (bishoufni)
+- بيشوفي (bishoufi)
+- بيشوفو (bishoufo)
+- بْشوفو (bshoufo)
+! Sur un verbe, « me » se dit -ni.
+? « Avec lui » :
++ مَعو (ma3o)
+- مَعي (ma3i)
+- مَعا (ma3a)
+- مَعُن (ma3on)
+! -o pour lui.
+? بَيْتْنا (baytna) :
++ notre maison
+- votre maison
+- leur maison
+- deux maisons
+! -na = notre, comme dans katabna, nous avons écrit.

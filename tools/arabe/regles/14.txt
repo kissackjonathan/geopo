@@ -1,0 +1,58 @@
+titre: Avoir, et dire à qui c'est
+resume: 3endi, ma3i, eli, taba3i, et « la voiture de mon père ».
+# Avoir
+Le verbe avoir n'existe pas. On dit « chez moi il y a ».
+عِنْدي | 3endi | j'ai
+عِنْدَك / عِنْدِك | 3endak / 3endik | tu as (m. / f.)
+عِنْدو / عِنْدا | 3endo / 3enda | il a / elle a
+عِنّا | 3enna | nous avons
+عِنْدْكُن | 3endkon | vous avez
+عِنْدُن | 3endon | ils ont
+# Avoir sur soi
+{مَعي|ma3i} veut dire avec moi, donc sur moi, maintenant. {عِنْدي سِيّارَة|3endi siyyara}, je possède une voiture. {مَعي السِّيّارَة|ma3i el siyyara}, j'ai la voiture avec moi aujourd'hui.
+# Le frère, la famille : aussi avec eli
+{إلي إخِت|eli ekhet} ou {عِنْدي إخِت|3endi ekhet}, j'ai une sœur. {هَيْدا إلي|hayda eli}, c'est à moi.
+# Le groupe « la voiture de mon père »
+On colle deux noms, sans mot pour « de ». Seul le deuxième peut prendre el ou mon, ton, son.
+بَيْت كَريم | bet Karim | la maison de Karim
+باب البَيْت | beb el bet | la porte de la maison
+سِيّارِة بَيّي | siyyaret bayyi | la voiture de mon père
+Quand le premier mot finit par ة, on entend un t : siyyara devient siyyaret.
+# L'autre façon : taba3
+{تَبَع|taba3} veut dire « qui appartient à ». Très utile avec les mots étrangers.
+التَّلَفون تَبَعي | el telefon taba3i | mon téléphone
+اللّابْتوب تَبَعَك | el laptop taba3ak | ton ordinateur
+# Au passé et au futur
+كان عِنْدي وَقِت | ken 3endi wa2et | j'avais le temps
+رَح يْكون عِنْدي وَقِت | ra7 ykoun 3endi wa2et | j'aurai le temps
+# test
+? « Il a » :
++ عِنْدو (3endo)
+- عِنْدا (3enda)
+- عِنْدي (3endi)
+- عِنّا (3enna)
+! -o pour lui.
+? « La porte de la maison » :
++ باب البَيْت (beb el bet)
+- الباب البَيْت (el beb el bet)
+- باب مِن بَيْت (beb men bet)
+- البَيْت باب (el bet beb)
+! Le premier nom ne prend jamais el.
+? سِيّارِة بَيّي (siyyaret bayyi) :
++ la voiture de mon père
+- le père de ma voiture
+- ma voiture et mon père
+- mon père a une voiture
+! On lit dans l'ordre : la voiture, de mon père.
+? Tu as ton passeport dans la poche. Tu dis :
++ مَعي الباسْبور (ma3i el basbor)
+- أنا الباسْبور (ana el basbor)
+- في الباسْبور (fi el basbor)
+- بَدّي الباسْبور (baddi el basbor)
+! ma3i = sur moi, maintenant.
+? « J'avais le temps » :
++ كان عِنْدي وَقِت (ken 3endi wa2et)
+- عِنْدي وَقِت (3endi wa2et)
+- كِنِت عِنْدي وَقِت (kenet 3endi wa2et)
+- رَح يْكون عِنْدي وَقِت (ra7 ykoun 3endi wa2et)
+! On met ken, à la forme « il », devant 3endi.

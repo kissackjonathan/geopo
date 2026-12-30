@@ -1,0 +1,362 @@
+Exercices d'écoute. Une ligne : voix (L ou K) > arabe | prononciation | français. Les questions comme dans lecture.txt.
+
+## 1. Une phrase
+# Phrase 1
+L > في سَمَك طازَة اليوم. | fi samak taza el yom | Il y a du poisson frais aujourd'hui.
+? Où entend-on cette phrase ?
++ Au marché ou au restaurant
+- À l'école
+- Chez le médecin
+- Dans un avion
+! samak taza = poisson frais.
+# Phrase 2
+K > السّاعَة سَبْعَة إلّا رِبِع. | el se3a sab3a ella rebe3 | Il est sept heures moins le quart.
+? Quelle heure est-il ?
++ 6 h 45
+- 7 h 15
+- 7 h 00
+- 7 h 45
+! ella rebe3 = moins le quart.
+# Phrase 3
+L > ضَيَّعِت شَنْطْتي بِالباص. | dayya3et shantti bel bas | J'ai perdu mon sac dans le bus.
+? Que s'est-il passé ?
++ Elle a perdu son sac
+- Elle a raté le bus
+- Elle a acheté un sac
+- Elle a trouvé un sac
+! dayya3et = j'ai perdu.
+# Phrase 4
+K > لِفّي عَ الشّْمال بَعْد المَدْرَسِة. | leffi 3al shmel ba3d el madraseh | Tourne à gauche après l'école.
+? Où faut-il aller ?
++ À gauche après l'école
+- À droite après l'école
+- À gauche avant l'école
+- Tout droit
+! shmel = gauche, ba3d = après.
+# Phrase 5
+L > مَبْروك! سْمِعِت إنَّك تْجَوَّزِت. | mabrouk! sme3et ennak tjawwazet | Félicitations ! J'ai entendu que tu t'es marié.
+? Pourquoi félicite-t-elle cette personne ?
++ Pour son mariage
+- Pour son travail
+- Pour son examen
+- Pour son anniversaire
+! tjawwazet = tu t'es marié.
+# Phrase 6
+K > بَدّي طاوْلِة لَأرْبَع أشْخاص، حَدّ الشِّبّاك. | baddi tawleh la arba3 ashkhas, 7add el shebbek | Je veux une table pour quatre personnes, près de la fenêtre.
+? Combien de personnes seront à table ?
++ Quatre
+- Deux
+- Trois
+- Cinq
+! arba3 ashkhas.
+# Phrase 7
+L > الجَوّ بَرْد، لْبوس جاكيتَك. | el jaw bared, lbos jaketak | Il fait froid, mets ta veste.
+? Que conseille-t-elle ?
++ De mettre une veste
+- D'ouvrir la fenêtre
+- De rester à la maison
+- De boire de l'eau
+! bared = froid, lbos = mets, habille-toi.
+# Phrase 8
+K > حَقُّن خَمْسِة وتْلاتين دولار. | 7a22on khamseh w tletin dolar | Ils coûtent trente-cinq dollars.
+? Quel est le prix ?
++ 35 dollars
+- 53 dollars
+- 25 dollars
+- 30 dollars
+! D'abord cinq, puis trente : khamseh w tletin.
+# Phrase 9
+L > ما تِنْسى تْجيب خِبِز وحَليب. | ma tensa tjib khebez w 7alib | N'oublie pas d'apporter du pain et du lait.
+? Que faut-il rapporter ?
++ Du pain et du lait
+- Du pain et du fromage
+- De l'eau et du lait
+- Du riz et de la viande
+! khebez w 7alib.
+# Phrase 10
+K > كِنِت عَم إتْحَمَّم، ما سْمِعِت التَّلَفون. | kenet 3am et7ammam, ma sme3et el telefon | J'étais en train de me doucher, je n'ai pas entendu le téléphone.
+? Pourquoi n'a-t-il pas répondu ?
++ Il était sous la douche
+- Il dormait
+- Il était au travail
+- Il conduisait
+! et7ammam = me doucher.
+# Phrase 11
+L > أنا ما بِشْرَب قَهْوِة المَسا، بَسّ شاي. | ana ma beshrab ahweh el masa, bas shey | Je ne bois pas de café le soir, seulement du thé.
+? Que boit-elle le soir ?
++ Du thé
+- Du café
+- Du vin
+- Rien
+! bas shey : ici, bas veut dire seulement.
+# Phrase 12
+K > الطِّيّارَة رَح تِتْأخَّر ساعْتَيْن. | el tiyyara ra7 tet2akhkhar se3ten | L'avion aura deux heures de retard.
+? Quelle est la nouvelle ?
++ L'avion a deux heures de retard
+- L'avion est parti
+- L'avion part dans une heure
+- L'avion est annulé
+! se3ten = deux heures.
+
+## 2. Un petit dialogue
+# Au téléphone
+L > ألو؟ كَريم، وَيْنَك؟ | allo? Karim, wenak? | Allô ? Karim, où es-tu ?
+K > أنا بِالسِّيّارَة. في عَجْقَة كْتير. | ana bel siyyara. fi 3aj2a ktir | Je suis dans la voiture. Il y a beaucoup d'embouteillages.
+L > الفيلْم بيبَلِّش بَعْد عَشِر دْقايِق! | el film biballesh ba3d 3asher d2aye2! | Le film commence dans dix minutes !
+K > فوتي إنْتي، وأنا بِلْحَقِك. | fouti enti, w ana bel7a2ik | Entre, toi, et moi je te rejoins.
+? Où est Karim ?
++ Dans sa voiture
+- Au cinéma
+- Chez lui
+- Au bureau
+! ana bel siyyara.
+? Où doivent-ils se retrouver ?
++ Au cinéma
+- Au restaurant
+- À l'aéroport
+- À la plage
+! el film biballesh = le film commence.
+? Que propose Karim ?
++ Qu'elle entre sans lui
+- Qu'elle l'attende dehors
+- D'annuler
+- De changer de film
+! fouti enti = entre, toi.
+# À la boulangerie
+K > صَباح الخَيْر، شو بَدِّك؟ | saba7 el kher, shu baddik? | Bonjour, que veux-tu ?
+L > بَدّي تْلات مَناقيش: تْنَيْن زَعْتَر ووِحْدِة جِبْنِة. | baddi tlet mane2ish: tnen za3tar w we7di jebneh | Je veux trois manouchés : deux au zaatar et une au fromage.
+K > بَدِّك شي تْشْرَبي؟ | baddik shi teshrabi? | Tu veux quelque chose à boire ?
+L > لأ، شُكْرا. قَدَّيْش الحْساب؟ | la2, shoukran. addesh el 7seb? | Non, merci. Combien ça fait ?
+K > أرْبْعَة دولار. | arb3a dolar | Quatre dollars.
+? Combien de manouchés au fromage ?
++ Une
+- Deux
+- Trois
+- Aucune
+! tnen za3tar, we7di jebneh.
+? Que boit-elle ?
++ Rien
+- Un café
+- De l'eau
+- Un jus
+! la2, shoukran.
+? Combien paie-t-elle ?
++ 4 dollars
+- 3 dollars
+- 14 dollars
+- 40 dollars
+! arb3a dolar.
+# Les vacances
+L > وَيْن رَح تْروح بِالعُطْلِة؟ | wen ra7 trou7 bel 3otleh? | Où vas-tu aller pendant les vacances ?
+K > كان بَدّي روح عَ إيطالْيا، بَسّ غَيَّرِت رَأْيي. | ken baddi rou7 3a italia, bas ghayyaret ra2yi | Je voulais aller en Italie, mais j'ai changé d'avis.
+L > لَيْش؟ | lesh? | Pourquoi ?
+K > لأنّو إخْتي رَح تِتْجَوَّز، ولازِم كون بِلِبْنان. | la2anno ekhti ra7 tetjawwaz, w lezem koun b lebnen | Parce que ma sœur va se marier, et je dois être au Liban.
+? Où va-t-il finalement ?
++ Au Liban
+- En Italie
+- En France
+- Nulle part
+! ken baddi… bas : il voulait, mais il a changé d'avis.
+? Pourquoi ?
++ Sa sœur se marie
+- C'est trop cher
+- Il travaille
+- Il est malade
+! ekhti ra7 tetjawwaz.
+# Le chat perdu
+K > شِفْتي بْسَيْنْتي؟ مِش عَم لاقيا. | shefti bsaynti? mesh 3am le2iya | Tu as vu mon chat ? Je ne le trouve pas.
+L > شو لَوْنا؟ | shu lona? | De quelle couleur est-il ?
+K > سَوْدا، وعْيونا خُضُر. | sawda, w 3youna khodor | Noir, avec des yeux verts.
+L > إيه! شِفْتا مِن شْوَيّ، كانِت عَ الشَّجْرَة قِدّام البْنايِة. | eh! shefta men shway, kenet 3al shajra eddem el bneyeh | Oui ! Je l'ai vu il y a un instant, il était sur l'arbre devant l'immeuble.
+? Qui est le maître du chat ?
++ Karim, l'homme
+- Layla, la femme
+- Un voisin
+- Personne
+! bsaynti = mon chat, dit par l'homme.
+? De quelle couleur sont les yeux du chat ?
++ Verts
+- Noirs
+- Bleus
+- Jaunes
+! 3youna khodor. C'est le chat qui est noir.
+? Où est le chat ?
++ Sur l'arbre
+- Sous une voiture
+- Dans l'immeuble
+- Sur le toit
+! 3al shajra eddem el bneyeh.
+# Au bureau
+L > كَريم، خَلَّصِت المَلَفّ؟ | Karim, khallaset el malaff? | Karim, tu as fini le dossier ?
+K > بَعْد لأ. لازِمْني يوم كَمان. | ba3d la2. lezemni yom kamen | Pas encore. Il me faut encore un jour.
+L > بَسّ الإجْتِماع بُكْرا السّاعَة تْمانِة! | bas el ejtime3 bokra el se3a tmeneh! | Mais la réunion est demain à huit heures !
+K > ما تِعْتَلي هَمّ، رَح إشْتِغِل عْلَيْه اللَّيْلِة. | ma te3tali hamm, ra7 eshteghel 3leh el layleh | Ne t'en fais pas, je vais y travailler ce soir.
+? Le dossier est-il fini ?
++ Non, pas encore
+- Oui, depuis hier
+- Oui, à l'instant
+- Il n'a pas commencé
+! ba3d la2 = pas encore.
+? Quand est la réunion ?
++ Demain à 8 h
+- Ce soir à 8 h
+- Demain à 9 h
+- Après-demain
+! bokra el se3a tmeneh.
+? Que va faire Karim ce soir ?
++ Travailler
+- Sortir
+- Dormir
+- Aller à la réunion
+! ra7 eshteghel 3leh el layleh.
+# Le cadeau
+K > بُكْرا عيد ميلاد إمّي، وما بَعْرِف شو جِبْلا. | bokra 3id milad emmi, w ma ba3ref shu jebla | Demain c'est l'anniversaire de ma mère, et je ne sais pas quoi lui apporter.
+L > جِبْلا وَرْد! | jebla ward! | Apporte-lui des fleurs !
+K > جِبْتِلّا وَرْد السِّنِة الماضْيِة. | jebtella ward el seneh el madyeh | Je lui ai apporté des fleurs l'année dernière.
+L > طَيِّب، عْزِما عَ العَشا بِمَطْعَم حِلو. | tayyeb, 3zema 3al 3asha b mat3am 7elo | D'accord, alors invite-la à dîner dans un beau restaurant.
+K > فِكْرَة مُمْتازَة! شُكْرا! | fekra momteze! shoukran! | Excellente idée ! Merci !
+? C'est l'anniversaire de qui ?
++ De la mère de Karim
+- De Karim
+- De Layla
+- De la sœur de Karim
+! 3id milad emmi.
+? Qu'a-t-il offert l'année dernière ?
++ Des fleurs
+- Un dîner
+- Un sac
+- Rien
+! ward el seneh el madyeh.
+? Quelle est l'idée finale ?
++ Un dîner au restaurant
+- Des fleurs
+- Un voyage
+- Un gâteau
+! 3zema 3al 3asha = invite-la à dîner.
+
+## 3. Une histoire
+# Le taxi de Layla
+L > مْبارِح أخَدِت تاكْسي مِن المَطار عَ الحَمْرا. | mbere7 akhadet taxi men el matar 3al 7amra | Hier, j'ai pris un taxi de l'aéroport à Hamra.
+L > الشّوفير كان كْتير مَهْضوم، وحِكي كِلّ الطَّريق. | el shoufer ken ktir mahdoum, w 7eki kell el tari2 | Le chauffeur était très sympathique, et il a parlé tout le trajet.
+L > خَبَّرْني عَن وْلادو التَّلاتِة، وعَن ضَيْعْتو بِالجْنوب. | khabbarni 3an wledo el tleteh, w 3an day3to bel jnoub | Il m'a parlé de ses trois enfants, et de son village dans le Sud.
+L > لَمّا وْصِلْنا، ما كان مَعي كاش. | lamma wselna, ma ken ma3i cash | Quand nous sommes arrivés, je n'avais pas d'argent liquide.
+L > قِلْتِلّو: لَحْظَة، بْروح عَ البَنْك وبِرْجَع. | eltello: la7za, brou7 3al bank w berja3 | Je lui ai dit : un instant, je vais à la banque et je reviens.
+L > قَلّي: مَعْليش، دْفَعيلي المَرَّة الجايِة! | alli: ma3lesh, dfa3ili el marra el jeyeh! | Il m'a dit : ce n'est pas grave, tu me paieras la prochaine fois !
+? D'où partait-elle ?
++ De l'aéroport
+- De Hamra
+- De son village
+- De la banque
+! men el matar 3al 7amra : de l'aéroport vers Hamra.
+? Combien d'enfants a le chauffeur ?
++ Trois
+- Deux
+- Quatre
+- Aucun
+! wledo el tleteh = ses trois enfants.
+? Quel était le problème à l'arrivée ?
++ Elle n'avait pas de liquide
+- Le taxi était trop cher
+- Elle avait perdu son sac
+- C'était la mauvaise adresse
+! ma ken ma3i cash.
+? Comment a réagi le chauffeur ?
++ Il lui a dit de payer une autre fois
+- Il s'est fâché
+- Il l'a emmenée à la banque
+- Il a appelé la police
+! ma3lesh, dfa3ili el marra el jeyeh.
+# La journée de Karim
+K > اليوم كان نْهار طَويل. | el yom ken nhar tawil | Aujourd'hui a été une longue journée.
+K > فِقِت السّاعَة خَمْسِة، لأنّو جاري عَم يصَلِّح الحَمّام. | fe2et el se3a khamseh, la2anno jari 3am ysalle7 el 7ammem | Je me suis réveillé à cinq heures, parce que mon voisin répare sa salle de bain.
+K > رِحِت عَ الشِّغِل مَشي، لأنّو سِيّارْتي خَرْبانِة. | re7et 3al sheghel mashi, la2anno siyyarti kharbeneh | Je suis allé au travail à pied, parce que ma voiture est en panne.
+K > شَتِّت الدِّني عَ الطَّريق، ووْصِلِت مَبْلول. | shattet el deni 3al tari2, w wselet mabloul | Il a plu en chemin, et je suis arrivé mouillé.
+K > بِالمَكْتَب، ما كان في حَدا. | bel maktab, ma ken fi 7ada | Au bureau, il n'y avait personne.
+K > بَعْد نُصّ ساعَة، تْذَكَّرِت إنّو اليوم الأحَد! | ba3d noss se3a, tzakkaret enno el yom el a7ad! | Une demi-heure plus tard, je me suis souvenu qu'aujourd'hui c'est dimanche !
+? Pourquoi s'est-il réveillé si tôt ?
++ À cause du voisin
+- Pour faire du sport
+- Son réveil a sonné
+- À cause de la pluie
+! jari 3am ysalle7 el 7ammem.
+? Comment est-il allé au travail ?
++ À pied
+- En voiture
+- En bus
+- En taxi
+! mashi = à pied, sa voiture est en panne.
+? Dans quel état est-il arrivé ?
++ Mouillé
+- En retard
+- Malade
+- Content
+! mabloul, parce qu'il a plu.
+? Pourquoi n'y avait-il personne au bureau ?
++ C'était dimanche
+- C'était trop tôt
+- Tout le monde était malade
+- Le bureau avait déménagé
+! el yom el a7ad.
+# La maison du village
+L > كَريم، وَيْن كِنِت عايِش لَمّا كِنِت زْغير؟ | Karim, wen kenet 3ayesh lamma kenet zghir? | Karim, où vivais-tu quand tu étais petit ?
+K > بِضَيْعَة زْغيرِة بِالجَبَل. كان عِنّا بَيْت قَديم وجْنَيْنِة كْبيرِة. | b day3a zghireh bel jabal. ken 3enna bet adim w jnayneh kbireh | Dans un petit village à la montagne. Nous avions une vieille maison et un grand jardin.
+L > وشو كان في بِالجْنَيْنِة؟ | w shu ken fi bel jnayneh? | Et qu'y avait-il dans le jardin ?
+K > شَجَر تِفّاح، ودْجاجات، وحْمار إسْمو فَهيم. | shajar teffe7, w djejet, w 7mar esmo Fahim | Des pommiers, des poules, et un âne qui s'appelait Fahim.
+L > وهَلّأ، مين ساكِن بِالبَيْت؟ | w halla2, min seken bel bet? | Et maintenant, qui habite dans la maison ?
+K > سِتّي لَحالا. ما بَدّا تِتْرُك الضَّيْعَة أبَدا. | setti la7ala. ma badda tetrok el day3a abadan | Ma grand-mère, toute seule. Elle ne veut jamais quitter le village.
+K > بْزورا كِلّ شَهِر، وبْتَعْطيني تِفّاح لَلجيران كِلُّن! | bzoura kell shaher, w bta3tini teffe7 lal jiran kellon! | Je lui rends visite chaque mois, et elle me donne des pommes pour tous les voisins !
+? Où était la maison ?
++ À la montagne
+- Au bord de la mer
+- À Beyrouth
+- En France
+! day3a zghireh bel jabal.
+? Qui était Fahim ?
++ Un âne
+- Un chien
+- Son frère
+- Un voisin
+! 7mar esmo Fahim.
+? Qui habite dans la maison maintenant ?
++ Sa grand-mère
+- Ses parents
+- Son oncle
+- Personne
+! setti la7ala = ma grand-mère toute seule.
+? Tous les combien va-t-il la voir ?
++ Chaque mois
+- Chaque semaine
+- Chaque année
+- Chaque jour
+! kell shaher.
+# Deux avis sur la ville
+L > أنا بْحِبّ العيشِة بِبَيْروت. كِلّ شي قَريب، وفي دايْما شي تَعِمْلو. | ana b7eb el 3isheh b bayrout. kell shi arib, w fi deyman shi ta3emlo | Moi, j'aime la vie à Beyrouth. Tout est proche, et il y a toujours quelque chose à faire.
+K > أنا لأ. في صَوْت كْتير، وعَجْقَة، والإيجار غالي. | ana la2. fi sot ktir, w 3aj2a, w el ijar ghali | Moi non. Il y a beaucoup de bruit, des embouteillages, et le loyer est cher.
+L > وَيْن بَدَّك تْعيش لَكان؟ | wen baddak t3ish laken? | Où veux-tu vivre, alors ?
+K > بِضَيْعَة عَ البَحِر، بَيْت زْغير، ومَرْكَب. | b day3a 3al ba7er, bet zghir, w markab | Dans un village au bord de la mer, une petite maison, et un bateau.
+L > وشِغْلَك؟ | w sheghlak? | Et ton travail ?
+K > بِشْتِغِل مِن البَيْت. بَسّ لازِم يْكون في إنْتِرْنِت! | beshteghel men el bet. bas lezem ykoun fi internet! | Je travaille de la maison. Mais il faut qu'il y ait internet !
+? Que pense Layla de Beyrouth ?
++ Elle aime y vivre
+- Elle trouve ça trop cher
+- Elle veut partir
+- Elle n'y est jamais allée
+! ana b7eb el 3isheh b bayrout.
+? Quel problème Karim ne cite-t-il PAS ?
++ La pollution
+- Le bruit
+- Les embouteillages
+- Le loyer
+! sot, 3aj2a, el ijar : bruit, embouteillages, loyer.
+? Où Karim veut-il vivre ?
++ Dans un village au bord de la mer
+- Dans un village à la montagne
+- Dans une autre ville
+- Sur un bateau
+! b day3a 3al ba7er.
+? De quoi a-t-il besoin pour travailler ?
++ D'internet
+- D'une voiture
+- D'un bureau
+- D'un bateau
+! lezem ykoun fi internet.

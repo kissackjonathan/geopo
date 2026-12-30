@@ -66,9 +66,10 @@ def squelette(t):
     return re.sub(r'(.)\1+', r'\1', t)
 
 
-def main(nums):
+def fabriquer(liste):
+    """Enregistre dans le cache tous les (voix, texte arabe) de la liste qui n'y sont pas."""
     CACHE.mkdir(parents=True, exist_ok=True)
-    faire = [s for s in dict.fromkeys(s for n in nums for s in sons(n)) if not fichier(*s).exists()]
+    faire = [s for s in dict.fromkeys(liste) if not fichier(*s).exists()]
     print(len(faire), 'sons à faire', flush=True)
     if faire:
         os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
@@ -107,12 +108,21 @@ def main(nums):
             sf.write(fichier(q, ar), mieux[1], SR)
             fichier(q, ar).with_suffix('.json').write_text(json.dumps({'qui': q, 'ar': ar, 'entendu': mieux[2], 'note': round(mieux[0], 2)}, ensure_ascii=False))
             print(f'{i}/{len(faire)} {q} {mieux[0]:.2f} {len(mieux[1]) / SR:.1f}s | {ar} | {mieux[2]}', flush=True)
+
+
+def bilan(nom, liste):
+    """Les sons que Whisper a mal compris."""
+    for q, ar in liste:
+        b = json.loads(fichier(q, ar).with_suffix('.json').read_text())
+        if b['note'] < .75:
+            print(f"  {nom} {q} {b['note']:.2f} | {ar} | {b['entendu']}")
+
+
+def main(nums):
+    fabriquer([s for n in nums for s in sons(n)])
     print('À vérifier :')
     for n in nums:
-        for q, ar in sons(n):
-            b = json.loads(fichier(q, ar).with_suffix('.json').read_text())
-            if b['note'] < .75:
-                print(f"  épisode {n} {q} {b['note']:.2f} | {ar} | {b['entendu']}")
+        bilan(f'épisode {n}', sons(n))
 
 
 if __name__ == '__main__':

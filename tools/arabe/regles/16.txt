@@ -1,0 +1,62 @@
+titre: Comparer
+resume: Plus grand que, le plus beau, aussi bien que : une seule forme à apprendre.
+# La forme magique
+On garde les trois consonnes de l'adjectif et on les met dans le moule aXXaX.
+كْبير / أكْبَر | kbir / akbar | grand / plus grand
+زْغير / أزْغَر | zghir / azghar | petit / plus petit
+رْخيص / أرْخَص | rkhis / arkhas | bon marché / moins cher
+سَهِل / أسْهَل | sahel / as-hal | facile / plus facile
+طَويل / أطْوَل | tawil / atwal | long / plus long
+Cette forme ne change ni au féminin ni au pluriel.
+# Les irréguliers
+مْنيح / أحْسَن | mni7 / a7san | bon / meilleur
+حِلو / أحْلى | 7elo / a7la | beau / plus beau
+غالي / أغْلى | ghali / aghla | cher / plus cher
+كْتير / أكْتَر | ktir / aktar | beaucoup / plus
+شْوَيّ / أقَلّ | shway / a2all | peu / moins
+# Plus grand que
+« Que » se dit {مِن|men}.
+خَيّي أكْبَر مِنّي | khayyi akbar menni | mon frère est plus grand que moi
+هَيْدا أرْخَص مِن هَيْداك | hayda arkhas men haydak | celui-ci est moins cher que celui-là
+# Le plus grand
+On met la même forme devant le nom, sans el.
+أكْبَر بَيْت | akbar bet | la plus grande maison
+أحْلى مَدينِة | a7la madineh | la plus belle ville
+أحْسَن شي | a7san shi | la meilleure chose
+# Avec les autres adjectifs
+Quand le mot est long, on ajoute {أكْتَر|aktar} après : {تَعْبان أكْتَر|ta3ben aktar}, plus fatigué. {مُهِمّ أكْتَر|mohemm aktar}, plus important.
+# Pareil
+مِتِل | metel | comme
+قَدّ | add | aussi grand que
+نَفْس الشّي | nafs el shi | la même chose
+# test
+? « Plus facile » :
++ أسْهَل (as-hal)
+- سَهِل كْتير (sahel ktir)
+- سَهْلِة (sahleh)
+- أحْلى (a7la)
+! Les trois consonnes s, h, l dans le moule aXXaX.
+? « Mon frère est plus grand que moi » :
++ خَيّي أكْبَر مِنّي (khayyi akbar menni)
+- خَيّي كْبير أنا (khayyi kbir ana)
+- خَيّي أكْبَر أنا (khayyi akbar ana)
+- أنا أكْبَر مِن خَيّي (ana akbar men khayyi)
+! akbar men + moi = akbar menni.
+? أحْلى مَدينِة (a7la madineh) :
++ la plus belle ville
+- une belle ville
+- la ville est belle
+- une ville plus grande
+! La forme aXXaX devant le nom : le plus, la plus.
+? Le contraire de أكْتَر (aktar) :
++ أقَلّ (a2all)
+- أكْبَر (akbar)
+- أغْلى (aghla)
+- أحْسَن (a7san)
+! aktar = plus, a2all = moins.
+? « Plus fatigué » :
++ تَعْبان أكْتَر (ta3ben aktar)
+- أتْعَب مِن (at3ab men)
+- تَعْبان كْتير (ta3ben ktir)
+- مِش تَعْبان (mesh ta3ben)
+! Avec un mot long comme ta3ben, on ajoute aktar. ta3ben ktir veut dire « très fatigué ».

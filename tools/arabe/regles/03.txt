@@ -1,0 +1,55 @@
+titre: Le présent
+resume: Le b et les petites lettres du début : la recette pour conjuguer presque tous les verbes.
+# La recette
+On prend le cœur du verbe et on change le début. Pour « tu » à une femme on ajoute i à la fin, et pour « vous » et « ils » on ajoute o.
+بِدْرُس | bedros | j'étudie
+بْتِدْرُس | btedros | tu étudies, à un homme
+بْتِدِرْسي | btedersi | tu étudies, à une femme
+بْيِدْرُس | byedros | il étudie
+بْتِدْرُس | btedros | elle étudie
+مْنِدْرُس | mnedros | nous étudions
+بْتِدِرْسوا | btederso | vous étudiez
+بْيِدِرْسوا | byederso | ils étudient
+« Tu » à un homme et « elle » ont exactement la même forme. Le reste de la phrase te dit de qui on parle.
+# La voyelle du milieu
+Le début ne change pas, mais la voyelle du milieu dépend du verbe. Il faut l'apprendre avec le verbe.
+- En o : {بِدْرُس|bedros}, j'étudie. {بُطْبُخ|botbokh}, je cuisine.
+- En a : {بِشْرَب|beshrab}, je bois. {بِلْعَب|bel3ab}, je joue.
+- Avec un i à la fin : {بِحْكي|be7ki}, je parle. {بِمْشي|bemshi}, je marche.
+# À quoi sert le présent
+- Une habitude : {بِشْرَب قَهْوِة كِلّ يوم|beshrab ahweh kell yom}, je bois du café tous les jours.
+- Une vérité ou un goût : {بْحِبّ البَحِر|b7eb el ba7er}, j'aime la mer.
+- Un futur proche, comme en français : {بْشوفَك بُكْرا|bshoufak bokra}, je te vois demain.
+# Quand le b disparaît
+Le b tombe après un autre verbe, après {رَح|ra7}, et après {لازِم|lezem}. {بَدّي إدْرُس|baddi edros}, je veux étudier. {لازِم إدْرُس|lezem edros}, je dois étudier.
+# test
+? Comment dit-on « nous étudions » ?
++ مْنِدْرُس (mnedros)
+- بْيِدْرُس (byedros)
+- بِدْرُس (bedros)
+- بْتِدِرْسوا (btederso)
+! mn- au début, c'est nous.
+? بْتِشْرَبي (bteshrabi), à qui parle-t-on ?
++ À une femme
+- À un homme
+- À plusieurs personnes
+- On parle de lui
+! Le i à la fin marque « tu » au féminin.
+? « Elle joue » a la même forme que…
++ « tu joues », à un homme
+- « il joue »
+- « je joue »
+- « ils jouent »
+! btel3ab veut dire « tu joues » ou « elle joue ».
+? Quelle phrase est juste pour « je veux étudier » ?
++ بَدّي إدْرُس (baddi edros)
+- بَدّي بِدْرُس (baddi bedros)
+- بَدّي دَرَسِت (baddi daraset)
+- بَدّي مْنِدْرُس (baddi mnedros)
+! Après un autre verbe, le b tombe.
+? بْيِدِرْسوا (byederso) veut dire…
++ ils étudient
+- il étudie
+- vous étudiez
+- nous étudions
+! by- pour « il », et le o de la fin pour le pluriel.
