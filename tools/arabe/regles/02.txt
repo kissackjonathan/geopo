@@ -1,0 +1,62 @@
+titre: Comment marche un verbe
+resume: La racine, les trois temps, et ce qui change pour je, tu, il, elle, nous, vous, ils.
+# La racine : trois consonnes
+Un verbe arabe est construit sur une racine, presque toujours trois consonnes qui portent le sens. Avec ك ت ب, tout parle d'écriture.
+بِكْتُب | bektob | j'écris
+كْتاب | kteb | un livre
+مَكْتَب | maktab | un bureau
+مَكْتَبِة | maktabeh | une bibliothèque
+Quand tu reconnais les trois consonnes, tu peux souvent deviner le sens d'un mot nouveau.
+# Pas d'infinitif
+« Écrire » n'existe pas en un seul mot. Dans les dictionnaires, un verbe est donné au passé avec « il », parce que c'est sa forme la plus simple : {كَتَب|katab}, il a écrit.
+# Les trois temps
+- Le présent change au DÉBUT du mot. {بِكْتُب|bektob}, j'écris. {مْنِكْتُب|mnektob}, nous écrivons.
+- Le passé change à la FIN du mot. {كَتَبِت|katabet}, j'ai écrit. {كَتَبْنا|katabna}, nous avons écrit.
+- Le futur prend le présent sans b, avec {رَح|ra7} devant. {رَح إكْتُب|ra7 ektob}, je vais écrire.
+# Les personnes
+Il y a huit personnes. « Tu » change selon que tu parles à un homme ou à une femme. « Vous » s'emploie seulement pour plusieurs personnes : il n'y a pas de vouvoiement obligatoire.
+أنا | ana | je
+إنْتَ | enta | tu, à un homme
+إنْتِ | ente | tu, à une femme
+هُوِّ | huwwe | il
+هِيِّ | hiyye | elle
+نِحْنا | ne7na | nous
+إنْتو | ento | vous (plusieurs)
+هِنّي | henne | ils, elles
+Le verbe contient déjà la personne. On dit donc {بِكْتُب|bektob} tout seul. On ajoute {أنا|ana} seulement pour insister : moi, j'écris.
+# Le même verbe aux trois temps
+بِكْتُب / كَتَبِت / رَح إكْتُب | bektob / katabet / ra7 ektob | j'écris / j'ai écrit / je vais écrire
+بْتِكْتُب / كَتَبِت / رَح تِكْتُب | btektob / katabet / ra7 tektob | tu écris / tu as écrit / tu vas écrire (à un homme)
+بْيِكْتُب / كَتَب / رَح يِكْتُب | byektob / katab / ra7 yektob | il écrit / il a écrit / il va écrire
+مْنِكْتُب / كَتَبْنا / رَح نِكْتُب | mnektob / katabna / ra7 nektob | nous écrivons / nous avons écrit / nous allons écrire
+# test
+? Où regardes-tu pour trouver la personne au présent ?
++ Au début du mot
+- À la fin du mot
+- Au milieu du mot
+- Dans le mot d'avant
+! b, bt, by, mn : tout est au début. Au passé, c'est à la fin.
+? Quel mot met un verbe au futur ?
++ رَح (ra7)
+- عَم (3am)
+- ما (ma)
+- كان (ken)
+! ra7 + verbe sans b : ra7 ektob, je vais écrire.
+? Que veut dire la racine ك ت ب ?
++ Tout ce qui touche à l'écriture
+- Tout ce qui touche à la nourriture
+- Tout ce qui touche au voyage
+- Rien, c'est un hasard
+! kteb (livre), maktab (bureau), bektob (j'écris).
+? Quelle forme trouve-t-on dans un dictionnaire ?
++ « il » au passé
+- « je » au présent
+- L'infinitif
+- « nous » au futur
+! katab, il a écrit. L'infinitif n'existe pas.
+? Faut-il dire أنا devant بِكْتُب ?
++ Non, seulement pour insister
+- Oui, toujours
+- Oui, mais seulement à l'écrit
+- Seulement au passé
+! Le verbe dit déjà « je ».

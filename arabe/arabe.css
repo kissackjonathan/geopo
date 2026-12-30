@@ -31,7 +31,7 @@
 /* Lexique */
 .ar-onglets { display: flex; gap: 6px; margin-bottom: 16px; padding: 4px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
 .ar-onglets[hidden] { display: none; }
-.ar-onglets a { flex: 1; padding: 10px; border-radius: 9px; color: var(--muted); font-weight: 600; text-align: center; text-decoration: none; }
+.ar-onglets a { flex: 1 1 auto; padding: 10px 6px; font-size: 15.5px; white-space: nowrap; border-radius: 9px; color: var(--muted); font-weight: 600; text-align: center; text-decoration: none; }
 .ar-onglets a[aria-current] { background: var(--line); color: var(--accent); }
 .ar-cherche { display: block; width: 100%; box-sizing: border-box; min-height: 44px; margin-bottom: 14px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: inherit; font: inherit; font-size: 16px; }
 .lex-theme { margin-bottom: 10px; padding: 0 16px; scroll-margin-top: calc(env(safe-area-inset-top) + 66px); }
@@ -54,3 +54,38 @@
 .lex td.fr { padding: 14px 4px 12px; font-size: 15px; line-height: 1.4; }
 .lex td.ar { direction: rtl; font-size: 22px; text-align: right; }
 .lex td.pr { color: var(--accent); font-size: 15px; font-weight: 600; }
+
+/* Cours, lecture, écoute */
+#ar-son-erreur { position: fixed; left: 16px; right: 16px; bottom: calc(env(safe-area-inset-bottom) + 84px); z-index: 11; margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.ex-rubrique { display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; margin-bottom: 12px; padding: 18px 20px; border-radius: 22px; background: var(--ex); color: var(--encre); text-decoration: none; }
+.ex-rubrique[data-rubrique="regles"] { --ex: #ffc93c; }
+.ex-rubrique[data-rubrique="lecture"] { --ex: #6fd6a5; }
+.ex-rubrique[data-rubrique="ecoute"] { --ex: #ff9d7a; }
+.ex-rubrique strong { grid-row: 1; align-self: center; font: 800 26px/1.1 var(--titre); }
+.ex-rubrique .ex-mot { grid-column: 2; font-size: 30px; font-weight: 700; line-height: 1.6; }
+.ex-rubrique .ex-texte { grid-column: 1 / -1; font-size: 15px; font-weight: 500; line-height: 1.45; }
+.ex-rubrique .ex-compte { grid-column: 1 / -1; margin-top: 4px; font-size: 14px; font-weight: 700; }
+.ex-titre { margin: 6px 0 14px; }
+.ar-episode .ex-resume { display: block; margin: 4px 0; }
+.ex-corps { line-height: 1.6; scroll-margin-top: calc(env(safe-area-inset-top) + 66px); }
+.ex-corps > h3, .ex-bloc > h3 { margin: 28px 0 8px; font: 800 20px/1.25 var(--titre); }
+.ex-corps ul { margin: 0; padding-left: 20px; }
+.ex-corps li { margin: 8px 0; }
+.ar-dans { font-size: 1.25em; line-height: 1.7; }
+.ex-exemple button, .ex-exemple span { display: inline-block; min-height: 36px; margin: 3px 0; padding: 0 10px; border: 0; border-radius: 9px; background: var(--line); color: inherit; font: inherit; font-size: 20px; line-height: 36px; direction: rtl; }
+.ex-exemple button { cursor: pointer; }
+.ex-exemple button.actif, .ex-correction button.actif { background: var(--accent); color: var(--encre); }
+.ex-pr { color: var(--accent); font-weight: 600; }
+.ex-bloc + .ex-bloc { margin-top: 34px; padding-top: 6px; border-top: 1px solid var(--line); }
+.ex-lecture { margin: 0 0 14px; padding: 16px 18px; font-size: 27px; line-height: 2; text-align: right; }
+.ex-ecoute { display: flex; gap: 10px; margin-bottom: 14px; }
+.ex-jouer { flex: 1; min-height: 56px; border: 0; border-radius: 14px; background: var(--accent); color: var(--encre); font: 700 17px/1 var(--titre); }
+.ex-jouer.lent { background: var(--line); color: inherit; }
+.ex-jouer.actif { outline: 3px solid var(--text); outline-offset: 2px; }
+.ex-corps .q-opt { min-height: 48px; }
+.ex-corps .q-opt[dir="rtl"], .ex-corps .q-text[dir="rtl"] { text-align: right; }
+.ex-correction .ar button { width: 100%; padding: 4px 8px; border: 0; border-radius: 8px; background: none; color: inherit; font: inherit; line-height: 1.6; text-align: right; direction: rtl; }
+.ex-pied { display: grid; gap: 12px; margin: 24px 0; }
+.ex-pied:empty { display: none; }
+.ex-recommencer { min-height: 48px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: inherit; font: inherit; font-weight: 600; }
+.ex-suivant { display: block; padding: 14px; border-radius: 12px; background: var(--accent); color: var(--encre); font-weight: 700; text-align: center; text-decoration: none; }

@@ -1,0 +1,60 @@
+titre: Masculin, féminin, adjectifs
+resume: Reconnaître un mot féminin, accorder l'adjectif, et la différence entre « la grande maison » et « la maison est grande ».
+# Reconnaître le féminin
+Un mot qui finit par ة est presque toujours féminin. On entend é, ou a après certaines lettres (ع ح خ ق ر ص ض ط غ).
+طاوْلِة | tawleh | une table (féminin)
+غِرْفِة | ghorfeh | une chambre (féminin)
+سِيّارَة | siyyara | une voiture (féminin)
+بَيْت | bet | une maison (masculin)
+Quelques mots sont féminins sans ة : {شَمِس|shames}, le soleil. {إيد|id}, une main. {حَرِب|7areb}, une guerre. Les villes et les pays le sont souvent aussi.
+# Accorder l'adjectif
+L'adjectif se place après le nom. Au féminin, il prend ة. Pour des personnes au pluriel, il prend souvent -in.
+وَلَد زْغير | walad zghir | un petit garçon
+بِنْت زْغيرِة | benet zghireh | une petite fille
+وْلاد زْغار | wled zghar | de petits enfants
+ناس مَبْسوطين | nes mabsoutin | des gens contents
+# Des choses au pluriel
+Quand on parle d'objets au pluriel, l'adjectif se met très souvent au féminin singulier.
+بْيوت كْبيرِة | byout kbireh | de grandes maisons
+كِتُب جْديدِة | kotob jdideh | des livres nouveaux
+# Le piège du petit « el »
+بَيْت كْبير | bet kbir | une grande maison
+البَيْت الكْبير | el bet el kbir | la grande maison
+البَيْت كْبير | el bet kbir | la maison est grande
+Deux « el » : c'est un groupe, la grande maison. Un seul « el » : c'est une phrase complète. Le verbe être n'existe pas au présent.
+# Les couleurs
+Elles ont leur propre féminin, en -a.
+أحْمَر / حَمْرا | a7mar / 7amra | rouge (m. / f.)
+أزْرَق / زَرْقا | azra2 / zar2a | bleu (m. / f.)
+أسْوَد / سَوْدا | aswad / sawda | noir (m. / f.)
+# test
+? البَيْت كْبير (el bet kbir) veut dire…
++ la maison est grande
+- la grande maison
+- une grande maison
+- les grandes maisons
+! Un seul « el » : c'est une phrase.
+? « Une petite fille » :
++ بِنْت زْغيرِة (benet zghireh)
+- بِنْت زْغير (benet zghir)
+- زْغيرِة بِنْت (zghireh benet)
+- البِنْت زْغيرِة (el benet zghireh)
+! L'adjectif vient après et s'accorde.
+? Quelle lettre finit presque toujours un mot féminin ?
++ ة
+- ب
+- ن
+- م
+! tawleh, ghorfeh, siyyara.
+? « Une voiture rouge » :
++ سِيّارَة حَمْرا (siyyara 7amra)
+- سِيّارَة أحْمَر (siyyara a7mar)
+- حَمْرا سِيّارَة (7amra siyyara)
+- سِيّارَة حَمْرِة (siyyara 7amreh)
+! Le féminin de a7mar est 7amra.
+? « De grandes maisons » :
++ بْيوت كْبيرِة (byout kbireh)
+- بْيوت كْبير (byout kbir)
+- بَيْت كْبار (bet kbar)
+- كْبيرِة بَيْت (kbireh bet)
+! Pour des objets au pluriel, l'adjectif est au féminin singulier.

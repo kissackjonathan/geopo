@@ -1,0 +1,57 @@
+titre: Le passé
+resume: Tout se joue à la fin du mot : t, ti, rien, et, na, to, o.
+# La recette
+On part de la forme « il », la plus courte, et on ajoute une terminaison.
+كَتَبِت | katabet | j'ai écrit
+كَتَبِت | katabet | tu as écrit, à un homme
+كَتَبْتي | katabti | tu as écrit, à une femme
+كَتَب | katab | il a écrit
+كَتْبِت | katbet | elle a écrit
+كَتَبْنا | katabna | nous avons écrit
+كَتَبْتوا | katabto | vous avez écrit
+كَتَبوا | katabo | ils ont écrit
+« Je » et « tu » à un homme sont identiques. Pour lever le doute, on ajoute {أنا|ana} ou {إنْتَ|enta}.
+# Un seul passé
+Le libanais n'a pas d'imparfait et de passé composé séparés comme en français. {كَتَب|katab} veut dire il a écrit, ou il écrivit. Pour une habitude passée, on met {كان|ken} devant : {كان يِكْتُب|ken yektob}, il écrivait.
+# Un deuxième modèle
+Certains verbes ont des voyelles en é. Les terminaisons sont les mêmes.
+شْرِبِت | shrebet | j'ai bu
+شْرِبْتي | shrebti | tu as bu, à une femme
+شِرِب | shereb | il a bu
+شِرْبِت | sherbet | elle a bu
+شْرِبْنا | shrebna | nous avons bu
+شِرْبوا | sherbo | ils ont bu
+# Dire non, dire quand
+- Pour dire non, mets {ما|ma} devant : {ما كَتَبِت|ma katabet}, je n'ai pas écrit.
+- Pour situer : {مْبارِح|mbere7}, hier. {مِن شْوَيّ|men shway}, il y a un instant. {الجِمْعَة الماضْيِة|el jem3a el madyeh}, la semaine dernière.
+# test
+? Comment dit-on « nous avons écrit » ?
++ كَتَبْنا (katabna)
+- كَتَبوا (katabo)
+- مْنِكْتُب (mnektob)
+- كَتَبْتي (katabti)
+! -na à la fin, c'est nous.
+? كَتَب (katab) veut dire…
++ il a écrit
+- j'ai écrit
+- elle a écrit
+- écris !
+! « Il » n'a pas de terminaison.
+? « Tu as bu », à une femme :
++ شْرِبْتي (shrebti)
+- شْرِبِت (shrebet)
+- شِرْبِت (sherbet)
+- بْتِشْرَبي (bteshrabi)
+! -ti pour « tu » au féminin. bteshrabi est au présent.
+? Comment dit-on « je n'ai pas écrit » ?
++ ما كَتَبِت (ma katabet)
+- مِش كَتَبِت (mesh katabet)
+- لأ كَتَبِت (la2 katabet)
+- ما بِكْتُب (ma bektob)
+! Devant un verbe, on emploie ma. ma bektob veut dire « je n'écris pas ».
+? كان يِكْتُب (ken yektob) :
++ il écrivait
+- il va écrire
+- il est en train d'écrire
+- il a fini d'écrire
+! ken + verbe sans b donne une habitude passée.

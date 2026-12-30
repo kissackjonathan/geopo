@@ -1,0 +1,58 @@
+titre: Le futur et « en train de »
+resume: Deux petits mots qui ne changent jamais : ra7 et 3am.
+# Le futur : ra7
+Mets {رَح|ra7} devant le verbe, et enlève le b.
+رَح روح | ra7 rou7 | je vais aller
+رَح تْروح | ra7 trou7 | tu vas aller, ou elle va aller
+رَح تْروحي | ra7 trou7i | tu vas aller, à une femme
+رَح يْروح | ra7 yrou7 | il va aller
+رَح نْروح | ra7 nrou7 | nous allons aller
+رَح تْروحوا | ra7 trou7o | vous allez aller
+رَح يْروحوا | ra7 yrou7o | ils vont aller
+Une fois le b parti, il reste une lettre par personne : t pour tu et elle, y pour il et ils, n pour nous, et rien pour je.
+# L'action en cours : 3am
+{عَم|3am} veut dire en train de. Pour « je », on garde souvent le b. Pour les autres, il tombe le plus souvent.
+عَم بِدْرُس | 3am bedros | je suis en train d'étudier
+عَم تِدْرُس | 3am tedros | tu es en train d'étudier
+عَم يِدْرُس | 3am yedros | il est en train d'étudier
+عَم نِدْرُس | 3am nedros | nous sommes en train d'étudier
+Tu entendras aussi des gens garder le b partout, comme dans {عَم بيدْرُس|3am byedros}. Les deux se disent.
+# Dire non
+- Futur : {ما رَح روح|ma ra7 rou7}, je ne vais pas aller.
+- En cours : {مِش عَم إدْرُس|mesh 3am edros}, je ne suis pas en train d'étudier.
+# Les mots du futur
+- {بُكْرا|bokra}, demain.
+- {بَعْد بُكْرا|ba3d bokra}, après-demain.
+- {الجِمْعَة الجايِة|el jem3a el jeyeh}, la semaine prochaine.
+- {إن شا الله|inshalla}, si Dieu veut. On l'ajoute presque toujours à un projet.
+# test
+? Comment dit-on « il va aller » ?
++ رَح يْروح (ra7 yrou7)
+- رَح بيروح (ra7 birou7)
+- عَم يْروح (3am yrou7)
+- راح (ra7)
+! ra7 + verbe sans b. راح veut dire « il est allé ».
+? عَم نِدْرُس (3am nedros) veut dire…
++ nous sommes en train d'étudier
+- nous allons étudier
+- nous avons étudié
+- il est en train d'étudier
+! 3am = en ce moment, n = nous.
+? Quelle lettre marque « nous » après ra7 ?
++ n
+- y
+- t
+- b
+! ra7 nrou7, nous allons aller.
+? « Je ne vais pas aller » :
++ ما رَح روح (ma ra7 rou7)
+- مِش بْروح (mesh brou7)
+- ما رِحِت (ma re7et)
+- رَح ما روح (ra7 ma rou7)
+! ma se met devant ra7. ma re7et veut dire « je ne suis pas allé ».
+? Tu téléphones à un ami qui mange. Il dit :
++ عَم باكُل (3am bekol)
+- رَح آكُل (ra7 ekol)
+- أكَلِت (akalet)
+- بَدّي آكُل (baddi ekol)
+! L'action a lieu maintenant, donc 3am.

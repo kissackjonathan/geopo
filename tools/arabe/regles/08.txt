@@ -1,0 +1,55 @@
+titre: Donner un ordre
+resume: Viens, mange, écoute, et ne pars pas : l'impératif et l'interdiction.
+# La recette
+On prend le présent, et on enlève tout ce qu'il y a devant. À une femme on ajoute i, à plusieurs on ajoute o.
+روح / روحي / روحوا | rou7 / rou7i / rou7o | va (m. / f.) / allez
+شوف / شوفي / شوفوا | shouf / shoufi / shoufo | regarde (m. / f.) / regardez
+حْكي / حْكوا | 7ki / 7ko | parle / parlez
+Quand le verbe commence par deux consonnes, la voyelle du milieu s'allonge à l'oral pour un homme.
+كْتوب / كْتِبي / كْتِبوا | ktob / ktebi / ktebo | écris (m. / f.) / écrivez
+شْراب / شْرَبي / شْرَبوا | shrab / shrabi / shrabo | bois (m. / f.) / buvez
+سْماع / سْمَعي / سْمَعوا | sma3 / sma3i / sma3o | écoute (m. / f.) / écoutez
+# Ceux qu'il faut apprendre
+كول / كِلي / كِلوا | kol / keli / kelo | mange (m. / f.) / mangez
+خود / خِدي / خِدوا | khod / khedi / khedo | prends (m. / f.) / prenez
+تَعا / تَعي / تَعوا | ta3a / ta3i / ta3o | viens (m. / f.) / venez
+# Interdire
+Mets {ما|ma}, puis le verbe au présent sans b, avec son t.
+ما تْروح / ما تْروحي | ma trou7 / ma trou7i | n'y va pas (m. / f.)
+ما تِحْكي | ma te7ki | ne parle pas
+ما تِنْسوا | ma tenso | n'oubliez pas
+# Être poli
+- Ajoute {عْمول مَعْروف|3mol ma3rouf} à un homme, ou {عْمِلي مَعْروف|3meli ma3rouf} à une femme.
+- Ou pose une question : {فيك تْساعِدْني؟|fik tse3edni?}, tu peux m'aider ?
+- Pour proposer : {خَلّينا نْروح|khallina nrou7}, allons-y.
+# test
+? « Mange ! », à une femme :
++ كِلي (keli)
+- كول (kol)
+- كِلوا (kelo)
+- بْتاكْلي (btekli)
+! -i au féminin. btekli veut dire « tu manges ».
+? ما تِنْسى (ma tensa) :
++ n'oublie pas
+- tu n'as pas oublié
+- il n'oublie pas
+- j'ai oublié
+! ma + verbe en t = interdiction.
+? « Venez ! » :
++ تَعوا (ta3o)
+- تَعا (ta3a)
+- تَعي (ta3i)
+- بْيِجوا (byejo)
+! -o pour plusieurs personnes.
+? « N'y va pas », à un homme :
++ ما تْروح (ma trou7)
+- ما روح (ma rou7)
+- مِش روح (mesh rou7)
+- ما راح (ma ra7)
+! Le t est obligatoire. ma ra7 veut dire « il n'est pas allé ».
+? Quelle phrase est la plus polie pour demander de l'aide ?
++ فيك تْساعِدْني؟ (fik tse3edni?)
+- ساعِدْني! (se3edni!)
+- ما تْساعِدْني (ma tse3edni)
+- لازِم تْساعِدْني (lezem tse3edni)
+! Une question avec fik est plus douce qu'un ordre.

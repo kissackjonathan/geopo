@@ -1,0 +1,54 @@
+titre: Lire les sons et les voyelles
+resume: Les lettres qui n'existent pas en français, les voyelles courtes et longues, et les chiffres 2, 3 et 7.
+# Les trois petites voyelles
+En arabe, on écrit surtout les consonnes. Les voyelles courtes sont de petits signes au-dessus ou au-dessous de la lettre.
+- La fatha est un trait au-dessus : elle donne le son a (ou è). Exemple : {بَلَد|balad}, un pays.
+- La kasra est un trait au-dessous : elle donne le son i ou é. Exemple : {بِنْت|benet}, une fille.
+- La damma est une petite boucle au-dessus : elle donne le son o ou ou. Exemple : {كُتُب|kotob}, des livres.
+- Le soukoun est un petit rond : la lettre n'a pas de voyelle. Exemple : {مْنيح|mni7}, bien.
+- La chadda ressemble à un petit w : on appuie deux fois sur la lettre. Exemple : {بَدّي|baddi}, je veux.
+# Les voyelles longues
+Trois lettres servent à allonger la voyelle : ا pour a, و pour ou, ي pour i. On tient le son deux fois plus longtemps.
+باب | beb | une porte
+سوق | sou2 | un marché
+كْبير | kbir | grand
+Au Liban, le a long se dit souvent comme un é long : {لِبْنان|lebnen}, {باب|beb}. C'est l'une des marques de l'accent libanais.
+# Les sons nouveaux
+عَرَبي | 3arabi | 3 = ع : on serre le fond de la gorge
+حُبّ | 7obb | 7 = ح : un h soufflé très fort, comme pour faire de la buée
+خِبِز | khebez | kh = خ : comme la jota espagnole
+غالي | ghali | gh = غ : le r français de Paris
+قَلِب | aleb | ق : au Liban, c'est un petit arrêt de la gorge, noté 2
+# La règle du qaf
+La lettre ق ne se dit presque jamais « q » à Beyrouth. Elle devient un coup de glotte, l'arrêt qu'on entend dans « oh-oh ». Donc {قَهْوِة|ahweh} se dit ahweh, et {دْقيقَة|d2i2a} se dit d2i2a.
+# test
+? Quel signe donne le son i ou é ?
++ La kasra, le trait au-dessous
+- La fatha, le trait au-dessus
+- La damma, la petite boucle
+- Le soukoun, le petit rond
+! La fatha donne a, la damma donne o ou ou, et le soukoun veut dire « pas de voyelle ».
+? Que fait la chadda, comme dans بَدّي ?
++ Elle double la lettre
+- Elle allonge la voyelle
+- Elle supprime la lettre
+- Elle marque le féminin
+! On appuie sur le d : bad-di.
+? À Beyrouth, comment dit-on la lettre ق dans قَهْوِة ?
++ Comme un petit arrêt de la gorge
+- Comme un k très fort
+- Comme un g
+- Comme un r
+! On dit ahweh, pas qahwa.
+? Quelle lettre note le chiffre 7 ?
++ ح
+- ع
+- خ
+- غ
+! 7 = ح, 3 = ع, kh = خ, gh = غ.
+? Dans كْبير, quelle lettre allonge la voyelle ?
++ ي
+- ك
+- ب
+- ر
+! ي allonge le i : kbiiir.

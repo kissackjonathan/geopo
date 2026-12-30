@@ -7,7 +7,10 @@ on:
     inputs:
       episodes:
         description: 'Numéros, en JSON : [5, 6, 7]'
-        required: true
+        default: '[]'
+      parts:
+        description: 'Sons manquants du lexique, des cours et des exercices : numéros des parts, en JSON, sur 20 : [1, 2, …, 20]'
+        default: '[]'
 
 permissions:
   contents: write
@@ -40,6 +43,7 @@ jobs:
 
   episode:
     needs: modeles
+    if: inputs.episodes != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
@@ -75,7 +79,7 @@ jobs:
 
   publier:
     needs: episode
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && inputs.episodes != '[]' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -101,6 +105,71 @@ jobs:
             python tools/arabe/episode.py
             git add arabe tools/arabe/bilan.txt sw.js
             git commit -qm "Arabe : épisodes ${{ inputs.episodes }}"
+            git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
+
+  exercices:
+    needs: modeles
+    if: inputs.parts != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/huggingface
+          key: voix-arabe-1
+      - run: |
+          sudo apt-get install -yq ffmpeg > /dev/null
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r tools/arabe/requirements.txt
+      - run: |
+          set -o pipefail
+          mkdir sortie
+          touch repere
+          python -u tools/arabe/exercices.py sons ${{ matrix.part }}/20 | tee journal
+          grep '^  exercices' journal > sortie/${{ matrix.part }}.bilan || true
+          find arabe/sons -name '*.mp3' -newer repere -exec cp {} sortie/ \;
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exercices-${{ matrix.part }}
+          path: sortie
+
+  publier-exercices:
+    needs: exercices
+    if: ${{ !cancelled() && inputs.parts != '[]' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: exercices-*
+          path: /tmp/sortie
+          merge-multiple: true
+      - run: |
+          pip install -q numpy soundfile scipy
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for essai in 1 2 3 4 5 6; do
+            git fetch -q origin ${{ github.ref_name }}
+            git reset -q --hard FETCH_HEAD
+            mkdir -p arabe/sons
+            cp /tmp/sortie/*.mp3 arabe/sons/
+            cat /tmp/sortie/*.bilan >> tools/arabe/bilan.txt
+            python tools/arabe/exercices.py
+            git add -A arabe tools/arabe/bilan.txt
+            git commit -qm "Arabe : sons des exercices"
             git push -q origin HEAD:${{ github.ref_name }} && exit 0
             sleep $((RANDOM % 20 + 5))
           done

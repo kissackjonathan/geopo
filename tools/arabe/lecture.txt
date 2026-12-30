@@ -1,0 +1,587 @@
+Exercices de lecture. Une ligne de texte : arabe | prononciation | français. Puis ? question, + bonne réponse, - mauvaises, ! explication.
+
+## 1. Une phrase
+# Phrase 1
+البْسَيْنِة نايْمِة عَ الكِرْسي. | el bsayneh neymeh 3al kersi | Le chat dort sur la chaise.
+? De quoi parle cette phrase ?
++ D'un animal qui dort
+- D'un repas en famille
+- D'un voyage en avion
+- D'un prix au marché
+! bsayneh = chat, neymeh = endormie.
+# Phrase 2
+بَدّي فِنْجان قَهْوِة بَلا سِكَّر. | baddi fenjen ahweh bala sekkar | Je veux une tasse de café sans sucre.
+? Que fait cette personne ?
++ Elle commande une boisson
+- Elle demande son chemin
+- Elle parle de son travail
+- Elle dit au revoir
+! baddi = je veux, ahweh = café.
+# Phrase 3
+السّوبِرْمارْكِت مْسَكَّر اليوم. | el supermarket msakkar el yom | Le supermarché est fermé aujourd'hui.
+? Que dit la phrase ?
++ Un magasin est fermé
+- Un magasin est cher
+- Un magasin est loin
+- Un magasin est nouveau
+! msakkar = fermé.
+# Phrase 4
+إخْتي بْتِشْتِغِل بِالمِسْتَشْفى. | ekhti bteshteghel bel mestashfa | Ma sœur travaille à l'hôpital.
+? De quoi parle cette phrase ?
++ Du travail de quelqu'un
+- D'une maladie
+- D'une école
+- D'un mariage
+! bteshteghel = elle travaille. L'hôpital est le lieu du travail.
+# Phrase 5
+في عَجْقَة كْتير عَ طَريق المَطار. | fi 3aj2a ktir 3a tari2 el matar | Il y a beaucoup d'embouteillages sur la route de l'aéroport.
+? Quel est le problème ?
++ La circulation
+- La météo
+- Le prix
+- Le bruit
+! 3aj2a = embouteillages.
+# Phrase 6
+بُكْرا رَح تْشَتّي بِبَيْروت. | bokra ra7 tshatti b bayrout | Demain, il va pleuvoir à Beyrouth.
+? De quoi parle cette phrase ?
++ De la météo de demain
+- De la météo d'hier
+- D'un voyage à Beyrouth
+- D'une fête à Beyrouth
+! bokra = demain, tshatti = pleuvoir.
+# Phrase 7
+نْسيت مِفْتاح البَيْت بِالسِّيّارَة. | nsit mefte7 el bet bel siyyara | J'ai oublié la clé de la maison dans la voiture.
+? Où est la clé ?
++ Dans la voiture
+- Dans la maison
+- Dans le sac
+- Au bureau
+! mefte7 el bet, c'est la clé de la maison. bel siyyara, c'est dans la voiture.
+# Phrase 8
+هَيْدا القَميص غالي، بَسّ حِلو. | hayda el amis ghali, bas 7elo | Cette chemise est chère, mais belle.
+? Que pense la personne de la chemise ?
++ Elle est belle mais chère
+- Elle est belle et pas chère
+- Elle est chère et laide
+- Elle est trop petite
+! ghali = cher, bas = mais, 7elo = beau.
+# Phrase 9
+جَدّي عُمْرو تْمانين سِنِة. | jeddi 3omro tmenin seneh | Mon grand-père a quatre-vingts ans.
+? De quoi parle cette phrase ?
++ De l'âge de quelqu'un
+- De l'heure
+- D'un prix
+- D'une adresse
+! 3omro = son âge.
+# Phrase 10
+ما بْحِبّ السَّمَك أبَدا. | ma b7eb el samak abadan | Je n'aime pas du tout le poisson.
+? Que dit la personne ?
++ Elle déteste le poisson
+- Elle mange du poisson chaque jour
+- Elle veut du poisson
+- Elle vend du poisson
+! ma b7eb = je n'aime pas, abadan = jamais, pas du tout.
+# Phrase 11
+التَّلَفون تَبَعي خَرْبان، لازِم صَلّْحو. | el telefon taba3i kharben, lezem salle7o | Mon téléphone est en panne, je dois le réparer.
+? Que doit faire la personne ?
++ Réparer son téléphone
+- Acheter un sac
+- Appeler un ami
+- Chercher son téléphone
+! kharben = en panne, salle7o = le réparer.
+# Phrase 12
+رِحْنا عَ الجَبَل وشِفْنا التَّلْج. | re7na 3al jabal w shefna el talej | Nous sommes allés à la montagne et nous avons vu la neige.
+? Quand se passe cette sortie ?
++ Dans le passé
+- En ce moment
+- Demain
+- Chaque semaine
+! re7na et shefna : les terminaisons -na du passé.
+# Phrase 13
+عْزَمِت كِلّ رِفْقاتي عَ عيد ميلادي. | 3azamet kell ref2ati 3a 3id miledi | J'ai invité tous mes amis à mon anniversaire.
+? Qui est invité ?
++ Des amis
+- La famille
+- Des collègues
+- Des voisins
+! ref2ati = mes amis.
+# Phrase 14
+السّاعَة تِسْعَة ونُصّ وبَعْدو نايِم! | el se3a tes3a w noss w ba3do neyem! | Il est neuf heures et demie et il dort encore !
+? Quelle heure est-il ?
++ 9 h 30
+- 9 h 15
+- 7 h 30
+- 10 h moins le quart
+! tes3a w noss = neuf et demie.
+# Phrase 15
+البَنْك حَدّ الصَّيْدَلِيِّة، قِدّام الكْنيسِة. | el bank 7add el saydaliyyeh, eddem el kniseh | La banque est à côté de la pharmacie, devant l'église.
+? Qu'est-ce qui est à côté de la pharmacie ?
++ La banque
+- L'église
+- L'hôpital
+- L'école
+! 7add = à côté de, eddem = devant.
+# Phrase 16
+إذا بِتْريد، حْكي عَ مَهْلَك. | eza betrid, 7ki 3a mahlak | S'il te plaît, parle doucement.
+? Que demande la personne ?
++ De parler plus lentement
+- De parler plus fort
+- De se taire
+- De répéter en français
+! 3a mahlak = doucement, prends ton temps.
+
+## 2. Un petit texte
+# Un réveil à quatre pattes
+رامي عِنْدو بْسَيْنِة بَيْضا، إسْما لولو. | Rami 3endo bsayneh bayda, esma Loulou | Rami a un chat blanc, il s'appelle Loulou.
+لولو بِتْحِبّ الحَليب والسَّمَك. | Loulou bet7eb el 7alib w el samak | Loulou aime le lait et le poisson.
+كِلّ يوم الصِّبِح، بِتْفَيّْقو لَرامي السّاعَة سِتِّة. | kell yom el sobe7, betfay2o la Rami el se3a setteh | Chaque matin, elle réveille Rami à six heures.
+رامي زَعْلان، لأنّو بَدّو ينام! | Rami za3len, la2anno baddo ynem! | Rami est fâché, parce qu'il veut dormir !
+? Qui est le maître du chat ?
++ Rami
+- Loulou
+- La mère de Rami
+- Un voisin
+! Rami 3endo bsayneh : Rami a un chat. Loulou, c'est le chat.
+? De quelle couleur est le chat ?
++ Blanc
+- Noir
+- Gris
+- Jaune
+! bayda, féminin de abyad.
+? Pourquoi Rami est-il fâché ?
++ Il veut dormir
+- Le chat est parti
+- Il n'y a plus de lait
+- Il est en retard au travail
+! la2anno baddo ynem = parce qu'il veut dormir.
+# Au marché
+مَدام سَلْمى راحِت عَ السّوق السَّبِت. | madam Salma ra7et 3al sou2 el sabet | Madame Salma est allée au marché samedi.
+شْتَرِت كيلو بَنَدورَة وكيلو خْيار. | shtaret kilo banadoura w kilo khyar | Elle a acheté un kilo de tomates et un kilo de concombres.
+كان بَدّا تِفّاح، بَسّ التِّفّاح كان غالي. | ken badda teffe7, bas el teffe7 ken ghali | Elle voulait des pommes, mais les pommes étaient chères.
+دَفَعِت خَمْسِة دولار ورِجْعِت عَ البَيْت. | dafa3et khamseh dolar w rej3et 3al bet | Elle a payé cinq dollars et elle est rentrée à la maison.
+? Quel jour est-elle allée au marché ?
++ Samedi
+- Dimanche
+- Vendredi
+- Lundi
+! el sabet = samedi.
+? Qu'est-ce qu'elle n'a PAS acheté ?
++ Des pommes
+- Des tomates
+- Des concombres
+- Elle a tout acheté
+! ken badda teffe7, bas… : elle en voulait, mais c'était trop cher.
+? Combien a-t-elle payé ?
++ 5 dollars
+- 15 dollars
+- 50 dollars
+- 1 dollar
+! khamseh dolar.
+# Le nouvel appartement
+كَريم سَكَن بِشِقَّة جْديدِة بِبَيْروت. | Karim sakan b sha22a jdideh b bayrout | Karim s'est installé dans un nouvel appartement à Beyrouth.
+الشِّقَّة زْغيرِة، بَسّ فيا شِبّاك كْبير عَ البَحِر. | el sha22a zghireh, bas fiya shebbek kbir 3al ba7er | L'appartement est petit, mais il a une grande fenêtre sur la mer.
+المِشِكْلِة إنّو ما في أسانْسير، وهُوِّ ساكِن بِالطّابِق السّادِس. | el meshkleh enno ma fi asanser, w huwwe seken bel tabe2 el sedes | Le problème, c'est qu'il n'y a pas d'ascenseur, et il habite au sixième étage.
+? Que voit-on par la fenêtre ?
++ La mer
+- La montagne
+- La rue
+- Un jardin
+! shebbek 3al ba7er = une fenêtre sur la mer.
+? Quel est le problème ?
++ Il n'y a pas d'ascenseur
+- Il n'y a pas d'eau
+- L'appartement est cher
+- Les voisins font du bruit
+! ma fi asanser.
+? À quel étage habite-t-il ?
++ Sixième
+- Troisième
+- Deuxième
+- Dixième
+! el sedes = le sixième.
+# Chez le médecin
+لَيْلى مَريضَة مِن يومَيْن. | Layla marida men yomen | Layla est malade depuis deux jours.
+عِنْدا حَرارَة وراسا عَم يوجَعا. | 3enda 7arara w rasa 3am youja3a | Elle a de la fièvre et mal à la tête.
+راحِت عِنْد الحَكيم مَعَ إمّا. | ra7et 3end el 7akim ma3 emma | Elle est allée chez le médecin avec sa mère.
+الحَكيم عَطاها دَوا، وقَلّا تِرْتاح جِمْعَة. | el 7akim 3ataha dawa, w alla terte7 jem3a | Le médecin lui a donné un médicament et lui a dit de se reposer une semaine.
+? Depuis quand est-elle malade ?
++ Deux jours
+- Une semaine
+- Deux semaines
+- Un jour
+! yomen = deux jours. La semaine, c'est pour le repos.
+? Avec qui va-t-elle chez le médecin ?
++ Avec sa mère
+- Avec sa sœur
+- Toute seule
+- Avec Karim
+! ma3 emma = avec sa mère.
+? Que doit-elle faire ?
++ Se reposer une semaine
+- Aller à l'hôpital
+- Boire beaucoup d'eau
+- Retourner au travail
+! terte7 jem3a.
+# Le message de Nour
+مَرْحَبا سامي، أنا نور. | mar7aba Sami, ana Nour | Bonjour Sami, c'est Nour.
+ما فِيي إجي اللَّيْلِة، لأنّو عِنْدي شِغِل. | ma fiyyi eji el layleh, la2anno 3endi sheghel | Je ne peux pas venir ce soir, parce que j'ai du travail.
+فينا نِتْلاقى بُكْرا المَسا؟ | fina netle2a bokra el masa? | On peut se retrouver demain soir ?
+في مَطْعَم جْديد حَدّ بَيْتي، وأكْلو طَيِّب كْتير. | fi mat3am jdid 7add bayti, w aklo tayyeb ktir | Il y a un nouveau restaurant à côté de chez moi, et on y mange très bien.
+? Pourquoi Nour écrit-elle ?
++ Pour changer un rendez-vous
+- Pour fêter un anniversaire
+- Pour demander de l'argent
+- Pour raconter ses vacances
+! Elle ne peut pas ce soir et propose demain.
+? Que propose-t-elle pour demain soir ?
++ D'aller au restaurant
+- D'aller au cinéma
+- De travailler ensemble
+- De cuisiner chez elle
+! fi mat3am jdid = il y a un nouveau restaurant.
+? Où est le restaurant ?
++ À côté de chez Nour
+- À côté de chez Sami
+- À côté du travail
+- Au centre-ville
+! 7add bayti : c'est Nour qui écrit, donc sa maison à elle.
+# La famille de Maya
+مايا عِنْدا خَيَّيْن وإخِت وِحْدِة. | Maya 3enda khayyen w ekhet we7di | Maya a deux frères et une sœur.
+خَيّا الكْبير مُهَنْدِس وعايِش بِكَنَدا. | khayya el kbir mouhandes w 3ayesh b kanada | Son grand frère est ingénieur et vit au Canada.
+خَيّا الزّْغير بَعْدو بِالمَدْرَسِة. | khayya el zghir ba3do bel madraseh | Son petit frère est encore à l'école.
+وإخْتا مْجَوَّزِة وعِنْدا بِنْت. | w ekhta mjawwazeh w 3enda benet | Et sa sœur est mariée et a une fille.
+? Combien de frères a Maya ?
++ Deux
+- Un
+- Trois
+- Aucun
+! khayyen, avec -en : deux frères.
+? Qui vit au Canada ?
++ Son grand frère
+- Son petit frère
+- Sa sœur
+- Sa fille
+! khayya el kbir… 3ayesh b kanada.
+? Qui a une fille ?
++ La sœur de Maya
+- Maya
+- Le grand frère
+- Le petit frère
+! w ekhta… 3enda benet.
+# Une journée à la mer
+مْبارِح كان الطَّقِس حِلو كْتير. | mbere7 ken el ta2es 7elo ktir | Hier, il faisait très beau.
+رِحْنا عَ البَحِر أنا ورِفْقاتي. | re7na 3al ba7er ana w ref2ati | Nous sommes allés à la mer, mes amis et moi.
+سَبَحْنا، ولْعِبْنا فوتْبول، وأكَلْنا بَطّيخ. | saba7na, w l3ebna football, w akalna battikh | Nous avons nagé, joué au foot et mangé de la pastèque.
+بَسّ أنا نْسيت الكْريم، وهَلّأ وِجّي أحْمَر! | bas ana nsit el crème, w halla2 wejji a7mar! | Mais j'ai oublié la crème, et maintenant mon visage est rouge !
+? Quel temps faisait-il ?
++ Très beau
+- Il pleuvait
+- Il faisait froid
+- Il y avait du vent
+! el ta2es = le temps qu'il fait.
+? Qu'est-ce qu'ils n'ont pas fait ?
++ Danser
+- Nager
+- Jouer au foot
+- Manger de la pastèque
+! Le texte ne parle pas de danse.
+? Pourquoi son visage est-il rouge ?
++ À cause du soleil
+- Il est en colère
+- Il a couru
+- Il est malade
+! Il a oublié la crème solaire : il faut le deviner.
+
+## 3. Un texte plus long
+# Le chien du voisin
+بِالبْنايِة تَبَعْنا في كَلِب كْبير، إسْمو ماكْس. | bel bneyeh taba3na fi kaleb kbir, esmo Max | Dans notre immeuble, il y a un gros chien, il s'appelle Max.
+كِلّ النّاس مْفَكّْرين إنّو الكَلِب لَأبو جورْج، لأنّو بْيِمْشي مَعو كِلّ يوم. | kell el nes mfakkrin enno el kaleb la abou George, la2anno byemshi ma3o kell yom | Tout le monde croit que le chien est à Abou Georges, parce qu'il marche avec lui tous les jours.
+بَسّ الحَقيقَة إنّو ماكْس لَإم سَمير، يَلّي ساكْنِة بِالطّابِق التّاني. | bas el 7a2i2a enno Max la em Samir, yalli sekneh bel tabe2 el teni | Mais la vérité, c'est que Max est à Em Samir, qui habite au deuxième étage.
+إم سَمير كْبيرِة بِالعُمُر، وإجْرا عَم توجَعا. | em Samir kbireh bel 3omor, w ejra 3am touja3a | Em Samir est âgée, et sa jambe lui fait mal.
+مِشان هَيْك، أبو جورْج بياخُد الكَلِب مِشْوار، وهِيِّ بْتَعْطيه قَهْوِة وكاتو. | meshen hek, abou George byekhod el kaleb meshwar, w hiyye bta3tih ahweh w gato | C'est pour ça qu'Abou Georges promène le chien, et elle lui donne du café et du gâteau.
+هَلّأ أبو جورْج صار ناصِح، والكَلِب صار نْحيف! | halla2 abou George sar nase7, w el kaleb sar n7if! | Maintenant, Abou Georges est devenu gros, et le chien est devenu mince !
+? Qui est le vrai maître du chien ?
++ Em Samir
+- Abou Georges
+- Samir
+- Tout l'immeuble
+! bas el 7a2i2a… : la vérité vient après le « mais ».
+? Pourquoi les gens se trompent-ils ?
++ Abou Georges promène le chien
+- Le chien habite chez Abou Georges
+- Le chien porte son nom
+- Abou Georges l'a acheté
+! la2anno byemshi ma3o kell yom.
+? Pourquoi Em Samir ne promène-t-elle pas le chien ?
++ Elle a mal à la jambe
+- Elle a peur des chiens
+- Elle travaille trop
+- Elle est en voyage
+! ejra 3am touja3a = sa jambe lui fait mal.
+? Que reçoit Abou Georges ?
++ Du café et du gâteau
+- De l'argent
+- Un repas au restaurant
+- Rien
+! ahweh w gato.
+? Quel est le résultat à la fin ?
++ Abou Georges a grossi et le chien a maigri
+- Le chien a grossi
+- Ils ont maigri tous les deux
+- Em Samir a guéri
+! nase7 = gros, n7if = mince.
+# L'entretien de Karim
+كَريم كان عِنْدو مُقابَلِة شِغِل نْهار التَّلاتا السّاعَة تِسْعَة. | Karim ken 3endo mou2abalet sheghel nhar el taleta el se3a tes3a | Karim avait un entretien d'embauche mardi à neuf heures.
+فاق بَكّير، لِبِس قَميص أبْيَض، وشِرِب قَهْوِة. | fe2 bakkir, lebes amis abyad, w shereb ahweh | Il s'est réveillé tôt, il a mis une chemise blanche et il a bu un café.
+بَسّ القَهْوِة وِقْعِت عَ القَميص! | bas el ahweh we23et 3al amis! | Mais le café est tombé sur la chemise !
+ما كان عِنْدو قَميص تاني نْضيف، فَأخَد قَميص خَيّو. | ma ken 3endo amis teni ndif, fa akhad amis khayyo | Il n'avait pas d'autre chemise propre, alors il a pris la chemise de son frère.
+القَميص كان أحْمَر وكْبير كْتير عْلَيْه. | el amis ken a7mar w kbir ktir 3leh | La chemise était rouge et beaucoup trop grande pour lui.
+وِصِل عَ المَكْتَب السّاعَة تِسْعَة ورِبِع. | wesel 3al maktab el se3a tes3a w rebe3 | Il est arrivé au bureau à neuf heures et quart.
+المُديرِة ضِحْكِت وقالِتْلو: عِنْدي نَفْس القَميص! | el moudireh de7ket w aletlo: 3endi nafs el amis! | La directrice a ri et lui a dit : j'ai la même chemise !
+وأخَد الشِّغِل. | w akhad el sheghel | Et il a eu le travail.
+? Quel jour était l'entretien ?
++ Mardi
+- Lundi
+- Mercredi
+- Jeudi
+! nhar el taleta = mardi.
+? Pourquoi change-t-il de chemise ?
++ Il a renversé du café dessus
+- Elle était trop petite
+- Son frère l'a prise
+- Elle était rouge
+! el ahweh we23et 3al amis.
+? À qui est la chemise rouge ?
++ À son frère
+- À son père
+- À la directrice
+- À lui
+! amis khayyo = la chemise de son frère.
+? Est-il arrivé à l'heure ?
++ Non, avec un quart d'heure de retard
+- Oui, pile à l'heure
+- Oui, en avance
+- Non, avec une heure de retard
+! Rendez-vous à 9 h, arrivée à 9 h 15.
+? Comment finit l'histoire ?
++ Il obtient le poste
+- Il est renvoyé chez lui
+- La directrice est fâchée
+- Il doit revenir demain
+! akhad el sheghel.
+# La recette de Teta
+تَيْتا بْتُطْبُخ أطْيَب مْجَدَّرَة بِالضَّيْعَة. | teta btotbokh atyab mjaddara bel day3a | Mamie fait la meilleure mjaddara du village.
+المْجَدَّرَة أكْلِة سَهْلِة ورْخيصَة: عَدَس ورِزّ وبَصَل. | el mjaddara akleh sahleh w rkhisa: 3adas w rezz w basal | La mjaddara est un plat facile et pas cher : lentilles, riz et oignons.
+أوَّل شي، بْتِغْلي العَدَس نُصّ ساعَة. | awwal shi, bteghli el 3adas noss se3a | D'abord, elle fait bouillir les lentilles une demi-heure.
+بَعْدَيْن بِتْحُطّ الرِّزّ والمِلِح. | ba3den bet7ott el rezz w el mele7 | Ensuite, elle met le riz et le sel.
+وبِالآخِر، بِتْقَلّي البَصَل بِالزَّيْت لَيْصير لَوْنو غَميق. | w bel ekher, bet2alli el basal bel zet la ysir lono ghami2 | Et à la fin, elle fait frire les oignons dans l'huile jusqu'à ce qu'ils soient foncés.
+سَأَلْتا مَرَّة: تَيْتا، شو السِّرّ؟ | sa2alta marra: teta, shu el serr? | Je lui ai demandé une fois : mamie, quel est le secret ?
+قالِتْلي: السِّرّ إنّو ما تِسْتَعِجْلي. | aletli: el serr enno ma testa3ejli | Elle m'a dit : le secret, c'est de ne pas te presser.
+? Quels sont les trois ingrédients principaux ?
++ Lentilles, riz, oignons
+- Pois chiches, riz, tomates
+- Lentilles, viande, oignons
+- Riz, poulet, ail
+! 3adas, rezz, basal.
+? Que fait-elle en premier ?
++ Elle fait bouillir les lentilles
+- Elle fait frire les oignons
+- Elle met le sel
+- Elle lave le riz
+! awwal shi = d'abord.
+? Comment doivent être les oignons à la fin ?
++ Foncés
+- Crus
+- Blancs
+- Froids
+! lono ghami2 = sa couleur est foncée.
+? Quel est le secret de la grand-mère ?
++ Prendre son temps
+- Mettre beaucoup de sel
+- Une épice rare
+- Un vieux four
+! ma testa3ejli = ne te presse pas.
+? La personne qui raconte est…
++ Une fille ou une femme
+- Un garçon ou un homme
+- Un cuisinier
+- On ne peut pas savoir
+! testa3ejli finit par i : la grand-mère parle à une femme.
+# Perdu dans Achrafieh
+السِّنِة الماضْيِة، رِحِت عَ لِبْنان أوَّل مَرَّة. | el seneh el madyeh, re7et 3a lebnen awwal marra | L'année dernière, je suis allé au Liban pour la première fois.
+كان عِنْدي مَوْعِد مَعَ رْفيقي جاد بِقَهْوِة بِالأشْرَفِيِّة. | ken 3endi maw3ed ma3 rfi2i Jad b ahweh bel ashrafiyyeh | J'avais rendez-vous avec mon ami Jad dans un café à Achrafieh.
+تَلَفوني كان بَلا بَطّارِيِّة، فَسَأَلِت زَلَمِة عَ الطَّريق. | telefoni ken bala battariyyeh, fa sa2alet zalameh 3al tari2 | Mon téléphone n'avait plus de batterie, alors j'ai demandé à un homme dans la rue.
+قَلّي: روح دِغْري، وبَعْد الكْنيسِة لِفّ عَ اليَمين. | alli: rou7 deghre, w ba3d el kniseh leff 3al yamin | Il m'a dit : va tout droit, et après l'église tourne à droite.
+رِحِت دِغْري، بَسّ كان في تْلات كَنايِس! | re7et deghre, bas ken fi tlet kaneyes! | Je suis allé tout droit, mais il y avait trois églises !
+مْشيت ساعَة، وتْعِبِت كْتير. | mshit se3a, w t3ebet ktir | J'ai marché une heure et j'étais très fatigué.
+بِالآخِر، مَرا كْبيرِة وَصَّلِتْني لَباب القَهْوِة. | bel ekher, mara kbireh wassaletni la beb el ahweh | Finalement, une vieille dame m'a accompagné jusqu'à la porte du café.
+جاد كان بَعْدو ناطِر، وشِرْبان أرْبَع فْناجين قَهْوِة. | Jad ken ba3do nater, w sherben arba3 fnejin ahweh | Jad attendait encore, et il avait bu quatre tasses de café.
+? Pourquoi n'a-t-il pas utilisé son téléphone ?
++ Il n'avait plus de batterie
+- Il l'avait perdu
+- Il n'avait pas internet
+- Il l'avait laissé à Jad
+! bala battariyyeh = sans batterie.
+? Que devait-il faire après l'église ?
++ Tourner à droite
+- Tourner à gauche
+- Continuer tout droit
+- S'arrêter
+! leff 3al yamin.
+? Pourquoi s'est-il perdu ?
++ Il y avait trois églises
+- L'homme a menti
+- La rue était fermée
+- Il ne comprenait pas l'arabe
+! ken fi tlet kaneyes.
+? Qui l'a vraiment aidé ?
++ Une vieille dame
+- L'homme de la rue
+- Jad
+- Un policier
+! mara kbireh wassaletni = une vieille dame m'a accompagné.
+? Que faisait Jad ?
++ Il attendait encore
+- Il était parti
+- Il était en colère
+- Il cherchait son ami
+! ba3do nater.
+# Vivre loin
+هادي عُمْرو تْلاتين سِنِة، وعايِش بِباريس مِن خَمِس سْنين. | Hadi 3omro tletin seneh, w 3ayesh b baris men khames snin | Hadi a trente ans et vit à Paris depuis cinq ans.
+تَرَك لِبْنان لأنّو ما لَقى شِغِل. | tarak lebnen la2anno ma la2a sheghel | Il a quitté le Liban parce qu'il n'a pas trouvé de travail.
+بِباريس، بْيِشْتِغِل بِشِرْكِة كومْبْيوتِر، ومَعاشو مْنيح. | b baris, byeshteghel b sherket kombyouter, w ma3asho mni7 | À Paris, il travaille dans une entreprise d'informatique, et son salaire est bon.
+بيحِبّ المَدينِة، بَسّ الطَّقِس دايْما بَرْد، والنّاس دايْما مِسْتَعِجْلين. | bi7eb el madineh, bas el ta2es deyman bared, w el nes deyman mesta3ejlin | Il aime la ville, mais il fait toujours froid et les gens sont toujours pressés.
+كِلّ أحَد، بْيِحْكي مَعَ أهْلو عَ التَّلَفون. | kell a7ad, bye7ki ma3 ahlo 3al telefon | Chaque dimanche, il parle avec ses parents au téléphone.
+إمّو دايْما بْتِسْألو: أكَلِت؟ | emmo deyman btes2alo: akalet? | Sa mère lui demande toujours : tu as mangé ?
+بِالصَّيْف، بْيِرْجَع عَ لِبْنان شَهِر، وبيجيب مَعو زَعْتَر وزَيْت لَكِلّ السِّنِة. | bel sayf, byerja3 3a lebnen shaher, w bijib ma3o za3tar w zet la kell el seneh | L'été, il rentre au Liban un mois et rapporte du zaatar et de l'huile pour toute l'année.
+? Pourquoi a-t-il quitté le Liban ?
++ Il n'a pas trouvé de travail
+- Pour étudier
+- Pour se marier
+- À cause du froid
+! la2anno ma la2a sheghel.
+? Depuis combien de temps est-il à Paris ?
++ Cinq ans
+- Trente ans
+- Un mois
+- Un an
+! men khames snin. Trente, c'est son âge.
+? Qu'est-ce qu'il n'aime pas trop à Paris ?
++ Le froid et les gens pressés
+- Son salaire
+- Son entreprise
+- La nourriture
+! bas… : ce qui suit « mais » est le défaut.
+? Que demande toujours sa mère ?
++ S'il a mangé
+- S'il a froid
+- Quand il rentre
+- S'il a de l'argent
+! akalet ? = tu as mangé ?
+? Que rapporte-t-il du Liban ?
++ Du zaatar et de l'huile
+- Du café et du pain
+- Des vêtements
+- Des livres
+! za3tar w zet.
+
+## 4. Tout en arabe
+# الكَلِب والمِفْتاح
+سامي عِنْدو كَلِب أسْوَد، إسْمو بوبي. | Sami 3endo kaleb aswad, esmo Bobby | Sami a un chien noir, il s'appelle Bobby.
+مْبارِح، سامي ضَيَّع مِفْتاح السِّيّارَة. | mbere7, Sami dayya3 mefte7 el siyyara | Hier, Sami a perdu la clé de la voiture.
+فَتَّش بِالمَطْبَخ، وبِالحَمّام، وتَحْت التَّخِت. | fattash bel matbakh, w bel 7ammem, w ta7t el takhet | Il a cherché dans la cuisine, dans la salle de bain et sous le lit.
+بِالآخِر، لَقى المِفْتاح بِتِمّ الكَلِب! | bel ekher, la2a el mefte7 b temm el kaleb! | Finalement, il a trouvé la clé dans la gueule du chien !
+? شو لَوْن الكَلِب؟
++ أسْوَد
+- أبْيَض
+- أحْمَر
+- أصْفَر
+! shu lon el kaleb? Quelle est la couleur du chien ? aswad = noir.
+? شو ضَيَّع سامي؟
++ مِفْتاح السِّيّارَة
+- مِفْتاح البَيْت
+- التَّلَفون
+- الكَلِب
+! shu dayya3 Sami? Qu'est-ce que Sami a perdu ? La clé de la voiture.
+? وَيْن كان المِفْتاح؟
++ بِتِمّ الكَلِب
+- تَحْت التَّخِت
+- بِالمَطْبَخ
+- بِالسِّيّارَة
+! wen ken el mefte7? Où était la clé ? Dans la gueule du chien.
+# عيد ميلاد لارا
+اليوم عيد ميلاد لارا. صار عُمْرا عَشِر سْنين. | el yom 3id milad Lara. sar 3omra 3asher snin | Aujourd'hui, c'est l'anniversaire de Lara. Elle a maintenant dix ans.
+إمّا عِمْلِت كاتو كْبير بِالشّوكولا. | emma 3emlet gato kbir bel shokola | Sa mère a fait un grand gâteau au chocolat.
+بَيّا جابِلا بِسْكْلات زَرْقا. | bayya jebla besklet zar2a | Son père lui a apporté un vélo bleu.
+كِلّ رِفْقاتا إجوا، إلّا هادي، لأنّو مَريض. | kell ref2ata ejo, ella Hadi, la2anno marid | Tous ses amis sont venus, sauf Hadi, parce qu'il est malade.
+? قَدَّيْش عُمُر لارا؟
++ عَشِر سْنين
+- سِتّ سْنين
+- عِشْرين سِنِة
+- تْلات سْنين
+! addesh 3omor Lara? Quel âge a Lara ? Dix ans.
+? مين جاب البِسْكْلات؟
++ بَيّا
+- إمّا
+- هادي
+- رْفيقِتا
+! min jeb el besklet? Qui a apporté le vélo ? Son père.
+? لَيْش ما إجا هادي؟
++ لأنّو مَريض
+- لأنّو زَعْلان
+- لأنّو بِالشِّغِل
+- لأنّو مْسافِر
+! lesh ma eja Hadi? Pourquoi Hadi n'est-il pas venu ? Parce qu'il est malade.
+# بِالمَطْعَم
+رانْيا وزِياد راحوا عَ مَطْعَم عَ البَحِر. | Rania w Ziad ra7o 3a mat3am 3al ba7er | Rania et Ziad sont allés dans un restaurant au bord de la mer.
+رانْيا طَلَبِت سَمَك، وزِياد طَلَب دْجاج مَعَ بَطاطا. | Rania talabet samak, w Ziad talab djej ma3 batata | Rania a commandé du poisson, et Ziad du poulet avec des pommes de terre.
+الأكِل كان طَيِّب، بَسّ الفاتورَة كانِت غالْيِة كْتير. | el akel ken tayyeb, bas el fatoura kenet ghalyeh ktir | La nourriture était bonne, mais l'addition était très chère.
+زِياد نْسي مَصاري بِالبَيْت، فَرانْيا دَفَعِت. | Ziad nesi masari bel bet, fa Rania dafa3et | Ziad avait oublié son argent à la maison, alors Rania a payé.
+قَلّا: المَرَّة الجايِة عْلَيّي! | alla: el marra el jeyeh 3layyi! | Il lui a dit : la prochaine fois, c'est pour moi !
+? شو أكْلِت رانْيا؟
++ سَمَك
+- دْجاج
+- لَحْمِة
+- سَلَطَة
+! shu aklet Rania? Qu'a mangé Rania ? Du poisson.
+? كيف كانِت الفاتورَة؟
++ غالْيِة
+- رْخيصَة
+- زْغيرِة
+- غَلَط
+! kif kenet el fatoura? Comment était l'addition ? Chère.
+? مين دَفَع؟
++ رانْيا
+- زِياد
+- التّْنَيْن سَوا
+- ما حَدا
+! min dafa3? Qui a payé ? Rania, parce que Ziad avait oublié son argent.
+? لَيْش زِياد ما دَفَع؟
++ نْسي مَصاري بِالبَيْت
+- ما بيحِبّ المَطْعَم
+- الأكِل ما كان طَيِّب
+- هُوِّ بَخيل
+! lesh Ziad ma dafa3? Il a oublié son argent à la maison.
+# شو بْتَعْمِل بِالوَيْك إنْد؟
+نِهار السَّبِت، نَدى بِتْنام لَلسّاعَة عَشْرَة. | nhar el sabet, Nada betnem lal se3a 3ashra | Le samedi, Nada dort jusqu'à dix heures.
+بَعْد التِّرْويقَة، بِتْروح عَ النّادي مَعَ جارِتا. | ba3d el terwi2a, betrou7 3al nede ma3 jarta | Après le petit-déjeuner, elle va à la salle de sport avec sa voisine.
+المَسا، بْتِضْهَر مَعَ رِفْقاتا عَ السّينَما أو عَ مَطْعَم. | el masa, bted-har ma3 ref2ata 3al sinama aw 3a mat3am | Le soir, elle sort avec ses amis au cinéma ou au restaurant.
+بَسّ الأحَد لَلعَيْلِة: كِلُّن بْيِتْغَدّوا عِنْد تَيْتا. | bas el a7ad lal 3ayleh: kellon byetghaddo 3end teta | Mais le dimanche est pour la famille : ils déjeunent tous chez mamie.
+? لَأيّا ساعَة بِتْنام نَدى السَّبِت؟
++ لَلْعَشْرَة
+- لَلسَّبْعَة
+- لَلتِّسْعَة
+- لَلتْنَعِش
+! la ayya se3a betnem Nada el sabet? Jusqu'à quelle heure dort-elle ? Dix heures.
+? مَعَ مين بِتْروح عَ النّادي؟
++ مَعَ جارِتا
+- مَعَ إخْتا
+- مَعَ تَيْتا
+- لَحالا
+! ma3 min betrou7 3al nede? Avec qui va-t-elle à la salle ? Avec sa voisine.
+? شو بْيَعِمْلوا الأحَد؟
++ بْيِتْغَدّوا عِنْد تَيْتا
+- بيروحوا عَ السّينَما
+- بيناموا كِلّ النّْهار
+- بْيِشْتِغْلوا
+! shu bya3emlo el a7ad? Que font-ils le dimanche ? Ils déjeunent chez la grand-mère.

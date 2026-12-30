@@ -1,0 +1,60 @@
+titre: Dire non
+resume: ma ou mesh ? La règle simple, et les mots rien, personne, jamais, plus, pas encore.
+# ma devant un verbe
+ما بَعْرِف | ma ba3ref | je ne sais pas
+ما رِحِت | ma re7et | je ne suis pas allé
+ما رَح إجي | ma ra7 eji | je ne vais pas venir
+On met aussi {ما|ma} devant les faux verbes : baddi, fiyyi, 3endi, fi.
+ما بَدّي | ma baddi | je ne veux pas
+ما فِيي | ma fiyyi | je ne peux pas
+ما عِنْدي | ma 3endi | je n'ai pas
+ما في | ma fi | il n'y a pas
+# mesh devant tout le reste
+Un adjectif, un nom, un lieu, une heure : c'est {مِش|mesh}.
+مِش تَعْبان | mesh ta3ben | pas fatigué
+مِش هَوْن | mesh hon | pas ici
+مِش هَلّأ | mesh halla2 | pas maintenant
+مِش أنا | mesh ana | pas moi
+مِش عَم إشْتِغِل | mesh 3am eshteghel | je ne suis pas en train de travailler
+# Rien, personne, jamais
+Comme en français parlé, on garde la négation dans la phrase.
+ما في شي | ma fi shi | il n'y a rien
+ما في حَدا | ma fi 7ada | il n'y a personne
+ما بْروح أبَدا | ma brou7 abadan | je n'y vais jamais
+ما عِدِت دَخِّن | ma 3edet dakhkhen | je ne fume plus
+بَعْدْني ما أكَلِت | ba3dni ma akalet | je n'ai pas encore mangé
+# Répondre
+- {لأ|la2}, non.
+- {مْبَلا|mbala}, si. Pour contredire une phrase négative.
+- {وَلا شي|wala shi}, rien du tout.
+# test
+? « Je ne sais pas » :
++ ما بَعْرِف (ma ba3ref)
+- مِش بَعْرِف (mesh ba3ref)
+- لأ بَعْرِف (la2 ba3ref)
+- بَعْرِف ما (ba3ref ma)
+! Devant un verbe : ma.
+? « Pas fatigué » :
++ مِش تَعْبان (mesh ta3ben)
+- ما تَعْبان (ma ta3ben)
+- لأ تَعْبان (la2 ta3ben)
+- بَلا تَعْبان (bala ta3ben)
+! Devant un adjectif : mesh.
+? « Je n'ai pas de voiture » commence par…
++ ما عِنْدي (ma 3endi)
+- مِش عِنْدي (mesh 3endi)
+- ما أنا (ma ana)
+- مِش في (mesh fi)
+! 3endi se comporte comme un verbe.
+? On te dit : « Tu n'aimes pas le café ? » Tu l'aimes. Tu réponds :
++ مْبَلا (mbala)
+- لأ (la2)
+- إيه (eh)
+- يَعْني (ya3ni)
+! mbala = si.
+? بَعْدْني ما أكَلِت (ba3dni ma akalet) :
++ je n'ai pas encore mangé
+- je ne mange plus
+- je ne mange jamais
+- je n'ai rien mangé
+! ba3dni ma = pas encore.

@@ -1,0 +1,60 @@
+titre: Les verbes qui trichent
+resume: Aller, dire, voir, parler, aimer : quatre familles de verbes un peu spéciaux, mais très utilisés.
+# Les verbes creux
+La lettre du milieu est une voyelle longue. Elle est longue au présent et disparaît au passé avec « je », « tu », « nous » et « vous ».
+بْروح / رِحِت / راح | brou7 / re7et / ra7 | je vais / je suis allé / il est allé
+بْشوف / شِفِت / شاف | bshouf / shefet / shef | je vois / j'ai vu / il a vu
+بْقول / قِلِت / قال | b2oul / elet / el | je dis / j'ai dit / il a dit
+بْنام / نِمِت / نام | bnem / nemet / nem | je dors / j'ai dormi / il a dormi
+بْجيب / جِبِت / جاب | bjib / jebet / jeb | j'apporte / j'ai apporté / il a apporté
+# Les verbes qui finissent par une voyelle
+Au passé, « je » finit par -it ou -et.
+بِحْكي / حْكيت / حِكي | be7ki / 7kit / 7eki | je parle / j'ai parlé / il a parlé
+بِمْشي / مْشيت / مِشي | bemshi / mshit / meshi | je marche / j'ai marché / il a marché
+بِقْرا / قْريت / قِري | be2ra / 2rit / 2eri | je lis / j'ai lu / il a lu
+بِشْتِري / شْتَرَيْت / شْتَرى | beshteri / shtaret / shtara | j'achète / j'ai acheté / il a acheté
+# Les verbes doubles
+Les deux dernières consonnes sont les mêmes. Au passé, on ajoute -et.
+بْحِبّ / حَبَّيْت / حَبّ | b7eb / 7abbet / 7abb | j'aime / j'ai aimé / il a aimé
+بْحُطّ / حَطَّيْت / حَطّ | b7ott / 7attet / 7att | je mets / j'ai mis / il a mis
+بْفِلّ / فَلَّيْت / فَلّ | bfell / fallet / fall | je pars / je suis parti / il est parti
+# Les deux rebelles : manger et prendre
+Leur première lettre s'efface au présent.
+باكُل / أكَلِت / أكَل | bekol / akalet / akal | je mange / j'ai mangé / il a mangé
+باخُد / أخَدِت / أخَد | bekhod / akhadet / akhad | je prends / j'ai pris / il a pris
+# Et le verbe venir
+Il ne ressemble à aucun autre. Apprends-le par cœur.
+بِجي / جيت / إجا | beji / jit / eja | je viens / je suis venu / il est venu
+رَح إجي | ra7 eji | je vais venir
+تَعا / تَعي | ta3a / ta3i | viens (m. / f.)
+# test
+? « J'ai vu » se dit :
++ شِفِت (shefet)
+- شاف (shef)
+- بْشوف (bshouf)
+- شوف (shouf)
+! La voyelle longue disparaît avec « je ». shef veut dire « il a vu ».
+? راح (ra7) veut dire…
++ il est allé
+- je suis allé
+- il va
+- va !
+! Avec « il », la voyelle longue reste.
+? « J'ai acheté » :
++ شْتَرَيْت (shtaret)
+- بِشْتِري (beshteri)
+- شْتَرى (shtara)
+- رَح إشْتِري (ra7 eshteri)
+! Les verbes qui finissent par une voyelle prennent -et ou -it.
+? Quel est le présent de أكَلِت (akalet) ?
++ باكُل (bekol)
+- بْقول (b2oul)
+- كول (kol)
+- بِشْرَب (beshrab)
+! bekol, je mange. kol est un ordre : mange !
+? « Il est venu » :
++ إجا (eja)
+- جيت (jit)
+- بْيِجي (byeji)
+- تَعا (ta3a)
+! jit = je suis venu, byeji = il vient, ta3a = viens.
