@@ -1,0 +1,49 @@
+titre: Avoir, mon, ton, son
+resume: 3andi pour avoir, ta3i pour à moi, et les petites fins des mots.
+# Avoir
+عَنْدي | 3andi | j'ai
+عَنْدَك | 3andek | tu as
+عَنْدو | 3andou | il a
+عَنْدْها | 3andha | elle a
+عَنْدْنا | 3andna | nous avons
+عَنْدْكُم | 3andkom | vous avez
+عَنْدْهُم | 3andhom | ils ont
+Au passé, on met {كان|kan} devant : {كان عَنْدي|kan 3andi}, j'avais.
+# Mon, ton, son : deux façons
+- La fin se colle au mot, surtout pour la famille : {خويا|khouya}, mon frère. {خوك|khouk}, ton frère. {يَمّاه|yemmah}, sa mère.
+- Pour les objets, on ajoute {تاع|ta3} : {الطّوموبيل تاعي|ettomobil ta3i}, ma voiture. {الطّوموبيل تاعَك|ettomobil ta3ek}, ta voiture.
+# Le … de …
+Le même mot relie deux noms : {الدّار تاع صاحْبي|eddar ta3 sa7bi}, la maison de mon ami.
+# Ce, cette, ces
+{هاد|had} se met devant le nom avec l'article, et ne change jamais : {هاد الرّاجَل|had errajel}, cet homme. {هاد المْرا|had el mra}, cette femme.
+# test
+? Comment dit-on « elle a » ?
++ عَنْدْها (3andha)
+- عَنْدو (3andou)
+- عَنْدي (3andi)
+- عَنْدْهُم (3andhom)
+! ha à la fin = elle.
+? « Ma voiture » se dit…
++ الطّوموبيل تاعي (ettomobil ta3i)
+- الطّوموبيل تاعَك (ettomobil ta3ek)
+- عَنْدي طوموبيل (3andi tomobil)
+- هاد الطّوموبيل (had ettomobil)
+! ta3i = à moi.
+? الدّار تاع صاحْبي (eddar ta3 sa7bi), c'est…
++ la maison de mon ami
+- mon ami est à la maison
+- ma maison
+- l'ami de la maison
+! ta3 = de.
+? Comment dit-on « j'avais » ?
++ كان عَنْدي (kan 3andi)
+- ما عَنْديش (ma 3andish)
+- راني عَنْدي (rani 3andi)
+- عَنْدي دُرْك (3andi dork)
+! kan devant 3andi met « avoir » au passé.
+? خوك (khouk) veut dire…
++ ton frère
+- mon frère
+- son frère
+- ta sœur
+! La fin en k, c'est « ton ».

@@ -1,15 +1,23 @@
-"""Lecture du programme et des leçons du cours d'arabe libanais."""
+"""Lecture du programme et des leçons du cours d'arabe.
+
+Deux dialectes : le libanais (par défaut) et l'algérien, avec la variable d'environnement DIALECTE=algerien devant n'importe quel outil.
+"""
+import os
 import re
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 RACINE = ICI.parents[1]
+DIALECTE = os.environ.get('DIALECTE') or 'libanais'
+LANGUE = {'libanais': 'lb', 'algerien': 'arq'}[DIALECTE]  # code attendu par la voix
+TEXTES = ICI / 'algerien' if DIALECTE == 'algerien' else ICI
+PAGE = RACINE / 'arabe' / 'algerien' if DIALECTE == 'algerien' else RACINE / 'arabe'
 
 
 def programme():
     """[{num, theme, titre, mots: [{ar, pr, fr}]}], dans l'ordre du cours."""
     episodes, theme = [], None
-    for ligne in (ICI / 'programme.txt').read_text().splitlines():
+    for ligne in (TEXTES / 'programme.txt').read_text().splitlines():
         if ligne.startswith('## '):
             theme = ligne[3:]
         elif ligne.startswith('# ') and theme:
@@ -28,7 +36,7 @@ def lecon(num):
     """
     l = {'phrases': [], 'dialogue': []}
     partie = None
-    for ligne in (ICI / 'lecons' / f'{num:02d}.txt').read_text().splitlines():
+    for ligne in (TEXTES / 'lecons' / f'{num:02d}.txt').read_text().splitlines():
         if ligne.startswith('# '):
             partie = l[ligne[2:]]
         elif partie is None and ':' in ligne:

@@ -1,0 +1,123 @@
+Les 108 mots les plus utiles de l'algérien (darija d'Alger), par épisode. Mêmes règles d'écriture que ../programme.txt ; 9 = ق. Verbes : présent (je) / passé (je).
+
+## 👋 Se parler
+# Bonjour, ça va ?
+سَلام | salam | salut
+واش راك؟ / واش راكي؟ | wesh rak? / wesh raki? | comment ça va ? (m. / f.)
+لاباس | labas | ça va bien
+الحَمْدُ لله | el 7amdoullah | Dieu merci
+صَحّا | sa77a | merci, d'accord
+بارَك الله فيك | barak allah fik | merci beaucoup
+مِن فَضْلَك | men fadlek | s'il te plaît
+سْمَحْلي | sma7li | excuse-moi
+إيه | ih | oui
+لا | la | non
+واش اسْمَك؟ | wesh esmek? | comment tu t'appelles ?
+خويا / خْتي | khouya / khti | mon frère / ma sœur
+بْقا عْلى خير | b9a 3la khir | au revoir
+# Moi, toi, il y a
+أنا | ana | moi, je
+نْتا / نْتي | nta / nti | toi (m. / f.)
+هُوَ / هِيَ | houwa / hiya | lui / elle
+حْنا | 7na | nous
+نْتوما | ntouma | vous
+هوما | houma | eux, elles
+هادا / هادي | hada / hadi | celui-ci / celle-ci
+هاداك / هاديك | hadak / hadik | celui-là / celle-là
+راني | rani | je suis (en ce moment)
+كايَن | kayen | il y a
+ماكانْش | makansh | il n'y a pas
+عَنْدي | 3andi | j'ai
+ما عَنْديش | ma 3andish | je n'ai pas
+تاعي | ta3i | à moi, le mien
+# Les questions et les petits mots
+واش | wesh | quoi, est-ce que
+وين | win | où
+وَقْتاش | we9tash | quand
+كيفاش | kifash | comment
+عْلاش | 3lash | pourquoi
+شْحال | sh7al | combien
+شْكون | shkoun | qui
+بَصَّح | bessa7 | mais
+عْلى خاطَر | 3la khater | parce que
+باش | bash | pour, afin de
+مْعَ | m3a | avec
+في | fi | dans, à
+عْلى | 3la | sur, à propos de
+بْلا | bla | sans
+
+## 🏃 Les verbes
+# Vouloir, pouvoir, aller
+نْحَبّ / حَبّيت | n7ebb / 7ebbit | je veux, j'aime / j'ai voulu
+نَقْدَر / قْدَرْت | ne9der / 9dert | je peux / j'ai pu
+لازَم | lazem | il faut
+نْدير / دَرْت | ndir / dert | je fais / j'ai fait
+نْروح / رُحْت | nrou7 / ro7t | je vais / je suis allé
+نْجي / جيت | nji / jit | je viens / je suis venu
+نَعْرَف / عْرَفْت | na3ref / 3reft | je sais / j'ai su
+نْشوف / شُفْت | nshouf / shoft | je vois / j'ai vu
+نْقول / قُلْت | n9oul / 9olt | je dis / j'ai dit
+نَهْدَر / هْدَرْت | nehder / hdert | je parle / j'ai parlé
+نَفْهَم / فْهَمْت | nefhem / fhemt | je comprends / j'ai compris
+نْعاوَن / عاوَنْت | n3awen / 3awent | j'aide / j'ai aidé
+# Manger, travailler, dormir
+ناكُل / كْليت | nakol / klit | je mange / j'ai mangé
+نَشْرَب / شْرَبْت | neshreb / shrebt | je bois / j'ai bu
+نَخْدَم / خْدَمْت | nekhdem / khdemt | je travaille / j'ai travaillé
+نَرْقُد / رْقَدْت | ner9od / r9edt | je dors / j'ai dormi
+نَسْكُن / سْكَنْت | neskon / skent | j'habite / j'ai habité
+نَشْري / شْريت | neshri / shrit | j'achète / j'ai acheté
+نْخَلَّص / خَلَّصْت | nkhalles / khallest | je paie / j'ai payé
+نْحَوَّس / حَوَّسْت | n7awwes / 7awwest | je cherche, je me promène / j'ai cherché
+نَسْتَنّى / سْتَنّيت | nestenna / stennit | j'attends / j'ai attendu
+نْجيب / جِبْت | njib / jebt | j'apporte / j'ai apporté
+نَدّي / دّيت | neddi / ddit | j'emporte, je prends / j'ai emporté
+نَبْدا / بْديت | nebda / bdit | je commence / j'ai commencé
+
+## 🎨 Décrire et vivre
+# Beaucoup, un peu, bon, cher
+بَزّاف | bezzaf | beaucoup, très
+شْوِيَّة | shwiya | un peu
+كُلّ شي | koll shi | tout
+مْليح / مْليحَة | mli7 / mli7a | bon, bien (m. / f.)
+شْباب / شابَّة | shbab / shabba | beau / belle
+كْبير / كْبيرَة | kbir / kbira | grand / grande
+صْغير / صْغيرَة | sghir / sghira | petit / petite
+غالي / غالْيَة | ghali / ghalya | cher / chère
+رْخيص / رْخيصَة | rkhis / rkhisa | pas cher / pas chère
+جْديد / جْديدَة | jdid / jdida | nouveau / nouvelle
+قْديم / قْديمَة | 9dim / 9dima | vieux, ancien / ancienne
+سْخون / سْخونَة | skhoun / skhouna | chaud / chaude
+بارَد / بارْدَة | bared / barda | froid / froide
+عَيّان / عَيّانَة | 3eyyan / 3eyyana | fatigué / fatiguée
+# Les gens, la maison, manger
+الدّار | eddar | la maison
+العايْلَة | el 3ayla | la famille
+يَمّا | yemma | ma mère
+بابا | baba | mon père
+صاحْبي / صاحَبْتي | sa7bi / sa7ebti | mon ami / mon amie
+راجَل / مْرا | rajel / mra | un homme / une femme
+الوْلاد | el wlad | les enfants
+الماكْلَة | el makla | la nourriture
+الخُبْز | el khobz | le pain
+الما | el ma | l'eau
+القَهْوَة | el 9ahwa | le café
+الطّوموبيل | ettomobil | la voiture
+الخَدْمَة | el khedma | le travail
+الحانوت | el 7anout | le magasin
+الدّْراهَم | eddrahem | l'argent
+# Le temps et les chiffres
+دُرْك | dork | maintenant
+اليوم | el youm | aujourd'hui
+البارَح | el bare7 | hier
+غُدْوَة | ghodwa | demain
+الصّْباح | essba7 | le matin
+العْشِيَّة | el 3shiya | l'après-midi, le soir
+مْبَعْد | mbe3d | après, plus tard
+ديما | dima | toujours
+مازال | mazal | encore, pas encore
+واحَد | wa7ed | un
+زوج | zouj | deux
+تْلاتَة | tlata | trois
+خَمْسَة | khamsa | cinq
+عَشْرَة | 3ashra | dix

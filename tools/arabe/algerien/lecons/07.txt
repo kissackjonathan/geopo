@@ -1,0 +1,16 @@
+intro: Épisode sept. La famille, la maison, la nourriture et l'argent. Des mots que tu entendras tous les jours.
+astuce: Une astuce avant les phrases. Pour dire à qui c'est, l'algérien utilise {تاع|ta3}, qui veut dire de. {الدّار تاع بابا|eddar ta3 baba}, la maison de mon père. {الدّار تاعَك|eddar ta3ek}, ta maison.
+# phrases
+K > Ma mère est à la maison. > يَمّا|yemma|ma mère ; راهي|rahi|elle est ; في الدّار.|feddar|à la maison
+L > J'ai une grande famille. > عَنْدي|3andi|j'ai ; عايْلَة|3ayla|une famille ; كْبيرَة.|kbira|grande
+K > La nourriture de ma mère est très bonne. > الماكْلَة تاع يَمّا|el makla ta3 yemma|la nourriture de ma mère ; مْليحَة بَزّاف.|mli7a bezzaf|très bonne
+L > Les enfants boivent de l'eau. > الوْلاد|el wlad|les enfants ; يَشَّرْبو|yesherbou|ils boivent ; الما.|el ma|de l'eau
+K > Mon père va au magasin. > بابا|baba|mon père ; يْروح|yrou7|il va ; لَلْحانوت.|lel 7anout|au magasin
+L > Je n'ai pas d'argent. > ما عَنْديش|ma 3andish|je n'ai pas ; الدّْراهَم.|eddrahem|d'argent
+K > La voiture de mon ami est neuve. > الطّوموبيل تاع صاحْبي|ettomobil ta3 sa7bi|la voiture de mon ami ; جْديدَة.|jdida|neuve
+L > Cette femme, c'est mon amie. > هاد المْرا|had el mra|cette femme ; صاحَبْتي.|sa7ebti|mon amie
+# dialogue
+L > Où est ton père ? > وين|win|où ; راه|rah|il est ; باباك؟|babak?|ton père
+K > Il est au travail. > راه|rah|il est ; في الخَدْمَة.|fel khedma|au travail
+L > Et qui fait à manger ? > و شْكون|w shkoun|et qui ; يْطَيَّب|ytayyeb|cuisine ; الماكْلَة؟|el makla?|la nourriture
+K > Moi ! Mais il n'y a pas de pain à la maison. > أنا!|ana!|moi ; بَصَّح|bessa7|mais ; ماكانْش|makansh|il n'y a pas ; الخُبْز|el khobz|le pain ; في الدّار.|feddar|à la maison

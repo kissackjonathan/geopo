@@ -15,7 +15,7 @@ import numpy as np
 import soundfile as sf
 from scipy.signal import resample_poly
 
-from commun import ICI, RACINE, lecon, morceaux_astuce, programme
+from commun import PAGE, RACINE, lecon, morceaux_astuce, programme
 from voix_arabe import CACHE, fichier, variantes
 
 SR = 44100
@@ -82,7 +82,7 @@ def meilleure_voix(qui, ar):
 
 def mots_du_lexique(num, mots):
     """Un petit fichier par mot, à vitesse normale : arabe/mots/<épisode>-<mot>-<variante>.mp3."""
-    dossier = RACINE / 'arabe' / 'mots'
+    dossier = PAGE / 'mots'
     dossier.mkdir(parents=True, exist_ok=True)
     for vieux in dossier.glob(f'{num:02d}-*.mp3'):
         vieux.unlink()
@@ -174,7 +174,7 @@ def assemble(ep):
         p.ar(f['qui'], f['ar'], .5)
     p.silence(.6)
     p.fr("C'est fini pour aujourd'hui. Réécoute cet épisode demain, et essaie de placer trois de ces phrases dans ton prochain cours. À bientôt !")
-    dossier = RACINE / 'arabe' / 'episodes'
+    dossier = PAGE / 'episodes'
     dossier.mkdir(parents=True, exist_ok=True)
     wav = CACHE / f'episode-{num:02d}.wav'
     sf.write(wav, np.concatenate(p.sons), SR)
@@ -196,10 +196,10 @@ def main(nums):
     for n in nums:
         assemble(episodes[n - 1])
     for ep in episodes:
-        f = RACINE / 'arabe' / 'episodes' / f"{ep['num']:02d}.json"
+        f = PAGE / 'episodes' / f"{ep['num']:02d}.json"
         if f.exists():
             ep['duree'] = json.loads(f.read_text())['duree']
-    ecrit(RACINE / 'arabe' / 'cours.json', episodes)
+    ecrit(PAGE / 'cours.json', episodes)
     sw = RACINE / 'sw.js'
     sw.write_text(re.sub(r'geopo-v(\d+)', lambda m: f'geopo-v{int(m[1]) + 1}', sw.read_text(), count=1))
 

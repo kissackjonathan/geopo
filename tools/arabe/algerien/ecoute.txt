@@ -1,0 +1,155 @@
+Exercices d'écoute en algérien. Même format que ../ecoute.txt.
+
+## 1. Une phrase
+# Phrase 1
+L > شْحال الخُبْز، مِن فَضْلَك؟ | sh7al el khobz, men fadlek? | Combien coûte le pain, s'il te plaît ?
+? Où entend-on cette phrase ?
++ Dans un magasin
+- Chez le médecin
+- À l'école
+- Dans un bus
+! sh7al = combien, el khobz = le pain.
+# Phrase 2
+K > راني عَيّان، نْروح نَرْقُد. | rani 3eyyan, nrou7 ner9od | Je suis fatigué, je vais dormir.
+? Que va-t-il faire ?
++ Dormir
+- Manger
+- Travailler
+- Sortir
+! ner9od = je dors.
+# Phrase 3
+L > ما نَقْدَرْش نْجي اليوم. | ma ne9dersh nji el youm | Je ne peux pas venir aujourd'hui.
+? Que dit-elle ?
++ Elle ne peut pas venir
+- Elle arrive
+- Elle est déjà venue
+- Elle viendra ce soir
+! ma ne9dersh = je ne peux pas.
+# Phrase 4
+K > عَنْدي زوج خاوَة وخْت. | 3andi zouj khawa w kht | J'ai deux frères et une sœur.
+? Combien de frères a-t-il ?
++ Deux
+- Un
+- Trois
+- Cinq
+! zouj = deux.
+# Phrase 5
+L > وين راه بابا؟ | win rah baba? | Où est papa ?
+? Qui cherche-t-elle ?
++ Son père
+- Sa mère
+- Son frère
+- Son ami
+! baba = papa.
+# Phrase 6
+K > الما بارَد بَزّاف. | el ma bared bezzaf | L'eau est très froide.
+? Que dit-il ?
++ L'eau est très froide
+- L'eau est chaude
+- Le café est froid
+- Il n'y a pas d'eau
+! bared = froid.
+
+## 2. Un petit dialogue
+# Au café
+K > واش تْحَبّي تَشَّرْبي؟ | wesh t7ebbi tesherbi? | Qu'est-ce que tu veux boire ?
+L > قَهْوَة بْلا سُكَّر. و نْتا؟ | 9ahwa bla sokkor. w nta? | Un café sans sucre. Et toi ?
+K > أنا نَشْرَب الما بَرْك. | ana neshreb el ma berk | Moi, je bois seulement de l'eau.
+L > شْكون يْخَلَّص اليوم؟ | shkoun ykhalles el youm? | Qui paie aujourd'hui ?
+K > نْتي! أنا خَلَّصْت البارَح. | nti! ana khallest el bare7 | Toi ! Moi, j'ai payé hier.
+? Que boit-elle ?
++ Un café sans sucre
+- Un café avec du sucre
+- De l'eau
+- Un thé
+! 9ahwa bla sokkor.
+? Que boit-il ?
++ De l'eau
+- Un café
+- Un thé
+- Rien
+! el ma berk = de l'eau seulement.
+? Qui paie aujourd'hui ?
++ Elle
+- Lui
+- Les deux
+- Personne
+! nti = toi, à une femme. Lui a payé hier.
+# En retard
+L > كَريم! وين راك؟ | Karim! win rak? | Karim ! Tu es où ?
+K > راني في الطّوموبيل، نْجي دُرْك. | rani fettomobil, nji dork | Je suis dans la voiture, j'arrive maintenant.
+L > قُلْتْلي عْلى الخَمْسَة! | 9oltli 3la el khamsa! | Tu m'as dit cinq heures !
+K > سْمَحْلي، خْدَمْت بَزّاف اليوم. | sma7li, khdemt bezzaf el youm | Excuse-moi, j'ai beaucoup travaillé aujourd'hui.
+? Où est Karim ?
++ Dans la voiture
+- Au travail
+- À la maison
+- Au café
+! rani fettomobil.
+? À quelle heure était le rendez-vous ?
++ À cinq heures
+- À trois heures
+- À dix heures
+- À une heure
+! 3la el khamsa = à cinq heures.
+? Pourquoi est-il en retard ?
++ Il a beaucoup travaillé
+- Il a dormi
+- La voiture est en panne
+- Il a oublié
+! khdemt bezzaf el youm.
+# La maison de Karim
+L > الدّار هادي تاعَك؟ | eddar hadi ta3ek? | Cette maison est à toi ?
+K > لا، تاع بابا. أنا نَسْكُن في الدّْزاير. | la, ta3 baba. ana neskon fi dzayer | Non, elle est à mon père. Moi, j'habite à Alger.
+L > شابَّة بَزّاف! | shabba bezzaf! | Elle est très belle !
+K > إيه، بَصَّح قْديمَة. | ih, bessa7 9dima | Oui, mais elle est ancienne.
+? À qui est la maison ?
++ Au père de Karim
+- À Karim
+- À Layla
+- À un ami
+! ta3 baba = à mon père.
+? Où habite Karim ?
++ À Alger
+- À Oran
+- Dans cette maison
+- À Paris
+! dzayer = Alger, ou l'Algérie.
+? Comment est la maison ?
++ Belle mais ancienne
+- Neuve et chère
+- Petite et froide
+- Grande et neuve
+! shabba, bessa7 9dima.
+
+## 3. Une histoire
+# La journée de Layla
+L > اليوم نُضْت بَكْري. | el youm nodt bekri | Aujourd'hui, je me suis levée tôt.
+L > شْرَبْت القَهْوَة ورُحْت لَلْخَدْمَة. | shrebt el 9ahwa w ro7t lel khedma | J'ai bu le café et je suis allée au travail.
+L > في الطّريق، شُفْت صاحَبْتي أمينَة. | fettri9, shoft sa7ebti Amina | En route, j'ai vu mon amie Amina.
+L > ما شُفْتْهاش عام كامَل! | ma shofthash 3am kamel! | Je ne l'avais pas vue depuis un an !
+L > هْدَرْنا ساعَة، ونْسيت الخَدْمَة. | hderna sa3a, w nsit el khedma | Nous avons parlé une heure, et j'ai oublié le travail.
+? Avec qui a-t-elle parlé ?
++ Avec son amie Amina
+- Avec sa mère
+- Avec sa sœur
+- Avec son chef
+! sa7ebti Amina = mon amie Amina.
+? Depuis combien de temps ne s'étaient-elles pas vues ?
++ Un an
+- Un mois
+- Une semaine
+- Une heure
+! 3am kamel = une année entière.
+? Combien de temps ont-elles parlé ?
++ Une heure
+- Dix minutes
+- Toute la journée
+- Deux heures
+! hderna sa3a.
+? Quel est le problème ?
++ Elle a oublié le travail
+- Elle a perdu son sac
+- Elle a raté le café
+- Amina était fâchée
+! nsit el khedma.

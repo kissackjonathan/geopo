@@ -1,0 +1,186 @@
+Exercices de lecture en algérien. Même format que ../lecture.txt.
+
+## 1. Une phrase
+# Phrase 1
+راني نْحَوَّس عْلى خَدْمَة. | rani n7awwes 3la khedma | Je cherche un travail.
+? De quoi parle cette phrase ?
++ De quelqu'un qui cherche du travail
+- De quelqu'un qui cherche sa voiture
+- D'un repas
+- D'un voyage
+! n7awwes 3la = je cherche, khedma = travail.
+# Phrase 2
+القَهْوَة سْخونَة بَزّاف. | el 9ahwa skhouna bezzaf | Le café est très chaud.
+? Que dit la phrase ?
++ Le café est très chaud
+- Le café est froid
+- Le café est cher
+- Il n'y a plus de café
+! skhouna = chaude, bezzaf = très.
+# Phrase 3
+الحانوت بْعيد عْلى الدّار. | el 7anout b3id 3la eddar | Le magasin est loin de la maison.
+? Quel est le problème ?
++ La distance
+- Le prix
+- Le froid
+- Le bruit
+! b3id = loin.
+# Phrase 4
+غُدْوَة ما نَخْدَمْش. | ghodwa ma nekhdemsh | Demain, je ne travaille pas.
+? Que se passe-t-il demain ?
++ La personne ne travaille pas
+- La personne travaille
+- La personne voyage
+- Le magasin ferme
+! ma … sh entoure le verbe : c'est non.
+# Phrase 5
+خْتي شْرات طوموبيل جْديدَة. | khti shrat tomobil jdida | Ma sœur a acheté une nouvelle voiture.
+? Qui a une nouvelle voiture ?
++ La sœur
+- Le frère
+- La mère
+- Un ami
+! khti = ma sœur, shrat = elle a acheté.
+# Phrase 6
+البارَح رْقَدْت بَكْري عْلى خاطَر كُنْت عَيّان. | el bare7 r9edt bekri 3la khater kont 3eyyan | Hier, j'ai dormi tôt parce que j'étais fatigué.
+? Pourquoi a-t-il dormi tôt ?
++ Il était fatigué
+- Il était malade
+- Il travaillait le lendemain
+- Il faisait froid
+! 3la khater = parce que, 3eyyan = fatigué.
+
+## 2. Un petit texte
+# Un visiteur du matin
+أمين عَنْدو قَطّ كْحَل، اسْمو سيمو. | Amine 3andou 9ett k7el, esmou Simo | Amine a un chat noir, il s'appelle Simo.
+كُلّ صْباح، سيمو يْروح عَنْد الجارَة. | koll sba7, Simo yrou7 3and el jara | Chaque matin, Simo va chez la voisine.
+الجارَة تَعْطيه الحْليب. | el jara ta3tih el 7lib | La voisine lui donne du lait.
+مْبَعْد يَرْجَع لَلدّار ويَرْقُد. | mbe3d yerja3 leddar w yer9od | Ensuite il rentre à la maison et il dort.
+? Qui est le maître du chat ?
++ Amine
+- La voisine
+- Simo
+- Personne
+! Amine 3andou 9ett. Simo, c'est le nom du chat.
+? De quelle couleur est le chat ?
++ Noir
+- Blanc
+- Gris
+- Roux
+! k7el = noir.
+? Que lui donne la voisine ?
++ Du lait
+- Du pain
+- De l'eau
+- Du poisson
+! el 7lib = le lait.
+# Au magasin
+يَمّا بَعْتَتْني لَلْحانوت. | yemma ba3tetni lel 7anout | Ma mère m'a envoyé au magasin.
+شْريت الخُبْز والحْليب. | shrit el khobz w el 7lib | J'ai acheté du pain et du lait.
+بَصَّح نْسيت القَهْوَة. | bessa7 nsit el 9ahwa | Mais j'ai oublié le café.
+يَمّا قالَتْلي: ارْجَع دُرْك! | yemma 9aletli: erja3 dork! | Ma mère m'a dit : retournes-y maintenant !
+? Qui l'a envoyé au magasin ?
++ Sa mère
+- Son père
+- Sa sœur
+- Un ami
+! yemma = ma mère.
+? Qu'a-t-il oublié ?
++ Le café
+- Le pain
+- Le lait
+- L'argent
+! nsit = j'ai oublié.
+? Que doit-il faire à la fin ?
++ Retourner au magasin
+- Préparer le repas
+- Aller dormir
+- Payer sa mère
+! erja3 dork = retourne maintenant.
+# La nouvelle maison
+نادْيَة تَسْكُن في وَهْران. | Nadia teskon fi wahran | Nadia habite à Oran.
+الدّار تاعْها صْغيرَة، بَصَّح قْريبَة لَلْبْحَر. | eddar ta3ha sghira, bessa7 9riba lel b7ar | Sa maison est petite, mais proche de la mer.
+في الصّيف، العايْلَة تاعْها كامَل تْجي عَنْدْها. | fessif, el 3ayla ta3ha kamel tji 3andha | L'été, toute sa famille vient chez elle.
+ماكانْش البْلاصَة، بَصَّح كُلّ واحَد فَرْحان. | makansh el blasa, bessa7 koll wa7ed fer7an | Il n'y a pas de place, mais tout le monde est content.
+? Où habite Nadia ?
++ À Oran
+- À Alger
+- À Paris
+- À Beyrouth
+! wahran = Oran.
+? Qu'est-ce qu'il y a près de la maison ?
++ La mer
+- La gare
+- La montagne
+- Un marché
+! 9riba lel b7ar = proche de la mer.
+? Quel est le problème en été ?
++ Il n'y a pas assez de place
+- Il fait trop chaud
+- La famille ne vient pas
+- La mer est froide
+! makansh el blasa = il n'y a pas de place.
+
+## 3. Un texte plus long
+# Le téléphone de Yacine
+ياسين ضَيَّع التّيليفون تاعو. | Yacine deyya3 ettilifoun ta3ou | Yacine a perdu son téléphone.
+حَوَّس في الدّار، في الطّوموبيل، وفي الخَدْمَة. | 7awwes feddar, fettomobil, w fel khedma | Il a cherché à la maison, dans la voiture et au travail.
+ما لْقا والو. | ma l9a walou | Il n'a rien trouvé.
+مْبَعْد قال لْخوه: عَيَّطْلي، مِن فَضْلَك. | mbe3d 9al l khouh: 3eyyetli, men fadlek | Ensuite il a dit à son frère : appelle-moi, s'il te plaît.
+التّيليفون صونا في الكوزينَة، في وَسْط الخُبْز! | ettilifoun sona fel kouzina, fi west el khobz! | Le téléphone a sonné dans la cuisine, au milieu du pain !
+خوه ضْحَك بَزّاف، وياسين كْلا الخُبْز. | khouh d7ek bezzaf, w Yacine kla el khobz | Son frère a beaucoup ri, et Yacine a mangé le pain.
+? Qu'a perdu Yacine ?
++ Son téléphone
+- Ses clés
+- Sa voiture
+- Son argent
+! ettilifoun ta3ou = son téléphone.
+? Où n'a-t-il PAS cherché au début ?
++ Dans la cuisine en particulier
+- Dans la voiture
+- Au travail
+- À la maison
+! Il a cherché à la maison, dans la voiture et au travail, sans penser à la cuisine.
+? Qui l'aide ?
++ Son frère
+- Sa mère
+- Un collègue
+- Sa sœur
+! khouh = son frère.
+? Où était le téléphone ?
++ Au milieu du pain
+- Sous le lit
+- Dans la voiture
+- Chez son frère
+! fi west el khobz.
+# Le mariage de Samia
+سامْيَة رايْحَة تَتْزَوَّج في الصّيف. | Samia ray7a tetzewwej fessif | Samia va se marier cet été.
+الرّاجَل تاعْها اسْمو كَمال، ويَخْدَم طْبيب. | errajel ta3ha esmou Kamel, w yekhdem tbib | Son mari s'appelle Kamel, et il est médecin.
+يَمّاها تْحَبّ عُرْس كْبير، بْميتين واحَد. | yemmaha t7ebb 3ors kbir, b miten wa7ed | Sa mère veut un grand mariage, avec deux cents personnes.
+بَصَّح سامْيَة تْحَبّ حاجَة صْغيرَة، مْعَ العايْلَة بَرْك. | bessa7 Samia t7ebb 7aja sghira, m3a el 3ayla berk | Mais Samia veut quelque chose de petit, avec la famille seulement.
+باباها قال: ديرو عُرْس كْبير، وأنا ما نْخَلَّصْش! | babaha 9al: dirou 3ors kbir, w ana ma nkhallessh! | Son père a dit : faites un grand mariage, et moi je ne paie pas !
+دُرْك، كُلّ واحَد يْحَبّ عُرْس صْغير. | dork, koll wa7ed y7ebb 3ors sghir | Maintenant, tout le monde veut un petit mariage.
+? Quand est le mariage ?
++ En été
+- En hiver
+- Demain
+- Hier
+! fessif = en été.
+? Quel est le métier de Kamel ?
++ Médecin
+- Professeur
+- Cuisinier
+- Ingénieur
+! tbib = médecin.
+? Qui voulait un grand mariage ?
++ La mère de Samia
+- Samia
+- Kamel
+- Le père de Samia
+! yemmaha t7ebb 3ors kbir.
+? Pourquoi tout le monde change-t-il d'avis ?
++ Le père refuse de payer
+- La salle est fermée
+- Kamel travaille
+- Samia est fâchée
+! ma nkhallessh = je ne paie pas.

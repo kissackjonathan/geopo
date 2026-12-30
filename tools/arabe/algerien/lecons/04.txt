@@ -1,0 +1,16 @@
+intro: Épisode quatre. On attaque les verbes : vouloir, pouvoir, aller, voir. Chaque verbe est donné au présent, puis au passé, à la personne je.
+astuce: Une astuce avant les phrases. En algérien, je commence toujours par un n. {نْروح|nrou7}, je vais. {تْروح|trou7}, tu vas. {يْروح|yrou7}, il va. Et pour nous, on ajoute ou à la fin. {نْروحو|nrou7ou}, nous allons.
+# phrases
+K > Je veux un café. > نْحَبّ|n7ebb|je veux ; قَهْوَة.|9ahwa|un café
+L > Je ne peux pas venir aujourd'hui. > ما نَقْدَرْش|ma ne9dersh|je ne peux pas ; نْجي|nji|venir ; اليوم.|el youm|aujourd'hui
+K > Il faut que j'aille au travail. > لازَم|lazem|il faut ; نْروح|nrou7|je vais ; لَلْخَدْمَة.|lel khedma|au travail
+L > Qu'est-ce que tu fais ? > واش|wesh|quoi ; راك تْدير؟|rak tdir?|tu es en train de faire
+K > Je ne sais pas. > ما نَعْرَفْش.|ma na3refsh|je ne sais pas
+L > Je parle un peu l'algérien. > نَهْدَر|nehder|je parle ; شْوِيَّة|shwiya|un peu ; دارْجَة.|darja|la darija
+K > J'ai vu ton ami hier. > شُفْت|shoft|j'ai vu ; صاحْبَك|sa7bek|ton ami ; البارَح.|el bare7|hier
+L > Je n'ai pas compris, redis-le. > ما فْهَمْتْش،|ma fhemtsh,|je n'ai pas compris ; عاوَد|3awed|recommence ; قولْها.|9oulha|dis-la
+# dialogue
+L > Tu viens avec moi ? > تْجي|tji|tu viens ; مْعايا؟|m3aya?|avec moi
+K > Où est-ce que tu veux aller ? > وين|win|où ; تْحَبّي|t7ebbi|tu veux, à une femme ; تْروحي؟|trou7i?|aller
+L > Je veux aller voir ma mère. > نْحَبّ|n7ebb|je veux ; نْروح|nrou7|aller ; نْشوف|nshouf|voir ; يَمّا.|yemma|ma mère
+K > D'accord, je peux t'aider. > صَحّا،|sa77a,|d'accord ; نَقْدَر|ne9der|je peux ; نْعاوْنَك.|n3awnek|je t'aide

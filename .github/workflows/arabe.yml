@@ -12,11 +12,19 @@ on:
         description: 'Sons manquants du lexique, des cours et des exercices : numéros des parts, en JSON, sur 20 : [1, 2, …, 20]'
         default: '[]'
 
+      dialecte:
+        type: choice
+        options: [libanais, algerien]
+        default: libanais
+
 permissions:
   contents: write
 
 env:
   HF_HUB_DISABLE_XET: '1'
+  DIALECTE: ${{ inputs.dialecte }}
+  PAGE: ${{ inputs.dialecte == 'algerien' && 'arabe/algerien' || 'arabe' }}
+  BILAN: ${{ inputs.dialecte == 'algerien' && 'tools/arabe/algerien/bilan.txt' || 'tools/arabe/bilan.txt' }}
 
 jobs:
   modeles:
@@ -69,8 +77,8 @@ jobs:
           mkdir sortie
           n=$(printf '%02d' ${{ matrix.numero }})
           mkdir sortie/mots
-          cp arabe/episodes/$n.mp3 arabe/episodes/$n.json sortie/
-          cp arabe/mots/$n-*.mp3 sortie/mots/
+          cp $PAGE/episodes/$n.mp3 $PAGE/episodes/$n.json sortie/
+          cp $PAGE/mots/$n-*.mp3 sortie/mots/
           python tools/arabe/voix_arabe.py ${{ matrix.numero }} | grep '^  épisode' > sortie/$n.bilan || true
       - uses: actions/upload-artifact@v4
         with:
@@ -98,13 +106,14 @@ jobs:
           for essai in 1 2 3 4 5 6; do
             git fetch -q origin ${{ github.ref_name }}
             git reset -q --hard FETCH_HEAD
-            cp /tmp/sortie/*.mp3 /tmp/sortie/*.json arabe/episodes/
-            for m in /tmp/sortie/*.mp3; do rm -f arabe/mots/$(basename $m .mp3)-*.mp3; done
-            cp /tmp/sortie/mots/*.mp3 arabe/mots/
-            cat /tmp/sortie/*.bilan >> tools/arabe/bilan.txt
+            mkdir -p $PAGE/episodes $PAGE/mots
+            cp /tmp/sortie/*.mp3 /tmp/sortie/*.json $PAGE/episodes/
+            for m in /tmp/sortie/*.mp3; do rm -f $PAGE/mots/$(basename $m .mp3)-*.mp3; done
+            cp /tmp/sortie/mots/*.mp3 $PAGE/mots/
+            cat /tmp/sortie/*.bilan >> $BILAN
             python tools/arabe/episode.py
-            git add arabe tools/arabe/bilan.txt sw.js
-            git commit -qm "Arabe : épisodes ${{ inputs.episodes }}"
+            git add arabe $BILAN sw.js
+            git commit -qm "Arabe ($DIALECTE) : épisodes ${{ inputs.episodes }}"
             git push -q origin HEAD:${{ github.ref_name }} && exit 0
             sleep $((RANDOM % 20 + 5))
           done
@@ -138,7 +147,8 @@ jobs:
           touch repere
           python -u tools/arabe/exercices.py sons ${{ matrix.part }}/20 | tee journal
           grep '^  exercices' journal > sortie/${{ matrix.part }}.bilan || true
-          find arabe/sons -name '*.mp3' -newer repere -exec cp {} sortie/ \;
+          mkdir -p $PAGE/sons
+          find $PAGE/sons -name '*.mp3' -newer repere -exec cp {} sortie/ \;
       - uses: actions/upload-artifact@v4
         with:
           name: exercices-${{ matrix.part }}
@@ -164,12 +174,12 @@ jobs:
           for essai in 1 2 3 4 5 6; do
             git fetch -q origin ${{ github.ref_name }}
             git reset -q --hard FETCH_HEAD
-            mkdir -p arabe/sons
-            cp /tmp/sortie/*.mp3 arabe/sons/
-            cat /tmp/sortie/*.bilan >> tools/arabe/bilan.txt
+            mkdir -p $PAGE/sons
+            cp /tmp/sortie/*.mp3 $PAGE/sons/
+            cat /tmp/sortie/*.bilan >> $BILAN
             python tools/arabe/exercices.py
-            git add -A arabe tools/arabe/bilan.txt
-            git commit -qm "Arabe : sons des exercices"
+            git add -A arabe $BILAN
+            git commit -qm "Arabe ($DIALECTE) : sons des exercices"
             git push -q origin HEAD:${{ github.ref_name }} && exit 0
             sleep $((RANDOM % 20 + 5))
           done
