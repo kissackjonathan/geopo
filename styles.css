@@ -13,6 +13,7 @@
   --accent: #7db8ff;
   --titre: Archivo, -apple-system, system-ui, sans-serif;
   --tabbar-h: 64px;
+  --lecteur-h: 0px;
 }
 /* Une couleur par onglet ; dans les cours, celle de la catégorie ouverte. */
 [data-page="marches"] { --accent: #7fe0a0; }
@@ -39,7 +40,7 @@ body {
 .sur-carte .topbar { border-color: var(--line); }
 .topbar h1 { margin: 0; font: 800 27px/33px var(--titre); font-stretch: 112%; letter-spacing: -.02em; }
 main {
-  padding: 20px 16px calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 20px);
+  padding: 20px 16px calc(var(--tabbar-h) + var(--lecteur-h) + env(safe-area-inset-bottom) + 20px);
   max-width: 720px; margin: 0 auto;
 }
 .card {

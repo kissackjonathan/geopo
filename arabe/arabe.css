@@ -5,7 +5,7 @@
 .ar-episode strong { display: block; font: 700 18px/1.25 var(--titre); }
 .ar-episode .small { color: var(--muted); }
 .ar-episode .pret { color: var(--accent); font-weight: 600; }
-.ar-lecteur { position: sticky; top: calc(env(safe-area-inset-top) + 58px); z-index: 5; padding: 12px 14px; margin-bottom: 16px; }
+.ar-lecteur { padding: 12px 14px; margin-bottom: 16px; }
 .ar-lecteur .pod-commandes { margin: 0; }
 .ar-lecteur .pod-commandes #ar-recul { grid-column: 2; }
 .ar-lecteur .pod-commandes #ar-jouer { grid-column: 3; width: 56px; height: 56px; min-width: 56px; border-radius: 50%; background: var(--accent); color: var(--encre); font-size: 20px; }
@@ -56,7 +56,7 @@
 .lex td.pr { color: var(--accent); font-size: 15px; font-weight: 600; }
 
 /* Cours, lecture, écoute */
-#ar-son-erreur { position: fixed; left: 16px; right: 16px; bottom: calc(env(safe-area-inset-bottom) + 84px); z-index: 11; margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+#ar-son-erreur { position: fixed; left: 16px; right: 16px; bottom: calc(env(safe-area-inset-bottom) + var(--lecteur-h) + 84px); z-index: 11; margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
 .ex-rubrique { display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; margin-bottom: 12px; padding: 18px 20px; border-radius: 22px; background: var(--ex); color: var(--encre); text-decoration: none; }
 .ex-rubrique[data-rubrique="regles"] { --ex: #ffc93c; }
 .ex-rubrique[data-rubrique="lecture"] { --ex: #6fd6a5; }

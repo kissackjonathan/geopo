@@ -5,7 +5,7 @@ const COURS = window.GEOPO_COURS || [];
 const FAMILLES = window.GEOPO_FAMILLES || [];
 const familleDe = cours => FAMILLES.find(f => f.famille === cours.famille);
 
-// Routes: #carte, #carte/<pays>, #marches, #base, #base/<catégorie>, #podcast, #arabe, #arabe/<épisode>, #arabe/lexique, #arabe/cours, #arabe/regles-<n>, #cours/<id>
+// Routes: #carte, #carte/<pays>, #marches, #base, #base/<catégorie>, #podcast, #podcast/<épisode>, #arabe, #arabe/<épisode>, #arabe/lexique, #arabe/cours, #arabe/regles-<n>, #cours/<id>
 function show() {
   const hash = (location.hash || '#carte').slice(1);
   const [route, arg] = hash.split('/');
@@ -18,7 +18,7 @@ function show() {
   document.body.classList.toggle('sur-carte', target.id === 'carte');
   if (target.id === 'carte') GeopoCarte.afficher(route === 'carte' ? arg : null);
   if (target.id === 'marches') GeopoMarches.afficher();
-  if (target.id === 'podcast') GeopoPodcast.afficher();
+  if (target.id === 'podcast') GeopoPodcast.afficher(arg);
   if (target.id === 'arabe') GeopoArabe.afficher(arg);
   if (target.id === 'base') showBase(route === 'cours' ? arg : null, route === 'base' ? arg : null);
   // Retour à une liste de cours : on retrouve l'endroit où on l'avait laissée.

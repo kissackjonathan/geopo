@@ -2,9 +2,8 @@
 window.GeopoArabe = (() => {
   const VITESSES = [1, 1.25, 0.8];
   const NOMS = { L: 'Layla', K: 'Karim' };
-  const audio = new Audio();
-  audio.preload = 'none';
-  let cours = null, demande = null, courant = null, position = 0, lignes = [], sauve = 0;
+  const L = GeopoLecteur, temps = L.temps;
+  let cours = null, demande = null, courant = null, lignes = [];
 
   const $ = id => document.getElementById(id);
   const deux = n => String(n).padStart(2, '0');
@@ -17,10 +16,6 @@ window.GeopoArabe = (() => {
     if (cls) e.className = cls;
     if (text != null) e.textContent = text;
     return e;
-  }
-  function temps(s) {
-    s = Math.max(0, Math.floor(s || 0));
-    return `${Math.floor(s / 60)}:${deux(s % 60)}`;
   }
 
   // Les leçons ne notent pas les voyelles devant ا, و et ي (كان). On les écrit à l'affichage (كَان).
@@ -244,13 +239,10 @@ window.GeopoArabe = (() => {
   }
 
   async function ouvrir(ep) {
-    audio.pause();
     courant = ep;
     lignes = [];
-    position = 0;
     $('ar-titre').textContent = `${ep.num}. ${ep.titre}`;
     $('ar-theme').textContent = ep.theme;
-    $('ar-erreur').textContent = '';
     $('ar-lecteur').hidden = !ep.duree;
     $('ar-chapitres').replaceChildren();
     const liste = $('ar-liste');
@@ -259,9 +251,6 @@ window.GeopoArabe = (() => {
       return;
     }
     liste.textContent = 'Chargement…';
-    audio.src = `arabe/episodes/${deux(ep.num)}.mp3`;
-    const reprise = Number(memoire.lire('position-' + ep.num)) || 0;
-    position = reprise < ep.duree - 15 ? reprise : 0;
     peindre();
     try {
       const res = await fetch(`arabe/episodes/${deux(ep.num)}.json`);
@@ -289,40 +278,25 @@ window.GeopoArabe = (() => {
     }
   }
 
-  // Tant que l'audio n'est pas chargé, `position` garde l'endroit où commencer.
-  function aller(t, lire) {
-    position = Math.min(Math.max(0, t), courant.duree);
-    if (audio.readyState >= 1) audio.currentTime = position;
-    peindre();
-    if (lire && audio.paused) jouer();
-  }
-  function jouer() {
-    $('ar-erreur').textContent = '';
-    audio.play().catch(err => {
-      if (err.name !== 'AbortError') $('ar-erreur').textContent = "L'audio n'a pas pu démarrer. Vérifie ta connexion puis réessaie.";
-    });
-    if ('mediaSession' in navigator) {
-      const m = navigator.mediaSession;
-      m.metadata = new MediaMetadata({
-        title: courant.titre, artist: 'Geopo', album: "Cours d'arabe libanais",
-        artwork: [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
-      });
-      [['play', jouer], ['pause', () => audio.pause()], ['seekbackward', () => aller(position - 10)],
-        ['seekforward', () => aller(position + 10)], ['seekto', d => aller(d.seekTime)]]
-        .forEach(([nom, f]) => { try { m.setActionHandler(nom, f); } catch { /* action non gérée */ } });
-    }
-  }
+  // Le son et la barre du bas sont dans lecteur/lecteur.js : ouvrir un autre épisode ne coupe pas celui qui joue.
+  const piste = ep => ({
+    cle: 'arabe/' + ep.num, genre: 'arabe', src: `arabe/episodes/${deux(ep.num)}.mp3`, titre: `${ep.num}. ${ep.titre}`,
+    album: "Cours d'arabe libanais", duree: ep.duree, memo: 'arabe-position-' + ep.num, lien: '#arabe/' + ep.num,
+  });
+  const aller = (t, lire) => L.aller(piste(courant), t, lire);
 
   function peindre() {
-    if (!courant) return;
+    if (!courant || !courant.duree) return;
+    const p = piste(courant), position = L.positionDe(p), joue = L.joue(p);
     const barre = $('ar-barre');
     barre.max = courant.duree;
     barre.value = position;
     barre.setAttribute('aria-valuetext', `${temps(position)} sur ${temps(courant.duree)}`);
     $('ar-ecoule').textContent = temps(position);
     $('ar-reste').textContent = '-' + temps(courant.duree - position);
-    $('ar-jouer').textContent = audio.paused ? '▶' : '❚❚';
-    $('ar-jouer').setAttribute('aria-label', audio.paused ? 'Lire' : 'Pause');
+    $('ar-jouer').textContent = joue ? '❚❚' : '▶';
+    $('ar-jouer').setAttribute('aria-label', joue ? 'Pause' : 'Lire');
+    $('ar-erreur').textContent = L.erreurDe(p);
     const boutons = [...$('ar-chapitres').children];
     const dernier = liste => liste.filter(b => Number(b.dataset.t) <= position + 0.05).pop();
     const chapitre = dernier(boutons);
@@ -331,34 +305,22 @@ window.GeopoArabe = (() => {
     const l = dernier(lignes);
     const active = l && chapitre && Number(l.dataset.t) >= Number(chapitre.dataset.t) ? l : null;
     lignes.forEach(x => x.classList.toggle('actif', x === active));
-    if (active && active !== peindre.derniere && !audio.paused) active.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    if (active && active !== peindre.derniere && joue) active.scrollIntoView({ block: 'center', behavior: 'smooth' });
     peindre.derniere = active;
   }
 
   $('ar-cherche').addEventListener('input', filtrer);
-  $('ar-jouer').addEventListener('click', () => (audio.paused ? jouer() : audio.pause()));
-  $('ar-recul').addEventListener('click', () => aller(position - 10));
-  $('ar-avance').addEventListener('click', () => aller(position + 10));
+  $('ar-jouer').addEventListener('click', () => L.basculer(piste(courant)));
+  $('ar-recul').addEventListener('click', () => aller(L.positionDe(piste(courant)) - L.PAS));
+  $('ar-avance').addEventListener('click', () => aller(L.positionDe(piste(courant)) + L.PAS));
   $('ar-barre').addEventListener('input', e => aller(Number(e.target.value)));
   $('ar-vitesse').addEventListener('click', e => {
-    const v = VITESSES[(VITESSES.indexOf(audio.playbackRate) + 1) % VITESSES.length];
-    audio.defaultPlaybackRate = audio.playbackRate = v;
+    const v = VITESSES[(VITESSES.indexOf(L.vitesse('arabe')) + 1) % VITESSES.length];
+    L.vitesse('arabe', v);
     e.target.textContent = String(v).replace('.', ',') + '×';
   });
 
-  audio.addEventListener('loadedmetadata', () => { if (position) audio.currentTime = position; });
-  audio.addEventListener('timeupdate', () => {
-    if (audio.seeking || !courant) return;
-    position = audio.currentTime;
-    if (Math.abs(position - sauve) > 5) { sauve = position; memoire.ecrire('position-' + courant.num, Math.floor(position)); }
-    peindre();
-  });
-  audio.addEventListener('play', () => { document.dispatchEvent(new CustomEvent('geopo-lecture', { detail: audio })); peindre(); });
-  audio.addEventListener('pause', peindre);
-  audio.addEventListener('ended', () => { memoire.ecrire('position-' + courant.num, 0); position = 0; peindre(); });
-  audio.addEventListener('error', () => { if (courant && courant.duree) { $('ar-erreur').textContent = "L'audio n'a pas pu être chargé. Vérifie ta connexion puis réessaie."; peindre(); } });
-  // Un seul lecteur à la fois : le podcast et le cours se coupent l'un l'autre.
-  document.addEventListener('geopo-lecture', e => { if (e.detail !== audio) audio.pause(); });
+  document.addEventListener('geopo-lecteur', peindre);
 
   return { afficher, el, memoire, voyelles, tableMots, motParle, lire, NOMS };
 })();

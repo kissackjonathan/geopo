@@ -33,4 +33,4 @@
 .pod-texte a { color: var(--accent); }
 .pod-replique { margin: 0 -8px; padding: 6px 8px; border-radius: 8px; font-size: 16px; line-height: 1.5; cursor: pointer; }
 .pod-replique.actif { background: var(--line); }
-.pod-episode { display: flex; flex-direction: column; gap: 4px; width: 100%; margin-bottom: 12px; color: inherit; font: inherit; text-align: left; }
+.pod-episode { display: flex; flex-direction: column; gap: 4px; width: 100%; margin-bottom: 12px; color: inherit; font: inherit; text-align: left; text-decoration: none; }

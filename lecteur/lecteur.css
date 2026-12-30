@@ -1,0 +1,23 @@
+/* ---------- Barre de lecture, au-dessus des onglets ---------- */
+.avec-lecteur { --lecteur-h: 68px; }
+#lecteur {
+  --c: #ff9cc2;
+  position: fixed; left: 0; right: 0; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); z-index: 10;
+  display: flex; align-items: center; height: var(--lecteur-h); padding: 0 6px 0 16px;
+  background: #1c2438; border-top: 1px solid var(--line);
+}
+#lecteur[hidden] { display: none; }
+#lecteur[data-genre="arabe"] { --c: #ffb938; }
+.lecteur-rail { position: absolute; left: 0; right: 0; top: -1px; height: 3px; background: var(--line); overflow: hidden; }
+#lecteur-avancee { height: 100%; background: var(--c); transform: scaleX(0); transform-origin: left; }
+#lecteur-lien { flex: 1; min-width: 0; padding: 10px 8px 10px 0; color: inherit; text-decoration: none; }
+#lecteur-lien span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#lecteur-titre { font-weight: 700; font-size: 15px; line-height: 1.35; }
+#lecteur-temps { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+#lecteur button { flex: none; display: grid; place-items: center; width: 46px; height: 48px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; touch-action: manipulation; }
+#lecteur #lecteur-jouer { width: 46px; height: 46px; margin: 0 2px; border-radius: 50%; background: var(--c); color: var(--encre); }
+#lecteur #lecteur-fermer { width: 38px; color: var(--muted); }
+#lecteur svg { width: 22px; height: 22px; fill: currentColor; }
+#lecteur-fermer svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+#lecteur .i-pause, #lecteur.joue .i-lire { display: none; }
+#lecteur.joue .i-pause { display: block; }
