@@ -1,5 +1,5 @@
 // Robot de l'onglet Marchés. Usage : node tools/maj-marches.mjs <dossier>
-// Écrit <dossier>/marches.json. Lancé toutes les heures par .github/workflows/donnees.yml. Aucune dépendance, aucune clé.
+// Écrit <dossier>/marches.json. Lancé par .github/workflows/donnees.yml. Aucune dépendance, aucune clé.
 // Une source en panne ne casse rien : on garde les dernières valeurs, avec leur date, et on le note dans `etat`.
 import fs from 'fs';
 import path from 'path';
@@ -16,7 +16,20 @@ export const COURS = {
   tesla: [{ sym: 'TSLA' }],
   apple: [{ sym: 'AAPL' }],
   sp500: [{ sym: '^GSPC' }],
+  nasdaq: [{ sym: '^NDX' }],
+  dow: [{ sym: '^DJI' }],
   msci: [{ sym: '^990100-USD-STRD' }, { sym: 'URTH', etf: 'ETF iShares MSCI World (URTH)' }],
+  // Yahoo cote l'indice MSCI émergents mais sans historique : c'est donc l'ETF qui sert, tant que ça dure.
+  emergents: [{ sym: '^891800-USD-STRD' }, { sym: 'EEM', etf: 'ETF iShares MSCI Emerging Markets (EEM)' }],
+  shanghai: [{ sym: '000001.SS' }],
+  hangseng: [{ sym: '^HSI' }],
+  inde: [{ sym: '^NSEI' }],
+  bresil: [{ sym: '^BVSP' }],
+  stoxx: [{ sym: '^STOXX50E' }],
+  cac: [{ sym: '^FCHI' }],
+  dax: [{ sym: '^GDAXI' }],
+  ftse: [{ sym: '^FTSE' }],
+  nikkei: [{ sym: '^N225' }],
   bitcoin: [{ sym: 'BTC-USD' }],
 };
 
@@ -43,12 +56,13 @@ export function alleger(points) {
 export function lireYahoo(json) {
   const r = json?.chart?.result?.[0], m = r?.meta;
   const clos = r?.indicators?.quote?.[0]?.close;
-  if (!(m?.regularMarketPrice > 0) || !m.regularMarketTime || !clos) throw new Error('réponse illisible');
+  if (!m || !clos) throw new Error('réponse illisible');
   const jour = t => Math.floor((t + (m.gmtoffset || 0)) / 86400); // jour de la place de cotation
   const parJour = new Map();
   r.timestamp.forEach((t, i) => { if (clos[i] > 0) parJour.set(jour(t), net(clos[i])); });
-  let auj = jour(m.regularMarketTime), prix = net(m.regularMarketPrice), heure = m.regularMarketTime * 1000;
-  // Pour le minerai de fer, la cotation en direct de Yahoo est figée en 2021 alors que les clôtures sont à jour :
+  let auj = -Infinity, prix = null, heure = null;
+  if (m.regularMarketPrice > 0 && m.regularMarketTime) { auj = jour(m.regularMarketTime); prix = net(m.regularMarketPrice); heure = m.regularMarketTime * 1000; }
+  // Pour le minerai de fer, la cotation en direct de Yahoo est absente ou figée en 2021 alors que les clôtures sont à jour :
   // dès qu'une clôture est plus récente que la cotation, c'est elle qui compte, et on n'a que son jour.
   const dernier = Math.max(...parJour.keys());
   if (dernier > auj) { auj = dernier; prix = parJour.get(dernier); heure = null; }
@@ -110,6 +124,7 @@ async function main() {
 
   console.log(`marchés : ${ok} cours sur ${Object.keys(COURS).length + 1}`, etat);
   if (ok) fs.writeFileSync(f, JSON.stringify({ maj: Date.now(), etat, cours }));
-  if (ok <= Object.keys(COURS).length) process.exitCode = 1; // visible dans l'onglet Actions
+  // Un cours isolé en panne reste noté dans `etat` ; l'échec visible dans l'onglet Actions est pour une vraie panne.
+  if (ok < Object.keys(COURS).length / 2 || etat.fed !== 'ok') process.exitCode = 1;
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();
