@@ -31,6 +31,14 @@ PRONONCIATION = {
     'Pezeshkian': 'Pezesh-kee-ahn', 'Khatami': 'Hahtamee', 'Taiz': 'Tah-eez', 'Gallabat': 'Gallah-baht', 'Deby': 'Debby',
     'Bundibugyo': 'Boondee-boojo', 'Arbenz': 'Arbens', 'Noriega': 'Noree-ayga', 'Drago': 'Drahgo', 'Chancay': 'Chan-kye',
     'Lula': 'Loola', 'Jair Bolsonaro': 'Zha-eer Bolsonahro', 'Guantanamo': 'Gwantanamo', 'Bessent': 'Bessant',
+    'Raul': 'Rah-ool', 'Rodriguez': 'Rodreegez', 'Sabatini': 'Sabateeny', 'Lgov': 'Luh-goff', 'Kryvyi Rih': 'Krivee Ree',
+    'Meduza': 'Medooza', 'Erdogan': 'Erdowan', 'Jazan': 'Jah-zahn', 'Jeddah': 'Jedda', 'Fujairah': 'Foojyra',
+    'Eisenkot': 'Eyezen-kot', 'Gedaref': 'Geddaref', 'Mahamid': 'Mahameed', 'Diffa': 'Deefa', 'Mokoko': 'Mokohko',
+    'Sassou Nguesso': 'Sassoo En-gesso', 'Okombi Salissa': 'Oh-kombee Salissa', 'Andre': 'Ondray', 'Grynspan': 'Grinspan',
+    'Nusseibeh': 'Noossaybeh', 'Dhaka': 'Dacka', 'Hasina': 'Hasseena', 'ExComm': 'Ex-Com', 'B-59': 'B fifty-nine',
+    'Dobrynin': 'Dobreenin', 'Arkhipov': 'Arheepoff', 'Savitsky': 'Saveetsky', 'Maslennikov': 'Maslennikoff',
+    'Khrushchev': 'Kroosh-choff', 'Tojo': 'Toh-joh', 'McGeorge': 'Mac George', 'F-35': 'F thirty-five', 'S-400': 'S four hundred',
+    'U-2': 'U two', 'ASML': 'A.S.M.L.',
 }
 _NOMS = re.compile(r'\b(' + '|'.join(sorted(map(re.escape, PRONONCIATION), key=len, reverse=True)) + r')\b')
 _UNITES = ('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen '
