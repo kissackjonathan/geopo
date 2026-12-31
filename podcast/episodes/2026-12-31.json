@@ -1,0 +1,1463 @@
+{
+ "sections": [
+  {
+   "t": 0.0,
+   "titre": "Opening",
+   "repliques": [
+    {
+     "t": 2.2,
+     "qui": "Ines",
+     "texte": "Good morning. It's Thursday the thirty-first of December, 2026, the last day of the year, and this is Geopo. I'm Ines Bouchaour."
+    },
+    {
+     "t": 10.74,
+     "qui": "John",
+     "texte": "And I'm John, doctor in geopolitics. As always, a reminder. We're two characters with synthetic voices, reading a script researched from published sources. Those sources are listed with the episode."
+    },
+    {
+     "t": 24.23,
+     "qui": "Ines",
+     "texte": "On Monday we ended by asking whether the Monroe Doctrine was back. We said there might be a decision about Cuba in the next few days."
+    },
+    {
+     "t": 31.91,
+     "qui": "John",
+     "texte": "There was a decision about Cuba in the next few hours."
+    },
+    {
+     "t": 35.29,
+     "qui": "Ines",
+     "texte": "Yes. We'd recorded in the early morning, and by the time some of you were listening, American aircraft had bombed the port of Havana. So that's where we begin today. Then Ukraine, where a second truce started last night, after a very bloody day. The Middle East, where Washington is discussing whether to go back to full-scale war with Iran. China and the chip law, which takes effect tomorrow. Africa, the markets, a burglary at Google, and politics."
+    },
+    {
+     "t": 62.17,
+     "qui": "John",
+     "texte": "And for the debate we stay in the Caribbean, and we go back sixty-four years. October 1962, the missile crisis. Did wisdom save us, or did luck?"
+    },
+    {
+     "t": 72.98,
+     "qui": "Ines",
+     "texte": "I'm taking luck."
+    },
+    {
+     "t": 73.78,
+     "qui": "John",
+     "texte": "Then I'll have to defend wisdom, on New Year's Eve, which seems perverse."
+    }
+   ]
+  },
+  {
+   "t": 78.74,
+   "titre": "Cuba",
+   "repliques": [
+    {
+     "t": 80.94,
+     "qui": "Ines",
+     "texte": "So, Cuba. Let's take our three questions in order. Where do things stand, what's happened, and does it change anything? John, what do we actually know about the strike?"
+    },
+    {
+     "t": 90.98,
+     "qui": "John",
+     "texte": "Quite a lot, because the Pentagon has been unusually precise. Just before two in the morning on Monday, Washington time, four F-35 aircraft dropped thirty-two small guided bombs on four warehouses in the port of Havana, in and around the naval shipyard. General Dan Caine, the chairman of the Joint Chiefs, says the warehouses held drones. Some fly, some float, and some go under the water. Cuban forces didn't fire back."
+    },
+    {
+     "t": 119.07,
+     "qui": "Ines",
+     "texte": "And the casualties?"
+    },
+    {
+     "t": 120.11,
+     "qui": "John",
+     "texte": "The Americans say there were none. President Diaz-Canel says one person was injured. So by the standards of this year it was a very small strike, and a very large precedent."
+    },
+    {
+     "t": 132.45,
+     "qui": "Ines",
+     "texte": "Because about six thousand people live beside that shipyard. And because, as far as I can see, it's the first time that American aircraft have openly bombed Cuba, under their own flag. In 1961, before the Bay of Pigs, the aircraft were painted to look Cuban."
+    },
+    {
+     "t": 148.81,
+     "qui": "John",
+     "texte": "That's a good detail. In 1961 they were ashamed of it. In 2026 the president announced it himself, on his own network, at about two in the morning."
+    },
+    {
+     "t": 159.68,
+     "qui": "Ines",
+     "texte": "So what's the justification? He says he was eliminating an offensive drone and missile programme."
+    },
+    {
+     "t": 165.58,
+     "qui": "John",
+     "texte": "And here it gets thin. American intelligence did believe that Cuba had about three hundred drones. But Mark Cancian, at the Center for Strategic and International Studies, calls the programme small, and hampered by shortages. The Washington Post looked at one of the photographs that the government released, and the craft in it was probably a Chinese hobby drone. It sells for less than two hundred dollars, and it has a range of about twenty miles."
+    },
+    {
+     "t": 194.41,
+     "qui": "Ines",
+     "texte": "Florida is ninety miles away."
+    },
+    {
+     "t": 195.87,
+     "qui": "John",
+     "texte": "Florida is ninety miles away. And another analyst noticed that the drones in the pictures seemed to be still in assembly, with no engines fitted. Now, I don't want to be too clever about this. Guantanamo is much closer than Florida. A sea drone, even a crude one, can damage a ship. Ukraine has taught everybody that. So it isn't absurd to be worried. But worried isn't the test."
+    },
+    {
+     "t": 221.29,
+     "qui": "Ines",
+     "texte": "No. The test is in Article 51 of the Charter of the United Nations. You may use force in self-defence if an armed attack occurs. Many governments stretch that to an attack that's imminent. And on this the administration has practically answered for itself. Mike Waltz, its ambassador at the United Nations, said there'd been no red-hot letter signalling an imminent threat. The president has said that the intelligence didn't point to an imminent attack either."
+    },
+    {
+     "t": 249.38,
+     "qui": "John",
+     "texte": "Which leaves you with prevention. We hit them because one day they might. Three well-known specialists, Michael Schmitt, Tess Bridgeman and Ryan Goodman, published an analysis the same day, and they're categorical. They call it a violation of the Charter and an act of aggression."
+    },
+    {
+     "t": 267.64,
+     "qui": "Ines",
+     "texte": "Is there anyone serious on the other side?"
+    },
+    {
+     "t": 269.55,
+     "qui": "John",
+     "texte": "On the legal side, I haven't found much. The administration speaks about the president's powers as commander in chief, which is an argument about American law. And it talks about the Monroe Doctrine, renewed and strengthened. That's not a legal argument at all. That's a map."
+    },
+    {
+     "t": 287.03,
+     "qui": "Ines",
+     "texte": "And so to New York. On Tuesday the Security Council met in emergency session. The United States was alone among the five permanent members. Russia and China, naturally. But France as well, which said that violations by permanent members were undermining the foundations of the international order. And London said that it hadn't seen evidence that would justify the strikes, and couldn't support them."
+    },
+    {
+     "t": 310.12,
+     "qui": "John",
+     "texte": "The British were very careful. They criticised Cuba's record on human rights first. But in diplomatic English, we haven't seen the evidence is a slap."
+    },
+    {
+     "t": 320.12,
+     "qui": "Ines",
+     "texte": "Only Colombia, of the fifteen members, defended Washington. And then, nothing. There was no vote. There was no resolution. Everybody spoke, and everybody went home."
+    },
+    {
+     "t": 330.4,
+     "qui": "John",
+     "texte": "Because everybody knows what would happen. An American veto. There's an idea of taking it to the General Assembly, where there's no veto, and where the text wouldn't be binding either."
+    },
+    {
+     "t": 341.79,
+     "qui": "Ines",
+     "texte": "Now the diplomacy, because it's completely contradictory. Trump says Marco Rubio is in extremely good talks with Havana, on an hourly basis, and has delivered what he calls our terms. Cuba says that's a lie. Its foreign minister has cut diplomatic relations, eleven years after they were restored. It's stopped taking deportation flights."
+    },
+    {
+     "t": 362.17,
+     "qui": "John",
+     "texte": "And yesterday the deputy foreign minister gave us a little more. There are no formal talks, he says. But he admits that there's informal communication. And the Associated Press reports that after the strike Rubio made a short call to one man. Raul Guillermo Rodriguez Castro."
+    },
+    {
+     "t": 380.39,
+     "qui": "Ines",
+     "texte": "The grandson of Raul Castro."
+    },
+    {
+     "t": 381.91,
+     "qui": "John",
+     "texte": "The grandson. They'd met secretly in February, on the island of Saint Kitts. So notice what Washington is doing. It isn't talking to the president of Cuba. It isn't talking to the opposition. It's talking to the family."
+    },
+    {
+     "t": 396.0,
+     "qui": "Ines",
+     "texte": "That's the Venezuelan recipe. You keep the house, and you change the person who answers the door."
+    },
+    {
+     "t": 401.21,
+     "qui": "John",
+     "texte": "That's how I read it. And there's a contradiction in it, isn't there? On Tuesday evening, at Mar-a-Lago, in front of his Latin American allies, he promised to liberate Cuba. But you don't liberate a country by negotiating with the ruling family's grandson."
+    },
+    {
+     "t": 417.52,
+     "qui": "Ines",
+     "texte": "Those allies are worth a look. It's a group called the Shield of the Americas. Thirteen countries signed a declaration yesterday, with the United States. Argentina, Colombia, Peru, El Salvador, Panama and others. But read the text. It recognises American concerns about the reported development of drones. Reported! And it nowhere says that the strike was right."
+    },
+    {
+     "t": 440.77,
+     "qui": "John",
+     "texte": "So that's thirteen signatures on a sentence that commits them to nothing. Christopher Sabatini, at Chatham House, says it's mostly transactional. They'd like American development finance, and they'd like not to be hit by tariffs. And on the other side you have Brazil, Mexico and Canada, protesting together. Those are the big economies of the hemisphere, apart from Argentina."
+    },
+    {
+     "t": 464.84,
+     "qui": "Ines",
+     "texte": "On Monday I said I'd be watching for the next Drago letter, for a Latin American government that would answer in terms of law. I suppose that's it, from Brasilia and Mexico City."
+    },
+    {
+     "t": 475.1,
+     "qui": "John",
+     "texte": "It is. And your second question was whether anyone would answer the letter. So far, no."
+    },
+    {
+     "t": 481.34,
+     "qui": "Ines",
+     "texte": "And in Congress? You said you'd watch for a vote."
+    },
+    {
+     "t": 483.86,
+     "qui": "John",
+     "texte": "We have a date. Congress returns on Sunday, with Democrats in control of both houses, and the House intends to vote on Tuesday, the fifth of January, on a resolution under the War Powers Act. The president sent his formal notice to Congress on Tuesday. He calls the strikes limited, measured and planned. A resolution may well pass. He'd veto it. And to override him you'd need two thirds of each chamber, which means dozens of Republicans."
+    },
+    {
+     "t": 512.52,
+     "qui": "Ines",
+     "texte": "So it's symbolic."
+    },
+    {
+     "t": 513.56,
+     "qui": "John",
+     "texte": "It's a symbol with a roll call. Every Republican will have to say, by name, whether he wants another war. Nikki Haley, who was Trump's own ambassador to the United Nations, already says that striking without an imminent threat is the opposite of what her party should be doing."
+    },
+    {
+     "t": 531.68,
+     "qui": "Ines",
+     "texte": "And there are the Cubans themselves, whom we mustn't lose in all this. The economy minister expects a contraction of twelve per cent for the year. Last week two and a half million people had no running water. There are more than thirteen hundred political prisoners, according to the organisation Prisoners Defenders. In Miami some people celebrated on Monday. Fidel Castro's own daughter, Alina Fernandez, celebrated. And she also said that she's afraid the population is going to be sacrificed."
+    },
+    {
+     "t": 560.89,
+     "qui": "John",
+     "texte": "That's probably the most honest sentence anybody's spoken all week."
+    },
+    {
+     "t": 564.66,
+     "qui": "Ines",
+     "texte": "So, does it change the situation? For me it's the clearest yes of the year. On Sunday, bombing Havana was a hypothesis. Now it's a tool that's been used, that cost nothing on the day, and that he describes as only the beginning. And that's what frightens me. It was easy."
+    },
+    {
+     "t": 580.31,
+     "qui": "John",
+     "texte": "I'd say yes to the precedent, and not yet to Cuba. The regime's still there. The blockade was there before. And if there really is a conversation with the family, then the bombs were a way of raising the price. The question for January is whether he can stop at phase one, when he's told the whole world that he'll free the country."
+    }
+   ]
+  },
+  {
+   "t": 601.01,
+   "titre": "Ukraine and Russia",
+   "repliques": [
+    {
+     "t": 603.21,
+     "qui": "Ines",
+     "texte": "Ukraine. The second truce of the holidays began at eleven o'clock last night, Kyiv time. It's supposed to run for forty-eight hours, until late on Friday evening. And the third is due from the sixth to the eighth of January, for Orthodox Christmas."
+    },
+    {
+     "t": 617.68,
+     "qui": "John",
+     "texte": "On Monday, Zelensky was warning of a massive strike just before it. And it came. According to him, more than fifty cruise and ballistic missiles, and about three hundred and fifty drones. Seven of Kyiv's ten districts lost their electricity. Ukrainian officials counted at least eight civilians dead across the country. And in Kryvyi Rih, more than three hundred miners were stuck underground when the power failed. They've all been brought out."
+    },
+    {
+     "t": 646.86,
+     "qui": "Ines",
+     "texte": "And on the other side, there's Lgov. It's a small town in Russia's Kursk region. The governor says a Ukrainian drone attack killed eighteen people and wounded forty. A grocery shop was hit, near the railway station, and police buildings. Among the dead he names a girl of four, and her mother."
+    },
+    {
+     "t": 664.34,
+     "qui": "John",
+     "texte": "Meduza, which is an independent Russian outlet and no friend of the Kremlin, calls it the deadliest single Ukrainian attack on Russian soil in three years. Kyiv hasn't commented, as far as we've seen. Nobody independent has verified the details."
+    },
+    {
+     "t": 679.88,
+     "qui": "Ines",
+     "texte": "We should say that plainly, and we should also say that if a shop full of people was hit, there's no version of that which is acceptable. It doesn't matter whose drone it was."
+    },
+    {
+     "t": 689.91,
+     "qui": "John",
+     "texte": "Agreed. And I think it points to something structural. A short truce with an announced start is an invitation. Both sides know the exact minute when the window closes. So the last twenty-four hours become the most dangerous of the month."
+    },
+    {
+     "t": 705.34,
+     "qui": "Ines",
+     "texte": "Then why have them at all?"
+    },
+    {
+     "t": 706.56,
+     "qui": "John",
+     "texte": "Because of the other thing that happened yesterday. Three hundred and fifty prisoners went home in each direction. There's a second group due today. It's the last stage of an exchange that was agreed in Abu Dhabi in November, about three thousand four hundred people in all. It's the largest of the war."
+    },
+    {
+     "t": 725.9,
+     "qui": "Ines",
+     "texte": "And that's real. That's seventeen hundred families on each side. I sometimes think it's the only negotiation in this war where both sides have actually kept their word."
+    },
+    {
+     "t": 735.13,
+     "qui": "John",
+     "texte": "Because it's the only one where they want the same thing. But it does something else as well. It keeps a channel open, with people who know each other's telephone numbers. The Kremlin says that Trump's envoys, Steve Witkoff and Jared Kushner, are working on new peace talks for early January."
+    },
+    {
+     "t": 752.79,
+     "qui": "Ines",
+     "texte": "We've heard early January before."
+    },
+    {
+     "t": 754.41,
+     "qui": "John",
+     "texte": "We've heard every month before. I'm only reporting it."
+    },
+    {
+     "t": 757.79,
+     "qui": "Ines",
+     "texte": "Now, last time we argued about Finland. You remember, a Russian cruise missile was shot down over the middle of the country. You said that President Stubb was leaving himself room by not calling it deliberate. Well, he's been paid for his patience. On Monday Vladimir Putin rang him, and admitted it."
+    },
+    {
+     "t": 775.83,
+     "qui": "John",
+     "texte": "He admitted a technical malfunction. He called it unintentional, and he said, we recognise our responsibility. He didn't quite apologise. But it seems to be the first time that Moscow has ever acknowledged one of its missiles in the airspace of a NATO country."
+    },
+    {
+     "t": 793.19,
+     "qui": "Ines",
+     "texte": "So you were right about the grammar."
+    },
+    {
+     "t": 794.67,
+     "qui": "John",
+     "texte": "I'd like that in writing. But I'll give you the other side. An admission is also a very cheap way of closing a file. If it's an accident, there's no Article 5, there's no deterrent response, and Russia looks reasonable. Finland says it'll decide on further measures with its allies. I'd watch whether it does."
+    },
+    {
+     "t": 814.55,
+     "qui": "Ines",
+     "texte": "And it matters for another reason. That missile is launched from a strategic bomber, and it can carry nearly half a tonne of explosive. The Finnish prime minister called it reckless and dangerous. A malfunction in a weapon like that isn't reassuring. It's worse, in a way. You can deter an intention. You can't deter a fault."
+    },
+    {
+     "t": 834.48,
+     "qui": "John",
+     "texte": "That's very well put, and we'll need it for the debate."
+    },
+    {
+     "t": 837.46,
+     "qui": "Ines",
+     "texte": "One more item, and it comes from Ankara. Turkey says that all of its Russian S-400 air defence systems have left the country."
+    },
+    {
+     "t": 845.83,
+     "qui": "John",
+     "texte": "This is a bigger story than it sounds. Turkey bought them in 2017. It was the great crack in the alliance. Washington threw it out of the F-35 programme, and in 2020 imposed sanctions on a NATO ally. The fear was that the Russian radar would learn to see the American aircraft. And now the systems are gone, and nobody will say where."
+    },
+    {
+     "t": 869.79,
+     "qui": "Ines",
+     "texte": "Nobody?"
+    },
+    {
+     "t": 870.47,
+     "qui": "John",
+     "texte": "Not officially. Turkey confirmed that it had talked to Indonesia, and Indonesia denies planning to buy them. The ministry promises more detail today. As for the aircraft, it's Congress that has to lift the sanctions, and that's the new Congress, the Democratic one."
+    },
+    {
+     "t": 887.56,
+     "qui": "Ines",
+     "texte": "Then Moscow has lost a showpiece."
+    },
+    {
+     "t": 889.41,
+     "qui": "John",
+     "texte": "And for Erdogan it's the usual masterpiece. He took the Russian system when he was angry with Washington, he held it for years, and now he sells the removal. I can't think of anyone who's been paid so many times for the same missile battery."
+    },
+    {
+     "t": 903.88,
+     "qui": "Ines",
+     "texte": "So, my verdict on this front. The line is where it was. The truce will save some lives until tomorrow night, and I'm glad of it. But nothing in it leads to the next step."
+    },
+    {
+     "t": 914.09,
+     "qui": "John",
+     "texte": "I'd add one thing to the credit side. In one week, Moscow has admitted a fault, completed an exchange, and lost its foothold in Ankara. None of that is peace. But it isn't the behaviour of a power that feels it's winning everything, either."
+    }
+   ]
+  },
+  {
+   "t": 930.11,
+   "titre": "The Middle East",
+   "repliques": [
+    {
+     "t": 932.31,
+     "qui": "Ines",
+     "texte": "The Middle East. And the main question this morning is one that hasn't been answered yet. Last night, at Mar-a-Lago, Trump gathered his security team to discuss whether to go back to major strikes on Iran."
+    },
+    {
+     "t": 944.11,
+     "qui": "John",
+     "texte": "As we record this, no decision's been announced. Axios quotes an American official who says that it's the same discussion they've had several times over the last few months. And the aim, officials say, would be to push Tehran back to the table."
+    },
+    {
+     "t": 959.26,
+     "qui": "Ines",
+     "texte": "It's a strange theory of negotiation. They've been bombing on and off for ten months, in order to begin talking."
+    },
+    {
+     "t": 965.4,
+     "qui": "John",
+     "texte": "It is, and his own advisers seem to be divided. Some of them would keep the naval blockade, and strike only in defence. Others want what they call major combat. One target that's mentioned is known as Pickaxe Mountain. It's a site dug very deep into the rock, and it's suspected of being nuclear. Trump named it himself on Monday, and he said that Iran was in its final period."
+    },
+    {
+     "t": 990.32,
+     "qui": "Ines",
+     "texte": "Israel's on alert, and its security cabinet meets today. So on the last day of the year we don't know whether the war is about to become bigger. And it's no accident that this comes up now. On Sunday he loses Congress."
+    },
+    {
+     "t": 1003.33,
+     "qui": "John",
+     "texte": "You think that's the clock?"
+    },
+    {
+     "t": 1004.73,
+     "qui": "Ines",
+     "texte": "I think it's one of the clocks. If you believe you have to act, and you know that from Tuesday there'll be votes to tie your hands, then this week looks like a window. And Havana went smoothly. Success is a very bad adviser."
+    },
+    {
+     "t": 1017.59,
+     "qui": "John",
+     "texte": "I'd be cautious about motives. But I do agree about the sequence. A strike that costs nothing makes the next one easier to imagine. And Iran isn't Cuba. Iran shoots back."
+    },
+    {
+     "t": 1029.3,
+     "qui": "Ines",
+     "texte": "At sea it already does. On Tuesday, the Revolutionary Guards said that three tankers had hit mines in the Strait of Hormuz, on routes that Iran hadn't authorised. Then Iran's regular navy said four, further east. The Americans say that the story about mines is a lie, and that the ships are being attacked."
+    },
+    {
+     "t": 1048.05,
+     "qui": "John",
+     "texte": "What's independently established is more modest. The British maritime centre reports a tanker struck by an unknown projectile, with the crew safe. Another ship was hit near Fujairah. And an Indian sailor has been killed in a drone attack. As for traffic, for the week before Christmas it counted at least a hundred and seventy-six passages. That's about eighty per cent below the level before the war."
+    },
+    {
+     "t": 1073.98,
+     "qui": "Ines",
+     "texte": "And there's a phrase from the Iranian navy which I think is the real news. It says that its control of the strait is an operational fact rather than a political claim. They're trying to change the custom. If ships get used to asking Iran for permission, then in five years it'll look like law."
+    },
+    {
+     "t": 1090.87,
+     "qui": "John",
+     "texte": "It's exactly what one does with a claim. You repeat it until people plan around it."
+    },
+    {
+     "t": 1096.17,
+     "qui": "Ines",
+     "texte": "On the Red Sea side it's getting worse too. The Houthis say they've carried out four attacks inside Saudi Arabia, and one was on a pumping station near Yanbu. And they've told ships to leave all the Saudi ports on the Red Sea, seven of them, including Jeddah."
+    },
+    {
+     "t": 1111.07,
+     "qui": "John",
+     "texte": "Yanbu is the one to underline on your map. When Hormuz closed, the Saudis used a pipeline to send their oil across the desert to Yanbu, precisely to avoid Hormuz. So the exit door is now under threat as well."
+    },
+    {
+     "t": 1125.26,
+     "qui": "Ines",
+     "texte": "The Saudis hadn't confirmed those attacks when we looked. But the British maritime centre did report a tanker hit at the refinery in Jazan, further south. And a Saudi air strike in Yemen has killed twelve people, according to the health ministry that the Houthis run. So on Monday we said that the truce of 2022 was finished. This is what finished looks like."
+    },
+    {
+     "t": 1147.14,
+     "qui": "John",
+     "texte": "Now Lebanon. And a small precision first, about the Hezbollah commander who was killed on Saturday. We called him Abu Issa, which is the name he fought under. The press now gives his real name as Mohammad Ali Sharaf."
+    },
+    {
+     "t": 1161.74,
+     "qui": "Ines",
+     "texte": "And on Monday, the day after his funeral, there were three explosions in the southern suburbs of Beirut, in the middle of the night. Everybody thought it was another Israeli strike. Israel said, not us. Hezbollah said that it was a shoe factory."
+    },
+    {
+     "t": 1176.25,
+     "qui": "John",
+     "texte": "A shoe factory."
+    },
+    {
+     "t": 1177.32,
+     "qui": "Ines",
+     "texte": "A fire, and a chemical reaction with the paint thinner. The army also speaks of a fire in a building, though it hasn't confirmed the rest, and the inquiry's still open. A security official told The National that they're looking at sabotage as well. And nobody seems to have been hurt."
+    },
+    {
+     "t": 1193.82,
+     "qui": "John",
+     "texte": "I find it telling that in Beirut the innocent explanation is the one that has to be proved."
+    },
+    {
+     "t": 1199.49,
+     "qui": "Ines",
+     "texte": "And this is the day when the peacekeepers' mandate runs out. The United Nations force in southern Lebanon was created in March 1978, as an interim force. Interim! It's lasted for forty-eight years. Seven and a half thousand people have a year to leave, and nothing's been agreed to replace them. The Security Council has given itself until the end of March to think about it."
+    },
+    {
+     "t": 1223.08,
+     "qui": "John",
+     "texte": "It didn't stop Hezbollah from arming. But it was a witness. From tomorrow there'll be two versions of everything, and no referee."
+    },
+    {
+     "t": 1231.37,
+     "qui": "Ines",
+     "texte": "And Gaza has passed a terrible number. Seventy-five thousand dead since October 2023, according to the health ministry there. The ministry doesn't separate civilians from fighters, but it says that about half are women and children. The seventy-five thousandth was a nurse of forty-three, Anwar Abu Riala. And eighteen hundred and fifty of them have been killed since the ceasefire of October last year."
+    },
+    {
+     "t": 1256.02,
+     "qui": "John",
+     "texte": "And the new Israeli prime minister, Gadi Eisenkot, says that Hamas must be disarmed within eighteen months, and that the army stays until then. So there are about two million people, on roughly forty per cent of the territory, and that's the plan for a year and a half."
+    },
+    {
+     "t": 1273.52,
+     "qui": "Ines",
+     "texte": "Does the week change anything here? I think it depends on a decision that may already have been taken in Florida, and that we don't know about. What I can say is that both of the doors for Gulf oil are now contested, and that there'll be one fewer witness in Lebanon tomorrow."
+    }
+   ]
+  },
+  {
+   "t": 1289.85,
+   "titre": "China, Taiwan and the chip war",
+   "repliques": [
+    {
+     "t": 1292.05,
+     "qui": "John",
+     "texte": "China. The chip law takes effect tomorrow, without the president's signature, as we explained on Monday. So today let's say what's actually in it, because the detail is more interesting than the drama."
+    },
+    {
+     "t": 1305.01,
+     "qui": "Ines",
+     "texte": "Go on."
+    },
+    {
+     "t": 1305.67,
+     "qui": "John",
+     "texte": "First, licences. If you want to sell the most advanced chips to a Chinese company, or to a subsidiary of one, anywhere in the world, you need permission, and for the best chips the answer has to be no. Second, the cloud. Until now a Chinese firm could simply rent those same chips over the internet, from a data centre in another country. That closes, with rules due within sixty days. And third, within a year the chips themselves will have to carry some mechanism that proves they haven't been diverted."
+    },
+    {
+     "t": 1338.42,
+     "qui": "Ines",
+     "texte": "So the chip will have to say where it is."
+    },
+    {
+     "t": 1340.28,
+     "qui": "John",
+     "texte": "In effect. It's an export control that travels with the object. That's quite new."
+    },
+    {
+     "t": 1345.11,
+     "qui": "Ines",
+     "texte": "And there's a perfect illustration of why Congress wanted it. On Monday, in Singapore, prosecutors charged a cloud company called Megaspeed, over nearly six hundred servers with Nvidia chips inside, worth about a hundred and sixty million dollars. The company denies violating export controls."
+    },
+    {
+     "t": 1362.4,
+     "qui": "John",
+     "texte": "What I notice is who's doing the prosecuting. Singapore lives by trade with both sides. If it starts to enforce your rules, it's decided that being a convenient place is becoming too expensive."
+    },
+    {
+     "t": 1374.87,
+     "qui": "Ines",
+     "texte": "And what's Beijing doing? On Monday you advised it to wait."
+    },
+    {
+     "t": 1378.24,
+     "qui": "John",
+     "texte": "And it's waiting, more or less. The foreign ministry promises resolute countermeasures. The reports suggest small steps to begin with, and rare earths kept in reserve. It's put its anger somewhere else, on Taiwan. The government office that deals with the island accuses the ruling party in Taipei of betraying Taiwan's own interests, by going along with the American law."
+    },
+    {
+     "t": 1402.7,
+     "qui": "Ines",
+     "texte": "And Taipei is caught in the middle, in the oddest way. The American president has said that Taiwan is part of China. And Taipei had to correct him! It called his remarks erroneous, and then in the same breath it said that its partnership with the United States is the most vital deterrent it has."
+    },
+    {
+     "t": 1420.19,
+     "qui": "John",
+     "texte": "That's what dependence sounds like. You have to contradict your protector very politely."
+    },
+    {
+     "t": 1425.6,
+     "qui": "Ines",
+     "texte": "There's a European angle, too. The law gives Washington a say over who may service the machines that the Dutch company ASML has already sold to China. One estimate is that it could cost ASML a tenth of its business. European officials are looking at legal countermeasures."
+    },
+    {
+     "t": 1443.44,
+     "qui": "John",
+     "texte": "So an American law may produce its first retaliation from The Hague and not from Beijing. I'd enjoy that, as a historian. As a European I'm less sure."
+    },
+    {
+     "t": 1453.89,
+     "qui": "Ines",
+     "texte": "So for me, tomorrow changes the rules but not the relationship. The relationship depends on what Beijing does with its rare earths, and I suspect that it'll take its time."
+    }
+   ]
+  },
+  {
+   "t": 1464.38,
+   "titre": "Africa",
+   "repliques": [
+    {
+     "t": 1466.58,
+     "qui": "Ines",
+     "texte": "Africa. We'd said that the Security Council would meet on Monday about Sudan and Ethiopia. It did, but behind closed doors."
+    },
+    {
+     "t": 1473.61,
+     "qui": "John",
+     "texte": "Which wasn't the plan. Sudan had asked for a public meeting. It was changed at the last moment, and the Sudanese ambassador said that he was disappointed. He'd wanted to accuse Ethiopia in front of the cameras."
+    },
+    {
+     "t": 1487.29,
+     "qui": "Ines",
+     "texte": "So let me set out where we are. Khartoum says that the Rapid Support Forces, the paramilitaries it's been fighting since 2023, attacked the state of Gedaref on Christmas Day, from Ethiopian soil. On Sunday it formally declared Ethiopia an aggressor state. Ethiopia denies it. An adviser to the prime minister says that the attack didn't start from there, although he acknowledges that the group had been present in the country in the past."
+    },
+    {
+     "t": 1513.76,
+     "qui": "John",
+     "texte": "That's an interesting half-admission."
+    },
+    {
+     "t": 1515.71,
+     "qui": "Ines",
+     "texte": "It is. And what's changed since Monday is that others have started to choose. Britain now speaks openly of an offensive from Ethiopia into Gedaref, and wants it halted at once. The Arab League has condemned Ethiopian attacks. Ethiopia rejects that. And Egypt says that it would treat any foreign aggression against Sudan as an attack on Egypt itself."
+    },
+    {
+     "t": 1537.6,
+     "qui": "John",
+     "texte": "That Egyptian sentence is the one that would keep me awake. It's the language of an alliance, and they do have a defence pact. And Cairo has had a quarrel with Addis Ababa for fifteen years, over the great dam on the Nile. So here's a legal pretext that's attached to a very old grievance."
+    },
+    {
+     "t": 1555.5,
+     "qui": "Ines",
+     "texte": "And underneath there are the people. More than fifty-five thousand refugees and a hundred and fifty thousand displaced were already living in that one state before this started. Now thousands of them are running again. Gedaref was where you ran to."
+    },
+    {
+     "t": 1570.12,
+     "qui": "John",
+     "texte": "It's also where a good deal of Sudan's food is grown. If the fighting settles there, then the famine map changes too."
+    },
+    {
+     "t": 1576.98,
+     "qui": "Ines",
+     "texte": "So does it change the situation? Yes. On Monday we said that a border crossing has a flag on each side of it. Now the flags are picking teams."
+    },
+    {
+     "t": 1586.03,
+     "qui": "John",
+     "texte": "Two other stories, more quickly. In Niger, today is a deadline. The military government has ordered an Arab community, the Mahamid, to leave the country by the thirty-first of December. It accuses them of supplying the jihadists. They deny it. And they've lived in the Diffa region for generations."
+    },
+    {
+     "t": 1606.19,
+     "qui": "Ines",
+     "texte": "This is a mass expulsion on the grounds of ethnicity, John. Let's call it what it is. Thousands have already fled to Nigeria and towards Chad. Human Rights Watch says that identity papers were taken away, and that some of these people could end up with no nationality at all."
+    },
+    {
+     "t": 1622.51,
+     "qui": "John",
+     "texte": "Yes. And Chad has protested, which doesn't happen every day between those two. It comes just after that attack near the lake which killed fifty-six Chadian soldiers. So you've two frightened governments, a common enemy, and they're blaming one another."
+    },
+    {
+     "t": 1638.66,
+     "qui": "Ines",
+     "texte": "And something better, from Congo-Brazzaville. Two opponents of the president were pardoned and released this week. General Jean-Marie Michel Mokoko had been in prison since 2016. His crime, essentially, was to have run in an election."
+    },
+    {
+     "t": 1653.41,
+     "qui": "John",
+     "texte": "He ran against Denis Sassou Nguesso, who first took power in 1979. Andre Okombi Salissa, the other man, had run in the same election. They were both serving twenty years. The government calls it a gesture of reconciliation."
+    },
+    {
+     "t": 1670.4,
+     "qui": "Ines",
+     "texte": "And I'm glad for the two of them. But in a country where the president was re-elected this year with about ninety-five per cent of the vote, a pardon isn't an opening. It's the sovereign being generous."
+    },
+    {
+     "t": 1681.5,
+     "qui": "John",
+     "texte": "It's what kings did at New Year."
+    }
+   ]
+  },
+  {
+   "t": 1683.79,
+   "titre": "The economy and technology",
+   "repliques": [
+    {
+     "t": 1685.99,
+     "qui": "John",
+     "texte": "The economy. The last trading day of the year is today, so we nearly have the full picture. And yesterday it turned a little sour. Wall Street fell for the third day running. The Dow Jones closed just below fifty thousand points."
+    },
+    {
+     "t": 1701.38,
+     "qui": "Ines",
+     "texte": "Because of Cuba?"
+    },
+    {
+     "t": 1702.33,
+     "qui": "John",
+     "texte": "Hardly at all. That's what's striking. On Tuesday, the day after Havana was bombed, the markets edged up! Cuba's been shut out of world trade for so long that bombing it has no price. What moved investors was the minutes of a meeting. The Federal Reserve raised rates in December, and most of its officials think that more rises will be needed in 2027."
+    },
+    {
+     "t": 1727.5,
+     "qui": "Ines",
+     "texte": "What about oil?"
+    },
+    {
+     "t": 1728.42,
+     "qui": "John",
+     "texte": "Brent fell yesterday to about eighty-seven dollars, because American stocks had risen. Then this morning, in Asia, American crude went up by nearly three per cent, on the reports about Iran. Over the whole year, it's heading for its biggest gain since 2021. On Monday I said that I found the calm unnerving. I still do."
+    },
+    {
+     "t": 1750.31,
+     "qui": "Ines",
+     "texte": "Then let's turn to technology, and to a story that I think we'll still be discussing in ten years. Google has admitted that somebody broke in on Christmas Eve and Christmas Day, and stole the code of two of its artificial intelligence models. They're called Gemini 4 Hydrogen and Gemini 4 Carbon."
+    },
+    {
+     "t": 1768.37,
+     "qui": "John",
+     "texte": "What was taken, exactly?"
+    },
+    {
+     "t": 1769.8,
+     "qui": "Ines",
+     "texte": "Google says code, copied from a test environment, by someone using an employee's credentials. It says there's no sign that customer data was touched, or the models that haven't been released yet. It hasn't said who did it, and we shouldn't guess. The New York Times says that it's the first time a large developer has confirmed this sort of theft by an outsider."
+    },
+    {
+     "t": 1790.04,
+     "qui": "John",
+     "texte": "So put that beside the chip law. On one side Congress is building the most elaborate fence in history around a piece of silicon. And on the other, somebody walks off with the software, on Christmas Day, with a stolen password."
+    },
+    {
+     "t": 1804.96,
+     "qui": "Ines",
+     "texte": "That's the lesson, isn't it? You can count chips. You can put a tracker in them. But a model is a file, and a file weighs nothing."
+    },
+    {
+     "t": 1812.56,
+     "qui": "John",
+     "texte": "I'd qualify that slightly. Without the chips you can't do very much with the file. You need both. It's like the plans for a cathedral. They're very valuable, but you still need the stone."
+    }
+   ]
+  },
+  {
+   "t": 1824.57,
+   "titre": "Democracy and politics",
+   "repliques": [
+    {
+     "t": 1826.77,
+     "qui": "Ines",
+     "texte": "Politics, and the United Nations first, because today is the last day of Antonio Guterres. After ten years as Secretary-General, he leaves tonight, and nobody has been chosen to follow him."
+    },
+    {
+     "t": 1838.59,
+     "qui": "John",
+     "texte": "It's quite extraordinary. The Security Council has held eleven straw polls since July. There are seven candidates. Rebeca Grynspan, of Costa Rica, has the most support, and she's reportedly blocked by the United States and by Russia."
+    },
+    {
+     "t": 1854.25,
+     "qui": "Ines",
+     "texte": "Together!"
+    },
+    {
+     "t": 1854.92,
+     "qui": "John",
+     "texte": "Together. It's the only thing they've agreed on all month. And the second, Lana Nusseibeh, of the Emirates, is reportedly opposed by the British, because of the accusation that her country has armed the Rapid Support Forces in Sudan. The Emirates deny that."
+    },
+    {
+     "t": 1871.97,
+     "qui": "Ines",
+     "texte": "So from tomorrow there's a caretaker, for two months. Catherine Pollard, from Guyana, who's run the administration of the place. And she'll be the first woman ever to lead the United Nations."
+    },
+    {
+     "t": 1883.49,
+     "qui": "John",
+     "texte": "And on condition that she can't be a candidate for the job."
+    },
+    {
+     "t": 1886.97,
+     "qui": "Ines",
+     "texte": "Yes. Eighty years they've waited to let a woman do it, and she's got until the end of February, and she isn't allowed to want it."
+    },
+    {
+     "t": 1894.05,
+     "qui": "John",
+     "texte": "The Council adopted only thirty-five resolutions this year. That's a historic low. And this week it's watched a permanent member bomb another country, and it's closed its mission in Lebanon with nothing to put in its place. One could say that the vacancy at the top is simply truthful."
+    },
+    {
+     "t": 1912.14,
+     "qui": "Ines",
+     "texte": "And then Bangladesh, which has been through a remarkable scene. Sheikh Hasina, who's seventy-nine, governed for fifteen years, until a student uprising threw her out in August 2024. She's been living in India since then. Last year a court in Dhaka sentenced her to death, in her absence, for the killings during that uprising. And on Monday she arrived at the border, and tried to walk home."
+    },
+    {
+     "t": 1935.45,
+     "qui": "John",
+     "texte": "She was stopped within minutes. But that same day, about ninety kilometres away, the security forces fired on her supporters at a bridge, and at least seven people were killed."
+    },
+    {
+     "t": 1947.16,
+     "qui": "Ines",
+     "texte": "So why did she do it? One Bangladeshi analyst calls it a carefully orchestrated spectacle. She'd have known that she wouldn't get through."
+    },
+    {
+     "t": 1955.17,
+     "qui": "John",
+     "texte": "But she couldn't have reached that border without India noticing. And that's why Dhaka summoned the Indian ambassador on Tuesday. New Delhi says that she wants to go home of her own free will. An American former diplomat says that India has taken a huge gamble by putting itself inside another country's quarrel."
+    },
+    {
+     "t": 1974.48,
+     "qui": "Ines",
+     "texte": "And her party is banned, and there are local elections on the twenty-first of January. I hold no brief for her. The United Nations put the number of dead in 2024 at up to fourteen hundred. But a democracy that bans the party which governed it for fifteen years has a question to answer as well."
+    },
+    {
+     "t": 1990.92,
+     "qui": "John",
+     "texte": "It has. You can't found the rule of law on a verdict that everybody predicted. But you can't found it on forgetting, either."
+    }
+   ]
+  },
+  {
+   "t": 1999.81,
+   "titre": "Debate: Cuba 1962, wisdom or luck?",
+   "repliques": [
+    {
+     "t": 2002.01,
+     "qui": "Ines",
+     "texte": "So. October 1962. On Monday, American aircraft bombed the port of Havana, and the world went to work. Sixty-four years ago, for thirteen days, the same decision was on the table, and it might've been the end of everything. Kennedy didn't take it. And the question is why we're all still here. Was it wisdom, or was it luck?"
+    },
+    {
+     "t": 2022.21,
+     "qui": "John",
+     "texte": "Let me set the scene, and then you can attack it. In the spring of 1962 Nikita Khrushchev decides to put nuclear missiles in Cuba, in secret. He has two reasons. He's far behind in long-range weapons. The Americans have something like five thousand warheads, and he has about three hundred. And he wants to protect Fidel Castro, because the year before, the CIA had landed fifteen hundred exiles at the Bay of Pigs, and he expects them to try again."
+    },
+    {
+     "t": 2052.09,
+     "qui": "Ines",
+     "texte": "And the Americans had their own missiles in Turkey, right beside the Soviet Union. That's always left out in the films."
+    },
+    {
+     "t": 2058.65,
+     "qui": "John",
+     "texte": "The Jupiters, in Turkey and in Italy. Yes. So on the fourteenth of October an American spy plane photographs the launch sites. On the sixteenth, Kennedy sits down with a small group of advisers, the ExComm. And here's my first exhibit. On that first day nearly everybody in the room, the president included, is thinking about an air strike. The generals want to bomb the sites, and then invade. By the end of the week he's chosen something else, a naval blockade. He calls it a quarantine, because in law a blockade is an act of war."
+    },
+    {
+     "t": 2094.34,
+     "qui": "Ines",
+     "texte": "And what changed his mind?"
+    },
+    {
+     "t": 2095.63,
+     "qui": "John",
+     "texte": "Time. They had six days, in secret, and they used them to argue. Somebody asked what the Soviets would do next, and what we'd do after that. His brother Robert passed him a note saying, I now know how Tojo felt when he was planning Pearl Harbor. And the air force admitted that it couldn't promise to destroy every missile. So the clever, clean, surgical option turned out not to exist. That's what I call wisdom. It isn't genius. It's a procedure for not doing the first thing that comes into your head."
+    },
+    {
+     "t": 2127.87,
+     "qui": "Ines",
+     "texte": "I like that definition, and I'm going to use it against you. Because all through those six days they were discussing a Cuba that didn't exist. They thought there were perhaps ten thousand Soviet soldiers on the island. There were more than forty thousand. And there were tactical nuclear weapons, small ones, for use on the battlefield. About a hundred of them. And nobody in that room knew."
+    },
+    {
+     "t": 2151.47,
+     "qui": "John",
+     "texte": "No. Nobody did."
+    },
+    {
+     "t": 2152.76,
+     "qui": "Ines",
+     "texte": "They found out in 1992! At a conference in Havana, thirty years later. Robert McNamara, who'd been the defence secretary, was sitting there when a Soviet general told him. So if Kennedy had listened to his generals, the Marines would've landed on beaches that were defended with nuclear weapons. My point is that he didn't avoid that because he understood it. He avoided it without knowing that it was there."
+    },
+    {
+     "t": 2177.61,
+     "qui": "John",
+     "texte": "But surely that's an argument for my side. He didn't know, and he knew that he didn't know. He chose the option which left room for what he couldn't see. If you only ever praise people for being right about facts they had, you'll never praise prudence at all."
+    },
+    {
+     "t": 2192.63,
+     "qui": "Ines",
+     "texte": "That's good. I'll give you the first week. Now let me take you to the second Saturday. The twenty-seventh of October. They called it Black Saturday, and I want to go through it slowly, because everything that could go wrong did."
+    },
+    {
+     "t": 2206.34,
+     "qui": "John",
+     "texte": "Go on."
+    },
+    {
+     "t": 2207.11,
+     "qui": "Ines",
+     "texte": "That morning an American U-2 is shot down over Cuba, and its pilot, Major Rudolf Anderson, is killed. Washington assumes that Moscow gave the order. It hadn't. It was a decision by local commanders. At about the same time, another U-2, on a routine mission near the North Pole, gets lost and flies into the Soviet Union. Soviet fighters go up after it. American fighters go up to meet it, and they're carrying nuclear missiles. That's two accidents, on one day, and neither leader had ordered either of them."
+    },
+    {
+     "t": 2237.82,
+     "qui": "John",
+     "texte": "And in the case of Anderson, the standing plan was to bomb the anti-aircraft site at once. The chiefs of staff pressed for it. And Kennedy said no. He waited. That isn't luck. That's a man refusing to let a procedure take a decision for him."
+    },
+    {
+     "t": 2253.22,
+     "qui": "Ines",
+     "texte": "Granted. But then you go under the water. In the Sargasso Sea, there's a Soviet submarine, B-59. It's fifty degrees inside. The batteries are almost dead, the air's going bad, and men are fainting. American destroyers are dropping practice charges to force it up. Washington had sent Moscow a note to explain the signals. The captain, Valentin Savitsky, had never received it. And he has a torpedo with a nuclear warhead, and the Americans don't know that he's got it."
+    },
+    {
+     "t": 2281.63,
+     "qui": "John",
+     "texte": "This is your star witness."
+    },
+    {
+     "t": 2283.17,
+     "qui": "Ines",
+     "texte": "It is. He thinks the war's started. By one account he shouts, we'll perish ourselves, but we'll sink them all. He orders the torpedo to be made ready. And there happens to be another officer on board, Vasily Arkhipov, the chief of staff of the flotilla. He could've been on any of the four submarines. And he says no. So the world survives because of where one man had been told to sleep."
+    },
+    {
+     "t": 2305.52,
+     "qui": "John",
+     "texte": "May I be a tiresome scholar for a minute?"
+    },
+    {
+     "t": 2307.77,
+     "qui": "Ines",
+     "texte": "You usually are."
+    },
+    {
+     "t": 2308.74,
+     "qui": "John",
+     "texte": "The record's murkier than the legend. There's a very careful article in Naval History this October, and it goes back over all the accounts. Some people credit Arkhipov. Some credit the political officer, Maslennikov. Others say that Savitsky calmed down on his own. The author thinks Arkhipov probably did persuade him. But he also says that the captain never actually gave the order to fire. He gave the order to prepare, and then he waited."
+    },
+    {
+     "t": 2338.37,
+     "qui": "Ines",
+     "texte": "And does that reassure you?"
+    },
+    {
+     "t": 2339.59,
+     "qui": "John",
+     "texte": "A little. It means that it wasn't one saint against a madman. It was three exhausted officers, who thought that their country was already at war, and who still hesitated. Look at the whole day, Ines. The captain hesitates. Kennedy hesitates over Anderson. Khrushchev is horrified when Castro writes to him, that same weekend, to say that if the Americans invade, he should strike first with nuclear weapons. At every level somebody looks over the edge and steps back. If it only happened once, I'd call it luck. If it happens five times in one day, then I think it's a pattern."
+    },
+    {
+     "t": 2378.06,
+     "qui": "Ines",
+     "texte": "Or else it's a coin that came down heads five times, and we've built a theory on it, because we happen to be the people who are alive to discuss it. That's the logical trap here. In all the worlds where it came down tails, nobody's recording a podcast."
+    },
+    {
+     "t": 2391.87,
+     "qui": "John",
+     "texte": "Yes, that's the strongest argument on your side, and I can't refute it. It's the bias of the survivor. We've only got one Cold War, and it's the one that didn't explode."
+    },
+    {
+     "t": 2402.15,
+     "qui": "Ines",
+     "texte": "And the people who were there felt it. Dean Acheson, who'd been secretary of state, and who'd wanted the air strike, wrote afterwards that Kennedy had won by plain dumb luck. Kennedy himself put the odds of war at somewhere between one in three and even."
+    },
+    {
+     "t": 2416.4,
+     "qui": "John",
+     "texte": "Acheson had been wrong, though, and he wasn't a man who enjoyed being wrong. And others gave very different odds. McGeorge Bundy, the national security adviser, thought that it was more like one in a hundred."
+    },
+    {
+     "t": 2429.89,
+     "qui": "Ines",
+     "texte": "One in a hundred! For the end of civilisation. Would you get on an aeroplane with those odds?"
+    },
+    {
+     "t": 2436.28,
+     "qui": "John",
+     "texte": "No. And that's what he said himself, more or less. Even at one in a hundred, it was far too much. So let me go to what I think is the real evidence for wisdom, which is how it ended. On Saturday night Robert Kennedy goes to see the Soviet ambassador, Anatoly Dobrynin. And he offers two things. In public, the United States will promise not to invade Cuba. And in private, the missiles in Turkey will be gone in four or five months. But that second part must never be made public."
+    },
+    {
+     "t": 2468.03,
+     "qui": "Ines",
+     "texte": "So it was a trade."
+    },
+    {
+     "t": 2468.99,
+     "qui": "John",
+     "texte": "It was a trade. Historians still argue about how much it counted. Lawrence Freedman, for instance, thinks that the warning mattered more than the offer. But together they gave Khrushchev a way out that he could describe as a victory. He'd saved Cuba. On Sunday morning he announces it on the radio, so as not to lose any more time. That's the great lesson of 1962. You have to leave your enemy a door."
+    },
+    {
+     "t": 2495.53,
+     "qui": "Ines",
+     "texte": "And then they lied about the door."
+    },
+    {
+     "t": 2496.97,
+     "qui": "John",
+     "texte": "Yes. They did."
+    },
+    {
+     "t": 2497.91,
+     "qui": "Ines",
+     "texte": "For more than twenty-five years! The men who knew kept it quiet. The public story was that Kennedy stood firm, and that the other fellow blinked. So a generation of American leaders grew up with the wrong lesson. They learned that toughness works. And the true lesson was that toughness worked, with a secret concession attached. I think that's done a great deal of damage. You can hear it this week."
+    },
+    {
+     "t": 2522.04,
+     "qui": "John",
+     "texte": "I think that's right, and it's important. If wisdom's hidden, it can't be taught. Robert Kennedy's own book makes him the dove of the story. And when the secret tapes came out, it turned out that on several days he'd been one of the hawks."
+    },
+    {
+     "t": 2535.88,
+     "qui": "Ines",
+     "texte": "So even the memory of the wisdom was edited."
+    },
+    {
+     "t": 2538.0,
+     "qui": "John",
+     "texte": "By a very good speechwriter. But let me bring us to this week, because I think the comparison's quite painful. In 1962 the missiles were real. They could've reached Washington in minutes. There were photographs, and Adlai Stevenson showed them to the Security Council. The Organization of American States backed the quarantine. De Gaulle was offered the pictures, and he's supposed to have said that the word of the president was enough. And with all that in his hand, Kennedy didn't bomb."
+    },
+    {
+     "t": 2570.13,
+     "qui": "Ines",
+     "texte": "And in 2026 there are three hundred drones, and one of them looks like a toy. The Security Council's against. The allies say that they haven't seen the evidence. And he bombs."
+    },
+    {
+     "t": 2581.15,
+     "qui": "John",
+     "texte": "That's it. But then why was it so easy? Because there's no Soviet Union behind it. That's the uncomfortable part. Perhaps Kennedy wasn't wiser. Perhaps he was only more frightened."
+    },
+    {
+     "t": 2592.71,
+     "qui": "Ines",
+     "texte": "Oh, now that's interesting. So you're saying that fear did the work."
+    },
+    {
+     "t": 2596.22,
+     "qui": "John",
+     "texte": "I'm saying that wisdom may be what fear looks like when it's got six days to think. Take away the fear, and you find out how much wisdom there was underneath."
+    },
+    {
+     "t": 2606.0,
+     "qui": "Ines",
+     "texte": "Then I'll come some of the way towards you. Luck got them through the Saturday. But they'd done something to deserve it. They'd slowed everything down. If there'd been an air strike on the first Tuesday, there'd have been no time for luck to work in."
+    },
+    {
+     "t": 2619.27,
+     "qui": "John",
+     "texte": "So luck needs time, and prudence is how you buy it."
+    },
+    {
+     "t": 2622.67,
+     "qui": "Ines",
+     "texte": "That's rather good. That's the second time in a week that we've ended up agreeing."
+    },
+    {
+     "t": 2626.71,
+     "qui": "John",
+     "texte": "It must be the season. And there's a loose thread that I can't resist. That promise not to invade Cuba. It was never a treaty. Kennedy attached conditions, inspections on the island, and Castro refused them. So it survived as an understanding, and every American president since then has more or less lived with it."
+    },
+    {
+     "t": 2647.92,
+     "qui": "Ines",
+     "texte": "Until Monday?"
+    },
+    {
+     "t": 2648.85,
+     "qui": "John",
+     "texte": "A bombing isn't an invasion, strictly speaking. But he's said that he'll liberate the island. And the other party to the bargain doesn't exist any more. Russia has inherited the letters, though. Putin rang Diaz-Canel this week to express his solidarity. Solidarity's a long way from forty thousand men."
+    },
+    {
+     "t": 2668.49,
+     "qui": "Ines",
+     "texte": "It is. So, let's conclude. I said luck. I'll stay with luck, with one amendment. The leaders of 1962 were lucky, and what's to their credit is that they knew it. They came out of it terrified. And in the following year they put in the hotline, and signed the first treaty that limited nuclear tests."
+    },
+    {
+     "t": 2687.11,
+     "qui": "John",
+     "texte": "And I say wisdom, with one amendment as well. It was the wisdom of people who'd realised that they weren't in control. That's the only sort I'd trust. What worries me about this week isn't that somebody took a risk. It's that nobody seems to have been frightened by it."
+    },
+    {
+     "t": 2703.44,
+     "qui": "Ines",
+     "texte": "And what would you like people to watch?"
+    },
+    {
+     "t": 2705.16,
+     "qui": "John",
+     "texte": "Three things. Whether there's a phase two in Cuba, and if there is, whether anyone's told what the terms are. The vote on Tuesday. And, very simply, whether Washington and Moscow still have anything that resembles the hotline. The last treaty that limited their strategic weapons ran out in February."
+    },
+    {
+     "t": 2724.42,
+     "qui": "Ines",
+     "texte": "And I'd watch the submarines. I mean the small things. The drone that loses its way, the missile with a fault, the commander who can't reach his headquarters. We've just spent a week with a Russian cruise missile over Finland that nobody had meant to send. That was a piece of luck as well. It came down in the forest."
+    }
+   ]
+  },
+  {
+   "t": 2743.07,
+   "titre": "Closing",
+   "repliques": [
+    {
+     "t": 2745.27,
+     "qui": "Ines",
+     "texte": "That's where we'll leave it, and that's where we leave the year. Some dates. Today, the second half of the prisoner exchange, and the last day of the peacekeeping mandate in Lebanon. Tomorrow, the chip law, and Catherine Pollard at the United Nations. Tomorrow night, the end of the truce in Ukraine. On Sunday the new American Congress sits. And on Tuesday, the vote on Cuba."
+    },
+    {
+     "t": 2767.67,
+     "qui": "John",
+     "texte": "And at some point in all that, perhaps, a decision about Iran. We recorded this early on Thursday morning. After what happened last time, I'd advise you to check the news before you quote us."
+    },
+    {
+     "t": 2780.1,
+     "qui": "Ines",
+     "texte": "We'll be back on Monday, the fourth of January. As ever, where we've given you a claim, treat it as a claim, and the sources are there if you'd like to check us."
+    },
+    {
+     "t": 2789.18,
+     "qui": "John",
+     "texte": "This has been Geopo. A happy New Year, Ines."
+    },
+    {
+     "t": 2792.6,
+     "qui": "Ines",
+     "texte": "Happy New Year, John. And a peaceful one, to everybody listening. Goodbye."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Cuba",
+   "lignes": [
+    [
+     "The strike: ",
+     [
+      "USNI News",
+      "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+     ],
+     ", ",
+     [
+      "CBS News",
+      "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+     ],
+     ", ",
+     [
+      "ABC News",
+      "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+     ]
+    ],
+    [
+     "The drones: ",
+     [
+      "Stars and Stripes",
+      "https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html"
+     ]
+    ],
+    [
+     "The law: ",
+     [
+      "Just Security",
+      "https://www.justsecurity.org/180639/cuba-us-military-international-law/"
+     ],
+     ", ",
+     [
+      "National Constitution Center",
+      "https://constitutioncenter.org/blog/united-states-military-action-in-cuba-raises-familiar-constitutional-questions"
+     ]
+    ],
+    [
+     "Security Council: ",
+     [
+      "Axios",
+      "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz"
+     ]
+    ],
+    [
+     "Talks and broken relations: ",
+     [
+      "AP (The Boston Globe)",
+      "https://bostonglobe.com/2026/12/30/nation/trump-congress-cuba-strikes"
+     ],
+     ", ",
+     [
+      "Latin Times",
+      "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563"
+     ],
+     ", ",
+     [
+      "Fox News live blog",
+      "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
+     ]
+    ],
+    [
+     "Shield of the Americas: ",
+     [
+      "text of the declaration",
+      "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/"
+     ],
+     ", ",
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why"
+     ]
+    ],
+    [
+     "Congress: ",
+     [
+      "Particle",
+      "https://particle.news/story/democrats-set-jan-5-war-powers-vote-to-curb-trumps-cuba-strikes"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Ukraine and Russia",
+   "lignes": [
+    [
+     "Truce: ",
+     [
+      "Meduza",
+      "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+     ],
+     ", ",
+     [
+      "The Global Spy",
+      "https://www.theglobalspy.com/2026/12/russia-ukraine-new-year-truce-begins.html"
+     ]
+    ],
+    [
+     "Strikes on Kyiv and Lgov: ",
+     [
+      "Business Upturn",
+      "https://businessupturn.com/world/deadly-strikes-hit-kursk-and-kyiv-hours-before-new-year-truce-russia-reports-18-dead-in-lgov-as-1-400-prisoner-swap-begins/"
+     ],
+     ", ",
+     [
+      "The Eastern Herald",
+      "https://easternherald.com/2026/12/30/zakharova-lgov-kursk-strike-new-year-ceasefire/"
+     ]
+    ],
+    [
+     "Prisoners: ",
+     [
+      "Euronews / AFP",
+      "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     ]
+    ],
+    [
+     "Finland: ",
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+     ],
+     ". Turkey: ",
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Middle East",
+   "lignes": [
+    [
+     "Iran: ",
+     [
+      "Axios",
+      "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+     ],
+     ", ",
+     [
+      "Political.org",
+      "https://political.org/2026/12/30/trump-weighs-resuming-major-strikes-on-iran-after-mar-a-lago-security-meeting/"
+     ],
+     ", ",
+     [
+      "MLQ",
+      "https://mlq.ai/news/trump-meets-security-team-on-new-iran-strikes-as-israel-goes-on-alert/"
+     ]
+    ],
+    [
+     "Hormuz: ",
+     [
+      "The Defense Post",
+      "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+     ],
+     ", ",
+     [
+      "Straits",
+      "https://straits.live/briefs/2026-12-30"
+     ]
+    ],
+    [
+     "Saudi Arabia and Yemen: ",
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+     ],
+     ", ",
+     [
+      "Reuters (US News)",
+      "https://www.usnews.com/news/world/articles/2026-12-30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says"
+     ]
+    ],
+    [
+     "Lebanon: ",
+     [
+      "The National",
+      "https://www.thenationalnews.com/news/mena/2026/12/29/lebanon-probes-beirut-blasts-as-doubts-grow-over-hezbollahs-shoe-factory-fire-account/"
+     ],
+     ", ",
+     [
+      "AFP (Kuwait Times)",
+      "https://kuwaittimes.com/article/56350/world/middle-east/lebanon-army-says-fire-triggered-south-beirut-blasts/"
+     ],
+     ", ",
+     [
+      "end of UNIFIL, Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+     ]
+    ],
+    [
+     "Gaza: ",
+     [
+      "PBS / AP",
+      "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "China, Taiwan and chips",
+   "lignes": [
+    [
+     "The law: ",
+     [
+      "Hogan Lovells",
+      "https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026"
+     ],
+     ". Beijing and ASML: ",
+     [
+      "Tilt",
+      "https://tilt.now/news/story/2026-12-30-china-plans-measured-retaliation-over-us-ai-chip-curbs-a9ujrgbm1r5rj72tg0xdk8p19"
+     ]
+    ],
+    [
+     "Taiwan: ",
+     [
+      "Reuters (The Korea Times)",
+      "https://www.koreatimes.co.kr/world/20261230/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill"
+     ],
+     ". Megaspeed: ",
+     [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Africa",
+   "lignes": [
+    [
+     "Sudan and Ethiopia: ",
+     [
+      "The Defense Post",
+      "https://thedefensepost.com/2026/12/29/un-sudan-ethiopia-meeting/"
+     ],
+     ", ",
+     [
+      "Sudan Tribune, 27 Dec.",
+      "https://sudantribune.com/article/322797"
+     ],
+     ", ",
+     [
+      "Sudan Tribune, 30 Dec.",
+      "https://sudantribune.com/article/322926"
+     ]
+    ],
+    [
+     "Niger: ",
+     [
+      "Africanews",
+      "https://www.africanews.com/2026/12/29/niger-expels-mahamid-arabs-as-thousands-flee-ahead-of-december-31-deadline/"
+     ],
+     ". Congo-Brazzaville: ",
+     [
+      "Africanews",
+      "https://www.africanews.com/2026/12/30/congo-brazzaville-two-opposition-leaders-freed-after-presidential-pardon/"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Economy and technology",
+   "lignes": [
+    [
+     "Markets: ",
+     [
+      "Reuters (Euronext)",
+      "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+     ],
+     ", ",
+     [
+      "Eurasia Business News",
+      "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+     ],
+     ", ",
+     [
+      "Reuters (Yahoo Finance)",
+      "https://finance.yahoo.com/markets/articles/asia-shares-gain-hopes-cuba-004821572.html"
+     ]
+    ],
+    [
+     "Google: ",
+     [
+      "PBS / AP",
+      "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+     ],
+     ", ",
+     [
+      "SC World",
+      "https://www.scworld.com/news/google-confirms-theft-of-code-from-two-gemini-ai-models"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Democracy and politics",
+   "lignes": [
+    [
+     "United Nations: ",
+     [
+      "Council on Foreign Relations",
+      "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+     ]
+    ],
+    [
+     "Bangladesh: ",
+     [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     ]
+    ]
+   ]
+  },
+  {
+   "titre": "Debate: Cuba 1962",
+   "lignes": [
+    [
+     [
+      "One Dark Night in the Sargasso Sea",
+      "https://www.usni.org/magazines/naval-history/2026/october/one-dark-night-sargasso-sea"
+     ],
+     " (Naval History, October 2026)"
+    ],
+    [
+     [
+      "The Cuban Missile Crisis at 60",
+      "https://www.usmcu.edu/Outreach/Marine-Corps-University-Press/MCH/Marine-Corps-History-Summer-2023/The-Cuban-Missile-Crisis-at-60/"
+     ],
+     " (Marine Corps History), ",
+     [
+      "Prologue Magazine",
+      "https://www.archives.gov/publications/prologue/2012/fall/cuban-missiles.html"
+     ],
+     " (US National Archives), ",
+     [
+      "Arms Control Today",
+      "https://www.armscontrol.org/act/2012-10/reconsidering-perilous-cuban-missile-crisis-50-years-later"
+     ]
+    ],
+    [
+     "Lawrence Freedman on Serhii Plokhy's Nuclear Folly, ",
+     [
+      "Literary Review",
+      "https://literaryreview.co.uk/countdown-to-armageddon"
+     ],
+     "; ",
+     [
+      "NPR, 60 years on",
+      "https://www.npr.org/2022/10/16/1124680429/cuban-missile-crisis-60th-anniversary"
+     ],
+     "; ",
+     [
+      "the odds of war",
+      "https://www-ee.stanford.edu/~hellman/publications/84.pdf"
+     ],
+     " (Martin Hellman, Stanford)"
+    ],
+    [
+     "The Geopo courses on the Cold War, on nuclear weapons and on theories of international relations"
+    ]
+   ]
+  }
+ ]
+}
