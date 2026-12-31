@@ -19,9 +19,29 @@ window.GeopoMarches = (() => {
       { id: 'tesla', nom: 'Tesla', sous: 'Nasdaq, TSLA', unite: '$', dec: 2, cours: 'metaux', pourquoi: "Exposée à la rivalité entre Washington et Pékin : usine à Shanghai, batteries, droits de douane et concurrence chinoise." },
       { id: 'apple', nom: 'Apple', sous: 'Nasdaq, AAPL', unite: '$', dec: 2, cours: 'mondialisation', pourquoi: "Ses chaînes de production en Asie en font un bon indicateur des tensions commerciales entre les États-Unis et la Chine." },
     ]],
-    ['Indices', [
-      { id: 'sp500', nom: 'S&P 500', sous: '500 grandes entreprises américaines', unite: 'points', dec: 0, cours: 'etatsunis', pourquoi: "Le thermomètre de la bourse américaine, qui donne le ton aux autres places." },
+    ['Indices mondiaux', [
       { id: 'msci', nom: 'MSCI World', sous: 'Grandes entreprises de 23 pays développés', unite: 'points', dec: 0, cours: 'mondialisation', pourquoi: "Malgré son nom, il ne contient ni la Chine ni l'Inde, et les États-Unis y pèsent de loin le plus lourd." },
+      { id: 'emergents', nom: 'MSCI Émergents', sous: "Grandes entreprises des pays émergents", unite: 'points', dec: 0, cours: 'brics', pourquoi: "Les bourses des pays émergents, où la Chine, Taïwan, l'Inde et la Corée du Sud pèsent le plus lourd. Il souffre souvent quand le dollar monte." },
+    ]],
+    ['Indices américains', [
+      { id: 'sp500', nom: 'S&P 500', sous: '500 grandes entreprises américaines', unite: 'points', dec: 0, cours: 'etatsunis', pourquoi: "Le thermomètre de la bourse américaine, qui donne le ton aux autres places." },
+      { id: 'nasdaq', nom: 'Nasdaq 100', sous: "100 grandes valeurs, surtout la tech", unite: 'points', dec: 0, cours: 'technologies', pourquoi: "Le pari sur la technologie américaine : puces, intelligence artificielle, plateformes. Il réagit vite aux restrictions d'exportation vers la Chine." },
+      { id: 'dow', nom: 'Dow Jones', sous: "30 grandes entreprises américaines", unite: 'points', dec: 0, cours: 'etatsunis', pourquoi: "Le plus célèbre et l'un des plus anciens indices américains, avec seulement 30 entreprises. Le S&P 500 donne une image plus complète." },
+    ]],
+    ['Indices chinois', [
+      { id: 'shanghai', nom: 'Shanghai Composite', sous: "Actions cotées à Shanghai", unite: 'points', dec: 0, cours: 'chine', pourquoi: "La bourse de Chine continentale, très sensible aux plans de relance de Pékin et à la crise immobilière." },
+      { id: 'hangseng', nom: 'Hang Seng', sous: "Grandes entreprises cotées à Hong Kong", unite: 'points', dec: 0, cours: 'chine', pourquoi: "La porte d'entrée des investisseurs étrangers vers la Chine, avec des géants comme Tencent et Alibaba. Il réagit fort aux tensions avec Washington." },
+    ]],
+    ['Autres émergents', [
+      { id: 'inde', nom: 'Nifty 50', sous: "50 grandes entreprises indiennes", unite: 'points', dec: 0, cours: 'inde', pourquoi: "La bourse indienne, portée par la croissance du pays et par les entreprises qui cherchent une alternative à la Chine." },
+      { id: 'bresil', nom: 'Ibovespa', sous: "Bourse de São Paulo, Brésil", unite: 'points', dec: 0, cours: 'bresil', pourquoi: "Un indice dominé par les matières premières et les banques : il suit de près le fer, le pétrole et la demande chinoise." },
+    ]],
+    ['Europe et Japon', [
+      { id: 'stoxx', nom: 'Euro Stoxx 50', sous: "50 grandes entreprises de la zone euro", unite: 'points', dec: 0, cours: 'ue', pourquoi: "Le résumé de la zone euro, exposé aux prix de l'énergie et aux droits de douane américains." },
+      { id: 'cac', nom: 'CAC 40', sous: "40 grandes entreprises françaises", unite: 'points', dec: 0, cours: 'france', pourquoi: "Luxe, énergie, aéronautique et défense : ses entreprises gagnent la plus grande partie de leur argent hors de France." },
+      { id: 'dax', nom: 'DAX', sous: "40 grandes entreprises allemandes", unite: 'points', dec: 0, cours: 'allemagne', pourquoi: "L'industrie exportatrice allemande, dépendante du marché chinois et du prix de l'énergie. Il compte les dividendes, contrairement au CAC 40." },
+      { id: 'ftse', nom: 'FTSE 100', sous: "100 grandes entreprises cotées à Londres", unite: 'points', dec: 0, cours: 'royaumeuni', pourquoi: "Beaucoup de pétrole, de mines et de banques : il reflète plus l'économie mondiale que celle du Royaume-Uni." },
+      { id: 'nikkei', nom: 'Nikkei 225', sous: "225 grandes entreprises japonaises", unite: 'points', dec: 0, cours: 'japon', pourquoi: "La bourse de Tokyo monte souvent quand le yen baisse, car cela aide les exportateurs japonais." },
     ]],
     ['Crypto', [
       { id: 'bitcoin', nom: 'Bitcoin', sous: 'Coté jour et nuit, week-end compris', unite: '$', dec: 0, cours: 'sanctions', pourquoi: "Hors du contrôle des États et des banques, il sert à spéculer, mais aussi parfois à contourner des sanctions ou une monnaie qui s'effondre." },
@@ -43,7 +63,8 @@ window.GeopoMarches = (() => {
   // Certains cours n'ont qu'une clôture par jour, sans heure.
   const moment = c => (c.heure ? quand(c.heure) : 'clôture du ' + jour(c.jour, { day: 'numeric', month: 'long' }));
   const fourchette = p => `${nb(p[1], 2)} à ${nb(p[2], 2)} %`;
-  const valeur = (l, v) => l.id === 'fed' ? nb(v, 2) + ' %' : `${nb(v, l.dec)} ${uniteDe(l)}`;
+  const valeur = (l, v) => l.id === 'fed' ? nb(v, 2) + ' %' : `${nb(v, decDe(l))} ${uniteDe(l)}`;
+  const decDe = l => (data.cours[l.id].etf ? 2 : l.dec);
   const uniteDe = l => (data.cours[l.id].etf ? '$' : l.unite);
 
   // Même forme pour tous : liste de [jour, valeur]. Le taux de la Fed avance par paliers (borne haute).
@@ -70,7 +91,7 @@ window.GeopoMarches = (() => {
     for (const [j, y] of pts.slice(1)) trace += l.id === 'fed' ? `H${X(j).toFixed(1)}V${Y(y).toFixed(1)}` : `L${X(j).toFixed(1)} ${Y(y).toFixed(1)}`;
     const NS = 'http://www.w3.org/2000/svg';
     const n = (tag, a, t) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; };
-    const evo = (v.at(-1) / v[0] - 1) * 100, dec = l.id === 'fed' ? 2 : l.dec;
+    const evo = (v.at(-1) / v[0] - 1) * 100, dec = l.id === 'fed' ? 2 : decDe(l);
     const evoTexte = l.id === 'fed' ? `de ${nb(v[0], 2)} % à ${nb(v.at(-1), 2)} %` : pct(evo);
     const svg = n('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `${l.nom} sur ${PERIODES[periode][0]} : ${evoTexte}, minimum ${nb(min, dec)}, maximum ${nb(max, dec)}` });
     for (const y of min === max ? [max] : [max, min]) {
@@ -147,7 +168,7 @@ window.GeopoMarches = (() => {
       else droite.append(el('span', 'm-date', 'au ' + jour(c.vu)));
     } else {
       const e = (c.prix / c.veille - 1) * 100;
-      const prix = el('span', 'm-prix', nb(c.prix, c.etf ? 2 : l.dec) + ' ');
+      const prix = el('span', 'm-prix', nb(c.prix, decDe(l)) + ' ');
       prix.append(el('small', null, uniteDe(l)));
       droite.append(prix, el('span', 'm-var ' + sens(e), fleche(e) + pct(e)), el('span', 'm-date', moment(c)));
     }
@@ -162,7 +183,7 @@ window.GeopoMarches = (() => {
   function dessiner() {
     boite.textContent = '';
     if (!data) return boite.append(el('p', 'base-intro', 'Impossible de charger les cours. Vérifie ta connexion puis rouvre cet onglet.'));
-    boite.append(el('p', 'base-intro', `Variation depuis la clôture précédente. Relevé ${quand(data.maj)}, refait environ toutes les heures. Touche une ligne pour voir la courbe.`));
+    boite.append(el('p', 'base-intro', `Variation depuis la clôture précédente. Relevé ${quand(data.maj)}, refait plusieurs fois par jour. Touche une ligne pour voir la courbe.`));
     for (const [titre, lignes] of LIGNES) {
       const s = el('section', 'm-groupe');
       s.append(el('h2', null, titre));
